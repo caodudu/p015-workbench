@@ -95,7 +95,7 @@ function render(){
 function toggleStar(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save('p015-favorites',favorites);if(current)updateReaderStar();else render()}
 function updateReaderStar(){const yes=favorites.includes(current);$('#reader-star').classList.toggle('starred',yes);$('#reader-star').setAttribute('aria-label',yes?'取消收藏':'收藏');$('#reader-star').setAttribute('aria-pressed',String(yes))}
 async function load(){
- const response=await fetch(SITE_BASE+'/catalog.json?v=aae6d85b217161a0');if(!response.ok)throw Error('目录读取失败');
+ const response=await fetch(SITE_BASE+'/catalog.json?v=b1e9c617b46893df');if(!response.ok)throw Error('目录读取失败');
  data=await response.json();nav();render();
 }
 function candidates(){
@@ -118,7 +118,7 @@ $('#back').onclick=()=>{$('#search').value='';navigate(lastSection)};
 $('#reader-star').onclick=()=>toggleStar(current);
 $('#source').onclick=()=>{$('#source-panel').hidden=!$('#source-panel').hidden};
 $('#focus').onclick=()=>{document.body.classList.toggle('focus-mode');$('#focus').setAttribute('aria-label',document.body.classList.contains('focus-mode')?'退出专注阅读':'专注阅读')};
-$('#frame').onload=()=>{try{if(!current)return;const expected=new URL(resource(current).url,location.origin);const actual=new URL($('#frame').contentWindow.location.href);const sourcePath=expected.searchParams.get('path');if(actual.pathname===expected.pathname&&(!sourcePath||actual.searchParams.get('path')===sourcePath)&&$('#frame').contentDocument.readyState==='complete')$('#frame-loading').hidden=true}catch{$('#frame-loading').hidden=true}};
+$('#frame').onload=()=>{try{if(!current)return;const r=resource(current);const expected=new URL(r.url,location.origin);const actual=new URL($('#frame').contentWindow.location.href);const sourcePath=expected.searchParams.get('path');const doc=$('#frame').contentDocument;if(actual.pathname===expected.pathname&&(!sourcePath||actual.searchParams.get('path')===sourcePath)&&doc.readyState==='complete'){if(r.readingStyle){let style=doc.getElementById('workbench-reading-style');if(!style){style=doc.createElement('style');style.id='workbench-reading-style';doc.head.appendChild(style)}style.textContent=r.readingStyle}$('#frame-loading').hidden=true}}catch{$('#frame-loading').hidden=true}};
 $('#mobile-menu').onclick=()=>$('#sidebar').classList.toggle('open');
 function closeMobile(){$('#sidebar').classList.remove('open')}
 document.addEventListener('click',e=>{if(!e.target.closest('.sidebar')&&!e.target.closest('#mobile-menu'))closeMobile()});
