@@ -95,7 +95,7 @@ function render(){
 function toggleStar(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save('p015-favorites',favorites);if(current)updateReaderStar();else render()}
 function updateReaderStar(){const yes=favorites.includes(current);$('#reader-star').classList.toggle('starred',yes);$('#reader-star').setAttribute('aria-label',yes?'取消收藏':'收藏');$('#reader-star').setAttribute('aria-pressed',String(yes))}
 async function load(){
- const response=await fetch(SITE_BASE+'/catalog.json?v=6830d95888649714');if(!response.ok)throw Error('目录读取失败');
+ const response=await fetch(SITE_BASE+'/catalog.json?v=b14acef361997328');if(!response.ok)throw Error('目录读取失败');
  data=await response.json();nav();render();
 }
 function candidates(){
@@ -118,7 +118,7 @@ $('#back').onclick=()=>{$('#search').value='';navigate(lastSection)};
 $('#reader-star').onclick=()=>toggleStar(current);
 $('#source').onclick=()=>{$('#source-panel').hidden=!$('#source-panel').hidden};
 $('#focus').onclick=()=>{document.body.classList.toggle('focus-mode');$('#focus').setAttribute('aria-label',document.body.classList.contains('focus-mode')?'退出专注阅读':'专注阅读')};
-$('#frame').onload=()=>{try{if(!current)return;const expected=new URL(resource(current).url,location.origin);const actual=$('#frame').contentWindow.location;if(actual.pathname===expected.pathname&&actual.search===expected.search)$('#frame-loading').hidden=true}catch{$('#frame-loading').hidden=true}};
+$('#frame').onload=()=>{try{if(!current)return;const expected=new URL(resource(current).url,location.origin);const actual=new URL($('#frame').contentWindow.location.href);const sourcePath=expected.searchParams.get('path');if(actual.pathname===expected.pathname&&(!sourcePath||actual.searchParams.get('path')===sourcePath)&&$('#frame').contentDocument.readyState==='complete')$('#frame-loading').hidden=true}catch{$('#frame-loading').hidden=true}};
 $('#mobile-menu').onclick=()=>$('#sidebar').classList.toggle('open');
 function closeMobile(){$('#sidebar').classList.remove('open')}
 document.addEventListener('click',e=>{if(!e.target.closest('.sidebar')&&!e.target.closest('#mobile-menu'))closeMobile()});
