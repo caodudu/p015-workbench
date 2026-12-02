@@ -95,7 +95,7 @@ function render(){
 function toggleStar(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save('p015-favorites',favorites);if(current)updateReaderStar();else render()}
 function updateReaderStar(){const yes=favorites.includes(current);$('#reader-star').classList.toggle('starred',yes);$('#reader-star').setAttribute('aria-label',yes?'取消收藏':'收藏');$('#reader-star').setAttribute('aria-pressed',String(yes))}
 async function load(){
- const response=await fetch(SITE_BASE+'/catalog.json?v=b1e9c617b46893df');if(!response.ok)throw Error('目录读取失败');
+ const response=await fetch(SITE_BASE+'/catalog.json?v=8b3d0e5bfaf7b407');if(!response.ok)throw Error('目录读取失败');
  data=await response.json();nav();render();
 }
 function candidates(){
