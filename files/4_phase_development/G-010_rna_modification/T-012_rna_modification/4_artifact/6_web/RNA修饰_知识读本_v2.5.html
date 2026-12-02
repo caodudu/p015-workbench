@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>RNA 修饰知识读本</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#213832;background:#f4f5f1;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{color:#24745f;text-underline-offset:4px}button{font:inherit}.top{position:sticky;top:0;height:66px;background:#f4f5f1f5;border-bottom:1px solid #dce3da;display:flex;align-items:center;justify-content:space-between;padding:0 30px;z-index:5}.brand{font-weight:650;letter-spacing:1px}.top small{font-size:12px;color:#687970}.top button{font-size:13px;padding:5px 12px;border:1px solid #cbd6cc;background:white;border-radius:6px;cursor:pointer}.layout{max-width:1450px;margin:auto;display:grid;grid-template-columns:275px minmax(0,1fr);gap:32px;padding:28px}aside{position:sticky;top:90px;align-self:start;max-height:calc(100vh - 115px);overflow:auto;font-size:13px}aside .chapter{font-size:12px;letter-spacing:.5px;color:#537368;margin:22px 0 8px;font-weight:650}aside .chapter:first-child{margin-top:0}aside a{display:block;text-decoration:none;padding:8px 11px;margin:2px 0;line-height:1.6;border-radius:7px}aside a span{font-size:11px;margin-right:8px;color:#6b897c}aside a.active{background:#deebe0;color:#164d38;font-weight:650}article{min-width:0;background:white;border:1px solid #dfe6dc;border-radius:15px;padding:42px 42px 25px}article[hidden]{display:none}.eyebrow{font-size:12px;letter-spacing:1.5px;color:#608571}h1{font-size:35px;line-height:1.4;letter-spacing:-.5px;margin:12px 0 30px}h2{font-size:25px;line-height:1.5}h3{font-size:22px;line-height:1.5;margin:32px 0 15px;color:#1d5743}p{margin:16px 0}b,strong{font-weight:650;color:#183d2e}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.75;margin:22px 0}th{text-align:left;background:#eaf1e9;padding:12px}td{padding:13px 12px;border-bottom:1px solid #dfe6dc;vertical-align:top}th:first-child{min-width:95px}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;max-width:100%;height:auto;margin:auto}figcaption{font-size:12px;color:#66766c;line-height:1.7;margin-top:10px}figcaption b{font-size:14px}.chem-pair{display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;border:1px solid #dce5db;border-radius:12px;padding:12px 16px;background:#fff}.canonical-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;border:1px solid #dce5db;border-radius:12px;padding:15px}.compound{text-align:center;margin:5px}.compound img{height:220px;width:220px;object-fit:contain}.chem-arrow{font-size:27px;color:#6c8e78}.zoom{border:0;background:transparent;padding:0;display:block;cursor:zoom-in;width:100%}.single-chem{max-width:300px;margin:20px auto}.research{padding:18px;border:1px solid #dce5db;border-radius:12px}.research img{max-height:650px;object-fit:contain}.pager{display:flex;justify-content:space-between;gap:25px;margin-top:40px;border-top:1px solid #dce5db;padding-top:22px;font-size:13px}.pager a{max-width:48%}code{font:13px/1.6 ui-monospace,Menlo,monospace;background:#edf1eb;padding:2px 4px;border-radius:3px}pre{overflow:auto;background:#edf1eb;padding:18px;border-radius:9px}pre code{padding:0}:is([id^="u1."],[id^="u2."],[id^="u3."],[id="u4.1"],[id="u5.1"]) .prose ul{padding-left:1.4em}:is([id^="u1."],[id^="u2."],[id^="u3."],[id="u4.1"],[id="u5.1"]) .prose ul ul{border-left:1px solid #dce6dc;margin:8px 0 14px;padding-left:1.3em}:is([id^="u1."],[id^="u2."],[id^="u3."],[id="u4.1"],[id="u5.1"]) .prose li{margin:8px 0}:is([id^="u1."],[id^="u2."],[id^="u3."],[id="u4.1"],[id="u5.1"]) .prose>ul{margin:18px 0 28px}.mechanism{border:1px solid #bcd3c4;background:#f0f6ee;border-radius:10px;padding:18px 22px;margin:22px 0}.mechanism p{margin:10px 0}.insight,.example{border-left:4px solid #70977d;background:#f0f6ee;padding:15px 22px}.source,.ref{font-size:12px}.source{color:#63766a}.num{font-size:12px;color:#56876c;letter-spacing:2px}section{padding:20px 0;border-bottom:1px solid #e1e7df}.references{font-size:13px}.references h2{font-size:19px}.equations{background:#edf5ef;padding:20px;border-radius:10px}.equations div{display:grid;grid-template-columns:80px 145px 1fr}.split{display:grid;grid-template-columns:38% 1fr;gap:25px;align-items:center}.molecules{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:20px;padding:20px;border:1px solid #dce5db;border-radius:10px}.molecules img{height:200px;width:auto;object-fit:contain}.seq{display:flex;gap:14px;margin:18px 0}.seq span{display:grid;text-align:center;width:50px;border:1px solid #bccfc0;border-radius:7px;font:25px/1.5 Georgia;padding:5px}.seq small{font:12px/1.5 sans-serif}.seq .selected{background:#d4e7d5;border:2px solid #367b5d}details{border:1px solid #dce5db;border-radius:8px;padding:12px 18px;margin:23px 0}summary{cursor:pointer;color:#286746;font-size:15px}.calc{background:#edf4f8;border-radius:10px;padding:22px;margin:22px 0}.calc label{display:block;font-size:14px;margin:12px 0}.calc input[type=range]{width:100%;accent-color:#397955}.calc output{font-size:20px;font-weight:650}.calc .result{padding:14px;background:white;border-radius:8px;font-size:15px}.bar{height:18px;background:#dbe3dc;border-radius:20px;overflow:hidden;margin-top:15px}.bar span{display:block;height:100%;background:#4c8a65;transition:width .15s}.muted{color:#68776c;font-size:13px}dialog{max-width:96vw;max-height:94vh;border:1px solid #afbeae;border-radius:12px;padding:20px;background:white}dialog::backdrop{background:#163025b8}dialog img{display:block;max-width:85vw;max-height:78vh;object-fit:contain;margin:auto}dialog button{display:block;margin:0 0 12px auto;cursor:pointer;border:1px solid #bdccbd;background:white;border-radius:6px;padding:3px 14px}.mobile-select{display:none}body.all article[hidden]{display:block}body.all article{margin-bottom:30px}footer{font-size:12px;color:#7b867a;text-align:center;padding:25px}@media(max-width:1000px){.layout{grid-template-columns:215px minmax(0,1fr);padding:20px;gap:20px}article{padding:30px 25px}h1{font-size:30px}.compound img{height:175px;width:175px}}@media(max-width:720px){body{font-size:16px}.top{height:58px;padding:0 18px}.top small{display:none}.layout{display:block;padding:14px 0}.layout aside{display:none}article{border-radius:0;border-left:0;border-right:0;padding:25px 20px}h1{font-size:28px}h3{font-size:21px}.mobile-select{display:block;width:calc(100% - 32px);margin:14px 16px 0;padding:10px;background:white;border:1px solid #c9d6c7;border-radius:7px;font-size:14px}table{min-width:540px}.table-scroll{margin:0 -3px}.compound img{width:130px;height:160px}.chem-pair{padding:8px 4px;grid-template-columns:1fr 20px 1fr}.chem-arrow{font-size:22px}.compound figcaption{font-size:10px}.compound figcaption b{font-size:12px}.split{grid-template-columns:1fr;gap:10px}.chain img{width:276px}.molecules{grid-template-columns:1fr;padding:16px}.molecules figure{display:grid;grid-template-columns:42% 1fr;gap:15px;align-items:center}.molecules img{height:auto;max-height:170px}.molecules figcaption{margin:0}.equations{padding:15px}.equations div{grid-template-columns:65px 100px 1fr;font-size:14px}.seq{gap:8px}.seq span{width:40px}.pager{font-size:12px}dialog{padding:10px}.research{padding:10px}}@media(max-width:720px){table.compact-comparison{min-width:0;font-size:13px}table.compact-comparison th:first-child{min-width:0}table.compact-comparison td,table.compact-comparison th{padding:10px 7px}}@media(max-width:720px){table.distribution-comparison{min-width:0;font-size:12px;table-layout:fixed}table.distribution-comparison th:first-child{min-width:0;width:19%}table.distribution-comparison td,table.distribution-comparison th{padding:10px 5px;overflow-wrap:anywhere}}@media print{.top,aside,.mobile-select,.pager,footer,dialog{display:none!important}.layout{display:block;padding:0}article,article[hidden]{display:block!important;border:0;padding:10px 0;break-before:page}body{background:white;font-size:10pt}h1{font-size:24pt}h3{font-size:16pt}.chem-pair,figure,.example,.insight,tr{break-inside:avoid}.compound img{height:160px}.research img{max-height:450px}.calc input{display:none}.table-scroll{overflow:visible}table{min-width:0;font-size:9pt}}</style><div class="top"><div class="brand">RNA 修饰 · 知识读本</div><small>P015 / T012 · 从分子结构到测量读数</small><button id="all">展开全书</button></div><select aria-label="选择章节" class="mobile-select"><option value="u1.1">1.1 RNA 分子上的修饰位置</option><option value="u1.2">1.2 七种修饰：把变化放回分子结构</option><option value="u1.3">1.3 不同 RNA 中的修饰分布与数量</option><option value="u1.4">1.4 修饰如何形成、被识别和随 RNA 周转</option><option value="u1.5">1.5 修饰在一条 RNA 上集中在哪里？</option><option value="u2.1">2.1 RNA 修饰与 RNA 编辑：区别由什么决定？</option><option value="u2.2">2.2 RNA 编辑怎样改写已经转录出来的 RNA？</option><option value="u2.3">2.3 同一条 RNA 有很多字母，酶为什么只编辑其中一些？</option><option value="u2.4">2.4 正常人体的 RNA 编辑有多普遍，主要发生在哪里？</option><option value="u2.5">2.5 非编码区域的编辑怎样影响细胞？</option><option value="u2.6">2.6 编码区的编辑怎样改变蛋白质？</option><option value="u2.7">2.7 RNA 编辑怎样被测出来？</option><option value="u3.1">3.1 RNA 已经有序列，为什么还需要修饰？</option><option value="u3.2">3.2 修饰到底改变了 RNA 的什么？</option><option value="u3.3">3.3 为什么很多常见修饰都是甲基化？</option><option value="u3.4">3.4 蛋白读到标记以后，怎样改变 RNA 的去向？</option><option value="u3.5">3.5 修饰怎样直接改变配对、折叠和稳定性？</option><option value="u3.6">3.6 为什么同一种修饰，有时促进翻译，有时促进降解？</option><option value="u4.1">4.1 RNA 修饰与编辑出了问题，细胞为什么会生病？</option><option value="u4.2">4.2 怎样判断一篇疾病研究证明到了哪一步</option><option value="u4.3">4.3 ALS 的具体链条：ADAR2、GluA2 编辑与钙通透性</option><option value="u4.4">4.4 ALS 的 m⁶A 研究：为什么会出现相反方向</option><option value="u5.1">5.1 同一段 AUGC，测序怎样分辨修饰前后？</option><option value="u5.2">5.2 长读长测序怎样从电流判断修饰</option><option value="u5.3">5.3 从单条 RNA 到位点表，信息在哪一步被汇总</option><option value="u5.4">5.4 比例、表达、覆盖与细胞混合，怎样共同影响观察</option><option value="u5.5">5.5 把知识放回沈博士给的 40 份文件</option></select><div class="layout"><aside aria-label="全书目录"><div class="chapter">1 · RNA 修饰基本知识</div><a data-unit="u1.1" href="#u1.1"><span>1.1</span>RNA 分子上的修饰位置</a><a data-unit="u1.2" href="#u1.2"><span>1.2</span>七种修饰：把变化放回分子结构</a><a data-unit="u1.3" href="#u1.3"><span>1.3</span>不同 RNA 中的修饰分布与数量</a><a data-unit="u1.4" href="#u1.4"><span>1.4</span>修饰如何形成、被识别和随 RNA 周转</a><a data-unit="u1.5" href="#u1.5"><span>1.5</span>修饰在一条 RNA 上集中在哪里？</a><div class="chapter">2 · RNA 编辑</div><a data-unit="u2.1" href="#u2.1"><span>2.1</span>RNA 修饰与 RNA 编辑：区别由什么决定？</a><a data-unit="u2.2" href="#u2.2"><span>2.2</span>RNA 编辑怎样改写已经转录出来的 RNA？</a><a data-unit="u2.3" href="#u2.3"><span>2.3</span>同一条 RNA 有很多字母，酶为什么只编辑其中一些？</a><a data-unit="u2.4" href="#u2.4"><span>2.4</span>正常人体的 RNA 编辑有多普遍，主要发生在哪里？</a><a data-unit="u2.5" href="#u2.5"><span>2.5</span>非编码区域的编辑怎样影响细胞？</a><a data-unit="u2.6" href="#u2.6"><span>2.6</span>编码区的编辑怎样改变蛋白质？</a><a data-unit="u2.7" href="#u2.7"><span>2.7</span>RNA 编辑怎样被测出来？</a><div class="chapter">3 · 修饰怎样影响分子</div><a data-unit="u3.1" href="#u3.1"><span>3.1</span>RNA 已经有序列，为什么还需要修饰？</a><a data-unit="u3.2" href="#u3.2"><span>3.2</span>修饰到底改变了 RNA 的什么？</a><a data-unit="u3.3" href="#u3.3"><span>3.3</span>为什么很多常见修饰都是甲基化？</a><a data-unit="u3.4" href="#u3.4"><span>3.4</span>蛋白读到标记以后，怎样改变 RNA 的去向？</a><a data-unit="u3.5" href="#u3.5"><span>3.5</span>修饰怎样直接改变配对、折叠和稳定性？</a><a data-unit="u3.6" href="#u3.6"><span>3.6</span>为什么同一种修饰，有时促进翻译，有时促进降解？</a><div class="chapter">4 · 疾病与 ALS 研究</div><a data-unit="u4.1" href="#u4.1"><span>4.1</span>RNA 修饰与编辑出了问题，细胞为什么会生病？</a><a data-unit="u4.2" href="#u4.2"><span>4.2</span>怎样判断一篇疾病研究证明到了哪一步</a><a data-unit="u4.3" href="#u4.3"><span>4.3</span>ALS 的具体链条：ADAR2、GluA2 编辑与钙通透性</a><a data-unit="u4.4" href="#u4.4"><span>4.4</span>ALS 的 m⁶A 研究：为什么会出现相反方向</a><div class="chapter">5 · 长读长怎样测修饰</div><a data-unit="u5.1" href="#u5.1"><span>5.1</span>同一段 AUGC，测序怎样分辨修饰前后？</a><a data-unit="u5.2" href="#u5.2"><span>5.2</span>长读长测序怎样从电流判断修饰</a><a data-unit="u5.3" href="#u5.3"><span>5.3</span>从单条 RNA 到位点表，信息在哪一步被汇总</a><a data-unit="u5.4" href="#u5.4"><span>5.4</span>比例、表达、覆盖与细胞混合，怎样共同影响观察</a><a data-unit="u5.5" href="#u5.5"><span>5.5</span>把知识放回沈博士给的 40 份文件</a></aside><main><article id="u1.1"><header><div class="eyebrow">RNA 修饰基本知识 / 1.1</div><h1>RNA 分子上的修饰位置</h1></header><div class="prose"><ul>
+<html lang="zh-CN"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>RNA 修饰知识读本</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#213832;background:#f4f5f1;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{color:#24745f;text-underline-offset:4px}button{font:inherit}.top{position:sticky;top:0;height:66px;background:#f4f5f1f5;border-bottom:1px solid #dce3da;display:flex;align-items:center;justify-content:space-between;padding:0 30px;z-index:5}.brand{font-weight:650;letter-spacing:1px}.top small{font-size:12px;color:#687970}.top button{font-size:13px;padding:5px 12px;border:1px solid #cbd6cc;background:white;border-radius:6px;cursor:pointer}.layout{max-width:1450px;margin:auto;display:grid;grid-template-columns:275px minmax(0,1fr);gap:32px;padding:28px}aside{position:sticky;top:90px;align-self:start;max-height:calc(100vh - 115px);overflow:auto;font-size:13px}aside .chapter{font-size:12px;letter-spacing:.5px;color:#537368;margin:22px 0 8px;font-weight:650}aside .chapter:first-child{margin-top:0}aside a{display:block;text-decoration:none;padding:8px 11px;margin:2px 0;line-height:1.6;border-radius:7px}aside a span{font-size:11px;margin-right:8px;color:#6b897c}aside a.active{background:#deebe0;color:#164d38;font-weight:650}article{min-width:0;background:white;border:1px solid #dfe6dc;border-radius:15px;padding:42px 42px 25px}article[hidden]{display:none}.eyebrow{font-size:12px;letter-spacing:1.5px;color:#608571}h1{font-size:35px;line-height:1.4;letter-spacing:-.5px;margin:12px 0 30px}h2{font-size:25px;line-height:1.5}h3{font-size:22px;line-height:1.5;margin:32px 0 15px;color:#1d5743}p{margin:16px 0}b,strong{font-weight:650;color:#183d2e}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.75;margin:22px 0}th{text-align:left;background:#eaf1e9;padding:12px}td{padding:13px 12px;border-bottom:1px solid #dfe6dc;vertical-align:top}th:first-child{min-width:95px}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;max-width:100%;height:auto;margin:auto}figcaption{font-size:12px;color:#66766c;line-height:1.7;margin-top:10px}figcaption b{font-size:14px}.chem-pair{display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;border:1px solid #dce5db;border-radius:12px;padding:12px 16px;background:#fff}.canonical-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;border:1px solid #dce5db;border-radius:12px;padding:15px}.compound{text-align:center;margin:5px}.compound img{height:220px;width:220px;object-fit:contain}.chem-arrow{font-size:27px;color:#6c8e78}.zoom{border:0;background:transparent;padding:0;display:block;cursor:zoom-in;width:100%}.single-chem{max-width:300px;margin:20px auto}.research{padding:18px;border:1px solid #dce5db;border-radius:12px}.research img{max-height:650px;object-fit:contain}.pager{display:flex;justify-content:space-between;gap:25px;margin-top:40px;border-top:1px solid #dce5db;padding-top:22px;font-size:13px}.pager a{max-width:48%}code{font:13px/1.6 ui-monospace,Menlo,monospace;background:#edf1eb;padding:2px 4px;border-radius:3px}pre{overflow:auto;background:#edf1eb;padding:18px;border-radius:9px}pre code{padding:0}:is([id^="u1."],[id^="u2."],[id^="u3."],[id="u4.1"],[id="u5.1"]) .prose ul{padding-left:1.4em}:is([id^="u1."],[id^="u2."],[id^="u3."],[id="u4.1"],[id="u5.1"]) .prose ul ul{border-left:1px solid #dce6dc;margin:8px 0 14px;padding-left:1.3em}:is([id^="u1."],[id^="u2."],[id^="u3."],[id="u4.1"],[id="u5.1"]) .prose li{margin:8px 0}:is([id^="u1."],[id^="u2."],[id^="u3."],[id="u4.1"],[id="u5.1"]) .prose>ul{margin:18px 0 28px}.mechanism{border:1px solid #bcd3c4;background:#f0f6ee;border-radius:10px;padding:18px 22px;margin:22px 0}.mechanism p{margin:10px 0}.insight,.example{border-left:4px solid #70977d;background:#f0f6ee;padding:15px 22px}.source,.ref{font-size:12px}.source{color:#63766a}.num{font-size:12px;color:#56876c;letter-spacing:2px}section{padding:20px 0;border-bottom:1px solid #e1e7df}.references{font-size:13px}.references h2{font-size:19px}.equations{background:#edf5ef;padding:20px;border-radius:10px}.equations div{display:grid;grid-template-columns:80px 145px 1fr}.split{display:grid;grid-template-columns:38% 1fr;gap:25px;align-items:center}.molecules{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:20px;padding:20px;border:1px solid #dce5db;border-radius:10px}.molecules img{height:200px;width:auto;object-fit:contain}.seq{display:flex;gap:14px;margin:18px 0}.seq span{display:grid;text-align:center;width:50px;border:1px solid #bccfc0;border-radius:7px;font:25px/1.5 Georgia;padding:5px}.seq small{font:12px/1.5 sans-serif}.seq .selected{background:#d4e7d5;border:2px solid #367b5d}details{border:1px solid #dce5db;border-radius:8px;padding:12px 18px;margin:23px 0}summary{cursor:pointer;color:#286746;font-size:15px}.calc{background:#edf4f8;border-radius:10px;padding:22px;margin:22px 0}.calc label{display:block;font-size:14px;margin:12px 0}.calc input[type=range]{width:100%;accent-color:#397955}.calc output{font-size:20px;font-weight:650}.calc .result{padding:14px;background:white;border-radius:8px;font-size:15px}.bar{height:18px;background:#dbe3dc;border-radius:20px;overflow:hidden;margin-top:15px}.bar span{display:block;height:100%;background:#4c8a65;transition:width .15s}.muted{color:#68776c;font-size:13px}dialog{max-width:96vw;max-height:94vh;border:1px solid #afbeae;border-radius:12px;padding:20px;background:white}dialog::backdrop{background:#163025b8}dialog img{display:block;max-width:85vw;max-height:78vh;object-fit:contain;margin:auto}dialog button{display:block;margin:0 0 12px auto;cursor:pointer;border:1px solid #bdccbd;background:white;border-radius:6px;padding:3px 14px}.mobile-select{display:none}body.all article[hidden]{display:block}body.all article{margin-bottom:30px}footer{font-size:12px;color:#7b867a;text-align:center;padding:25px}@media(max-width:1000px){.layout{grid-template-columns:215px minmax(0,1fr);padding:20px;gap:20px}article{padding:30px 25px}h1{font-size:30px}.compound img{height:175px;width:175px}}@media(max-width:720px){body{font-size:16px}.top{height:58px;padding:0 18px}.top small{display:none}.layout{display:block;padding:14px 0}.layout aside{display:none}article{border-radius:0;border-left:0;border-right:0;padding:25px 20px}h1{font-size:28px}h3{font-size:21px}.mobile-select{display:block;width:calc(100% - 32px);margin:14px 16px 0;padding:10px;background:white;border:1px solid #c9d6c7;border-radius:7px;font-size:14px}table{min-width:540px}.table-scroll{margin:0 -3px}.compound img{width:130px;height:160px}.chem-pair{padding:8px 4px;grid-template-columns:1fr 20px 1fr}.chem-arrow{font-size:22px}.compound figcaption{font-size:10px}.compound figcaption b{font-size:12px}.split{grid-template-columns:1fr;gap:10px}.chain img{width:276px}.molecules{grid-template-columns:1fr;padding:16px}.molecules figure{display:grid;grid-template-columns:42% 1fr;gap:15px;align-items:center}.molecules img{height:auto;max-height:170px}.molecules figcaption{margin:0}.equations{padding:15px}.equations div{grid-template-columns:65px 100px 1fr;font-size:14px}.seq{gap:8px}.seq span{width:40px}.pager{font-size:12px}dialog{padding:10px}.research{padding:10px}}@media(max-width:720px){table.compact-comparison{min-width:0;font-size:13px}table.compact-comparison th:first-child{min-width:0}table.compact-comparison td,table.compact-comparison th{padding:10px 7px}}@media(max-width:720px){table.distribution-comparison{min-width:0;font-size:12px;table-layout:fixed}table.distribution-comparison th:first-child{min-width:0;width:19%}table.distribution-comparison td,table.distribution-comparison th{padding:10px 5px;overflow-wrap:anywhere}}@media print{.top,aside,.mobile-select,.pager,footer,dialog{display:none!important}.layout{display:block;padding:0}article,article[hidden]{display:block!important;border:0;padding:10px 0;break-before:page}body{background:white;font-size:10pt}h1{font-size:24pt}h3{font-size:16pt}.chem-pair,figure,.example,.insight,tr{break-inside:avoid}.compound img{height:160px}.research img{max-height:450px}.calc input{display:none}.table-scroll{overflow:visible}table{min-width:0;font-size:9pt}}</style><div class="top"><div class="brand">RNA 修饰 · 知识读本</div><small>P015 / T012 · 从分子结构到测量读数</small><button id="all">展开全书</button></div><select aria-label="选择章节" class="mobile-select"><option value="u1.1">1.1 RNA 分子上的修饰位置</option><option value="u1.2">1.2 七种修饰：把变化放回分子结构</option><option value="u1.3">1.3 不同 RNA 中的修饰分布与数量</option><option value="u1.4">1.4 修饰如何形成、被识别和随 RNA 周转</option><option value="u1.5">1.5 修饰在一条 RNA 上集中在哪里？</option><option value="u2.1">2.1 RNA 修饰与 RNA 编辑：区别由什么决定？</option><option value="u2.2">2.2 RNA 编辑怎样改写已经转录出来的 RNA？</option><option value="u2.3">2.3 同一条 RNA 有很多字母，酶为什么只编辑其中一些？</option><option value="u2.4">2.4 正常人体的 RNA 编辑有多普遍，主要发生在哪里？</option><option value="u2.5">2.5 非编码区域的编辑怎样影响细胞？</option><option value="u2.6">2.6 编码区的编辑怎样改变蛋白质？</option><option value="u2.7">2.7 RNA 编辑怎样被测出来？</option><option value="u3.1">3.1 RNA 已经有序列，为什么还需要修饰？</option><option value="u3.2">3.2 修饰到底改变了 RNA 的什么？</option><option value="u3.3">3.3 为什么很多常见修饰都是甲基化？</option><option value="u3.4">3.4 蛋白读到标记以后，怎样改变 RNA 的去向？</option><option value="u3.5">3.5 修饰怎样直接改变配对、折叠和稳定性？</option><option value="u3.6">3.6 为什么同一种修饰，有时促进翻译，有时促进降解？</option><option value="u3.7">3.7 m⁶A 怎样改变 mRNA 的末端、寿命和去向？</option><option value="u4.1">4.1 RNA 修饰与编辑出了问题，细胞为什么会生病？</option><option value="u4.2">4.2 怎样判断一篇疾病研究证明到了哪一步</option><option value="u4.3">4.3 ALS 的具体链条：ADAR2、GluA2 编辑与钙通透性</option><option value="u4.4">4.4 ALS 的 m⁶A 研究：为什么会出现相反方向</option><option value="u5.1">5.1 同一段 AUGC，测序怎样分辨修饰前后？</option><option value="u5.2">5.2 长读长测序怎样从电流判断修饰</option><option value="u5.3">5.3 从单条 RNA 到位点表，信息在哪一步被汇总</option><option value="u5.4">5.4 比例、表达、覆盖与细胞混合，怎样共同影响观察</option><option value="u5.5">5.5 把知识放回沈博士给的 40 份文件</option></select><div class="layout"><aside aria-label="全书目录"><div class="chapter">1 · RNA 修饰基本知识</div><a data-unit="u1.1" href="#u1.1"><span>1.1</span>RNA 分子上的修饰位置</a><a data-unit="u1.2" href="#u1.2"><span>1.2</span>七种修饰：把变化放回分子结构</a><a data-unit="u1.3" href="#u1.3"><span>1.3</span>不同 RNA 中的修饰分布与数量</a><a data-unit="u1.4" href="#u1.4"><span>1.4</span>修饰如何形成、被识别和随 RNA 周转</a><a data-unit="u1.5" href="#u1.5"><span>1.5</span>修饰在一条 RNA 上集中在哪里？</a><div class="chapter">2 · RNA 编辑</div><a data-unit="u2.1" href="#u2.1"><span>2.1</span>RNA 修饰与 RNA 编辑：区别由什么决定？</a><a data-unit="u2.2" href="#u2.2"><span>2.2</span>RNA 编辑怎样改写已经转录出来的 RNA？</a><a data-unit="u2.3" href="#u2.3"><span>2.3</span>同一条 RNA 有很多字母，酶为什么只编辑其中一些？</a><a data-unit="u2.4" href="#u2.4"><span>2.4</span>正常人体的 RNA 编辑有多普遍，主要发生在哪里？</a><a data-unit="u2.5" href="#u2.5"><span>2.5</span>非编码区域的编辑怎样影响细胞？</a><a data-unit="u2.6" href="#u2.6"><span>2.6</span>编码区的编辑怎样改变蛋白质？</a><a data-unit="u2.7" href="#u2.7"><span>2.7</span>RNA 编辑怎样被测出来？</a><div class="chapter">3 · 修饰怎样影响分子</div><a data-unit="u3.1" href="#u3.1"><span>3.1</span>RNA 已经有序列，为什么还需要修饰？</a><a data-unit="u3.2" href="#u3.2"><span>3.2</span>修饰到底改变了 RNA 的什么？</a><a data-unit="u3.3" href="#u3.3"><span>3.3</span>为什么很多常见修饰都是甲基化？</a><a data-unit="u3.4" href="#u3.4"><span>3.4</span>蛋白读到标记以后，怎样改变 RNA 的去向？</a><a data-unit="u3.5" href="#u3.5"><span>3.5</span>修饰怎样直接改变配对、折叠和稳定性？</a><a data-unit="u3.6" href="#u3.6"><span>3.6</span>为什么同一种修饰，有时促进翻译，有时促进降解？</a><a data-unit="u3.7" href="#u3.7"><span>3.7</span>m⁶A 怎样改变 mRNA 的末端、寿命和去向？</a><div class="chapter">4 · 疾病与 ALS 研究</div><a data-unit="u4.1" href="#u4.1"><span>4.1</span>RNA 修饰与编辑出了问题，细胞为什么会生病？</a><a data-unit="u4.2" href="#u4.2"><span>4.2</span>怎样判断一篇疾病研究证明到了哪一步</a><a data-unit="u4.3" href="#u4.3"><span>4.3</span>ALS 的具体链条：ADAR2、GluA2 编辑与钙通透性</a><a data-unit="u4.4" href="#u4.4"><span>4.4</span>ALS 的 m⁶A 研究：为什么会出现相反方向</a><div class="chapter">5 · 长读长怎样测修饰</div><a data-unit="u5.1" href="#u5.1"><span>5.1</span>同一段 AUGC，测序怎样分辨修饰前后？</a><a data-unit="u5.2" href="#u5.2"><span>5.2</span>长读长测序怎样从电流判断修饰</a><a data-unit="u5.3" href="#u5.3"><span>5.3</span>从单条 RNA 到位点表，信息在哪一步被汇总</a><a data-unit="u5.4" href="#u5.4"><span>5.4</span>比例、表达、覆盖与细胞混合，怎样共同影响观察</a><a data-unit="u5.5" href="#u5.5"><span>5.5</span>把知识放回沈博士给的 40 份文件</a></aside><main><article id="u1.1"><header><div class="eyebrow">RNA 修饰基本知识 / 1.1</div><h1>RNA 分子上的修饰位置</h1></header><div class="prose"><ul>
 <li><strong>核心判定：RNA 修饰的位置包含两层：链上的第几个单元，以及单元内部发生变化的原子。</strong></li>
 </ul>
 <h3>一、序列里的一个字母，实际代表什么？</h3>
@@ -1056,11 +1056,13 @@
 <ul>
 <li><strong>回答判定：一项高分辨率哺乳动物图谱中，超过七成 m⁶A 位点位于末端外显子。</strong><ul>
 <li><strong>份额：</strong>该研究超过 70% 的 m⁶A 位于末端外显子，超过 40% 的全部 mRNA m⁶A 位于 3′ UTR。</li>
+<li><strong>分母补充：</strong>末端外显子内部约三分之二的 m⁶A 位于 3′ UTR，这个比例以末端外显子内的 m⁶A 为分母。</li>
 <li><strong>密度：</strong>研究沿末端外显子起点对齐后，在其起始后约 150–400 nt 区间观察到约六倍的陡升。</li>
 <li><strong>位置关系：</strong>许多终止密码子位于末端外显子靠前的区域，终止附近的峰与这套外显子分布相连。</li>
 <li><strong>判定：</strong>末端外显子提供了比“接近终止密码子”更有解释力的空间坐标。</li>
 <li><strong>条件：</strong>上述百分比和密度变化对应这项研究的定位方法、样本与位点集合。</li>
 <li><strong>证据：</strong>见 <a href="https://pubmed.ncbi.nlm.nih.gov/26404942/">Ke 等，2015，摘要与分布实验</a>。</li>
+<li><strong>功能连接：</strong>末端选择、降解、miRNA 调控与核内去向的具体机制见 <a href="#u3.7">3.7</a>。</li>
 </ul>
 </li>
 </ul>
@@ -1437,7 +1439,9 @@
 </ul>
 <h3>二、为什么人体会出现大片含有编辑位点的区域？</h3>
 <ul>
-<li><strong>回答判定：互补的重复序列会形成长双链，一次提供多个可编辑位置。</strong><ul>
+<li><strong>回答判定：ADAR 识别的是 RNA 双链结构，反向成对的 Alu 大量形成双链底物，因此 A-to-I 编辑在这里富集。</strong><ul>
+<li><strong>识别分工：</strong>ADAR 通过双链结构选择底物，Alu 通过反向互补配对提供这种结构。</li>
+<li><strong>结构结果：</strong>互补的重复序列会形成长双链，一次提供多个可编辑位置。</li>
 <li><strong>原始对象：</strong>人类基因组含有大量 Alu 重复序列，转录后它们可以进入 RNA。<ul>
 <li><strong>术语：</strong>Alu 是灵长类中常见的一类重复序列，单个片段通常约 300 nt。</li>
 </ul>
@@ -2415,6 +2419,9 @@
 <li><strong>证据：</strong>见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9899051/">McMillan 等，2023，EMSA 与相邻结果</a>。</li>
 </ul>
 </li>
+<li>
+<p><strong>进一步展开：</strong>m⁶A 与末端加工、miRNA 调控、核滞留和输出的连接见 <a href="#u3.7">3.7</a>。</p>
+</li>
 </ul></div><div class="pager"><a href="#u3.3">← 为什么很多常见修饰都是甲基化？</a><a href="#u3.5">修饰怎样直接改变配对、折叠和稳定性？ →</a></div></article><article hidden="" id="u3.5"><header><div class="eyebrow">修饰怎样影响分子 / 3.5</div><h1>修饰怎样直接改变配对、折叠和稳定性？</h1></header><div class="prose"><ul>
 <li><strong>核心判定：修饰改变局部碱基和骨架的相互作用，进而改变 RNA 的形状与稳定性。</strong></li>
 </ul>
@@ -2678,7 +2685,177 @@
 <li><strong>关系：</strong>相同的蛋白产出变化，可以来自模板使用方式改变，也可以来自翻译机器状态改变。</li>
 </ul>
 </li>
-</ul></div><div class="pager"><a href="#u3.5">← 修饰怎样直接改变配对、折叠和稳定性？</a><a href="#u4.1">RNA 修饰与编辑出了问题，细胞为什么会生病？ →</a></div></article><article hidden="" id="u4.1"><header><div class="eyebrow">疾病与 ALS 研究 / 4.1</div><h1>RNA 修饰与编辑出了问题，细胞为什么会生病？</h1></header><div class="prose"><ul>
+</ul></div><div class="pager"><a href="#u3.5">← 修饰怎样直接改变配对、折叠和稳定性？</a><a href="#u3.7">m⁶A 怎样改变 mRNA 的末端、寿命和去向？ →</a></div></article><article hidden="" id="u3.7"><header><div class="eyebrow">修饰怎样影响分子 / 3.7</div><h1>m⁶A 怎样改变 mRNA 的末端、寿命和去向？</h1></header><div class="prose"><ul>
+<li><strong>核心判定：细胞利用 m⁶A 标记调节 mRNA 在哪里结束、保存多久，以及留在核内还是输出使用。</strong></li>
+</ul>
+<h3>一、mRNA 的后段有哪些部分，细胞在哪里给它收尾？</h3>
+<ul>
+<li><strong>本组判定：蛋白编码信息结束后，mRNA 仍保留一段接受调控的序列，细胞在选定位置切断 RNA 并加上尾部。</strong><ul>
+<li><strong>结构起点：</strong>mRNA 中的一段序列供核糖体制造蛋白，终止密码子标出这段编码信息的结束。</li>
+<li><strong>后续结构：</strong>终止密码子之后还有一段保留在成熟 mRNA 中的序列，称为 3′ UTR。</li>
+<li><strong>剪接关系：</strong>最后一个外显子是剪接结构的最后一段，可以同时包含编码区末段与 3′ UTR。</li>
+<li><strong>加工：</strong>前体 RNA 在选定位置切断后，切口上游的 RNA 接上 poly(A) 尾，形成成熟的 3′ 端。</li>
+<li><strong>调控：</strong>3′ UTR 上的序列可以结合调控蛋白或与小 RNA 配对，影响 mRNA 的寿命、翻译和位置。</li>
+</ul>
+</li>
+<li><strong>子问题：m⁶A 在这些调控位置附近有多集中？</strong><ul>
+<li><strong>回答判定：</strong>一项高分辨率哺乳动物图谱中，超过 70% 的 mRNA m⁶A 位于末端外显子。<ul>
+<li><strong>分母：</strong>末端外显子内约三分之二的 m⁶A 位于 3′ UTR，3′ UTR 占全部 mRNA m⁶A 的超过 40%。</li>
+<li><strong>关系：</strong>末端外显子与 3′ UTR 是包含关系，上述两个比例分别以不同位点集合为分母。</li>
+</ul>
+</li>
+<li><strong>证据：</strong>分布与末端加工的连接见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4604345/">Ke 等，2015</a>。</li>
+</ul>
+</li>
+</ul>
+<h3>二、改变切断和加尾的位置，会改变哪一段 RNA？</h3>
+<ul>
+<li><strong>本组判定：选择不同的切割加尾位置，会改变 mRNA 保留下来的末端序列及其调控位点。</strong><ul>
+<li><strong>过程：</strong>同一前体 RNA 可以提供多个候选切割位置，细胞选择其中一个位置形成 3′ 端。</li>
+<li><strong>术语：</strong>这种选择称为可变加尾位点选择，常写作 APA。</li>
+<li><strong>实例范围：</strong>在同一个末端外显子内选择近端或远端位置，会产生不同长度的 3′ UTR。</li>
+</ul>
+</li>
+</ul>
+<div aria-label="可横向滚动的比较表" class="table-scroll" role="region" tabindex="0"><table class="compact-comparison">
+<thead>
+<tr>
+<th>选择的位置</th>
+<th>形成的末端</th>
+<th>两个候选位置之间的调控序列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>更靠前的近端位置</td>
+<td>较短的 3′ UTR</td>
+<td>这段序列随下游片段被移除</td>
+</tr>
+<tr>
+<td>更靠后的远端位置</td>
+<td>较长的 3′ UTR</td>
+<td>这段序列保留在成熟 mRNA 中</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>子问题：m⁶A 怎样影响这个选择？</strong><ul>
+<li><strong>回答判定：</strong>m⁶A 识别蛋白连接 3′ 端加工因子，参与决定候选位置的使用。<ul>
+<li><strong>识别：</strong>核内的 YTHDC1 结合带 m⁶A 的 RNA，并与负责末端加工的蛋白发生联系。</li>
+<li><strong>具体对象：</strong>该研究检测到 YTHDC1 与末端加工组分 CPSF6，以及剪接因子 SRSF3、SRSF7 的相互作用。</li>
+<li><strong>实验结果：</strong>Ythdc1 缺失伴随部分转录本的加尾位点使用改变。</li>
+<li><strong>证据：</strong>见 <a href="https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1007412">Kasowitz 等，2018，YTHDC1 与 APA</a>。</li>
+</ul>
+</li>
+<li><strong>独立观察：</strong>Ke 等降低甲基化后，在所检查的 661 个带近端 m⁶A 峰转录本中，111 个出现加尾位点使用改变。<ul>
+<li><strong>方向：</strong>这些改变中约三分之二表现为近端位置使用增加。</li>
+<li><strong>关系：</strong>分布图谱与干预结果共同把 m⁶A 连接到末端选择，具体结果由对应底物和加工环境决定。</li>
+<li><strong>证据：</strong>见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4604345/">Ke 等，2015</a>。</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3>三、末端形成后，m⁶A 怎样调节 mRNA 的寿命和翻译？</h3>
+<ul>
+<li>
+<p><strong>本组判定：m⁶A 通过连接清除机器和末端调控作用，改变成熟 mRNA 的寿命与翻译。</strong></p>
+</li>
+<li>
+<p><strong>子问题：m⁶A 标记怎样把成熟 RNA 接到清除机器？</strong></p>
+<ul>
+<li><strong>回答判定：YTHDF2 把 m⁶A RNA 接到缩短尾部的机器上，使靶 mRNA 更快进入降解。</strong><ul>
+<li><strong>识别：</strong>YTHDF2 的 YTH 结构域结合 m⁶A，蛋白的其他区域连接执行伙伴。</li>
+<li><strong>连接：</strong>YTHDF2 的 N 端区域与 CNOT1 结合，招募 CCR4–NOT 复合物。</li>
+<li><strong>执行：</strong>复合物中的核酸酶缩短已经形成的 poly(A) 尾，推动后续清除。</li>
+<li><strong>术语：</strong>移除尾部腺苷、使 poly(A) 尾变短的过程称为去腺苷化。</li>
+<li><strong>证据：</strong>靶 RNA 稳定性与直接招募机制分别见 <a href="https://pubmed.ncbi.nlm.nih.gov/24284625/">Wang 等，2014</a>与 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007331/">Du 等，2016</a>。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>子问题：这里的尾部缩短，与上一组的加尾位置选择差在哪里？</strong></p>
+<ul>
+<li><strong>回答判定：</strong>位点选择决定 RNA 在哪里结束，去腺苷化决定形成后的尾部被保留多久。<ul>
+<li><strong>形成阶段：</strong>近端或远端切割改变保留下来的 3′ UTR 序列。</li>
+<li><strong>使用阶段：</strong>尾部缩短改变成熟 mRNA 的后续寿命。</li>
+<li><strong>关系：</strong>两者先后作用于 RNA 的形成和周转，分别改变末端内容与清除速度。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>子问题：除了招募清除机器，m⁶A 怎样影响末端已有的调控作用？</strong></p>
+<ul>
+<li>
+<p><strong>回答判定：m⁶A 与 miRNA 作用于同一段 3′ UTR 时，化学状态、局部结构和序列配对共同影响靶 RNA 受到的调控。</strong></p>
+<ul>
+<li><strong>作用对象：</strong>这里讨论成熟 miRNA 与靶 mRNA 的结合。</li>
+<li><strong>形成过程：</strong>短 miRNA 装入含 Argonaute 蛋白的调控复合物，再与靶 mRNA 上互补的序列配对。</li>
+<li><strong>作用结果：</strong>这类结合能够抑制翻译，并促进靶 mRNA 数量降低。</li>
+</ul>
+</li>
+<li>
+<p><strong>追问：m⁶A 与这类结合，已经观察到什么关系？</strong></p>
+<ul>
+<li><strong>回答判定：</strong>图谱显示二者的位置有关联，后续数据分析显示带 m⁶A 的靶 RNA 受到更强的 miRNA 抑制。<ul>
+<li><strong>位置观察：</strong>早期 m⁶A 图谱将 3′ UTR 富集与 miRNA 结合位点联系起来，见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/22608085/">Meyer 等，2012</a>。</li>
+<li><strong>功能观察：</strong>2022 年研究整合 m⁶A 图谱与 miRNA 干预数据，观察到带 m⁶A 靶标的抑制效应更强。</li>
+<li><strong>机制模型：</strong>作者提出 m⁶A 本身或相关蛋白改变局部结构，提高结合位点可接近性，使调控复合物更容易接触靶序列。</li>
+<li><strong>证据性质：</strong>该结构路径是这项数据分析提出的解释模型。</li>
+<li><strong>来源：</strong>见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8792947/">Kanoria 等，2022</a>。</li>
+</ul>
+</li>
+<li><strong>与末端选择的关系：</strong>两个加尾位点之间的 miRNA 结合位点，会随长 3′ UTR 保留，随短 3′ UTR 移除。<ul>
+<li><strong>结果：</strong>改变末端位置与改变结合位点附近的化学状态，分别改变调控位点是否存在和怎样被接近。</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3>四、m⁶A 怎样影响 RNA 留在核内，还是输出使用？</h3>
+<ul>
+<li>
+<p><strong>本组判定：RNA 携带的加工信号和结合蛋白，共同决定 m⁶A 识别后接入保留系统还是输出系统。</strong></p>
+<ul>
+<li><strong>位置：</strong>RNA 在细胞核内接受加工，输出后的 mRNA 才能在细胞质中进入翻译。</li>
+<li><strong>识别条件：</strong>RNA 上保留的加工信号与结合蛋白共同影响它被接到哪套系统。</li>
+</ul>
+</li>
+<li>
+<p><strong>子问题：哪些机制把带 m⁶A 的 RNA 接到输出通路？</strong></p>
+<ul>
+<li><strong>回答判定：</strong>另一项研究中，YTHDC1 通过输出辅助蛋白，把所结合的 mRNA 接到核输出受体。<ul>
+<li><strong>连接：</strong>YTHDC1 与 SRSF3 相互作用，SRSF3 再与输出受体 NXF1 衔接。</li>
+<li><strong>结果：</strong>YTHDC1 降低后，所研究的靶转录本更多积累在核内。</li>
+<li><strong>证据：</strong>见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5648532/">Roundtree 等，2017</a>。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>子问题：为什么有些已经切断加尾的 RNA，仍被留在核内？</strong></p>
+<ul>
+<li>
+<p><strong>回答判定：</strong>对带完整 5′ 剪接位点信号的一类 RNA，m⁶A 相关识别帮助核内保留系统扣住这些分子。</p>
+<ul>
+<li><strong>信号来源：</strong>细胞用特定短序列识别剪接边界，这类序列称为 5′ 剪接位点信号。</li>
+<li><strong>对象形成：</strong>一些 RNA 在内含子中提前切割加尾，末端仍携带原本用于识别剪接边界的序列信号。</li>
+<li><strong>识别连接：</strong>YTHDC1、YTHDC2 与识别或保留相关蛋白 U1-70K、ZFC3H1 发生联系。</li>
+<li><strong>干预结果：</strong>报告体系中降低 METTL3，或共同降低 YTHDC1／YTHDC2 后，对应 RNA 更容易进入细胞质。</li>
+<li><strong>材料：</strong>研究使用 U2OS 等细胞中的报告 RNA，并检测了 PCF11 等内含子提前加尾转录本。</li>
+<li><strong>证据：</strong>见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11629677/">Lee 等，2024，核滞留研究</a>。</li>
+</ul>
+</li>
+<li>
+<p><strong>关系：</strong>核滞留与核输出对应不同底物和蛋白组合，细胞利用修饰与加工信号共同组织 RNA 的去向。</p>
+</li>
+</ul>
+</li>
+</ul></div><div class="pager"><a href="#u3.6">← 为什么同一种修饰，有时促进翻译，有时促进降解？</a><a href="#u4.1">RNA 修饰与编辑出了问题，细胞为什么会生病？ →</a></div></article><article hidden="" id="u4.1"><header><div class="eyebrow">疾病与 ALS 研究 / 4.1</div><h1>RNA 修饰与编辑出了问题，细胞为什么会生病？</h1></header><div class="prose"><ul>
 <li><strong>核心判定：RNA 修饰与编辑失调，会改变关键蛋白的产量或性质，破坏细胞的正常工作。</strong></li>
 </ul>
 <h3>一、RNA 上的一点变化，怎样变成细胞功能的损伤？</h3>
@@ -2823,7 +3000,7 @@
 <li><strong>连接：</strong>这些材料对齐同一条“修饰或编辑 → RNA → 蛋白 → 细胞功能”链条时，可以逐段解释疾病过程。</li>
 </ul>
 </li>
-</ul></div><div class="pager"><a href="#u3.6">← 为什么同一种修饰，有时促进翻译，有时促进降解？</a><a href="#u4.2">怎样判断一篇疾病研究证明到了哪一步 →</a></div></article><article hidden="" id="u4.2"><header><div class="eyebrow">疾病与 ALS 研究 / 4.2</div><h1>怎样判断一篇疾病研究证明到了哪一步</h1></header><div class="prose"><h3>从观察到救援，各步改变了什么</h3>
+</ul></div><div class="pager"><a href="#u3.7">← m⁶A 怎样改变 mRNA 的末端、寿命和去向？</a><a href="#u4.2">怎样判断一篇疾病研究证明到了哪一步 →</a></div></article><article hidden="" id="u4.2"><header><div class="eyebrow">疾病与 ALS 研究 / 4.2</div><h1>怎样判断一篇疾病研究证明到了哪一步</h1></header><div class="prose"><h3>从观察到救援，各步改变了什么</h3>
 <div aria-label="可横向滚动的比较表" class="table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -3469,4 +3646,4 @@
 <h3>目前处理到了哪一层</h3>
 <p>稿件记载的路径为 <strong>RNA004 direct RNA 测序 → POD5 → Dorado 碱基及修饰调用、比对 → modBAM → modkit 位点汇总</strong>。当前文件位于最后这一层，尚未在列中加入基因注释、组间效应、P 值或 FDR。</p>
 <p>已有首部记录包含覆盖 1 的行和修饰率 0% 的行。实际模型路径、阈值、参考文件哈希、完整过滤历史仍缺对应运行凭据。首部读取支持的是文件身份与字段理解，全文件分布和生物学准确性需要各自的核对证据。</p>
-<p>本节数据来源为 <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/2_persist/02_RNA40%E6%95%B0%E6%8D%AE%E7%90%86%E8%A7%A3_20261130/RNA40_%E6%98%AF%E4%BB%80%E4%B9%88%E6%95%B0%E6%8D%AE_%E5%A4%84%E7%90%86%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5_18%E5%88%97%E8%AF%B4%E6%98%8E_v1.md">T012 已保存的 RNA40 文件理解记录</a>，其中保留原始行、40 文件表及首部实读证据。读本中的文件实例复用该记录保存的原始行与首部实读证据。</p></div><div class="pager"><a href="#u5.4">← 比例、表达、覆盖与细胞混合，怎样共同影响观察</a></div></article></main></div><footer>v2.5 · 2026-12-02 · 原图与来源随相应知识位置列出</footer><dialog aria-label="结构原图放大"><button>关闭</button><img alt=""/></dialog><script>let mx=document.querySelector('#mix');function mix(){if(!mx)return;let a=Number(mx.value),b=100-a,m=.2*a+.8*b;document.querySelector('#mix-n').textContent=a;document.querySelector('#mix-result').textContent=`A：${a}×20%=${(.2*a).toFixed(0)}，B：${b}×80%=${(.8*b).toFixed(0)}。总修饰数${m.toFixed(0)} / 总分子数100 = ${m.toFixed(0)}%。`;document.querySelector('#mix-bar').style.width=m+'%'}if(mx){mx.addEventListener('input',mix);mix()}const as=[...document.querySelectorAll('article')], links=[...document.querySelectorAll('[data-unit]')],sel=document.querySelector('select');function show(){let id=decodeURIComponent(location.hash.slice(1));if(!as.some(x=>x.id===id))return;as.forEach(x=>x.hidden=x.id!==id);links.forEach(x=>{x.classList.toggle('active',x.dataset.unit===id);if(x.dataset.unit===id)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});sel.value=id;document.title=as.find(x=>x.id===id).querySelector('h1').textContent+' · RNA 修饰读本';if(document.body.classList.contains('all'))as.find(x=>x.id===id).scrollIntoView();else window.scrollTo({top:0,behavior:'instant'})}window.addEventListener('hashchange',show);if(!location.hash)history.replaceState(null,'','#u2.1');show();sel.onchange=()=>location.hash=sel.value;document.querySelector('#all').onclick=()=>{document.body.classList.toggle('all');document.querySelector('#all').textContent=document.body.classList.contains('all')?'分页阅读':'展开全书'};let dlg=document.querySelector('dialog');document.querySelectorAll('.zoom').forEach(b=>b.onclick=()=>{dlg.querySelector('img').src=b.querySelector('img').src;dlg.querySelector('img').alt=b.querySelector('img').alt;dlg.showModal()});dlg.querySelector('button').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};</script></html>
+<p>本节数据来源为 <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/2_persist/02_RNA40%E6%95%B0%E6%8D%AE%E7%90%86%E8%A7%A3_20261130/RNA40_%E6%98%AF%E4%BB%80%E4%B9%88%E6%95%B0%E6%8D%AE_%E5%A4%84%E7%90%86%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5_18%E5%88%97%E8%AF%B4%E6%98%8E_v1.md?v=6830d95888649714">T012 已保存的 RNA40 文件理解记录</a>，其中保留原始行、40 文件表及首部实读证据。读本中的文件实例复用该记录保存的原始行与首部实读证据。</p></div><div class="pager"><a href="#u5.4">← 比例、表达、覆盖与细胞混合，怎样共同影响观察</a></div></article></main></div><footer>v2.5 · 2026-12-02 · 原图与来源随相应知识位置列出</footer><dialog aria-label="结构原图放大"><button>关闭</button><img alt=""/></dialog><script>let mx=document.querySelector('#mix');function mix(){if(!mx)return;let a=Number(mx.value),b=100-a,m=.2*a+.8*b;document.querySelector('#mix-n').textContent=a;document.querySelector('#mix-result').textContent=`A：${a}×20%=${(.2*a).toFixed(0)}，B：${b}×80%=${(.8*b).toFixed(0)}。总修饰数${m.toFixed(0)} / 总分子数100 = ${m.toFixed(0)}%。`;document.querySelector('#mix-bar').style.width=m+'%'}if(mx){mx.addEventListener('input',mix);mix()}const as=[...document.querySelectorAll('article')], links=[...document.querySelectorAll('[data-unit]')],sel=document.querySelector('select');function show(){let id=decodeURIComponent(location.hash.slice(1));if(!as.some(x=>x.id===id))return;as.forEach(x=>x.hidden=x.id!==id);links.forEach(x=>{x.classList.toggle('active',x.dataset.unit===id);if(x.dataset.unit===id)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});sel.value=id;document.title=as.find(x=>x.id===id).querySelector('h1').textContent+' · RNA 修饰读本';if(document.body.classList.contains('all'))as.find(x=>x.id===id).scrollIntoView();else window.scrollTo({top:0,behavior:'instant'})}window.addEventListener('hashchange',show);if(!location.hash)history.replaceState(null,'','#u2.1');show();sel.onchange=()=>location.hash=sel.value;document.querySelector('#all').onclick=()=>{document.body.classList.toggle('all');document.querySelector('#all').textContent=document.body.classList.contains('all')?'分页阅读':'展开全书'};let dlg=document.querySelector('dialog');document.querySelectorAll('.zoom').forEach(b=>b.onclick=()=>{dlg.querySelector('img').src=b.querySelector('img').src;dlg.querySelector('img').alt=b.querySelector('img').alt;dlg.showModal()});dlg.querySelector('button').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};</script></html>
