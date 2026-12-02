@@ -1,0 +1,3051 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>P015 · ALS 论文结构档案</title>
+  <style>
+    :root { --ink:#1b2732; --muted:#60727b; --teal:#0b6d70; --teal-light:#d9ebe7; --rust:#a7503f; --line:#d9dfdb; --paper:#fffefa; --canvas:#f2f2eb; --shadow:0 18px 50px rgba(23,45,48,.08); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--canvas); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.75; }
+    button,a { -webkit-tap-highlight-color:transparent; }
+    a { color:var(--teal); text-decoration-thickness:1px; text-underline-offset:3px; }
+    a:hover { color:var(--rust); }
+    .shell { display:grid; grid-template-columns:288px minmax(0,1fr); min-height:100vh; }
+    .sidebar { position:sticky; top:0; height:100vh; overflow:auto; padding:30px 17px 26px; background:#102a31; color:#eaf4ef; scrollbar-color:#668180 transparent; }
+    .brand { padding:3px 12px 22px; border-bottom:1px solid rgba(255,255,255,.16); }
+    .brand-kicker { color:#8fd5c7; font-size:11px; font-weight:800; letter-spacing:.18em; }
+    .brand h1 { font:600 32px/1.22 Georgia,"Songti SC",serif; letter-spacing:-.025em; margin:11px 0 8px; }
+    .brand p { color:#b2c7c8; font-size:12px; line-height:1.65; margin:0; }
+    .revision-note { margin-top:14px; padding:10px 12px; background:#fff0d7; border:1px solid #e5c891; border-radius:9px; color:#6c4b19; font-size:12px; line-height:1.55; }
+    .nav-label { display:flex; align-items:center; justify-content:space-between; color:#9bb8b9; font-size:10px; font-weight:800; letter-spacing:.17em; padding:25px 12px 10px; }
+    .paper-button { display:block; width:100%; text-align:left; color:#d9e8e7; background:transparent; border:1px solid transparent; border-radius:13px; padding:12px 13px 13px; margin:3px 0; cursor:pointer; transition:background .18s,border-color .18s,transform .18s; }
+    .paper-button:hover { background:#1a3a40; transform:translateX(2px); }
+    .paper-button[aria-pressed="true"] { background:#d7ebe4; border-color:#d7ebe4; color:#14383a; box-shadow:0 8px 24px rgba(0,0,0,.11); }
+    .paper-button-top { display:flex; justify-content:space-between; gap:8px; align-items:center; }
+    .paper-code { font-size:10px; font-weight:850; letter-spacing:.12em; color:#8fd5c7; }
+    .paper-button[aria-pressed="true"] .paper-code { color:#0b6869; }
+    .paper-count { font-size:9px; letter-spacing:.09em; opacity:.72; }
+    .paper-button strong { display:block; font:600 19px/1.24 Georgia,"Songti SC",serif; margin-top:4px; }
+    .paper-short { display:block; font-size:11px; opacity:.83; line-height:1.45; margin-top:4px; }
+    .duplicate-note { margin:18px 12px 0; padding:12px 13px; border-left:2px solid #88c2b7; background:rgba(255,255,255,.07); border-radius:0 8px 8px 0; color:#c7d9d8; font-size:11px; line-height:1.55; }
+    .main { min-width:0; padding:0 clamp(20px,4.8vw,80px) 72px; }
+    .masthead { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:24px 0 21px; border-bottom:1px solid var(--line); color:var(--muted); font-size:11px; letter-spacing:.06em; }
+    .masthead span:first-child { color:var(--teal); font-weight:800; }
+    .reading-area { max-width:1120px; margin:0 auto; }
+    .paper-panel[hidden] { display:none; }
+    .article-topline { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-top:45px; }
+    .eyebrow { color:var(--teal); font-size:11px; font-weight:850; letter-spacing:.16em; }
+    .source-tag { display:inline-flex; border:1px solid #c5ded5; background:#e9f2ed; color:#43635c; border-radius:100px; font-size:11px; font-weight:750; padding:4px 10px; }
+    .paper-title { font:600 clamp(31px,3.55vw,49px)/1.25 Georgia,"Songti SC",serif; letter-spacing:-.035em; margin:19px 0 18px; max-width:980px; }
+    .paper-actions { display:flex; flex-wrap:wrap; gap:8px 24px; align-items:center; justify-content:space-between; padding:0 0 24px; border-bottom:1px solid var(--line); color:var(--muted); font-size:12px; }
+    .paper-actions a { font-weight:700; }
+    .figure-navigation { margin:26px 0 35px; padding:19px 21px 20px; background:#e6eeea; border:1px solid #d0dfd7; border-radius:16px; }
+    .rail-heading { display:flex; gap:10px; align-items:baseline; justify-content:space-between; color:#3a5c57; font-size:10px; font-weight:850; letter-spacing:.15em; margin-bottom:13px; }
+    .rail-heading small { color:#617a75; font-size:11px; font-weight:500; letter-spacing:0; }
+    .figure-list { display:flex; flex-wrap:wrap; gap:8px; }
+    .fig-break { flex-basis:100%; margin-top:7px; color:#52726d; font-size:10px; font-weight:800; letter-spacing:.1em; }
+    .fig-jump { display:flex; align-items:baseline; gap:5px; padding:5px 11px; background:#fffefa; border:1px solid #c8dcd5; border-radius:8px; text-decoration:none; color:#174e4c; box-shadow:0 2px 6px rgba(23,60,53,.04); }
+    .fig-jump:hover { border-color:var(--teal); transform:translateY(-1px); }
+    .fig-jump span { font-size:9px; font-weight:850; letter-spacing:.06em; }
+    .fig-jump b { font:700 17px Georgia,serif; }
+    .section-jump { display:inline-flex; align-items:center; gap:7px; padding:6px 11px; background:#fffefa; border:1px solid #c8dcd5; border-radius:8px; text-decoration:none; color:#174e4c; font-size:11px; font-weight:750; }
+    .section-jump b { font:700 16px Georgia,serif; color:#a7503f; }
+    .section-jump:hover { border-color:var(--teal); transform:translateY(-1px); }
+    .dossier-body { padding:7px clamp(0px,2vw,26px) 48px; background:var(--paper); border:1px solid #e7e7df; border-radius:17px; box-shadow:var(--shadow); font-size:14px; }
+    .dossier-body > p:first-child { color:var(--muted); font-size:12px; padding:21px 0 25px; margin-top:0; border-bottom:1px solid var(--line); }
+    .dossier-body h2 { font:650 clamp(22px,2.1vw,29px)/1.32 Georgia,"Songti SC",serif; margin:43px 0 16px; padding-left:15px; border-left:4px solid var(--teal); scroll-margin-top:20px; }
+    .dossier-body h3 { font-size:18px; margin-top:36px; padding:11px 13px; background:#edf3ef; border-left:3px solid #a7503f; border-radius:0 7px 7px 0; scroll-margin-top:18px; }
+    .dossier-body h3:target { background:#fff0d7; outline:2px solid #bd8b4e; }
+    .dossier-body p,.dossier-body li { overflow-wrap:anywhere; }
+    .dossier-body p { margin:13px 0; }
+    .dossier-body ul,.dossier-body ol { padding-left:1.5em; }
+    .dossier-body li { margin:8px 0; }
+    .dossier-body strong { color:#173e43; }
+    .dossier-body code { font-size:.92em; background:#e9efed; border-radius:4px; padding:2px 5px; }
+    .table-scroll { overflow-x:auto; margin:18px 0 26px; border:1px solid #d9e1db; border-radius:10px; }
+    .dossier-body table { width:100%; min-width:920px; border-collapse:collapse; line-height:1.72; font-size:13px; }
+    .dossier-body thead { background:#e8f0ec; color:#1e4e4d; }
+    .dossier-body th,.dossier-body td { padding:14px 15px; text-align:left; vertical-align:top; border-bottom:1px solid #e2e8e3; }
+    .dossier-body th { font-weight:800; white-space:nowrap; }
+    .dossier-body td:first-child { min-width:170px; width:20%; color:#0b6467; font-weight:700; }
+    .dossier-body tr:last-child td { border-bottom:0; }
+    .dossier-body tbody tr:nth-child(even) { background:#f7f9f5; }
+    .dossier-body .figure-row { scroll-margin-top:18px; }
+    .dossier-body .figure-row:target { background:#fff0d7; outline:2px solid #bd8b4e; outline-offset:-2px; }
+    .dossier-body .figure-row:target td:first-child { color:#924c2f; }
+    .footer { max-width:1120px; margin:24px auto 0; color:#73807f; font-size:11px; text-align:right; }
+    :focus-visible { outline:3px solid #e4ad63; outline-offset:3px; }
+    @media (max-width:850px) { .shell { display:block; } .sidebar { position:relative; height:auto; max-height:none; padding:20px 18px 15px; } .brand { padding-bottom:14px; } .brand h1 { font-size:27px; margin:7px 0 3px; } .nav-label { padding:16px 0 8px; } .paper-nav { display:grid; grid-auto-flow:column; grid-auto-columns:170px; overflow-x:auto; gap:7px; padding-bottom:7px; scrollbar-width:thin; } .paper-button { margin:0; min-height:91px; } .duplicate-note { margin:11px 0 0; } .main { padding:0 17px 46px; } .masthead { padding:15px 0; } .article-topline { margin-top:28px; } .dossier-body { padding:6px 17px 32px; } .paper-title { font-size:29px; } }
+    @media print { body { background:white; } .shell { display:block; } .sidebar,.masthead,.figure-navigation,.paper-actions,.footer { display:none; } .main { padding:0; } .paper-panel[hidden] { display:none; } .paper-title { font-size:30px; } .dossier-body { border:0; box-shadow:none; padding:0; } .table-scroll { overflow:visible; } .dossier-body table { min-width:0; font-size:9px; } a { color:inherit; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="论文切换">
+      <div class="brand"><div class="brand-kicker">P015 / T004</div><h1>ALS 论文结构<br>阅读台</h1><p>孙、沈提供的论文 · 逐篇查看分析逻辑与主图关系</p></div>
+      <div class="nav-label"><span>论文目录</span><span>07 PAPERS</span></div>
+      <nav class="paper-nav" aria-label="选择论文"><button class="paper-button" type="button" data-target="S-001" aria-controls="paper-S-001" aria-pressed="false">
+          <span class="paper-button-top"><span class="paper-code">S-001</span><span class="paper-count">6 FIG</span></span>
+          <strong>Zeng</strong><span class="paper-short">TDP-43 核丢失与 APA</span>
+        </button><button class="paper-button" type="button" data-target="S-002" aria-controls="paper-S-002" aria-pressed="false">
+          <span class="paper-button-top"><span class="paper-code">S-002</span><span class="paper-count">5 FIG</span></span>
+          <strong>Wang</strong><span class="paper-short">C9orf72 前额叶多组学</span>
+        </button><button class="paper-button" type="button" data-target="H-001" aria-controls="paper-H-001" aria-pressed="false">
+          <span class="paper-button-top"><span class="paper-code">H-001</span><span class="paper-count">3 FIG</span></span>
+          <strong>Bryce-Smith</strong><span class="paper-short">TDP-43 与 cryptic APA</span>
+        </button><button class="paper-button" type="button" data-target="H-003" aria-controls="paper-H-003" aria-pressed="false">
+          <span class="paper-button-top"><span class="paper-code">H-003</span><span class="paper-count">4 FIG</span></span>
+          <strong>Ma</strong><span class="paper-short">UNC13A 风险单倍型</span>
+        </button><button class="paper-button" type="button" data-target="H-004" aria-controls="paper-H-004" aria-pressed="false">
+          <span class="paper-button-top"><span class="paper-code">H-004</span><span class="paper-count">3 FIG</span></span>
+          <strong>Gittings</strong><span class="paper-short">单核 cryptic exon 检出</span>
+        </button><button class="paper-button" type="button" data-target="H-005" aria-controls="paper-H-005" aria-pressed="false">
+          <span class="paper-button-top"><span class="paper-code">H-005</span><span class="paper-count">3 FIG</span></span>
+          <strong>Faura</strong><span class="paper-short">FTLD-TDP 剪接全景</span>
+        </button><button class="paper-button" type="button" data-target="H-006" aria-controls="paper-H-006" aria-pressed="false">
+          <span class="paper-button-top"><span class="paper-code">H-006</span><span class="paper-count">5 FIG</span></span>
+          <strong>Baughn</strong><span class="paper-short">STMN2 机制与纠正</span>
+        </button></nav>
+      <div class="duplicate-note">沈老师的 H-002 与孙老师的 S-001 是同一篇 Zeng 论文，共用一份档案。</div>
+    </aside>
+    <main class="main"><div class="masthead"><span>RESEARCH READING DESK</span><span>7 篇不同论文 · 29 张主图</span></div><div class="revision-note">修订中：七篇均已按无原文阅读条件重写，正在逐项核对事实、数字和网页显示。</div><div class="reading-area">
+      <section class="paper-panel" id="paper-S-001" data-paper="S-001" hidden>
+        <div class="article-topline"><span class="eyebrow">PAPER DOSSIER / S-001</span><span class="source-tag">孙 / 沈 H-002提供</span></div>
+        <h2 class="paper-title">S-001｜Zeng：从 TDP-43 核丢失到 RNA 末端变化的论文拆解</h2>
+        <div class="paper-actions"><span>自足式拆解 · 已重写待逐项复核</span><a href="file:///Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/4_artifact/3_document/S-001_Zeng_%E8%87%AA%E8%B6%B3%E5%BC%8F%E8%AE%BA%E6%96%87%E6%8B%86%E8%A7%A3_v3.md" target="_blank" rel="noopener">打开 Markdown 档案 ↗</a></div>
+        <div class="figure-navigation"><div class="rail-heading"><span>档案结构</span><small>可直接跳到章节或主图</small></div><div class="figure-list"><a class="section-jump" href="#S-001-section-A"><b>A</b><span>研究命题与必须区分的因果层级</span></a><a class="section-jump" href="#S-001-section-B"><b>B</b><span>材料、测量和读数如何对应</span></a><a class="section-jump" href="#S-001-section-C"><b>C</b><span>分析步骤：为什么下一步必须接前一步</span></a><a class="section-jump" href="#S-001-section-D"><b>D</b><span>Results 原文怎样分段；分段与主图并非一一对应</span></a><a class="section-jump" href="#S-001-section-E"><b>E</b><span>逐图拆开作者怎样让读者接受每一层主张</span></a><a class="section-jump" href="#S-001-section-F"><b>F</b><span>图与图之间到底怎样相连</span></a><a class="section-jump" href="#S-001-section-G"><b>G</b><span>文章的主张分别被证明到哪一层</span></a><span class="fig-break">逐图直达</span><a class="fig-jump" href="#S-001-fig-1" aria-label="跳到 S-001 Fig. 1"><span>FIG</span><b>01</b></a><a class="fig-jump" href="#S-001-fig-2" aria-label="跳到 S-001 Fig. 2"><span>FIG</span><b>02</b></a><a class="fig-jump" href="#S-001-fig-3" aria-label="跳到 S-001 Fig. 3"><span>FIG</span><b>03</b></a><a class="fig-jump" href="#S-001-fig-4" aria-label="跳到 S-001 Fig. 4"><span>FIG</span><b>04</b></a><a class="fig-jump" href="#S-001-fig-5" aria-label="跳到 S-001 Fig. 5"><span>FIG</span><b>05</b></a><a class="fig-jump" href="#S-001-fig-6" aria-label="跳到 S-001 Fig. 6"><span>FIG</span><b>06</b></a></div></div>
+        <article class="dossier-body">
+<p><strong>原文</strong>：Zeng Y 等，<em>TDP-43 nuclear loss in FTD/ALS causes widespread alternative polyadenylation changes</em>，<em>Nature Neuroscience</em> 28:2180–2189（2025），<a href="https://doi.org/10.1038/s41593-025-02049-3">DOI</a>。核对材料为<a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/Zeng-TDP-43 nuclear loss in FTD-ALS causes widespread alternative polyadenylation changes-2025-Nature Neuroscience.pdf">孙老师提供的 PDF</a>；沈老师的 H-002 链接指向同一篇，不另算一篇。下文页码为 PDF 阅读器页序，图1–6在页2–7。</p>
+<p><strong>读这篇之前要抓住的对象</strong>：基因转录产生的 RNA 需要在某个位置切断，再加上 poly(A) 尾，才能形成一种成熟 RNA。一个基因可能有多个可用的切断加尾位点。若选择较靠前的位点，RNA 的 3′ 非翻译区（3′ UTR）通常较短；选择较靠后的位点，则通常较长；若在基因内部过早切断，连编码部分也可能被截断。<strong>APA（alternative polyadenylation）指这些位点的使用比例发生变化</strong>。它与“整个基因 RNA 总量上升或下降”不是同一测量；也与“蛋白量变化”不同。作者要问：FTD／ALS 中神经元核内 TDP-43 丢失时，除了已知的异常剪接，是否还系统性地改变 RNA 末端的选择；如果改变，能否解释到具体疾病相关基因的 RNA 和蛋白后果？（引言页1–2）</p>
+<h2 id="S-001-section-A">A｜研究命题与必须区分的因果层级</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>读者需要先知道什么</th>
+<th>本文中的具体含义</th>
+<th>后面哪一步会用到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FTD／ALS 与核内 TDP-43</td>
+<td>FTD（额颞叶痴呆）和 ALS（肌萎缩侧索硬化）中，部分神经元出现 TDP-43 蛋白从细胞核减少或丢失的病理。TDP-43 平常结合 RNA，参与加工。</td>
+<td>作者用“核内 TDP-43 有／无”把患者神经元核分组，又在培养神经元中人为降低 TDP-43，观察 RNA 处理是否改变。</td>
+</tr>
+<tr>
+<td>已知的 cryptic exon</td>
+<td>正常成熟 RNA 会排除某些内含子序列；TDP-43 功能丧失可让原本被压制的隐匿外显子进入 RNA。STMN2、UNC13A 是这一方向的已知例子。</td>
+<td>引言借此说明 TDP-43 确实能改变 RNA 加工，但<strong>本文主体考察的是另一个环节：poly(A) 位点选择</strong>。图2还展示某些基因的隐匿剪接与提前加尾同时发生。</td>
+</tr>
+<tr>
+<td>同一基因的近端／远端位点</td>
+<td>“近端”是沿 RNA 转录方向较早遇到的切断位点，“远端”较晚。两者的使用比例变化会改变末端结构；不等于两个不同基因。</td>
+<td>图1、2把每个基因的远端使用比例作为主要量化轴；图4–6再问结构变化带来什么后果。</td>
+</tr>
+<tr>
+<td>三个证据层级</td>
+<td><strong>患者分选核</strong>：疾病相关、非干预。<strong>TDP-43 敲低 iNeurons</strong>：对培养神经元施加扰动。<strong>选定基因实验／另一患者队列</strong>：检验具体转录本与蛋白／翻译后果。</td>
+<td>文章把三类材料接成论证链，但不能把患者组间差异说成作者在人体中证明了因果。</td>
+</tr>
+</tbody>
+</table></div>
+<p>标题中的“causes”主要由培养神经元的 TDP-43 敲低支持：降低 TDP-43 后出现 APA 改变。患者数据证明相关现象存在于疾病材料。对于每一个特定基因，APA 是否<strong>单独造成</strong>蛋白或疾病变化，还要看图4–6分别做到哪一步。（页1–7）</p>
+<h2 id="S-001-section-B">B｜材料、测量和读数如何对应</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>材料／对照</th>
+<th>作者具体取得什么</th>
+<th>能直接测什么</th>
+<th>不能直接回答什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已发表的 FTD／FTD–ALS 患者额叶数据</td>
+<td>先按 NeuN 标记取得神经元核，再依核内 TDP-43 水平分为阳性、阴性，已有普通 RNA-seq。本文重新分析这些 reads。</td>
+<td>两组的转录本覆盖和可估计的 poly(A) 末端使用差异；不是本文重新做的患者干预。</td>
+<td>普通 RNA-seq 对 RNA 末端定位较粗，尤其不易发现此前未注释或基因内部的新位点。</td>
+</tr>
+<tr>
+<td>人源 iNeurons</td>
+<td>干细胞诱导的皮质神经元；用针对 TDP-43 的 shRNA 降低蛋白，与不针对 TDP-43 的 scrambled shRNA 对照。图1c 的 Western blot 显示敲低，图注每组 n=3。</td>
+<td>TDP-43 降低后 RNA 末端使用是否改变；这是“扰动后变化”的证据。</td>
+<td>培养细胞不是患者脑，也不包含完整的病程、胶质环境或衰老条件。</td>
+</tr>
+<tr>
+<td>普通 RNA-seq 的 PUI</td>
+<td>从 RNA-seq 覆盖估计一个基因的<strong>远端位点使用指数</strong>。图1患者比较的 ΔPUI 按图注定义为“核内 TDP-43 阴性组的 log2 转换后远端使用值 − 阳性组的对应值”；模型比较也是敲低减对照。</td>
+<td>正号指相对更倾向远端，负号指更倾向近端；因图1取的是 log2 转换值之差，不能把 0.1 直接说成“远端使用率增加 10 个百分点”。</td>
+<td>PUI 是由常规测序数据推算的位点使用指数，不直接给出每个新切断位点的精确坐标；图2的 ΔdPUR 用专门的 3′ end-seq 定义，二者也不能直接互换。</td>
+</tr>
+<tr>
+<td>iNeurons 的 3′ end-seq</td>
+<td>对 RNA 3′ 端专门建库，比较 <strong>3 份 TDP-43 敲低样本与 3 份对照样本</strong>；作者过滤可能由引物误配、缺少已知加尾信号或 reads 太少造成的伪位点。</td>
+<td>精确定位 poly(A) 位点，测各位点 reads 及远端使用比例；图2的 ΔdPUR 为敲低与对照的远端使用差。</td>
+<td>它测位点使用而非所有蛋白后果；事件统计的单位可为位点、基因或转录本，三者数字不能互换。</td>
+</tr>
+<tr>
+<td>公开的 TDP-43 结合数据和位点序列</td>
+<td>将已有的 RNA 结合位点资料叠加到图2事件附近，分析 GU 序列／六核苷酸 motif；用 Aparent2 模型预测 poly(A) 位点本身的强弱。</td>
+<td>位点变化与结合位置、序列、预测强度的统计联系。</td>
+<td>这些是交叉分析和模型预测；没有在每个位点直接测量结合蛋白竞争。</td>
+</tr>
+<tr>
+<td>选定基因实验及独立患者额叶</td>
+<td>在敲低细胞中做 qRT-PCR、Western、NMD 抑制或报告构建体；另用 Mayo 脑库 221 例 FTLD–TDP 和 53 例对照核对 SFPQ／TMEM106B 的转录本。</td>
+<td>部分具体 APA 事件的 RNA、蛋白或报告活性后果，以及疾病组织中是否也出现相应 RNA 结构。</td>
+<td>只深入少数基因，不代表全部 3,206 个变化基因有相同后果。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图中的统计符号怎么读</strong>：每个变化都有方向与显著性两项信息。图1患者数据的校正后 P 阈值为 0.1；图1细胞模型还要求绝对 ΔPUI &gt;0.10 且校正后 P&lt;0.05。图2高分辨率事件要求绝对 ΔdPUR &gt;0.05 且校正后 P&lt;0.05。“校正后”是针对同时检验大量位点／基因做 Benjamini–Hochberg 多重比较控制；阈值不同，图1与图2检出数量不能直接比较为效应强弱。（图1、2图注）</p>
+<h2 id="S-001-section-C">C｜分析步骤：为什么下一步必须接前一步</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>真正的输入、处理、输出</th>
+<th>发现的缺口与下一步的理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1 在患者神经元核寻找 APA</td>
+<td>对现成的 TDP-43 阳性／阴性核 RNA-seq 用 APAlyzer、QAPA 两套程序估计远端位点使用。</td>
+<td>两程序各找到少量变化且重合差，说明疾病材料里有线索，但普通 RNA-seq 的位点分辨率不足；不能止步于此。</td>
+</tr>
+<tr>
+<td>C2 在神经元模型扰动 TDP-43</td>
+<td>iNeurons 的 TDP-43 敲低与 scrambled 对照做普通 RNA-seq，再跑 APA 分析；同时检视其他公开模型。</td>
+<td>敲低后也有 APA 变化，提供比患者分组更强的扰动证据；但仍用普通 RNA-seq，可能漏掉内部新位点。</td>
+</tr>
+<tr>
+<td>C3 换成 RNA 末端专门测量</td>
+<td>在敲低／对照 iNeurons 做 3′ end-seq，过滤伪位点，统计<strong>位点</strong>、<strong>基因</strong>、<strong>cryptic 位点</strong>及它们与总 RNA 变化的关系。</td>
+<td>建立图3机制线索和图4–6选基因的事件全集。图2不是重复图1，而是解决“测不到真正末端”这一问题。</td>
+</tr>
+<tr>
+<td>C4 寻找方向规律</td>
+<td>对图2的变化位点叠加公开 TDP-43 结合资料、GU／六碱基序列、Aparent2 预测的位点强度。</td>
+<td>解释为什么同样丢失 TDP-43，有些位点使用升、有些降；得到的是相关规律和竞争机制假说。</td>
+</tr>
+<tr>
+<td>C5 验证基因后果</td>
+<td>选 ELP1、NEFL 先看 APA 与蛋白是否一起变；对 SFPQ 加入替代剪接、NMD 抑制及患者组织；对 TMEM106B 加入短／长 UTR 报告实验。</td>
+<td>从“数千事件”逐层深入到“可观察的 RNA 命运／蛋白或翻译后果”；不同基因走不同证据路线。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="S-001-section-D">D｜Results 原文怎样分段；分段与主图并非一一对应</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>原文结果单元</th>
+<th>所接的已有问题</th>
+<th>该单元实际完成的工作</th>
+<th>主图</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>TDP-43 loss is linked to APA changes</em></td>
+<td>已知核内 TDP-43 丢失可致异常剪接，尚不知 APA。</td>
+<td>先查患者，再敲低神经元；同时暴露普通 RNA-seq 对 APA 解析不足。</td>
+<td>图1。</td>
+</tr>
+<tr>
+<td><em>Comprehensive high-resolution mapping of TDP-43-dependent APA</em></td>
+<td>图1不能可靠定位新／内部位点。</td>
+<td>以 3′ end-seq 建立事件集合，区分 UTR 延长、提前加尾、cryptic 位点及总 RNA 变化。</td>
+<td>图2。</td>
+</tr>
+<tr>
+<td><em>The position and strength of TDP-43 binding influence APA</em>；<em>PolyA site strength influences TDP-43-dependent APA</em></td>
+<td>已找到大量位点，但不知道方向为何不同。</td>
+<td>对同一事件集合做两个维度的解释：TDP-43 结合环境和位点本身强度。</td>
+<td>两个 Results 小节共同构成图3。</td>
+</tr>
+<tr>
+<td><em>TDP-43 loss induces APA changes of disease-associated genes</em></td>
+<td>全局统计尚未说明任何一个具体基因后果。</td>
+<td>图4先比较 ELP1、NEFL；图5对 SFPQ 深入到剪接、RNA 降解、蛋白和患者组织。</td>
+<td>一个 Results 小节横跨图4、图5。</td>
+</tr>
+<tr>
+<td><em>FTD risk gene TMEM106B is a TDP-43-regulated APA target</em></td>
+<td>SFPQ 案例不能代表其他后果。</td>
+<td>将另一风险基因的长 UTR 接到蛋白二聚体与报告系统翻译效率。</td>
+<td>图6；与图5并列的深入案例。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="S-001-section-E">E｜逐图拆开作者怎样让读者接受每一层主张</h2>
+<h3 id="S-001-fig-1">Fig. 1｜从患者材料提出 APA 问题，再用敲低模型确认扰动关联</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>比较对象与读数</th>
+<th>结果到底意味着什么</th>
+<th>不能省掉的限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1a：建立患者比较</td>
+<td>已有研究从 FTD／FTD–ALS 额叶分选 NeuN 阳性神经元核，再按核内 TDP-43 有／无分组。作者重用 RNA-seq；图中的 ΔPUI 是两组 <strong>log2 转换后</strong>远端位点使用值之差（阴性−阳性），而不是直接测得的 poly(A) 尾位置。</td>
+<td>先让 APA 问题落在真正有 TDP-43 病理的细胞，而不只是培养皿。</td>
+<td>核阴性与阳性不是随机分配的实验组；同一个患者内的细胞也可能有其他差别。</td>
+</tr>
+<tr>
+<td>1b：患者核中有什么变化</td>
+<td>APAlyzer 找 41 个 APA 变化，QAPA 找 62 个；显著变化基因中仅 LRFN1、MARK3 两个在两程序都突出。</td>
+<td>病理相关核确有候选 APA 差异；两算法不一致也告诉读者常规 RNA-seq 估位点很不稳。</td>
+<td>不能把 41、62 简单相加；两程序使用不同位点数据库与规则。</td>
+</tr>
+<tr>
+<td>1c：确认模型确实降低 TDP-43</td>
+<td>人源皮质 iNeurons 接受 TDP-43 shRNA 或 scrambled shRNA；7 天后 Western blot 测蛋白。每组 n=3。</td>
+<td>后续变化可放在“人工降低 TDP-43”的条件下讨论，而非只凭 shRNA 名称。</td>
+<td>shRNA 扰动提供模型因果证据，但并非患者体内自然核丢失全过程。</td>
+</tr>
+<tr>
+<td>1d：模型中能否重现 APA 类型</td>
+<td>对两组 iNeurons 普通 RNA-seq 做同类 APA 分析；24 个变化也在患者数据中见到。补图还检视 TDP-43 敲低／突变的其他公开模型。</td>
+<td>将患者关联与可控扰动接起来，说明研究 APA 有依据。</td>
+<td>24 是跨来源的重合事件数，不表示全部患者事件被模型重现；技术差异阻止不同研究直接比变化数量。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>从图1走向图2</strong>：问题不是“还要再做一次 RNA-seq”，而是普通 RNA-seq 不能准确给出新 poly(A) 位点，尤其不能系统找到基因内部提前切断。作者因此更换测量技术。（页2–3）</p>
+<h3 id="S-001-fig-2">Fig. 2｜用 3′ end-seq 建立事件全集，并区分事件数量与后果</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>输入、分母和读数</th>
+<th>数据读出来是什么</th>
+<th>这层证据的边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2a–b：证明新方法在测末端</td>
+<td>对相同类型 iNeurons 的 <strong>3 份敲低与 3 份对照 RNA</strong> 做 3′ end-seq，reads 在切断加尾点聚集；过滤引物误配、低覆盖与不可信信号，检查 reads 末端相对注释转录本的位置。</td>
+<td>获得 60,369 个有上游已知加尾信号的合格位点，其中 7,975 个相对既有注释集合是新位点。这里的分母是<strong>poly(A) 位点</strong>，不是基因。</td>
+<td>“新”指对所用注释库新，不表示作者已在每个病人中看到它。</td>
+</tr>
+<tr>
+<td>2c：旧方法漏了什么</td>
+<td>在 LRFN1、STMN2 两个基因定位读段。</td>
+<td>LRFN1 远端使用增加的事件与图1线索一致；STMN2 的基因内部提前加尾可由 3′ end-seq 捕捉，普通 RNA-seq 不明显。</td>
+<td>两个轨迹图是测量能力的例子，不代表整体 3,206 基因都如此。</td>
+</tr>
+<tr>
+<td>2d：全局变化有多大</td>
+<td>对敲低 vs 对照逐位点算远端使用变化，阈值为绝对 ΔdPUR&gt;0.05 且 BH 校正后 P&lt;0.05。</td>
+<td>7,304 个位点使用变化，涉及 3,206 个基因；其中 2,752 个变化基因趋于转录本延长。<strong>7,304 是位点数，3,206 是基因数</strong>，两者不能互换。</td>
+<td>这是培养神经元敲低模型中的变化规模，不是患者额叶中直接逐位点测到的规模。</td>
+</tr>
+<tr>
+<td>2e：APA 是否必然改变 RNA 总量</td>
+<td>把 APA 位点变化与同一基因总 RNA 差异放在二维图中比较。</td>
+<td>433 个 APA 事件伴随至少 1.5 倍 RNA 水平变化；大多数 APA 事件没有达到该类变化条件。</td>
+<td>APA 可改变 UTR 或截断结构而总 RNA 不变；不能把所有位点事件都写成表达差异。</td>
+</tr>
+<tr>
+<td>2f：cryptic 事件怎样与剪接并存</td>
+<td>本文把 cryptic 位点具体定义为：对照使用率 &lt;10%，TDP-43 敲低后 &gt;10%，且敲低减对照至少增加 10 个百分点。按此规则寻找正常少用、敲低后显露的 poly(A) 位点；ARHGAP32 展示隐匿剪接与提前加尾的同现。</td>
+<td>全局找 404 个 cryptic 位点，分布在 372 个基因；149 个 cryptic 事件造成提前加尾，另有 13 个类似基因显示剪接／加尾可能共同发生。</td>
+<td>404 是按本研究阈值定义的<strong>位点</strong>数，不是患者人数或逐个功能验证的事件；同现支持“可能耦合”，不是已经证明剪接因果地驱动加尾。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图2向图3递进</strong>：图2提供具体位点坐标、变化方向和规模；图3才有资格问“哪些位点的使用为何朝这个方向变”。（页3–4）</p>
+<h3 id="S-001-fig-3">Fig. 3｜解释上升和下降为何并存，但机制仍是推断</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>作者取什么位点、做什么比较</th>
+<th>观察结果</th>
+<th>作者的机制解释与证据距离</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3a：TDP-43 结合位置</td>
+<td>把图2中<strong>敲低后使用增加</strong>和<strong>使用减少</strong>的 poly(A) 位点分开，与公开 TDP-43 RNA 结合图谱叠加；计算已知结合点相对于切断位点的距离。约 70% 的 APA 变化基因有至少一个已知结合点。</td>
+<td>对“敲低后使用增加”的位点，原本位于其<strong>下游</strong>的 TDP-43 结合点总体更近；对“敲低后使用减少”的位点，这个下游距离较远。</td>
+<td>如果敲低使某位点使用增加，近邻 TDP-43 平常可能压制它；如果敲低使使用减少，则可能涉及另一个促进性位置关系。这是位置关联，结合图谱来自既有资料，不能据此宣称每个位点已做占位／因果实验。</td>
+</tr>
+<tr>
+<td>3b：位点周围序列</td>
+<td>将 poly(A) 位点上游与下游分成不同长度窗口，分别在使用升／降两组中寻找高频六碱基序列。</td>
+<td>敲低后使用增加的位点，下游 <strong>0–50 nt</strong> 富集 GUGUGU、UGUGUG；使用减少的位点，上游 <strong>50–100 nt</strong> 有较强 TDP-43 结合序列富集。</td>
+<td>CstF2 是参与 RNA 末端切断加尾的蛋白，也能识别 GU-rich 序列；作者据下游位点提出 TDP-43 平常可能与它竞争。本文没有在这些位点同时测两蛋白的真实占位，因此“竞争”仍是机制模型。</td>
+</tr>
+<tr>
+<td>3c：结合强弱</td>
+<td>以位点下游 GU 含量当作 TDP-43 结合强弱的代理，比较敲低后位点使用改变的绝对值。</td>
+<td>GU 含量较低的“弱结合”位点，使用变化幅度更大。</td>
+<td>“TDP-43 先从弱位点脱离”是对该统计结果的模型解释，并非动态成像。</td>
+</tr>
+<tr>
+<td>3d–e：位点固有强度</td>
+<td>Aparent2 是仅根据位点周围 RNA 序列预测“这个位置被切断并加尾的倾向”的模型。d 比较敲低后使用升／降的位点；e 在同一基因内比较近端／远端位点，并把 UTR 延长与缩短的基因分开。</td>
+<td>使用增加的位点通常有较高预测强度；在明显 3′ UTR <strong>延长</strong>的基因里，远端位点往往比近端强，而明显<strong>缩短</strong>的基因中两者没有同样的强度差异。</td>
+<td>RNA 合成时近端位点先被遇到，远端位点有位置劣势；作者据此提出较强的远端位点在 TDP-43 缺失后仍可赢得竞争。预测分数不是所有位点的直接生化测量，也没有逐基因重建完整竞争过程。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>这一图的写作作用</strong>：图2回答“发生了多少、在哪里”，图3回答“这些事件有没有可解释的共同属性”。它没有新增疾病样本，也没有把机制关上。（页4–5）</p>
+<h3 id="S-001-fig-4">Fig. 4｜ELP1 与 NEFL：同样是末端延长，蛋白方向并不相同</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>基因与 panel</th>
+<th>作者具体测了什么</th>
+<th>结果</th>
+<th>不能直接推出什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ELP1，4a–b</td>
+<td>ELP1 属于与 tRNA 修饰有关的 elongator 复合体，曾与 ALS 相关。作者看敲低／对照 iNeurons 的 ELP1 poly(A) 位点和 3′ UTR，再用 Western blot 测蛋白，图注每组 n=4。</td>
+<td>TDP-43 敲低后更常使用两个远端位点，UTR 延长；ELP1 蛋白上升。补图中 ELP1 总 RNA 也升高。</td>
+<td>不能把蛋白上升全归因于 UTR 延长；总 RNA 同时上升。图中也没有测 tRNA 修饰功能。</td>
+</tr>
+<tr>
+<td>NEFL，4c–d</td>
+<td>NEFL 编码神经丝轻链 NF-L，参与神经元结构，也常用作神经损伤标志。作者看近端／最远端位点、总 RNA 与 NF-L Western，图注每组 n=4。</td>
+<td>敲低后近端位点使用下降、最远端增加；NEFL RNA 减少、NF-L 蛋白减少。</td>
+<td>NF-L 下降可能有多个原因，包括此前报道的 TDP-43 对 NEFL RNA 稳定性的作用；不能单凭 APA 轨迹证明 UTR 延长是唯一原因。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为何同放图4</strong>：作者用两个具体基因说明“检测到 APA”可以进入蛋白层，但同样偏向远端并不对应统一的蛋白变化方向。这一步使后续图5、6需要各自解释具体 RNA 命运，而不是给数千 APA 事件套一个共同结局。（页5–6）</p>
+<h3 id="S-001-fig-5">Fig. 5｜SFPQ：一步步建立“末端变化—剪接—降解敏感—蛋白降低”</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>比较和测量对象</th>
+<th>得到什么证据</th>
+<th>哪段是推断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5a：定义两种 SFPQ RNA</td>
+<td>SFPQ 是 RNA 结合蛋白基因。作者在对照和敲低 iNeurons 中看近端／远端 poly(A) 位点，及内含子9的上游／下游 3′ 剪接受体。</td>
+<td>敲低促进远端位点和下游 3′ 剪接受体的使用，形成不同于常规 RNA 的替代转录本；其终止密码子后还接有外显子，结构上可能触发 NMD。</td>
+<td>“可能是 NMD 靶标”先由结构提出，还未在这一步证明。</td>
+</tr>
+<tr>
+<td>5b：直接测试降解敏感性</td>
+<td>NMD 是清除某些异常 RNA 的途径。作者用小分子 11j 抑制 NMD，比较常规与替代 SFPQ 转录本在对照／敲低条件下的量；每条件 n=4。</td>
+<td>抑制 NMD 后替代转录本积累；补图显示它比常规转录本不稳定。</td>
+<td>支持这条替代 RNA 对 NMD 敏感，但不说明人体患者全部 SFPQ 蛋白变化都由这一路径独自造成。</td>
+</tr>
+<tr>
+<td>5c：测蛋白</td>
+<td>Western 比较敲低／对照 iNeurons 的 SFPQ 蛋白，每组 n=3。</td>
+<td>敲低后 SFPQ 蛋白下降。</td>
+<td>与前两步合在一起支持一条合理分子链；蛋白测量本身不区分所有可能的调控因素。</td>
+</tr>
+<tr>
+<td>5d–e：回到疾病组织</td>
+<td>Mayo 脑库额叶 221 例 FTLD–TDP 与 53 例对照；qRT-PCR 分别测长 3′ UTR 比例及替代剪接转录本比例。</td>
+<td>两种 RNA 结构信号在患者组织中增加。</td>
+<td>患者材料核对的是<strong>RNA 事件确实与疾病相关</strong>，并未在患者脑内进行 NMD 抑制或 TDP-43 恢复实验。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为什么图5比图4深入</strong>：它不仅列出 RNA 和蛋白方向，还用 NMD 抑制检验“替代 RNA 为什么可能变少”，再在另一套患者材料中核对这条异常 RNA 是否存在。（页6）</p>
+<h3 id="S-001-fig-6">Fig. 6｜TMEM106B：另一条路径是长 UTR 改变翻译效率</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>比较、读数和必要背景</th>
+<th>得到的结果</th>
+<th>解读边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6a–c：先确认事件跨材料存在</td>
+<td>TMEM106B 是 FTLD–TDP 遗传风险相关基因。先在敲低 iNeurons 的 3′ end-seq 找长 UTR，再定向看原患者分选核 RNA-seq，最后在 Mayo 的 221 病例／53 对照额叶测长 UTR 比例。</td>
+<td>三类材料均给出更偏长 UTR 的证据。</td>
+<td>患者 RNA-seq 是定向再分析，不表示整个患者 APA 图谱已由 3′ end-seq 重测。</td>
+</tr>
+<tr>
+<td>6d：蛋白哪一种形式变</td>
+<td>Western 在特殊条件下保留 TMEM106B 二聚体，同时测单体；比较敲低与对照。</td>
+<td>敲低后二聚体减少，单体无同样明显下降；总 TMEM106B RNA 未见大幅变化。</td>
+<td>二聚体变化不能仅由“总 RNA 下调”解释，于是作者继续问 UTR 是否影响翻译。</td>
+</tr>
+<tr>
+<td>6e–f：直接比较短／长 UTR 对翻译的影响</td>
+<td>在 HEK293 细胞里构建同一荧光素酶编码序列，只换 TMEM106B 的短或长 3′ UTR，并设无插入对照；长构建体的近端 poly(A) 位点被改掉，确保真的产生长 UTR。分别测报告 RNA 和荧光素酶活性。</td>
+<td>长 UTR 构建体的 RNA <strong>更高</strong>，荧光素酶活性却<strong>更低</strong>，因此每单位 RNA 产生的活性更低，支持翻译效率受抑；补图中无 UTR 构建体的二聚体不随 TDP-43 敲低改变。</td>
+<td>报告系统支持 UTR 本身对翻译读数的作用，但细胞类型不是患者神经元，也没有证明该变化单独导致临床 FTD／ALS。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图6与图5的关系</strong>：两图共享“患者相关 APA + 敲低模型”框架，但后果机制不同。SFPQ 重点是替代剪接与 NMD 敏感转录本；TMEM106B 重点是长 UTR 对翻译效率的影响。图6不需要先证明 SFPQ 机制才成立。（页6–7）</p>
+<h2 id="S-001-section-F">F｜图与图之间到底怎样相连</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>接续</th>
+<th>前一环留下的具体缺口</th>
+<th>后一环补了哪类证据</th>
+<th>关系性质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图1 → 图2</td>
+<td>患者和敲低模型都有 APA 线索，但常规 RNA-seq 两算法重合低，难定位新位点。</td>
+<td>用 3′ end-seq 建位点全集，发现内部提前加尾及 cryptic 位点。</td>
+<td><strong>测量方法升级</strong>。</td>
+</tr>
+<tr>
+<td>图2 → 图3</td>
+<td>已知道位点和方向，却不知道为何有升有降。</td>
+<td>对图2事件叠加结合位置、GU 序列和位点预测强度。</td>
+<td><strong>同一事件集合的属性分析</strong>，图3依赖图2。</td>
+</tr>
+<tr>
+<td>图2／3 → 图4</td>
+<td>广泛变化仍未证明疾病相关基因的蛋白会怎样。</td>
+<td>ELP1／NEFL 给出两个蛋白方向不同的实例。</td>
+<td><strong>全局到实例</strong>，只选少数基因。</td>
+</tr>
+<tr>
+<td>图4 → 图5／图6</td>
+<td>图4仍难解释后果如何产生。</td>
+<td>分别追 SFPQ 的 RNA 命运和 TMEM106B 的翻译效率。</td>
+<td><strong>证据深度增加</strong>，但两个基因案例彼此并列。</td>
+</tr>
+<tr>
+<td>患者材料 ↔ 敲低模型</td>
+<td>患者材料能说明疾病相关，但不能进行控制扰动；模型能扰动，却非完整疾病组织。</td>
+<td>二者在若干位点上方向相合，图5、6还加入独立患者额叶。</td>
+<td><strong>互补证据</strong>，不应把患者与模型的数字合并。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="S-001-section-G">G｜文章的主张分别被证明到哪一层</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>容易被一句话压扁的主张</th>
+<th>本文已经做出的实证</th>
+<th>尚未解决的部分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“TDP-43 核丢失会改变 APA”</td>
+<td>患者 TDP-43 阴／阳性核有 APA 差异；iNeurons 降低 TDP-43 后发生大量位点使用变化。</td>
+<td>患者是关联比较；敲低模型支持 TDP-43 的扰动作用，但包含直接和间接效应。</td>
+</tr>
+<tr>
+<td>“发生广泛变化”</td>
+<td>在敲低 iNeurons 的 3′ end-seq 中，7,304 个位点、3,206 个基因达到作者阈值。</td>
+<td>这个规模不能当作患者脑内逐位点测得的规模。</td>
+</tr>
+<tr>
+<td>“知道 TDP-43 怎样调位点”</td>
+<td>结合位点的相对位置、GU 含量、预测位点强度与变化方向／幅度有关。</td>
+<td>CstF2 竞争、弱结合点先脱离、强远端位点补偿等属于作者机制模型，尚无全位点直接竞争实验。</td>
+</tr>
+<tr>
+<td>“APA 造成疾病相关蛋白后果”</td>
+<td>ELP1、NEFL、SFPQ、TMEM106B 有各自 RNA／蛋白读数；SFPQ 做 NMD 抑制，TMEM106B 做 UTR 报告。</td>
+<td>各基因证据深度不同；不能推断全部事件都改变蛋白，更不能仅凭这些实验证明 APA 单独致病。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>核对范围</strong>：本档案按原始 PDF 的摘要、Results、Fig. 1–6 图注和相关 Discussion 建立；不以旧版档案的短句作事实来源，未重算原始测序数据。所有位点／基因／病例计数在对应材料下陈述，不跨数据类型借用分母。</p></article>
+      </section>
+      <section class="paper-panel" id="paper-S-002" data-paper="S-002" hidden>
+        <div class="article-topline"><span class="eyebrow">PAPER DOSSIER / S-002</span><span class="source-tag">孙提供</span></div>
+        <h2 class="paper-title">S-002｜Wang：从研究设计到五张主图的结构档案</h2>
+        <div class="paper-actions"><span>自足式拆解 · 已重写待逐项复核</span><a href="file:///Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/4_artifact/3_document/S-002_Wang_%E8%87%AA%E8%B6%B3%E5%BC%8F%E8%AE%BA%E6%96%87%E6%8B%86%E8%A7%A3_v3.md" target="_blank" rel="noopener">打开 Markdown 档案 ↗</a></div>
+        <div class="figure-navigation"><div class="rail-heading"><span>档案结构</span><small>可直接跳到章节或主图</small></div><div class="figure-list"><a class="section-jump" href="#S-002-section-A"><b>A</b><span>先把研究对象和问题讲清楚</span></a><a class="section-jump" href="#S-002-section-B"><b>B</b><span>材料、分组、测量单位</span></a><a class="section-jump" href="#S-002-section-C"><b>C</b><span>作者如何从原始材料走到每类结论</span></a><a class="section-jump" href="#S-002-section-D"><b>D</b><span>Results 原文的章节顺序</span></a><a class="section-jump" href="#S-002-section-E"><b>E</b><span>逐图拆开：问题、操作、读数、推理</span></a><a class="section-jump" href="#S-002-section-F"><b>F</b><span>图间关系与论文实际的论证形状</span></a><a class="section-jump" href="#S-002-section-G"><b>G</b><span>哪些是数据事实，哪些是作者解释</span></a><span class="fig-break">逐图直达</span><a class="fig-jump" href="#S-002-fig-1" aria-label="跳到 S-002 Fig. 1"><span>FIG</span><b>01</b></a><a class="fig-jump" href="#S-002-fig-2" aria-label="跳到 S-002 Fig. 2"><span>FIG</span><b>02</b></a><a class="fig-jump" href="#S-002-fig-3" aria-label="跳到 S-002 Fig. 3"><span>FIG</span><b>03</b></a><a class="fig-jump" href="#S-002-fig-4" aria-label="跳到 S-002 Fig. 4"><span>FIG</span><b>04</b></a><a class="fig-jump" href="#S-002-fig-5" aria-label="跳到 S-002 Fig. 5"><span>FIG</span><b>05</b></a></div></div>
+        <article class="dossier-body">
+<p><strong>原文</strong>：Wang H-L V 等，<em>pTDP-43 levels correlate with cell type–specific molecular alterations in the prefrontal cortex of C9orf72 ALS/FTD patients</em>，<em>PNAS</em> 122:e2419818122（2025），<a href="https://doi.org/10.1073/pnas.2419818122">DOI</a>。<a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/1_asset/Wang论文原始PDF.pdf">孙老师提供的原始 PDF</a> 是本档案的核对版本。下文“原文页”指 PDF 印刷页码（不是阅读器页序）。</p>
+<p><strong>这篇文章做的具体事情</strong>：作者取得 26 位死者的同一皮质区域，其中 19 位患有与 C9orf72 重复扩增有关的 ALS 和／或额颞叶痴呆（FTD），7 位为健康对照。作者先测量每位患者该区域异常磷酸化 TDP-43 蛋白的多少，再按低、中、高分组；然后从同一区域提取细胞核，对每个核同时测 RNA 和染色质开放程度。全文的问题是：在<strong>遗传背景相同、脑区相同</strong>的患者之间，病理蛋白负荷不同，对应哪些细胞类型、细胞状态和分子读数的差异？这是死后样本的组间比较；文中“早期／晚期”是作者按病理负荷作出的阶段解释，并非随访同一人的时间过程。（原文页1–2）</p>
+<h2 id="S-002-section-A">A｜先把研究对象和问题讲清楚</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>必须先知道的对象</th>
+<th>在本文中具体指什么</th>
+<th>它为什么进入后面的比较</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ALS、FTD、C9orf72</td>
+<td>ALS 主要涉及运动神经元退变；FTD 主要涉及额叶、颞叶及认知／行为障碍。两病可以共享遗传与病理特征。本文患者均有 C9orf72 基因的 GGGGCC 重复扩增，但临床表现可为 ALS、FTD 或二者兼有。</td>
+<td>作者固定这一遗传背景，避免把不同遗传病因混在一起比较；选择前额叶，是因为该区域与 FTD 表现相关，而非用它代表整个 ALS 神经系统。</td>
+</tr>
+<tr>
+<td>TDP-43 与 pTDP-43</td>
+<td>正常 TDP-43 主要在细胞核中参与 RNA 处理。疾病中可出现核内 TDP-43 减少、蛋白错误定位至胞质并形成含磷酸化 TDP-43 的聚集物。本文的 <strong>pTDP-43 负荷</strong>是对一块皮质组织裂解液中该病理蛋白的定量，不是对每个被测细胞核分别定量。</td>
+<td>作者需要一个在同一脑区可测的病理严重程度轴，进而问“低负荷患者与高负荷患者的细胞图谱有什么不同”。该轴不能自动代表发病时间。</td>
+</tr>
+<tr>
+<td>Brodmann area 9（BA9）</td>
+<td>背外侧前额叶中的一个解剖区域。26 位供者均取此处死后组织；同一区域组织用于 pTDP-43 测量和单核多组学。</td>
+<td>保持取材位置一致，使不同供者的比较更可解释。结果直接描述 BA9，不能不经检验推广到脊髓或运动皮质。</td>
+</tr>
+<tr>
+<td>研究要区分的两类变化</td>
+<td><strong>细胞组成</strong>：某一状态／亚型的细胞核占比是否变了。<strong>细胞内状态</strong>：同类细胞中的 RNA 表达或染色质可及性是否变了。</td>
+<td>一个亚群的占比变化，并不说明每个细胞都改变了基因表达；反过来也一样。作者在图2、3、5看组成，在图1–5看细胞内读数。</td>
+</tr>
+</tbody>
+</table></div>
+<p>作者不是先证明“pTDP-43 导致全部变化”，再用组学寻找机制。作者实际能观察到的是：<strong>病理负荷分层与不同细胞读数之间的关联</strong>。若要证明“增加 pTDP-43 导致某细胞变化”，还需要时间序列或干预实验；本文没有这一类设计。（原文页1–2、10）</p>
+<h2 id="S-002-section-B">B｜材料、分组、测量单位</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>作者实际做了什么</th>
+<th>数字和分母怎样读</th>
+<th>对解释的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1 选病例</td>
+<td>两个脑库共 26 位供者：19 位 C9orf72 ALS／FTD 患者，7 位年龄／性别匹配且认知、运动功能正常的对照。Emory 脑库提供 14 份组织，Mayo 脑库提供 12 份。</td>
+<td>26 是<strong>供者／组织样本数</strong>，不是细胞核数；每位供者有临床和伴随病理资料。</td>
+<td>患者与对照比较的独立生物学单位是人；单核数量多不能替代供者数量。</td>
+</tr>
+<tr>
+<td>B2 定义负荷组</td>
+<td>用与多组学取材对应的 BA9 组织裂解液做 pTDP-43 免疫定量，并用组织免疫染色核对。患者分为 pTDPneg（相对值 &lt;100）、pTDPmed（100–2,000）、pTDPhigh（&gt;2,000）；健康对照另外成组。</td>
+<td>阈值是本文检测体系中的<strong>相对 pTDP-43 数值</strong>，不是通用临床诊断阈值。<code>neg</code> 是组名／低于此阈值，不表示这些人没有 C9orf72 扩增、ALS／FTD 或任何 TDP-43 病理。</td>
+<td>后文每次说“低／高”，指不同供者的 BA9 组织负荷，而不是同一个人随时间升高。原文说高组均值至少为低组 100 倍、中组 4 倍。</td>
+</tr>
+<tr>
+<td>B3 取单核</td>
+<td>在一个细胞核中同时获得 RNA 表达（snRNA）和开放染色质片段（snATAC）。质控后 Emory 34,874 核，Mayo 53,331 核。</td>
+<td>核是测量单位；同核两种读数可做统计关联。细胞核来自不同供者，各供者贡献核数可能不同。</td>
+<td>一个开放区与一个基因表达相关，仍不能据此说开放区直接调控该基因。</td>
+</tr>
+<tr>
+<td>B4 识别细胞类</td>
+<td>对 RNA／ATAC 降维、聚类，利用已知标志基因和基因活性分数给簇命名，先得七大类：兴奋神经元、抑制神经元、星形胶质、小胶质、少突胶质、少突前体、内皮；再在每类内细分亚群。</td>
+<td>“ODC-2”“MG-3”等是算法聚类后的<strong>队列内标签</strong>，不是普遍公认的细胞种类。Emory 和 Mayo 分别聚类、分别编号，同名簇未必相同。</td>
+<td>要理解亚群性质，必须看标志基因和功能读数，不能只看编号。</td>
+</tr>
+<tr>
+<td>B5 决定两脑库如何用</td>
+<td>合并分析时存在与脑库来源有关的明显批次差异。作者改为两脑库并行、分别分析：Emory 做主要发现，Mayo 核对部分发现；Mayo 神经元核较少，图5神经元部分不使用 Mayo 验证。</td>
+<td>“两个脑库”不等于每项结果均有独立重复。</td>
+<td>每张图都需单独问：Mayo 是否测到同一方向、是否达到统计阈值、是否根本未检验。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>统计词在本档案中的含义</strong>：DEG 是同一细胞类中患者组与对照组 RNA 表达显著不同的基因；DAR 是某段染色质开放程度显著不同的区域。图1中 DAR 使用“每位供者 × 细胞类”汇总片段计数后比较；DEG 用考虑细胞与技术因素的 MAST 混合效应模型。两者的数量不是同一尺度的效应大小。基因活性分数是用该基因附近的染色质开放信息估计活跃程度，<strong>不是直接测得的蛋白量</strong>。GO 是对一组基因做功能词条富集，不证明全部细胞真的执行了该功能。（原文页2–4）</p>
+<h2 id="S-002-section-C">C｜作者如何从原始材料走到每类结论</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>分析操作</th>
+<th>输入、比较与输出</th>
+<th>后一步为什么需要它</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1 病例分层</td>
+<td>输入：每位供者 BA9 的 pTDP-43 蛋白量。输出：对照、患者低、中、高四组。每一个后续组间比较都从此分组出发。</td>
+<td>没有统一分层轴，不能判断“某种细胞变化偏向低负荷还是高负荷”。</td>
+</tr>
+<tr>
+<td>C2 全部细胞初筛</td>
+<td>在 Emory 的七大细胞类中，逐类将患者三个负荷组与对照比较，分别计算 DAR、DEG；对差异区域做 motif 和附近基因分析，再利用同核 RNA／ATAC 做 peak-to-gene 关联。输出：图1。</td>
+<td>先定位变化落在哪些细胞类以及何种读数，再决定后面为何详写少突、小胶质、星形胶质和神经元。</td>
+</tr>
+<tr>
+<td>C3 少突谱系细分</td>
+<td>Emory、Mayo 各自从少突前体及成熟少突中再聚类；比较各供者亚群占比、前髓鞘／成熟髓鞘标志、髓鞘基因表达及附近染色质。另在切片上测 OLIG2 阳性谱系细胞中的 TCF7L2 蛋白。输出：图2。</td>
+<td>图1只说“少突谱系差异多”，图2才问究竟是何种少突状态增多，以及 RNA／ATAC 所指的状态在组织里能否看到。</td>
+</tr>
+<tr>
+<td>C4 小胶质细分</td>
+<td>在小胶质中寻找状态簇；比较各供者簇比例，比较低／高负荷与对照的 DEG；用已有阿尔茨海默病（AD）数据比较标志基因相似性。输出：图3。</td>
+<td>检查是否存在<strong>低负荷已出现</strong>的变化，使全文不只围绕高负荷组。AD 比较提供状态类比，不是本研究的 ALS 对照队列。</td>
+</tr>
+<tr>
+<td>C5 星形胶质分析</td>
+<td>各脑库识别星形胶质亚群；因细分后核数不足，不做可靠的亚群内 DEG，改用全部星形胶质比较表达；组织裂解液测 S6 磷酸化蛋白。输出：图4。</td>
+<td>这一步检验另一种胶质细胞是否也有低／高负荷模式，并尝试用蛋白读数核对 RNA 线索；蛋白来自整块组织。</td>
+</tr>
+<tr>
+<td>C6 神经元分析</td>
+<td>仅用 Emory 神经元细分投射类型／抑制类型；把本研究的单核亚型表达与外部已按核 TDP-43 阳性／阴性分选的 bulk RNA 作反卷积；比较亚型组成，切片染 CUX2，并分析神经元基因共表达模块。输出：图5。</td>
+<td>前面是胶质状态，最后回答“哪些神经元更可能有核内 TDP-43 缺失、哪些亚型在患者组织中比例下降”；反卷积是间接推断，非逐核蛋白共测。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="S-002-section-D">D｜Results 原文的章节顺序</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>原文 Results 单元</th>
+<th>读者进入这一节前已经知道什么</th>
+<th>这一节具体新增什么</th>
+<th>与主图的对应</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. <em>Multiome Analysis of the Human Dorsolateral Prefrontal Cortex…</em></td>
+<td>引言提出遗传背景、病理蛋白与前额叶问题。</td>
+<td>交代 26 位供者、BA9、pTDP-43 定量分组、两个脑库分开分析、七大细胞类及 Mayo 神经元不足。没有这节，任何“高组比低组”的句子都不知道比较对象。</td>
+<td>图1之前；主要见补充图 S1–S5。</td>
+</tr>
+<tr>
+<td>2. <em>Chromatin Accessibility Is Altered in Oligodendrocyte Lineage Cells, Microglia, and Astrocytes from C9orf72 ALS/FTD Donors with High Levels of pTDP-43</em></td>
+<td>已知四组和七大细胞类。</td>
+<td>先对所有细胞类做 RNA／ATAC 差异总览，显示高负荷非神经元变化较多，并探索差异区域与基因表达的关联。</td>
+<td>图1。</td>
+</tr>
+<tr>
+<td>3. <em>C9orf72 ALS/FTD Is Associated with Impaired Oligodendrocyte Maturation in Late Disease Stages</em></td>
+<td>图1指出少突谱系尤为突出。</td>
+<td>解释增加的是具有新近分化／前髓鞘标志、成熟髓鞘标志低的亚群；看 Mayo 和组织染色是否支持。这里的“晚期”是原文标题里的解释，不是本研究测得的纵向阶段。</td>
+<td>图2。</td>
+</tr>
+<tr>
+<td>4. <em>Loss of Frontal Cortical Neurosurveillance Microglia Is a Hallmark of Both Early and Late Stages of C9orf72 ALS/FTD and Is Also Prevalent in Early and Late AD</em></td>
+<td>已知高负荷多组学总览；但尚不知低负荷是否有变化。</td>
+<td>细分小胶质，报告某状态的比例趋势和低负荷 C3／IRF8 等表达变化，再与 AD 数据类比。标题中的“丢失”须与图3E校正后不显著的统计结果分开读。</td>
+<td>图3。</td>
+</tr>
+<tr>
+<td>5. <em>Astrocyte Dysregulation Becomes More Pronounced in Advanced Disease Stages</em></td>
+<td>已有少突与小胶质两个并列分支。</td>
+<td>比较星形胶质在不同负荷下的表达，并检验高负荷组织中的 pS6。</td>
+<td>图4。</td>
+</tr>
+<tr>
+<td>6–7. <em>Heterogeneity of pTDP-43 Accumulation in Inhibitory and Excitatory Neurons</em>；<em>CUX2+ Cortical Projection Excitatory Neurons Are Significantly Reduced in the Frontal Cortex of C9orf72 ALS/FTD Donors</em></td>
+<td>前面已讨论胶质；神经元仍需独立证据。</td>
+<td>先定义神经元亚型并借外部核 TDP-43 数据估计哪些亚型更常出现核丢失；再比较亚型比例、组织染色与表达模块。</td>
+<td>两节合为图5。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="S-002-section-E">E｜逐图拆开：问题、操作、读数、推理</h2>
+<h3 id="S-002-fig-1">Fig. 1｜先在全部细胞类定位变化，决定后续展开对象</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤与 panel</th>
+<th>输入与比较究竟是什么</th>
+<th>读到的结果</th>
+<th>这一步能／不能推出什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1A–B：找开放区域差异</td>
+<td>Emory；对七大细胞类逐一比较“患者某负荷组 vs 健康对照”。ATAC 的开放片段先按<strong>供者 × 细胞类</strong>汇总，再检验差异；DAR 数是达到阈值的基因组区域数，不是患者数或细胞数。</td>
+<td>全数据约有 404,124 个可复现的 501 bp 开放峰，检出 3,500 个 DAR。多数 DAR 来自高负荷组与对照的比较，尤其非神经元、少突谱系。B 进一步拆开高组各细胞类的 DAR 分布及少突区域的基因组位置。</td>
+<td>说明作者后续重点看非神经元有数据依据；“高组 DAR 多”不能单独证明这些变化在个人病程中较晚产生。</td>
+</tr>
+<tr>
+<td>1C：问哪些结合序列常见</td>
+<td>对高负荷组非神经元 DAR 的 DNA 序列做转录因子 motif 富集。</td>
+<td>EGR1、KLF5、ZNF263 等 motif 跨多个胶质类；SOX10 motif 与少突谱系相关，CTCF 等见于部分细胞类。</td>
+<td>motif 是序列模式；本文没有在这些区域逐位测到相应蛋白实际结合。</td>
+</tr>
+<tr>
+<td>1D–E：看 RNA 是否也变</td>
+<td>在 Emory 七大细胞类中，把低／中／高病理负荷患者各自与健康对照比较 RNA；D 分别数各细胞类的 DEG，E 统计神经元与非神经元之间共享的 DEG。</td>
+<td>高负荷组 DEG 数最多，非神经元总体多于神经元；不同细胞类既有共享也有各自的变化。</td>
+<td>DEG 是相应细胞类中的 RNA 丰度差异，不等于每个基因的蛋白量或实际细胞功能差异。</td>
+</tr>
+<tr>
+<td>1F：开放区域附近是什么功能基因</td>
+<td>只取<strong>高负荷组 DAR 附近的基因</strong>做 GO 功能词条富集；它的输入不是上一行的全部 DEG。</td>
+<td>一些功能词条在这些附近基因中富集。</td>
+<td>这是“开放峰附近基因”的注释统计；不能凭邻近关系证明这些峰调控了该基因，也不能把此 panel 写成 DEG 的 GO。</td>
+</tr>
+<tr>
+<td>1G–I：再把两种读数接起来</td>
+<td>在同核 RNA／ATAC 中找开放峰与基因表达的统计相关配对；G 数出其中既为 DAR 又对应 DEG 的配对，H 对这批配对基因另做 GO，I 展示 CCK、SUN2、SOX10 位点的读段轨迹。</td>
+<td>可找到部分差异峰与差异基因的统计联系；并非所有 DAR 都有对应 DEG，且峰开放方向与 RNA 方向未必相同。</td>
+<td>图1F 与 1H 的 GO <strong>母集合不同</strong>。配对只提供候选调控线索，不是增强子／抑制子功能验证；CCK 等轨迹是三个实例，不能代表全部配对。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图1向图2的接法</strong>：不是“图1证明少突成熟障碍”，而是“图1发现高负荷少突谱系有大量开放区域差异；作者接着在图2重新划分该谱系，检查差异对应什么细胞状态”。（原文页2–4，图注页3）</p>
+<h3 id="S-002-fig-2">Fig. 2｜少突胶质：从亚群占比到前髓鞘状态，再到组织核对</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤与 panel</th>
+<th>输入、分母与比较</th>
+<th>看到的事实</th>
+<th>作者如何解释；还缺什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2A–C：是否有特定亚群增多</td>
+<td>Emory 的 15,341 个少突谱系核，先分成 3 个 OPC（前体）簇和 4 个 ODC（已分化少突）簇。每位供者的“ODC-2 比例”＝该供者 ODC-2 核数 ÷ 该供者所有少突谱系核数，而不是所有脑细胞的比例。</td>
+<td>高负荷供者该比例平均约 25%；低／中负荷供者低于 2%。图2C：未经多重校正 P=0.0129，BH 校正后 P=0.0771。</td>
+<td>大幅度组间差异构成进一步研究的理由，但图2C 按作者给出的校正标准<strong>未达显著</strong>；不能只写“高负荷显著富集”。</td>
+</tr>
+<tr>
+<td>2D–F：ODC-2 是什么状态</td>
+<td>比较少突亚群的基因活性、RNA 和已知发育标志。OPC 的 PDGFRA／CSPG4 高；成熟少突的 OPALIN／PLP1、髓鞘相关 MOG／MOBP／MBP 高。</td>
+<td>ODC-2 兼有已分化少突身份，但 TCF7L2／ITPR2 较高，成熟髓鞘相关基因较低；高负荷少突整体 MOG 下调。</td>
+<td>TCF7L2／ITPR2 等组合使作者把它解释为“新近分化、尚未充分形成髓鞘”的状态。<strong>本文未直接追踪</strong>这批细胞从前体到成熟的命运，也不能由快照确定它们因成熟失败而积累，还是其他过程改变了比例。</td>
+</tr>
+<tr>
+<td>2G–K：换脑库核对</td>
+<td>Mayo 单独聚类、单独编号；将其 ODC-1 的标志与 Emory ODC-2 对比，再看 Mayo 高负荷与对照的比例和髓鞘基因。</td>
+<td>Mayo ODC-1 也呈 TCF7L2／ITPR2 高、CNP／KLK6 低等相似标志；高组比例方向增加、髓鞘相关基因下降，但图2I 比例检验 P=0.19。</td>
+<td>Mayo 提供的是<strong>状态标志和方向上的支持</strong>，不是亚群比例显著性重复；Mayo ODC-1 与 Emory ODC-2 编号不同。</td>
+</tr>
+<tr>
+<td>2L：髓鞘基因附近 ATAC</td>
+<td>在 OPALIN、MAG、PLLP、MOBP 等髓鞘基因启动子附近查看高负荷组的开放区域。</td>
+<td>有开放程度下降的区域。</td>
+<td>与表达下降方向一致，但不能凭位置就证明这些峰造成基因表达下降。</td>
+</tr>
+<tr>
+<td>2M–N：在组织里核对</td>
+<td>Emory 对照、低负荷、高负荷的切片；OLIG2 标识少突谱系核，TCF7L2 是前髓鞘状态线索；在 OLIG2 高信号核中测 TCF7L2 荧光强度，并看双阳性细胞。</td>
+<td>高负荷组 OLIG2 高信号核的 TCF7L2 强度升高，图2M 的 ANOVA P&lt;0.0001；图2N 及补图的切片可见更多双阳性核。</td>
+<td>这是与单核计算不同的数据类型，支持高负荷组织中存在较多该状态的少突细胞；没有证明 pTDP-43 直接阻断其成熟。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图2在文章中的职责</strong>：把图1的“少突谱系多组学差异”落实为“高负荷组出现前髓鞘样细胞状态与髓鞘基因下降”。证据由亚群组成、标志、第二脑库和组织染色叠加；各层的统计强度不同，不能合成一句“独立队列证实成熟受阻”。（原文页4–5，图注页4）</p>
+<h3 id="S-002-fig-3">Fig. 3｜小胶质：区分低负荷已有的变化和高负荷变化</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤与 panel</th>
+<th>输入与比较</th>
+<th>结果</th>
+<th>解读边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3A：四个簇从何而来</td>
+<td>Emory 小胶质核重新聚类，UMAP 将 MG-1 至 MG-4 画成四个表达相似性簇；这一专门分析段报告 3,438 个小胶质身份的核。</td>
+<td>一张图先定义后续比较中的 MG 编号，而不是显示病人脑内真实的四块空间区域。</td>
+<td>总览段给过另一个小胶质核数口径；本行采用图3所属 Results 段的 3,438，不与总览数相加。</td>
+</tr>
+<tr>
+<td>3B–C：四个簇凭什么有不同身份</td>
+<td>B 用 ATAC 推算的基因活性与标志基因给簇命名；C 看各簇特征开放峰里的转录因子序列 motif。MG-1 同时有稳态标志 CX3CR1／TMEM119／CSF1R 和活化相关 CD86、补体、趋化因子信号；MG-2、MG-3 各有神经营养因子标志，前者还见 CR1，后者有较多神经递质受体；MG-4 同时见小胶质标志与 GFAP／AQP4 等星形胶质标志。</td>
+<td>这些是<strong>标志组合与候选调控序列</strong>：MG-1 是混合稳态／活化状态，MG-3 与“神经监视”相关线索较强；MG-4 的混合标志提示身份解释要谨慎。</td>
+<td>本文未测这四簇实际支持神经元、吞噬突触或“转变为星形胶质”的行为。MG-4 的双细胞分数未明显升高，但 UMI 与检出基因数较高，单凭这些无法确定其真实谱系转变。</td>
+</tr>
+<tr>
+<td>3D–E：问哪些状态在患者中变少</td>
+<td>对每位供者，MG-3 比例＝MG-3 核数 ÷ 该供者所有小胶质核数。比较对照与低、中、高负荷。</td>
+<td>正文称低、高组 MG-3 比例下降；<strong>图3E 图注明确写 BH 校正后各簇比例 P&gt;0.05</strong>。</td>
+<td>图示可描述下降趋势，不能按校正结果称“统计显著丢失”。这是正文措辞与图注统计的重要冲突。</td>
+</tr>
+<tr>
+<td>3F–G：为何引用 AD</td>
+<td>F 查看已发表 AD 数据中被称为神经监视相关的 MG-1 标志基因活性；G 以 marker 基因集合的 Jaccard 重合程度，将本研究 MG-2／3／4 与该 AD 资料比较。</td>
+<td>Emory MG-3 与 AD MG-1 的 marker 最相似；Mayo 的 MG-2 也与 Emory MG-3 类似，但 Mayo 这个簇的核太少，难以重复其占比趋势。</td>
+<td>这是两个研究的<strong>标志集合相似性</strong>，没有在同一研究中直接比较 AD 与 ALS 病人，亦不证明两病的小胶质有相同的作用。</td>
+</tr>
+<tr>
+<td>3H–J：低组和高组分子变化是否相同</td>
+<td>H 在小胶质中分别做“低负荷 vs 对照”“高负荷 vs 对照”的 DEG，I 画 C3／CDK6 的 RNA 分布，J 看 C3 基因附近 ATAC 推算的活性；补充分析复核 Mayo。</td>
+<td>低组上调的基因集合偏吞噬、干扰素与免疫激活，C3／IRF8 上调；高组上调的集合偏免疫调控、激酶活动及免疫突触，CDK6／CD86／SUN2 上调。C3 在高组没有同样上调。Mayo 低组 IRF8 显著，C3 仅同向、不显著。</td>
+<td>“低组 C3”是 RNA 与基因活性线索，不能推出释放了多少 C3 蛋白，更没有测微胶质实际吞噬的突触或神经元；低、高两组也不是同一个人前后时间点。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为什么图3不接图2成一条因果链</strong>：作者不是先证明少突异常引起小胶质变化；两图使用同一个病例分层，在不同细胞谱系提出不同负荷模式。图3最有用的新信息是：低 pTDP-43 组已经能看到某些小胶质表达变化，高负荷不是一切变化的起点。（原文页5–7，图注页6）</p>
+<h3 id="S-002-fig-4">Fig. 4｜星形胶质：RNA 线索与整块组织的蛋白读数</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤与 panel</th>
+<th>输入与比较</th>
+<th>结果</th>
+<th>解读边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4A–B：认出星形胶质</td>
+<td>Emory、Mayo 分别聚类；用 GFAP、AQP4、SLC1A2 识别星形胶质，检查 GFAP 与 MT2A 在各簇中的分布。</td>
+<td>两脑库均有 GFAP 较高、较“反应性”的簇，但编号不同。</td>
+<td>簇只用于说明状态异质性；作者认为各细簇核数不足以可靠做簇内 DEG。</td>
+</tr>
+<tr>
+<td>4C：整体星形胶质比较</td>
+<td>将全部星形胶质合起来，按供者负荷组比较基因表达，而不是声称某一个 ASC 簇特异变化。</td>
+<td>低组 CRYAB、NTRK2 下调；高组 KCNJ10 上调。NTRK2 编码神经营养因子 BDNF 的受体 TrkB。</td>
+<td>下调提示支持神经元的信号可能改变；本文没有测这组细胞向神经元输送 BDNF 的功能。</td>
+</tr>
+<tr>
+<td>4D–E：NEAT1</td>
+<td>比较各组星形胶质 NEAT1 RNA，同时查看不同细胞类的 NEAT1 基因活性。NEAT1 是参与核内 paraspeckle 结构的长非编码 RNA；TDP-43 与其有关联。</td>
+<td>Emory 高组星形胶质 NEAT1 增加；Mayo 高组无显著重复，Mayo 低／中组反而下调。</td>
+<td>不能写成“两队列证明高组 NEAT1 上升”，也不能由 NEAT1 RNA 直接断言 paraspeckle 数量或功能已改变。</td>
+</tr>
+<tr>
+<td>4F–G：S6 激酶线索</td>
+<td>F 按供者组别显示 Emory／Mayo 的多个 S6 激酶基因 RNA 热图；G 把 RPS6KA2 在兴奋神经元和星形胶质中的表达单独画出。图页 F 的 Mayo 热图标有 RPS6KB1；图注概述的基因名与该热图标签不完全一致，因此分别按图页和正文陈述。</td>
+<td>Emory 高组星形胶质 RPS6KA2（编码 RSK3）上调；Mayo 高组正文报告 RPS6KB1（编码 S6K1）上调；Emory 兴奋神经元 RPS6KA2 增加趋势未达统计显著。</td>
+<td>不同脑库出现的是<strong>不同基因</strong>的上调，不能写作同一激酶的完全重复；这些是 RNA 量，尚未测到相应细胞里的激酶活性。</td>
+</tr>
+<tr>
+<td>4H–I：蛋白层核对</td>
+<td>对 Emory 前额叶<strong>整块组织裂解液</strong>做 Western blot，测磷酸化 S6（pS6）、总 S6 和上样参照 GAPDH；比较各病理组与对照。</td>
+<td>高负荷组 pS6／S6 信号显著升高，低／中组下降趋势不显著；总 S6 本身也有变化。</td>
+<td>蛋白读数来自混合细胞，不能定位到星形胶质；也没有直接证明 RPS6KA2 导致 pS6 升高。图4把 RNA 线索与组织蛋白现象并列，不构成已经闭合的单细胞信号通路。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图4接图3的方式</strong>：仍是同一分层设计下的另一细胞类型分支。星形胶质提供低负荷 NTRK2、以及高负荷 NEAT1／S6 相关读数；它没有证明图3的小胶质 C3 造成星形胶质变化。（原文页7–8，图注页7）</p>
+<h3 id="S-002-fig-5">Fig. 5｜神经元：从亚型、核 TDP-43 状态到组织中的减少</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤与 panel</th>
+<th>输入与比较</th>
+<th>结果</th>
+<th>解读边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5A–D：先定义“哪类神经元”</td>
+<td>只使用 Emory 的神经元核。A 用 UMAP 排列这些核，B 用兴奋／抑制神经元标志确认大类；C 依据皮层层次 marker 和轴突投射类别细分兴奋神经元，D 依据发育来源及亚型 marker 细分抑制神经元。CPN 是投射主要留在皮质的神经元；MGE 是胚胎内侧神经节隆起，文中借其标志给一部分抑制神经元命名。</td>
+<td>共 11,835 个神经元核被纳入这段分类；兴奋神经元分九簇，抑制神经元分六簇。EX-1 是 CUX2／LAMP5 较高的上层皮质投射兴奋性亚群，不等于全部兴奋神经元。</td>
+<td>类别名称是依据表达／ATAC marker 注释，不是给每个死后神经元直接追踪轴突或胚胎来源。Mayo 神经元核不足，图5没有第二脑库重复。</td>
+</tr>
+<tr>
+<td>5E：推断哪些亚型更常核内 TDP-43 缺失</td>
+<td>外部研究曾把 NeuN 阳性神经元核按<strong>核内 TDP-43 有／无</strong>分选，分别测两个混合核群的 bulk RNA，但不知道其中各神经元亚型的身份。作者把本研究的单核亚型表达当参考，用 CIBERSORTx 将外部混合信号拆回亚型贡献；先检查总结果是否仍以兴奋神经元为主。</td>
+<td>反卷积结果中超过 70% 的 NeuN 转录本贡献来自兴奋神经元，符合作者预期；其中 CUX2／LAMP5 高的 EX-1 对核 TDP-43 <strong>阴性</strong>混合群的贡献尤其大。</td>
+<td>这是依赖参考图谱和外部样本可比性的<strong>间接分解</strong>，并未在本研究每一个 EX-1 核中同时测 TDP-43 蛋白；不能把“贡献较大”改写成该簇的真实病理阳性率。</td>
+</tr>
+<tr>
+<td>5F–G：问这种亚型在患者中是否较少</td>
+<td>为避免小簇核数过少，把神经元合并为较大投射／发育类别；F 先画每组回收神经元核的类别比例，G 用 MASC 模型检验某类别的核属于低／高负荷组的相对几率，并报告 OR（优势比）及多重校正 FDR。</td>
+<td>皮质投射神经元在低组和高组的相对比例均低于对照，高组更低；正文称超过三倍的比例差异。其他投射或抑制类别也有组别相关改变。</td>
+<td>OR 表示组间<strong>相对富集或减少</strong>，不是死亡风险；这是回收神经元核的组成，不是全脑绝对细胞数，也不能独立排除其他亚型比例变化的影响。</td>
+</tr>
+<tr>
+<td>5E／G：抑制神经元出现的是另一种方向</td>
+<td>与 EX-1 的核 TDP-43 阴性富集并列，反卷积还发现两个 MGE 来源标志的抑制神经元簇 IN-1／IN-3 对外部的<strong>核 TDP-43 阳性</strong>混合转录本贡献较大；G 中 MGE 来源抑制神经元在高负荷组相对比例增加。</td>
+<td>作者把这一组读数解释为某些抑制神经元可能较能保留核 TDP-43，因而在病理组织中相对富集。</td>
+<td>“相对富集”可能受其他神经元减少影响；本研究没有逐细胞追踪其存活，也没有直接证明 MGE 来源本身带来抵抗力。</td>
+</tr>
+<tr>
+<td>5H：在组织里看 CUX2</td>
+<td>用 NeuN、CUX2 等在前额叶切片染色，定位上层皮质 CUX2 阳性神经元，并展示对照与高负荷样本。</td>
+<td>图像中高组上层 CUX2 阳性神经元减少，与单核比例方向相符。</td>
+<td>切片支持区域内减少的解释；图5H 本身主要是代表性影像，不能把它当作纵向细胞死亡追踪。</td>
+</tr>
+<tr>
+<td>5I：为何回到图3的 C3</td>
+<td>查 ITGAM、ITGB2 这两个编码补体 C3 受体组分的基因活性，比较神经元类别。</td>
+<td>皮质投射神经元中这两个基因的活性相对较高。</td>
+<td>图3有低组小胶质 C3 表达线索，图5有潜在受体线索和投射神经元减少；三者<strong>不是</strong>已证实的“C3 杀伤这些神经元”因果链。</td>
+</tr>
+<tr>
+<td>5J–M：神经元是否有与病理负荷一起变化的基因群</td>
+<td>WGCNA 把在不同神经元核中共同升降的基因分成 43 个统计模块；J 数每模块中同时表现差异的核心 hub 基因，K 计算各模块与供者 pTDP-43 负荷的相关性，L 对 ME1／ME4 的 hub 做 GO，M 按供者组别画这些 hub 的表达。</td>
+<td>ME4 与负荷正相关、ME1 负相关。ME4 的富集词条包括 GABA 信号，PLCL1、NEAT1 在高组较高；ME1 包含钙调蛋白结合相关基因，SPTAN1 是早低负荷相关例子，CAMK2A 在高组下调。</td>
+<td>这是一组<strong>表达协变</strong>结果：J–M 没有证明 hub 基因在细胞里直接调控彼此，也没有证明模块变化造成神经元比例降低；把 43 个统计模块读作 43 条实验证实的通路会越界。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图5在全文中的位置</strong>：它不是前三张胶质图计算出的下游结果，而是用同一队列的神经元数据另开一条证据线。作者把胶质环境变化放在前、易损神经元放在后，是叙事安排；只有图3 C3 与图5受体读数之间建立了<strong>待验证的假设性联系</strong>。（原文页8–10，图注页9）</p>
+<h2 id="S-002-section-F">F｜图间关系与论文实际的论证形状</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>连接</th>
+<th>需要前一图提供什么</th>
+<th>后一图真正新增什么</th>
+<th>连接性质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>设计 → 图1</td>
+<td>同一 BA9、固定遗传背景、患者按组织 pTDP-43 负荷分层；Emory／Mayo 分析规则。</td>
+<td>七类细胞的 RNA／ATAC 差异地图。</td>
+<td>所有结果的共同前提。</td>
+</tr>
+<tr>
+<td>图1 → 图2</td>
+<td>图1找到少突谱系高负荷组大量 DAR／DEG，但不知道是哪种细胞状态。</td>
+<td>少突亚群组成、前髓鞘标志、髓鞘基因、组织蛋白。</td>
+<td><strong>真正递进</strong>：从总览到同一谱系的细分核对。</td>
+</tr>
+<tr>
+<td>图1 → 图3</td>
+<td>图1给出小胶质也变化的理由。</td>
+<td>特定状态的比例趋势，以及低、高负荷不同的免疫表达模式。</td>
+<td>同一总览后的<strong>并列分支</strong>；非由图2结果推导。</td>
+</tr>
+<tr>
+<td>图1 → 图4</td>
+<td>图1给出星形胶质变化的理由。</td>
+<td>星形胶质整体 RNA、NEAT1、激酶线索和组织 pS6。</td>
+<td>与图2、3并列的细胞类型分支。</td>
+</tr>
+<tr>
+<td>图3 ↔ 图5</td>
+<td>图3中低组小胶质 C3 表达较高。</td>
+<td>图5显示皮质投射神经元有 C3 受体组分活性线索、相对比例较低。</td>
+<td><strong>作者提出的机制猜想</strong>；缺少细胞间作用和干预证据。</td>
+</tr>
+<tr>
+<td>图2／3／4 → 图5</td>
+<td>三类胶质各自呈现不同负荷模式。</td>
+<td>独立分析神经元核状态、亚型比例和表达模块。</td>
+<td>写作上收束到神经元；<strong>没有计算依赖或已证实的因果链</strong>。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="S-002-section-G">G｜哪些是数据事实，哪些是作者解释</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>文章中容易被写短的说法</th>
+<th>本文实际证据</th>
+<th>严格写法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“微胶质先变，少突和星形胶质后变”</td>
+<td>不同死者按 BA9 pTDP-43 负荷分组；低组见小胶质 C3 等变化，高组见较多少突／星形胶质变化。</td>
+<td>这些是<strong>不同病理负荷组的横截面差异</strong>；“先后”是作者的阶段模型，不是同一患者的纵向观察。</td>
+</tr>
+<tr>
+<td>“少突成熟受阻”</td>
+<td>Emory 高组前髓鞘样簇比例高、成熟髓鞘标志低；Mayo 有相似状态标志和方向；组织有更多 OLIG2／TCF7L2 双阳性核。</td>
+<td>可说“与前髓鞘样状态积累、髓鞘基因下降一致”；没有追踪细胞命运，也没有证明 pTDP-43 的直接作用。</td>
+</tr>
+<tr>
+<td>“神经监视小胶质丢失”</td>
+<td>MG-3 的标志与外部 AD 状态相似、患者组比例下降趋势；图3E 经 BH 校正 P&gt;0.05。</td>
+<td>状态命名和比例趋势可以描述；不能隐去图注的不显著结果，也不能说已直接测到监视功能。</td>
+</tr>
+<tr>
+<td>“星形胶质 S6 通路激活”</td>
+<td>部分 S6 激酶 RNA 在星形胶质上调，整块皮质组织 pS6 上升。</td>
+<td>两类读数相互提示，但蛋白不是星形胶质特异测量，也未证明某个激酶驱动。</td>
+</tr>
+<tr>
+<td>“C3 导致 CUX2 神经元减少”</td>
+<td>低组小胶质 C3 RNA，皮质投射神经元的潜在受体基因活性，患者组神经元比例低。</td>
+<td>只构成机制假设；缺少 C3 蛋白释放、细胞间结合、吞噬与阻断实验。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>核对范围</strong>：本档案依据孙老师提供 PDF 的摘要、完整 Results、主图图注及 Discussion；未重新分析原始单核矩阵或补充数据表。原文里部分细胞核数在总览段与各专门章节所报告的口径不完全相同，本文引用具体图对应的章节数，不把不同口径相加或混用。对图2C、图2I、图3E、Mayo NEAT1 等负面或不显著信息保留原样。</p></article>
+      </section>
+      <section class="paper-panel" id="paper-H-001" data-paper="H-001" hidden>
+        <div class="article-topline"><span class="eyebrow">PAPER DOSSIER / H-001</span><span class="source-tag">沈提供</span></div>
+        <h2 class="paper-title">H-001｜Bryce-Smith：TDP-43 丢失后如何发现隐匿加尾事件</h2>
+        <div class="paper-actions"><span>自足式拆解 · 已重写待逐项复核</span><a href="file:///Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/4_artifact/3_document/H-001_Bryce-Smith_%E8%87%AA%E8%B6%B3%E5%BC%8F%E8%AE%BA%E6%96%87%E6%8B%86%E8%A7%A3_v3.md" target="_blank" rel="noopener">打开 Markdown 档案 ↗</a></div>
+        <div class="figure-navigation"><div class="rail-heading"><span>档案结构</span><small>可直接跳到章节或主图</small></div><div class="figure-list"><a class="section-jump" href="#H-001-section-A"><b>A</b><span>先定义本文的对象，避免把三种 APA 混为一谈</span></a><a class="section-jump" href="#H-001-section-B"><b>B</b><span>材料与“227 个事件”到底怎样得来</span></a><a class="section-jump" href="#H-001-section-C"><b>C</b><span>从“找到隐匿末端”到“它改变什么”的分析路径</span></a><a class="section-jump" href="#H-001-section-D"><b>D</b><span>Results 原文分段与三张主图如何交错</span></a><a class="section-jump" href="#H-001-section-E"><b>E</b><span>逐图重建比较、数值和推理</span></a><a class="section-jump" href="#H-001-section-F"><b>F</b><span>三张主图和六个 Results 单元的关系</span></a><a class="section-jump" href="#H-001-section-G"><b>G</b><span>哪些主张是本文测到的，哪些仍是解释</span></a><span class="fig-break">逐图直达</span><a class="fig-jump" href="#H-001-fig-1" aria-label="跳到 H-001 Fig. 1"><span>FIG</span><b>01</b></a><a class="fig-jump" href="#H-001-fig-2" aria-label="跳到 H-001 Fig. 2"><span>FIG</span><b>02</b></a><a class="fig-jump" href="#H-001-fig-3" aria-label="跳到 H-001 Fig. 3"><span>FIG</span><b>03</b></a></div></div>
+        <article class="dossier-body">
+<p><strong>原文</strong>：Bryce-Smith S 等，<em>TDP-43 loss induces cryptic polyadenylation in ALS/FTD</em>，<em>Nature Neuroscience</em> 28:2190–2200（2025），<a href="https://doi.org/10.1038/s41593-025-02050-w">DOI</a>。沈老师提供的<a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/1_asset/H-001_Bryce-Smith_2025.pdf">出版社 PDF</a>为核对版本。下文“页”是 PDF 阅读器页序，主图1–3跨页2–6，图3讨论延至页7。</p>
+<p><strong>作者究竟在研究什么</strong>：一个基因的 RNA 可以在不同位置切断并加 poly(A) 尾，产生不同末端转录本，这叫 APA。本文特别寻找一种原本在正常细胞中极少使用、但在细胞核 TDP-43 功能下降后出现的末端，称为 <strong>cryptic APA</strong>。作者先开发分析流程，在多套 TDP-43 降低的神经元 RNA-seq 中建一份事件目录；再问 TDP-43 怎样控制这些末端、患者脑中是否也能检测、这些事件是否都导致 RNA／蛋白下降。文章最特别的后半段发现：一部分 3′ UTR 延长事件反而伴随 RNA 稳定性和翻译增加，并追查 ELK1 这一例子。（摘要与引言页1–2）</p>
+<h2 id="H-001-section-A">A｜先定义本文的对象，避免把三种 APA 混为一谈</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>对象</th>
+<th>在这篇论文里具体是什么</th>
+<th>为什么后面的分析必须区分它</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TDP-43 核功能丢失</td>
+<td>TDP-43 是正常主要位于细胞核的 RNA 结合蛋白。ALS／FTD 病理中它可从核内减少并在胞质聚集；培养细胞里则用 TDP-43 敲低／敲除模拟核内功能下降。</td>
+<td>体外扰动提供“降低 TDP-43 之后发生什么”的证据；患者组织提供疾病相关性。两者不是同一实验，也不能合并事件数。</td>
+</tr>
+<tr>
+<td>ALE（替代末端外显子）</td>
+<td>RNA 先使用一个与常规转录本不同的剪接连接，进入另一段末端外显子，再在该外显子的 poly(A) 位点结束。STMN2 是作者列出的例子之一。</td>
+<td>因为有特殊剪接 junction，患者 bulk RNA 中可以凭跨连接位点的 reads 比较特异地检测；图2大队列主要选此类。</td>
+</tr>
+<tr>
+<td>IPA（内含子内加尾）</td>
+<td>RNA 在内含子中切断并加尾，<strong>没有</strong> ALE 那样的上游替代剪接连接。这可能截短编码 RNA。</td>
+<td>普通 bulk RNA 里未成熟 pre-mRNA 本就有内含子 reads，容易与真正 IPA 信号混淆；图2大队列不以它作为主要检测对象。</td>
+</tr>
+<tr>
+<td>3′Ext（3′ UTR 延长）</td>
+<td>RNA 越过通常使用的末端位点，继续到更下游的位点结束；编码蛋白的序列可不变，但 3′ UTR 更长。</td>
+<td>它可以改变 RNA 稳定性、定位或翻译；图3重点不是蛋白截短，而是 ELK1、SIX3、TLX1 的 RNA／翻译增加。</td>
+</tr>
+<tr>
+<td>其他事件</td>
+<td>文中还报告 20 个与新延长位点对应的 3′ UTR shortening 事件，以及 9 个因注释不足无法唯一归为 ALE 或 IPA 的 complex 事件。</td>
+<td>227 个目录项并非仅由 ALE、IPA、3′Ext 三类相加；不能把剩余事件抹掉。</td>
+</tr>
+<tr>
+<td>PAS 与“使用率”</td>
+<td>PAS 指 polyadenylation site，即 RNA 在某处切断并加上 poly(A) 尾的位点。本文比较的是同一基因不同末端形式的相对使用，而不是“有多少细胞表达这个基因”。</td>
+<td>当图1说某 cryptic PAS 从对照低于 10% 到敲低后增加超过 10 个百分点，分母是该基因被纳入定量的末端形式；这不是基因总 RNA 的倍数变化。</td>
+</tr>
+<tr>
+<td>iCLIP、UG／YG 序列</td>
+<td>iCLIP 是先让蛋白与其接触的 RNA 交联、拉下目标蛋白，再测所带 RNA 片段，以获得<strong>结合位置图谱</strong>；本文用的是其他研究在 SH-SY5Y 细胞取得的 TDP-43 iCLIP。UG 是 RNA 中尿嘧啶 U 与鸟嘌呤 G 的相邻组合；YG 中 Y 代表嘧啶 U 或 C。</td>
+<td>图1d–e 将这些序列和 iCLIP 信号对齐到 APA 位点。序列富集是候选结合环境，iCLIP 是该细胞系的结合证据；二者都不能单独证明患者脑内每个事件受直接调控。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>与 Zeng 论文的问题有何不同</strong>：两篇同期文章都讨论 TDP-43 与 APA，但本文把“对照中罕用、TDP-43 下降后启用”的<strong>隐匿末端转录本</strong>当作建档对象，先建立事件发现与分类流程，再在患者和表达／翻译层检验。不要把 Zeng 的 3′ end-seq 位点总数、阈值或基因案例直接移植到本文。（引言与 Results 页1–2）</p>
+<h2 id="H-001-section-B">B｜材料与“227 个事件”到底怎样得来</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤／材料</th>
+<th>作者具体做什么</th>
+<th>直接输出及其单位</th>
+<th>解读时应守住的边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1 多套体外 RNA-seq</td>
+<td>汇集已公开及新生成的 TDP-43 敲低神经元 bulk RNA-seq。文中常说的 <strong>i3Neurons</strong> 是人 iPSC 诱导的神经元培养模型，不是患者脑切片。每套数据各有敲低与对照；作者用 StringTie 组装转录本，找参考注释没有的末端外显子。</td>
+<td>候选末端<strong>转录本／事件</strong>，不是一开始就确认的切断位点。</td>
+<td>bulk RNA-seq 的组装末端也可能由读段稀少或不完整组装造成，必须继续过滤与核验。</td>
+</tr>
+<tr>
+<td>B2 过滤和定量</td>
+<td>候选末端附近须有既有 PolyASite 注释或保守 poly(A) 信号；再用 Salmon 定量候选与已注释末端外显子，用 DEXSeq 比较它们在敲低／对照中的<strong>相对使用率</strong>。</td>
+<td>“cryptic”操作阈值：对照平均使用率 &lt;10%；敲低组减对照组的使用率<strong>超过10个百分点</strong>；且至少在一套数据中校正后 P&lt;0.05。比如从 5% 到 17% 是增加 12 个百分点。</td>
+<td>使用率是某末端转录本在相应基因末端形式中的比例，<strong>不是该基因总 RNA 水平</strong>。阈值是作者为本分析设定的，不是 cryptic APA 的自然界通用定义。</td>
+</tr>
+<tr>
+<td>B3 跨数据集汇总</td>
+<td>将各套数据达到阈值的事件并集分类。</td>
+<td>227 个事件是<strong>至少一个数据集</strong>检出的并集：ALE 92、3′Ext 86、3′ shortening 20、IPA 20、complex 9。多数（138）按数据集间中位值也满足对照低使用／敲低增幅条件；其他事件跨数据集强度不一。</td>
+<td>不能说“227 个在每套数据都重复”；也不能把 227 当作患者脑中证实的事件数。</td>
+</tr>
+<tr>
+<td>B4 独立核验候选末端</td>
+<td>i3Neurons 的 3′RACE（从 RNA 末端反向扩增以定位末端）、无需 oligo-dT 引物的 direct RNA Nanopore、带 poly(A) 尾 reads、另一工具 DaPars2 等，核对若干预测的末端位置和使用方向。</td>
+<td>这些技术让“组装出的末端是真实加尾”更可信。</td>
+<td>关键核验多在 Extended Data／补图；不是 227 个事件逐一用每种技术验证。</td>
+</tr>
+<tr>
+<td>B5 调控与患者证据</td>
+<td>借用 SH-SY5Y 细胞的 TDP-43 iCLIP 结合图谱；在 ELK1 人工报告转录本中改变近端 PAS 下游的 UG 含量；另用患者分选核、8 例小型额叶队列与 NYGC 多脑区 bulk RNA 检查疾病组织。</td>
+<td>分别输出 TDP-43 接触 RNA 的位置、报告中近端／远端末端使用、患者转录本／junction reads。</td>
+<td>iCLIP 来自另一细胞系；ELK1 报告只直接检验一个位点；患者 bulk 受细胞混合与病理细胞比例限制。</td>
+</tr>
+<tr>
+<td>B6 后果证据</td>
+<td>在 TDP-43 降低 i3Neurons 中比较 RNA-seq、Ribo-seq；用 SLAM-seq 测新旧 RNA 动态；以 ELK1 蛋白、FISH、核质分离进一步检查。</td>
+<td>RNA 丰度、核糖体占据、估计半衰期、蛋白量与亚细胞位置。</td>
+<td>各读数不是同一个东西：核糖体 reads 不直接等于蛋白功能；基因级半衰期也不自动证明是某单一 APA isoform 导致。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>几个易混的实验单位</strong>：图1的 227 是预测并经过过滤的 APA <strong>事件</strong>；图2患者分选核的 54 是更富集的<strong>候选事件</strong>；图2 NYGC 的 118 是待筛的 ALE <strong>剪接连接</strong>，其中 7 个满足特异性筛选；图3的 126 是具有可评估 RNA／翻译读数的 cryptic APA <strong>对应基因／事件子集</strong>。这些数的分母和筛选条件各不相同。（Results 页2–7）</p>
+<h2 id="H-001-section-C">C｜从“找到隐匿末端”到“它改变什么”的分析路径</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>分析环节</th>
+<th>比较与操作</th>
+<th>它解决了什么，还留下什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1 建事件目录</td>
+<td>用多套体外敲低／对照 RNA-seq 组装新末端、过滤伪末端、定量相对使用、按 ALE／IPA／3′Ext 等分类；若干事件用直接测末端方法核验。</td>
+<td>回答“在 TDP-43 下降后<strong>有哪些</strong>原本罕用的末端出现”。不能从目录直接推出 TDP-43 对每一位点的直接占位或后果。</td>
+</tr>
+<tr>
+<td>C2 测调控线索</td>
+<td>对 ALE 和 3′Ext 比较附近的 TDP-43 iCLIP 结合与 UG/YG 序列；在 ELK1 报告构建体中调节 UG 含量及 TDP-43 敲低强度。</td>
+<td>从目录进入“为何有的位点被压制、有的被促进”。整体分布是相关，ELK1 局部构建体提供更直接的顺式序列证据。</td>
+</tr>
+<tr>
+<td>C3 到患者材料检索</td>
+<td>先在 TDP-43 阳／阴性分选核里查全部类别，再用 4 对照／4 FTD-TDP 额叶做选定 3′RACE-qPCR；对 NYGC 混合组织改用可辨认 junction 的 ALE。</td>
+<td>回答“体外定义的部分事件<strong>是否在疾病组织中出现</strong>”；并解释为何大队列只检验 ALE，而不是说 IPA／3′Ext 不存在。</td>
+</tr>
+<tr>
+<td>C4 问总 RNA 与翻译</td>
+<td>把事件类型标到敲低 i3Neurons 的 RNA-seq、Ribo-seq 差异结果上，先看整体，再看不同类型是否有方向性。</td>
+<td>发现后果不统一，尤其某些 3′Ext 与 RNA／翻译上升相伴；这一步为选 ELK1 深入提供数据理由。</td>
+</tr>
+<tr>
+<td>C5 深究 ELK1</td>
+<td>依次测 ELK1 蛋白、已有 HeLa TDP-43 KO 数据中的靶基因表达、SLAM-seq 旧 RNA 衰减、FISH 和核质分离。</td>
+<td>尝试把“3′Ext 增加”接到“RNA 更稳定、可到胞质、蛋白更多”的分子路径；各环节跨模型，不能误读成患者体内完成同一条因果干预。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-001-section-D">D｜Results 原文分段与三张主图如何交错</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>原文 Results 单元</th>
+<th>前面已解决了什么</th>
+<th>新增的分析与目的</th>
+<th>对应主图</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Identification of cryptic APA events induced by TDP-43 loss</em></td>
+<td>引言指出已知 cryptic exon，但末端事件没有系统目录。</td>
+<td>建流程、定义阈值、分类 227 个候选，并用其他测末端手段检验部分事件。</td>
+<td>图1a–c；验证多在补图。</td>
+</tr>
+<tr>
+<td><em>TDP-43 binding both represses and enhances poly(A) site choice</em></td>
+<td>已有 ALE、3′Ext 等事件的坐标和方向。</td>
+<td>看结合位置差异；用 ELK1 的 UG 序列构建体测试一个具体位点如何响应 TDP-43。</td>
+<td>图1d–h；图1横跨两个 Results 单元。</td>
+</tr>
+<tr>
+<td><em>TDP-43 cryptic APA is detectable in postmortem ALS/FTD tissues</em></td>
+<td>图1主要来自体外模型。</td>
+<td>把候选带到分选神经元核、独立小队列以及多区域患者 bulk RNA。</td>
+<td>图2。</td>
+</tr>
+<tr>
+<td><em>Cryptic APA events variably affect differential expression</em></td>
+<td>已知事件在疾病组织部分可见，但不知道表达后果。</td>
+<td>按 APA 类型看相关基因 RNA 丰度是升还是降。</td>
+<td>图3a 及补图。</td>
+</tr>
+<tr>
+<td><em>Cryptic 3′Ext events can lead to increased translation and function</em></td>
+<td>RNA 方向不统一，需要检验蛋白产生层。</td>
+<td>Ribo-seq 分型；选择 ELK1 测蛋白并查看其靶基因表达。</td>
+<td>图3a–d。</td>
+</tr>
+<tr>
+<td><em>Transcription factors with cryptic 3′Ext events have increased RNA stability</em></td>
+<td>ELK1／SIX3／TLX1 的 RNA 与翻译线索已经出现。</td>
+<td>用动态标记和位置实验解释为何这些长 UTR 转录本仍能增多并进入胞质。</td>
+<td>图3e–h；图3还包含前两个 Results 单元。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-001-section-E">E｜逐图重建比较、数值和推理</h2>
+<h3 id="H-001-fig-1">Fig. 1｜事件目录与局部调控实验放在同一张图</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／问题</th>
+<th>输入、操作及图中的量</th>
+<th>结果究竟是什么</th>
+<th>能支持到哪一步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1a–c：怎样避免把组装噪声当作 APA</td>
+<td>体外 TDP-43 敲低／对照的 bulk RNA-seq；1a 用 StringTie 组装新末端，只保留在 PolyASite 已有位点 100 nt 范围内或末端 100 nt 含保守加尾六核苷酸者；1b 比较各末端在同一基因末端形式中的使用百分比；1c 给 ARHGAP32 的 ALE、ANKRD27 的 IPA、TLX1 的 3′Ext 三个读段轨迹实例。</td>
+<td>227 个事件至少在一套数据满足作者 cryptic 阈值。92 ALE、86 3′Ext、20 IPA、20 shortening、9 complex；对照中通常很少见，敲低后增多。</td>
+<td>先得到可追踪的候选目录；1c 三个基因只是在真实基因位置展示三种结构，不能证明 227 个都已测到真实 poly(A) 尾，也不能说患者脑中都有。独立末端核验在补图。</td>
+</tr>
+<tr>
+<td>1d：ALE 附近结合</td>
+<td>将 92 个 cryptic ALE 的替代末端外显子起点／poly(A) 点，与背景 ALE 比较；叠加 SH-SY5Y TDP-43 iCLIP 和含 YG 的序列。</td>
+<td>替代剪接受体附近与 cryptic PAS 下游有结合／序列富集。</td>
+<td>适合提出 TDP-43 平常压制 ALE 的剪接和加尾，但 iCLIP 是另一细胞系的群体分布，不证明每个患者事件都直接受控。</td>
+</tr>
+<tr>
+<td>1e：3′Ext 附近结合</td>
+<td>对 86 个 cryptic 3′Ext，把常规近端 PAS 和新远端 PAS 附近的 iCLIP／序列，与背景事件比较。</td>
+<td>常规近端 PAS 下游附近有 TDP-43 结合富集；失去 TDP-43 后读段更容易延伸到下游 cryptic PAS。</td>
+<td>与 ALE 不同，作者据此提出 TDP-43 在这类位点可能<strong>促进正常近端 PAS 使用</strong>，从而抑制延长；它不是所有 APA 事件同一方向的开关。</td>
+</tr>
+<tr>
+<td>1f–h：直接试一个局部序列</td>
+<td>把 ELK1 近端 3′ UTR 与下游 800 bp cryptic 3′Ext 接到 mGreenLantern 荧光报告基因；在 SK-N-BE(2) 神经母细胞瘤细胞中，改变近端 PAS 后约 150 bp 区域的 UG 含量，并逐级敲低 TDP-43。Nanopore 检查报告转录本究竟在近端还是远端结束。</td>
+<td>常规序列的 cryptic 远端使用随敲低增强；UG 严重删减时，远端使用本已提高且不再对敲低明显响应；增加 UG 可降低远端使用。</td>
+<td>这是<strong>ELK1 局部顺式序列</strong>与 TDP-43 响应的较直接证据；实验细胞和人工构建体不同于患者神经元，不能将一个位点直接推广给 227 个事件。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图1内部本身有递进</strong>：a–c 负责发现并定义“要研究的事件”；d–e 从事件坐标推断蛋白结合位置；f–h 选一个位点动手改变局部序列。三类证据强度递增，但研究对象越来越窄。（页2–4）</p>
+<h3 id="H-001-fig-2">Fig. 2｜哪些体外事件进入了患者证据，为什么大队列只选 ALE</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／问题</th>
+<th>患者材料、测量与分母</th>
+<th>直接结果</th>
+<th>不能怎样外推</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2a：在同一病人中比较病理核</td>
+<td>已有神经元核按<strong>核内 TDP-43 阳性／阴性</strong>分选的 RNA-seq；将体外候选逐个投射过去。每位病人计算阴性核减阳性核的末端使用率差，再取病人间中位数；纳入热图的条件是该中位差 <strong>&gt;5 个百分点</strong>。</td>
+<td>54 个 cryptic APA 达到这个富集条件，包括 ALE 20、3′Ext 28、IPA 6。3′Ext 的使用率增加中位数为 69 个百分点；ELK1 为 76、RBM27 为 57。这里的百分数都是<strong>末端使用率之差</strong>，不是 RNA 丰度升幅。</td>
+<td>54 是事件数，不是病人数；其余事件未达此数据集的检出／富集条件，不等于在人脑不存在。图中各列是病人，不能把热图颜色读作独立重复实验数。</td>
+</tr>
+<tr>
+<td>2b：用直接末端扩增核对几项</td>
+<td>另取额叶组织：4 例对照、4 例有 TDP-43 病理的 FTD；对选定 ALE、3′Ext 做 3′RACE 后 qPCR，以 GAPDH 归一化，并把一份对照样本设为 1。图中还测相应常规形式，因而可辨认是隐匿形式增加还是整个基因都增加。</td>
+<td>STMN2、SYNJ2、ARHGAP32 的 ALE，以及 ELK1、TLX1 的 3′Ext 在 FTD-TDP 组升高；图注给出的隐匿形式 P 值依次为 0.033、0.031、0.021／0.035（ARHGAP32 两种长度）、0.013、0.041。相应常规形式在这张图均未达到 P&lt;0.05。PHF2、SIX3 因组织中的隐匿形式扩增不特异，被排除于此验证。</td>
+<td>这是小样本、选定事件核验；比较的是这 8 份额叶组织中的扩增读数，不是对 227 个事件逐个做患者验证，也未据此估算诊断敏感度。</td>
+</tr>
+<tr>
+<td>2c–e：扩大到多脑区 bulk RNA</td>
+<td>NYGC ALS Consortium 的不同诊断和脑区样本；因为 bulk 混有大量无病理细胞，3′Ext 信号易被稀释，IPA 又受正常 pre-mRNA 内含子 reads 干扰，作者聚焦有特异剪接 junction 的 ALE。一个样本中至少有 <strong>2 条跨该 junction 的 reads</strong> 才算检出。再问 118 个候选 junction 中，哪些主要见于预期有 TDP-43 病理的诊断／脑区组合。</td>
+<td>7/118 个 ALE junction 满足上述组织和疾病特异性筛选；图2d 的 PHF2、图2e 的 SYNJ2 展示每个样本是否有跨 junction 的 reads，颜色标出该诊断／脑区是否预期有 TDP-43 病理。对照集合是已知 cryptic splicing 的 313 个候选，其中 56 个满足同一类特异性筛选。</td>
+<td>7/118 衡量的是<strong>在混合组织中凭 junction 读段筛出的特异事件</strong>，不是前面 227 个事件里只有 7 个真实。低表达事件可能因达不到 2 reads 而漏检；IPA、3′Ext 未进入同一筛选。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图2的职责</strong>：把体外发现带进人类疾病材料，同时显式展示检测窗口会随材料改变。图1回答“敲低后可发现什么”，图2回答“其中什么能在病理细胞和组织中被看到”，而不是再独立重建一次全事件目录。（页4–5）</p>
+<h3 id="H-001-fig-3">Fig. 3｜先发现后果并不统一，再深究 ELK1 的反方向结果</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／分析问题</th>
+<th>输入、比较与实际读数</th>
+<th>作者读到什么</th>
+<th>哪些结论仍有条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3a：cryptic APA 后 RNA 总量怎样</td>
+<td>图3a 是敲低／对照 i3Neurons <strong>全体基因</strong> RNA-seq 差异的火山图，再把含 ALE、IPA、3′Ext 的基因按类别标色；它本身不是只画 126 个基因的柱图。正文及补图8a另在有足够读数的 126 个 cryptic APA 对应基因中统计显著变化。</td>
+<td>126 个中有 86 个对应基因的总 RNA 显著变化，上调、下调数量大致均衡；各 APA 类别内部也不是全朝一个方向。火山图把随后特别关注的 ELK1、SIX3、TLX1 放在全转录组变化背景里。</td>
+<td>“与 APA 同时变化”不自动证明 APA 是唯一原因；86/126 是正文／补图的子集统计，不能误称为图3a 全部点数。</td>
+</tr>
+<tr>
+<td>3b：核糖体读数是否跟着变</td>
+<td>图3b 是同一神经元模型的 <strong>Ribo-seq 全基因差异火山图</strong>，显示被核糖体保护的 RNA 片段在敲低／对照间怎样变化，APA 类别用颜色标出；正文与补表6另统计 126 个可评估基因的翻译变化，并与 RNA-seq 联读。</td>
+<td>126 个中有 26 个基因的整体翻译读数显著变化；其中 24 个与 RNA 丰度同向。显著的 ALE 多向下，四个显著 3′Ext 均有翻译上升。</td>
+<td>Ribo-seq 是核糖体占据的线索，不直接等于最终蛋白量；26/126 是正文／补表的子集计数，不是图3b 火山图只有 26 个点；“四个”也不能推广为 86 个 3′Ext 一律上调。</td>
+</tr>
+<tr>
+<td>3c：ELK1 蛋白是否真的升高</td>
+<td>ELK1、SIX3、TLX1 是 RNA 与 Ribo-seq 均上升的 3′Ext 转录因子。作者选在成熟神经元中表达较高、且已有神经毒性研究线索的 ELK1，在 TDP-43 敲低／对照 i3Neurons 做 Western；图注为 <strong>4 次独立分化</strong>，按 tubulin 归一化条带强度。</td>
+<td>敲低组 ELK1 蛋白显著增加，使图3a–b的 RNA 与核糖体信号至少在这一基因上延伸到稳态蛋白量。</td>
+<td>这是一个基因、培养神经元的蛋白终点；不证明其他 3′Ext 基因均如此，也不证明 ELK1 上升造成患者神经退变。</td>
+</tr>
+<tr>
+<td>3d：升高的 ELK1 是否伴靶基因读数变化</td>
+<td>作者借用 <strong>HeLa</strong> 细胞的 TDP-43 敲除 RNA-seq 与独立 ELK1 ChIP-seq 数据。图3d 上半先展示 HeLa 中 ELK1 长 3′Ext 的读段；下半用 GSEA 问预先定义的 <strong>353 个 ELK1 结合靶基因</strong>是否在敲除后的表达排序中整体偏向某端。</td>
+<td>ELK1 长形式在该模型出现，靶基因集合的表达排序发生显著富集，符合 ELK1 相关转录程序改变。</td>
+<td>ChIP 靶基因集合和差异 RNA 来自 HeLa，不是图3c 的 i3Neurons，也未逐个证明靶基因变化由 ELK1 蛋白增加而非 TDP-43 其他效应引起。</td>
+</tr>
+<tr>
+<td>3e：RNA 是否更稳定</td>
+<td>SLAM-seq 给新合成 RNA 掺入 4SU，于 0、1、4、8、12、24 小时取样，据旧 RNA 的衰减估计半衰期；每组每时间点通常有 2 个重复，唯对照 4 小时只有 1 个。图3e 是<strong>基因级</strong>曲线；另在对照神经元中，对能分开的 ELK1 短／长 isoform 作特异分析（补图9a）。</td>
+<td>敲低后 ELK1、TLX1、SIX3 的估计半衰期增加；ELK1 长 3′Ext 形式比近端形式更稳定。</td>
+<td>作者说明拟合值用于比较条件间的<strong>相对半衰期</strong>，不宜当作精确绝对寿命。ELK1 isoform 比较发生在对照神经元，不能说作者在同一个敲低细胞内直接证明“只改 UTR 就造成全部稳定性差异”。</td>
+</tr>
+<tr>
+<td>3f–g：长 RNA 在细胞哪里</td>
+<td>i3Neuron FISH（荧光原位杂交，用可见光点定位 RNA）用一套探针识别 ELK1 共有序列，另一套专识别长 3′Ext；每条件计 10 张图像，来自 3 次独立重复，统计核外斑点。</td>
+<td>敲低后总 ELK1 和长形式的核外信号都增加；核外总信号 P=0.009，长形式特异信号 P=0.012。图像里核、胞质和神经突起可见相应斑点。</td>
+<td>这些是定位和计数，不是每条 RNA 的实时出核轨迹，也不能单凭斑点推断具体翻译速度。</td>
+</tr>
+<tr>
+<td>3h：把两种末端形式分开量</td>
+<td>在另一模型 SH-SY5Y 细胞里，先物理分离细胞核和胞质，再以 3′RACE-qPCR 区分 ELK1 常规近端形式与 cryptic 长 3′Ext。补图另用神经前体细胞既有核糖体分级数据，问长形式是否出现在核糖体相关组分。</td>
+<td>两种形式主要在胞质；TDP-43 敲低后，胞质中的近端常规形式减少、长形式增加。长形式在核糖体相关组分中相对富集。</td>
+<td>分离实验和 FISH 分别来自 SH-SY5Y、i3Neuron；核糖体分级又来自第三种模型，三类读数相互支持，却不是患者脑同一批神经元中的单细胞连续追踪。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图3在文章中承担的转换</strong>：前半段直接反驳“cryptic RNA 一定被降解、蛋白一定降低”的简单叙事；后半段对一个反常的 3′Ext 例子沿 RNA 稳定性、位置、核糖体与蛋白逐步补证。它不是声称所有隐匿加尾都具有 ELK1 式后果。（页5–7）</p>
+<h2 id="H-001-section-F">F｜三张主图和六个 Results 单元的关系</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>图间接续</th>
+<th>前一步具体提供什么</th>
+<th>下一步为何必要</th>
+<th>关系类型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图1前半 → 图1后半</td>
+<td>有经定义的 cryptic 事件及末端坐标。</td>
+<td>才能把 iCLIP 峰相对事件边界对齐，并选择 ELK1 报告位点。</td>
+<td>同一图内的<strong>发现 → 调控检验</strong>。</td>
+</tr>
+<tr>
+<td>图1 → 图2</td>
+<td>227 个体外候选，其中一部分经末端方法核验。</td>
+<td>需要问真实病理脑组织中是否存在对应 RNA。</td>
+<td><strong>模型 → 疾病相关性</strong>；并非新算法重复。</td>
+</tr>
+<tr>
+<td>图1 → 图3</td>
+<td>事件类别已经定好，且有敲低／对照模型。</td>
+<td>才能按类别检查 RNA 丰度与 Ribo-seq 方向。</td>
+<td><strong>事件类别 → 后果分层</strong>；图3主要不依赖图2患者统计。</td>
+</tr>
+<tr>
+<td>图2 ↔ 图3</td>
+<td>图2证明部分事件可在病理细胞／组织中出现。</td>
+<td>图3解释部分事件可能怎样改变 RNA／蛋白。</td>
+<td><strong>并列回答两个问题</strong>：疾病可见性与功能后果。</td>
+</tr>
+<tr>
+<td>图3a–b → 图3c–h</td>
+<td>大部分后果不统一，但少数 3′Ext 翻译上升。</td>
+<td>选择 ELK1 追到蛋白、稳定性、胞质定位。</td>
+<td><strong>全局发现 → 一个案例深究</strong>。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-001-section-G">G｜哪些主张是本文测到的，哪些仍是解释</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>主张</th>
+<th>已有直接观察</th>
+<th>尚未由本文证明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“TDP-43 丢失产生 cryptic APA”</td>
+<td>多套敲低神经元数据筛出候选；若干事件经直接末端测量；ELK1 局部 UG 构建体对 TDP-43 敲低有反应。</td>
+<td>227 个事件逐一都是 TDP-43 在相应位点的直接结合结果。</td>
+</tr>
+<tr>
+<td>“这些事件存在于 ALS／FTD 人脑”</td>
+<td>分选核 54 个富集候选、8 例额叶选定事件、NYGC 中 7 个特异 ALE junction。</td>
+<td>所有 227 个体外候选在患者脑里出现或具有诊断准确度；本文没有建立临床生物标志物性能。</td>
+</tr>
+<tr>
+<td>“cryptic APA 的后果不止蛋白下降”</td>
+<td>126 个可评估事件中 RNA 升降并存；部分 3′Ext 的 Ribo-seq 升，ELK1 蛋白升。</td>
+<td>所有 3′Ext 均升高蛋白，或 ELK1 上升本身足以造成 ALS／FTD。</td>
+</tr>
+<tr>
+<td>“长 3′Ext 可以通过稳定性增加促进表达”</td>
+<td>SLAM-seq、ELK1 isoform 比较、FISH／核质分离和 Ribo-seq 提供连续支持。</td>
+<td>在患者神经元中以同一套干预证明“仅改变 ELK1 3′Ext 就导致特定病理”。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>核对范围</strong>：依据出版社 PDF 的摘要、完整 Results、Fig. 1–3 图注以及正文明确引用的 Extended Data／补图信息。没有重新计算原始 RNA-seq、Ribo-seq 或统计检验；不同实验的 n、事件数与分母按原图和 Results 分开记录。</p></article>
+      </section>
+      <section class="paper-panel" id="paper-H-003" data-paper="H-003" hidden>
+        <div class="article-topline"><span class="eyebrow">PAPER DOSSIER / H-003</span><span class="source-tag">沈提供</span></div>
+        <h2 class="paper-title">H-003｜Ma：UNC13A 风险变异怎样与 TDP-43 核丢失相遇</h2>
+        <div class="paper-actions"><span>自足式拆解 · 已重写待逐项复核</span><a href="file:///Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/4_artifact/3_document/H-003_Ma_%E8%87%AA%E8%B6%B3%E5%BC%8F%E8%AE%BA%E6%96%87%E6%8B%86%E8%A7%A3_v3.md" target="_blank" rel="noopener">打开 Markdown 档案 ↗</a></div>
+        <div class="figure-navigation"><div class="rail-heading"><span>档案结构</span><small>可直接跳到章节或主图</small></div><div class="figure-list"><a class="section-jump" href="#H-003-section-A"><b>A</b><span>本文涉及的三个不同“变量”</span></a><a class="section-jump" href="#H-003-section-B"><b>B</b><span>材料、分组、分母和直接读数</span></a><a class="section-jump" href="#H-003-section-C"><b>C</b><span>作者实际的分析路线</span></a><a class="section-jump" href="#H-003-section-D"><b>D</b><span>Results 如何安排四张图</span></a><a class="section-jump" href="#H-003-section-E"><b>E</b><span>逐图证据链</span></a><a class="section-jump" href="#H-003-section-F"><b>F</b><span>四张图的递进以及各环不能互相替代</span></a><a class="section-jump" href="#H-003-section-G"><b>G</b><span>论文结论应当落在哪个证据层级</span></a><span class="fig-break">逐图直达</span><a class="fig-jump" href="#H-003-fig-1" aria-label="跳到 H-003 Fig. 1"><span>FIG</span><b>01</b></a><a class="fig-jump" href="#H-003-fig-2" aria-label="跳到 H-003 Fig. 2"><span>FIG</span><b>02</b></a><a class="fig-jump" href="#H-003-fig-3" aria-label="跳到 H-003 Fig. 3"><span>FIG</span><b>03</b></a><a class="fig-jump" href="#H-003-fig-4" aria-label="跳到 H-003 Fig. 4"><span>FIG</span><b>04</b></a></div></div>
+        <article class="dossier-body">
+<p><strong>原文</strong>：Ma X R 等，<em>TDP-43 represses cryptic exon inclusion in the FTD–ALS gene UNC13A</em>，<em>Nature</em> 603:124–130（2022），<a href="https://doi.org/10.1038/s41586-022-04424-7">DOI</a>。核对<a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/1_asset/H-003_Ma_2022.pdf">沈老师提供的出版社 PDF</a>。下文页码为 PDF 阅读器页序，图1–4位于页2–5；遗传实验和讨论延至页6。</p>
+<p><strong>先说清楚论文的问题</strong>：UNC13A 是神经元用于突触囊泡释放的蛋白；人群遗传研究早已发现它附近的常见变异与 ALS／FTD 风险及生存有关，却不知道这些变异怎样发挥作用。另一条线索是：ALS／FTD 中神经元核内 TDP-43 丢失，某些通常被压制的“隐匿外显子”会被错误加入成熟 RNA。作者把两条线接起来：在 TDP-43 功能丢失时，UNC13A 会不会发生一个具体的错误剪接，导致正常蛋白减少？风险变异是否让<strong>同一个错误剪接</strong>更容易发生？（摘要及引言页1）</p>
+<h2 id="H-003-section-A">A｜本文涉及的三个不同“变量”</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>变量／对象</th>
+<th>在本文中具体指什么</th>
+<th>不把它与什么混淆</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TDP-43 核状态</td>
+<td>TDP-43 正常在神经元核内结合 RNA；患者中有些神经元核内 TDP-43 仍在，有些核内丢失。实验模型中用 shRNA 降低或敲除 TDP-43。</td>
+<td>患者“核阴性 vs 核阳性”是病理相关比较；细胞敲低／敲除才是人为扰动。</td>
+</tr>
+<tr>
+<td>UNC13A cryptic exon（CE）</td>
+<td>UNC13A 的正常成熟 RNA 从第20外显子接到第21外显子。核内 TDP-43 下降后，第20–21外显子之间内含子的一段本不应进入成熟 RNA 的序列被剪进去。作者观察到 128 bp、178 bp 两种形式，共享 3′ 端；后续主要分析读数较多的 128 bp 形式，简称 CE。</td>
+<td>CE 是异常<strong>剪接产物</strong>，不是 UNC13A 基因总表达量，也不是蛋白量。其引入提前终止密码子，可能破坏正常蛋白产生。</td>
+</tr>
+<tr>
+<td>UNC13A 风险单倍型</td>
+<td>GWAS 是在大量人群中寻找与疾病风险相关的基因组位置；SNP 是单个碱基位点的常见变异。两个已知 GWAS 风险 SNP：rs12608932 位于同一内含子，rs12973192 位于 CE 内；二者在所研究人群中高度连锁，常一起遗传。作者又找到与之连锁的重复长度变异 rs56041637。三个位点组合构成本文实验比较的参考／风险型内含子。</td>
+<td>人群中风险等位基因与疾病相关，不等于单独在健康细胞里必然产生 CE。作者核心是<strong>遗传背景 × TDP-43 功能状态</strong>的交互。</td>
+</tr>
+</tbody>
+</table></div>
+<p>这篇文章不是要画所有细胞类型的 atlas，也不是把 UNC13A 的所有功能都证明一遍。它的四张图依次回答：<strong>发现哪种异常 RNA → 人体疾病组织里有无 → 是否确实在核 TDP-43 丢失的神经元里 → 风险变异是否放大这个事件并与患者预后相关</strong>。（全文 Results）</p>
+<h2 id="H-003-section-B">B｜材料、分组、分母和直接读数</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>材料／样本单位</th>
+<th>具体分组或操作</th>
+<th>作者读到什么</th>
+<th>这份材料的作用及限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已有分选核 RNA-seq</td>
+<td>7 位 FTD 或 FTD–ALS 死后额叶供者；按 NeuN 神经元标记分选，再按<strong>核内 TDP-43 阳性／阴性</strong>比较 RNA。用 MAJIQ、LeafCutter 两套方法查剪接。</td>
+<td>各剪接连接的相对使用率；筛出共同异常基因，包括 UNC13A。</td>
+<td>在真实患者的病理细胞中发现候选；不是在人体施加 TDP-43 干预。</td>
+</tr>
+<tr>
+<td>人源细胞和诱导神经元</td>
+<td>SH-SY5Y、三条独立 iPSC 运动神经元系及诱导兴奋神经元；TDP-43 shRNA 对 scrambled 对照。图1 SH-SY5Y 的 RNA 定量每条件来自 5 次细胞培养；三条运动神经元系的 RNA 定量每系每条件有 2 次独立培养、各含 2 个技术重复；图1蛋白印迹每条件有 3 次独立培养。</td>
+<td>CE junction 的 RT-qPCR、正常 UNC13A 转录本、UNC13A 与 TDP-43 蛋白 Western。</td>
+<td>这里的 n 是<strong>培养实验／细胞系</strong>，不是患者人数；三条运动神经元系增加背景可重复性，但不能替代患者组织。</td>
+</tr>
+<tr>
+<td>Mayo 额叶组织</td>
+<td>共 117 份：健康 27、散发 FTLD–TDP 34、C9ORF72 相关 FTLD–TDP 47、GRN 相关 FTLD–TDP 9；定向 RT-qPCR 测 UNC13A CE。</td>
+<td>组织平均的异常 RNA 信号；另分析与 pTDP-43 病理负荷的相关。</td>
+<td>核对跨遗传原因的 FTLD–TDP 是否也发生同一事件；bulk 信号不能告诉读者具体是哪类细胞。</td>
+</tr>
+<tr>
+<td>NYGC 多脑区 RNA-seq</td>
+<td>413 位个体贡献用于这项分析的 1,151 份组织，其中 330 位为 ALS 或 FTD 患者；多位个体有多个脑区样本。作者先要求组织中 UNC13A 有足够覆盖：该基因 TPM≥1.55，或 exon19–exon20 正常连接至少有 20 条 reads，才纳入 CE 检索。</td>
+<td>在达到上述测量条件的组织中，按诊断与脑区记录 UNC13A exon20–CE 或 CE–exon21 跨连接读段。</td>
+<td>1,151 是<strong>符合覆盖条件的组织份数</strong>，413 是<strong>人数</strong>；二者不能互换，也不能把同一人的多组织当独立人。即使纳入，未检出仍受局部测序深度及病理细胞占比限制。</td>
+</tr>
+<tr>
+<td>原位组织切片</td>
+<td>4 位 FTLD–TDP、3 位对照的内侧额极；BaseScope 探针特异识别 exon20–CE 连接，联合 NeuN 和 TDP-43 免疫染色。每人取 6 个不重叠显微视野进行点信号观察／量化。</td>
+<td>同一神经元里 CE RNA 点信号、神经元身份与核内 TDP-43 状态。</td>
+<td>6 个视野是同一供者内的取样，<strong>不是 6 位独立患者</strong>；弥补 bulk 不知道信号从哪种细胞来的缺口，但仍是静态共定位。</td>
+</tr>
+<tr>
+<td>遗传与构建体</td>
+<td>患者 rs12973192／rs12608932／rs56041637 基因型、含 CE RNA 的等位基因；HEK293T 野生型与 TDP-43 缺失细胞中的参考／风险 UNC13A 内含子 minigene；另有组合突变、TDP-43 恢复和体外结合实验。</td>
+<td>风险等位基因是否更常进入 CE RNA；在有／无 TDP-43 时不同序列产生多少正常或 cryptic 剪接产物。</td>
+<td>minigene 提供受控条件下的序列作用证据；不能简单当作患者脑内完整染色体环境。</td>
+</tr>
+<tr>
+<td>生存分析队列</td>
+<td>Mayo 205 位 FTLD–TDP 患者，按携带 0、1、2 份风险单倍型比较<strong>发病后的生存时间</strong>，并校正其他突变、性别和起病年龄。</td>
+<td>生存曲线与多变量风险关联。</td>
+<td>这是临床关联，不是通过干预证明 CE 导致寿命差异。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>“剪接比例”怎样理解</strong>：MAJIQ 的 ΔΨ 与 LeafCutter 的连接读段比较，都在问一段 RNA 相对于其他剪接方式被使用得更多还是更少；它们采用不同的事件定义和统计阈值，所以各自检出的事件数不应相加。CE RT-qPCR 只针对特定异常连接；正常转录本 RT-qPCR、Western 是另外两种独立读数。（图1及相邻正文）</p>
+<h2 id="H-003-section-C">C｜作者实际的分析路线</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>具体操作与产物</th>
+<th>为何接下一步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1 从患者病理核无偏找候选</td>
+<td>两套剪接算法比较同一批 TDP-43 核阳性／阴性神经元；取共同异常基因，定位 UNC13A 第20–21外显子间的 CE。</td>
+<td>这避免一开始仅因 UNC13A 是 GWAS 命中就假定它有剪接机制；但发现仍是关联。</td>
+</tr>
+<tr>
+<td>C2 人为降低 TDP-43</td>
+<td>在三类人源细胞／神经元中敲低并测 CE、常规 RNA、蛋白；补充测序证实 CE 序列和提前终止密码子。</td>
+<td>从“病理核中同现”推进到“降低 TDP-43 后确实能诱发该 RNA”，再问患者脑里是否普遍。</td>
+</tr>
+<tr>
+<td>C3 扩大到人类疾病组织</td>
+<td>Mayo 的 117 份额叶定向检测，NYGC 不同诊断／脑区检出；与部分非 TDP-43 病理类型对照。</td>
+<td>增加疾病相关性、范围与特异性，但 bulk 不能判定哪个神经元产生 CE。</td>
+</tr>
+<tr>
+<td>C4 在同一细胞定位</td>
+<td>在脑切片上同时查看 CE junction RNA、NeuN、核内 TDP-43。</td>
+<td>专门补 C3 的细胞归属缺口，为“核丢失细胞中出现 CE”提供原位证据。</td>
+</tr>
+<tr>
+<td>C5 解释遗传风险</td>
+<td>先看患者风险等位基因是否在 CE RNA 中富集，再比较患者携带份数与 CE；寻找连锁重复变异，做参考／风险 minigene 在野生型和 TDP-43 缺失背景下的剪接比较；最后检验结合与生存关联。</td>
+<td>使 GWAS 风险信号连接到已建立的 RNA 事件。需要把细胞功能实验和生存关联的证据性质分开。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-003-section-D">D｜Results 如何安排四张图</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>原文结果段的工作</th>
+<th>此时作者已经证明什么</th>
+<th>本段还要补的缺口</th>
+<th>主图</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发现 UNC13A CE 并测表达后果</td>
+<td>已知 TDP-43 可压制其他基因的隐匿外显子，UNC13A 风险变异机制未知。</td>
+<td>从分选核候选到人源细胞 TDP-43 扰动，确定同一 CE 和正常 UNC13A 蛋白下降。</td>
+<td>图1。</td>
+</tr>
+<tr>
+<td>到独立病理组织检验</td>
+<td>图1的模型效果和原始 7 位供者已经建立。</td>
+<td>在更多 FTLD–TDP 个体、不同病因和脑区检测 CE，并与其他病理类型比较。</td>
+<td>图2。</td>
+</tr>
+<tr>
+<td>细胞级原位定位</td>
+<td>图2仍只给混合组织 RNA。</td>
+<td>判断 CE 是否真的集中在失去核内 TDP-43 的神经元，而非来自邻近正常细胞。</td>
+<td>图3。</td>
+</tr>
+<tr>
+<td>遗传变异修饰与患者生存</td>
+<td>已知 CE 是 TDP-43 相关病理事件。</td>
+<td>评估 GWAS 风险等位基因如何在 TDP-43 不足时放大 CE，并看同一单倍型与临床生存的关联。</td>
+<td>图4；部分单变异、蛋白结合实验在扩展图。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-003-section-E">E｜逐图证据链</h2>
+<h3 id="H-003-fig-1">Fig. 1｜先从患者核找到 UNC13A CE，再用敲低实验看 RNA／蛋白后果</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>输入、比较和量化方式</th>
+<th>结果</th>
+<th>这一结果具体承担什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1a–b：无偏候选筛选</td>
+<td>7 位 FTD／FTD–ALS 的神经元核按 TDP-43 核阳／阴分组。MAJIQ 检出 266 个差异剪接事件，LeafCutter 检出 152 个；两法共同涉及 66 个异常剪接<strong>基因</strong>。</td>
+<td>UNC13A 在共同候选中，属于变化较强者；另有已知 TDP-43 靶标 STMN2、POLDIP3，说明分析能找回已知现象。</td>
+<td>66 是基因数，266／152 是两个算法的事件数，不能视作“66 个 UNC13A 事件”。这一步发现候选，不证明 TDP-43 直接调控。</td>
+</tr>
+<tr>
+<td>CE 序列定位（正文／扩展图）</td>
+<td>在 UNC13A exon20 与 exon21 之间检查异常连接；128 bp 与 178 bp 两种 CE 共享末端，后续聚焦较丰富的 128 bp 形式。公开 iCLIP 在该内含子有 TDP-43 结合线索。</td>
+<td>两种 CE 均不在已知正常 UNC13A isoform 中；插入会引入提前终止密码子。</td>
+<td>说明 RT-qPCR 究竟在测什么，并为“蛋白可能下降”提供结构理由；结合线索不等于患者脑逐位点占位实验。</td>
+</tr>
+<tr>
+<td>1c–e：SH-SY5Y 扰动</td>
+<td>TDP-43 shRNA 对 scrambled；RT-qPCR 分别测 CE 与正常 UNC13A RNA，Western 测 TDP-43、UNC13A 蛋白。RNA 定量每条件 5 次独立培养；蛋白印迹每条件 3 次独立培养。</td>
+<td>敲低后 CE 增加，正常 UNC13A RNA 减少，UNC13A 蛋白减少。</td>
+<td>把患者关联推进到可控扰动；正常 RNA 与蛋白是独立于 CE 的后果读数。培养重复数不是病人样本数。</td>
+</tr>
+<tr>
+<td>1f–h：神经元模型重复</td>
+<td>三条 iPSC 运动神经元系各做敲低／对照比较；RNA 定量每系每条件 2 次独立培养、每次 2 个技术重复，蛋白印迹每条件 3 次独立培养。iPSC 来源兴奋神经元另见扩展图。</td>
+<td>CE 上升、正常转录本及蛋白下降的方向重复。</td>
+<td>降低“只在 SH-SY5Y 一条肿瘤细胞系中成立”的疑虑；技术重复不应当作额外独立生物样本，仍不是患者体内神经元的恢复／治疗实验。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为何图1之后还不能结束</strong>：图1只在初始病人分选核里发现事件，并在模型里重现。作者还必须知道更多病人组织是否有同一 CE，以及它在混合组织中来自哪种细胞。（页2–3）</p>
+<h3 id="H-003-fig-2">Fig. 2｜患者组织里有没有，在哪些病理类型和脑区能检出</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>具体分母、比较和读数</th>
+<th>结果</th>
+<th>不能越界的解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2a：独立额叶队列</td>
+<td>Mayo 脑库 117 份额叶：健康 27、散发 FTLD–TDP 34、C9ORF72+ 47、GRN+ 9；用可识别两种 CE 共享 3′ 端的 RT-qPCR。</td>
+<td>FTLD–TDP 各患者来源中 CE 信号高于健康对照；补图中 pTDP-43 病理负荷与 CE 量正相关（Spearman ρ=0.610，P&lt;0.0001）。</td>
+<td>一块组织的 qPCR 值不能指出产生 CE 的细胞，相关性也不能证明 pTDP-43 直接诱发剪接。</td>
+</tr>
+<tr>
+<td>2b：多区域 RNA-seq</td>
+<td>NYGC 的 413 人／1,151 份符合 UNC13A 覆盖门槛的组织；看 exon20–CE 或 CE–exon21 的异常跨连接读段在各诊断和脑区是否出现。这里先做覆盖筛选，是为了避免把连正常 UNC13A 都几乎没有读到的组织误判为 CE 阴性。</td>
+<td>病理证实的 FTLD–TDP 额叶、颞叶中接近一半组织检出；在所用条件下，健康、FTLD–FUS、FTLD–TAU、ALS–SOD1 等组未检出。</td>
+<td>“未检出”受表达、细胞病理比例和局部测序深度影响；不是说这些病种的所有细胞绝无任何 UNC13A CE。多组织不能当独立病人。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图2的论证职责</strong>：把图1的一个候选 RNA 事件推向人类疾病材料，并显示它与 TDP-43 蛋白病理的组织分布相符。但“组织有信号”还不足以证明是失去核内 TDP-43 的神经元产生，图3专门补这一环。（页3–4）</p>
+<h3 id="H-003-fig-3">Fig. 3｜在同一神经元中对应 CE RNA 与核内 TDP-43 丢失</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>作者做了什么</th>
+<th>实际图像与补充观察</th>
+<th>证据意义及限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3a：设计只认异常连接的探针</td>
+<td>BaseScope 两段探针分别贴近 UNC13A exon20 和 CE，只有两段在同一 RNA 上相邻结合才放大信号；另有常规 exon20–exon21 探针作参照。</td>
+<td>检测对象是<strong>含 CE 的特定剪接连接</strong>，不是所有 UNC13A RNA。</td>
+<td>先解决“红点究竟代表哪条 RNA”的特异性问题。</td>
+</tr>
+<tr>
+<td>3b：原位共定位</td>
+<td>4 位 FTLD–TDP、3 位对照的内侧额极切片；每人观察 6 个不重叠显微视野，把 BaseScope CE 点、NeuN 神经元标记与 TDP-43 蛋白染色在同一视野叠加。</td>
+<td>患者里缺失核内 TDP-43、伴胞质病理的神经元核可见 CE 点，通常每核 1–4 个；同一患者中核内 TDP-43 保留的神经元及对照没有相同信号。细胞质未见明确点信号。</td>
+<td>这是比图2更强的<strong>细胞内对应</strong>证据；6 个视野不是 6 位病人。CE 引入提前终止密码子后，异常 RNA 可能被 NMD（无义介导的 RNA 降解）清除，但本文未在患者原位抑制 NMD 来检验。补图中正常 UNC13A RNA 在病理神经元减少只呈趋势。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图3与图2不是重复</strong>：图2增加样本和病理类型范围；图3牺牲样本规模，换取同一个神经元内的 RNA 与蛋白位置证据。两者回答的粒度不同。（页4）</p>
+<h3 id="H-003-fig-4">Fig. 4｜在同一 RNA 事件上叠加风险单倍型、受控构建体和患者生存</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>输入、比较、分母</th>
+<th>结果</th>
+<th>证据性质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4a、4c：为什么怀疑风险变异影响 CE</td>
+<td>已知 GWAS 高风险 SNP rs12608932、rs12973192 都在 UNC13A exon20–21 内含子附近，后者落在 CE 内；在 297 位欧洲血统 ALS 患者全基因组资料中又找与二者连锁的 CATC 重复变异 rs56041637。</td>
+<td>GWAS 信号和 CE 在同一基因区域；风险型常伴较长的重复序列。</td>
+<td>位置和连锁仅提出候选机制；GWAS 指示的 SNP 不一定就是独立因果位点。</td>
+</tr>
+<tr>
+<td>4b：看异合子 RNA 由哪个等位基因来</td>
+<td>1 例异合患者及 2 条异合 iPSC 运动神经元系；扩增含 CE 的 RNA 并测 rs12973192 的风险／参考等位基因比例。</td>
+<td>CE RNA 中风险等位基因更富集。另在 Mayo 约 85 位可按两 SNP 一致分型的患者中，风险单倍型拷贝数与 CE 量正相关（β=0.175，P=0.029）。</td>
+<td>同一异合个体中的等位差异支持<strong>顺式序列</strong>作用；仍不能仅由连锁资料锁定是哪一个碱基。</td>
+</tr>
+<tr>
+<td>4d–e：直接试参考与风险内含子</td>
+<td>minigene 把参考或风险版本 UNC13A 内含子接在 mCherry 报告转录本中，并以 eGFP 作构建体表达控制；分别放入正常与 TDP-43−/− HEK293T。用 RT-PCR 读正常接出整个内含子还是形成 CE 等 cryptic 产物。</td>
+<td>正常细胞里两版本主要正常剪接；TDP-43 缺失后两版本均增加 cryptic 剪接，<strong>风险型更强</strong>。组合构建体的扩展图显示 CE 内 rs12973192 效应最大，其他变异有非加性贡献；正常 TDP-43 恢复能救回部分剪接，RNA 结合缺陷型不能。</td>
+<td>关键结论是<strong>风险型放大 TDP-43 功能缺失的后果</strong>，不是风险型在正常条件独立造成大量 CE。报告系统不能完全重现人体染色体环境。</td>
+</tr>
+<tr>
+<td>体外结合（正文／扩展图）</td>
+<td>EMSA 是把纯化 TDP-43 与含参考或风险序列的短 RNA 探针在试管中混合，再按凝胶迁移变化估计结合；它不测活细胞里整条 UNC13A RNA 的实际占位。</td>
+<td>TDP-43 可结合这些序列；某些内含子／重复风险序列的结合亲和力较低，但 CE 内两等位探针差别不大。</td>
+<td>结合结果与 minigene 的组合效应并非一个简单“一位点失去结合”模型；论文也指出不同实验所用 TDP-43 蛋白形式可能影响结果。</td>
+</tr>
+<tr>
+<td>4f：风险单倍型与生存</td>
+<td>Mayo 205 位 FTLD–TDP，按 0、1、2 份风险单倍型画发病后生存曲线，并以 Cox 模型校正遗传突变、性别、起病年龄。</td>
+<td>携带更多风险单倍型者生存更短；图示 log-rank P=0.004。</td>
+<td>这是患者预后关联，与前面的分子机制相呼应；并未在人中干预 CE 来证明它独自造成生存差异。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图4为何放在最后</strong>：只有图1–3先确定 CE 的分子身份、TDP-43 依赖和患者病理位置，图4才有具体机制可供风险遗传学解释。图4最后再放生存关联，使研究从 RNA 机制回到临床表型，但证据性质又从受控实验回到观察性数据。（页4–6）</p>
+<h2 id="H-003-section-F">F｜四张图的递进以及各环不能互相替代</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>连接</th>
+<th>前图留下的确切问题</th>
+<th>后图补上的证据</th>
+<th>关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图1 → 图2</td>
+<td>敲低细胞中有 CE，原始患者核中也有，但不知道独立病理组织里多常见。</td>
+<td>更大额叶队列和多脑区／病理类型分布。</td>
+<td><strong>扩大人类疾病证据</strong>。</td>
+</tr>
+<tr>
+<td>图2 → 图3</td>
+<td>bulk 组织里有 CE，却不知道信号来自失核 TDP-43 的神经元还是别的细胞。</td>
+<td>同一神经元中同时定位异常 RNA、神经元标记和 TDP-43。</td>
+<td><strong>从组织平均到细胞归属</strong>。</td>
+</tr>
+<tr>
+<td>图1–3 → 图4</td>
+<td>已知同一 CE 随 TDP-43 功能下降出现，但无法解释为何 UNC13A 遗传型影响 ALS／FTD 风险。</td>
+<td>等位偏倚、参考／风险构建体交互、患者 CE 量及生存关联。</td>
+<td><strong>病理 RNA 事件与遗传风险相接</strong>。</td>
+</tr>
+<tr>
+<td>图4前半 → 图4f</td>
+<td>风险型在受控缺失背景可放大错误剪接。</td>
+<td>同一单倍型在患者中与发病后生存相关。</td>
+<td><strong>分子机制 → 临床相关性</strong>，仍需因果谨慎。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-003-section-G">G｜论文结论应当落在哪个证据层级</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>常见简写</th>
+<th>本文确实测到的事情</th>
+<th>不应省掉的限定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“UNC13A 是 TDP-43 靶标”</td>
+<td>核 TDP-43 阴性患者神经元中 UNC13A CE 增；多种细胞 TDP-43 敲低重现；内含子 iCLIP 有结合线索；正常蛋白下降。</td>
+<td>患者是关联，细胞扰动是功能证据；UNC13A 总表达可能受多个机制共同调节。</td>
+</tr>
+<tr>
+<td>“风险 SNP 导致 CE”</td>
+<td>风险等位基因在 CE RNA 中富集；风险内含子构建体在 TDP-43 缺失背景产生更多 CE。</td>
+<td>风险型在正常 TDP-43 背景并未大量产生 CE；不同连锁变异贡献并不完全加性。</td>
+</tr>
+<tr>
+<td>“CE 导致患者早死”</td>
+<td>风险单倍型与更多 CE、较短发病后生存分别相关；图4给出方向一致的人体与细胞证据。</td>
+<td>本文没有在患者体内只阻断 CE 并观察生存，所以不能声称 CE 是预后差异的唯一中介。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>核对范围</strong>：依据出版社 PDF 摘要、全文 Results、Fig. 1–4 图注和正文明确引用的扩展实验。本文没有重新计算分选核 RNA-seq、基因型或 Cox 模型；生存关联保留为观察性结果。</p></article>
+      </section>
+      <section class="paper-panel" id="paper-H-004" data-paper="H-004" hidden>
+        <div class="article-topline"><span class="eyebrow">PAPER DOSSIER / H-004</span><span class="source-tag">沈提供</span></div>
+        <h2 class="paper-title">H-004｜Gittings：单核 RNA 中究竟能检出多少 TDP-43 相关隐匿外显子</h2>
+        <div class="paper-actions"><span>自足式拆解 · 已重写待逐项复核</span><a href="file:///Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/4_artifact/3_document/H-004_Gittings_%E8%87%AA%E8%B6%B3%E5%BC%8F%E8%AE%BA%E6%96%87%E6%8B%86%E8%A7%A3_v3.md" target="_blank" rel="noopener">打开 Markdown 档案 ↗</a></div>
+        <div class="figure-navigation"><div class="rail-heading"><span>档案结构</span><small>可直接跳到章节或主图</small></div><div class="figure-list"><a class="section-jump" href="#H-004-section-A"><b>A</b><span>理解这篇论文前必须分开的对象</span></a><a class="section-jump" href="#H-004-section-B"><b>B</b><span>样本设计和每种比较的单位</span></a><a class="section-jump" href="#H-004-section-C"><b>C</b><span>作者怎样从原始单核数据走到“易感细胞”</span></a><a class="section-jump" href="#H-004-section-D"><b>D</b><span>Results 的三段主线与主图职责</span></a><a class="section-jump" href="#H-004-section-E"><b>E</b><span>逐图：操作、分母、结果和证据限度</span></a><a class="section-jump" href="#H-004-section-F"><b>F</b><span>三张图的关系及本文没有证明的链条</span></a><a class="section-jump" href="#H-004-section-G"><b>G</b><span>哪些结果是直接检出，哪些只是解释</span></a><span class="fig-break">逐图直达</span><a class="fig-jump" href="#H-004-fig-1" aria-label="跳到 H-004 Fig. 1"><span>FIG</span><b>01</b></a><a class="fig-jump" href="#H-004-fig-2" aria-label="跳到 H-004 Fig. 2"><span>FIG</span><b>02</b></a><a class="fig-jump" href="#H-004-fig-3" aria-label="跳到 H-004 Fig. 3"><span>FIG</span><b>03</b></a></div></div>
+        <article class="dossier-body">
+<p><strong>原文</strong>：Gittings L M 等，<em>Cryptic exon detection and transcriptomic changes revealed in single-nuclei RNA sequencing of C9ORF72 patients spanning the ALS-FTD spectrum</em>，<em>Acta Neuropathologica</em> 146:433–450（2023），<a href="https://doi.org/10.1007/s00401-023-02599-5">DOI</a>。核对<a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/1_asset/H-004_Gittings_2023.pdf">沈老师提供的出版社 PDF</a>。下文页码为 PDF 阅读器页序：Results 从页5开始，图1、2、3 图注分别在页7、10、12。</p>
+<p><strong>论文的实际问题</strong>：此前人们已在整块 ALS／FTD 脑组织里测到由 TDP-43 核功能丧失引起的隐匿外显子（CE），但 bulk RNA 不能告诉我们“是哪一种细胞产生这条异常 RNA”。作者取得 C9ORF72 重复扩增携带者的额叶和枕叶单核 RNA-seq，不做新的全基因组 CE 发现，而是定向查两个已有明确异常剪接连接的基因——<strong>STMN2 和 KALRN</strong>。当某个核里读到跨 CE 连接的测序读段时，作者把它标为“本次检出 CE”；再查其临床组别、脑区、细胞亚型和伴随表达。最后对一个病例加深测序，直接检验前面“未检出”的核有多少只是读数不足。（摘要、引言页1–2）</p>
+<h2 id="H-004-section-A">A｜理解这篇论文前必须分开的对象</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>对象</th>
+<th>这篇论文中的具体含义</th>
+<th>后面会怎样使用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C9-ALS／C9-ALS-FTD／C9-FTD</td>
+<td>三组都携带 C9ORF72 重复扩增，但临床表现分别偏 ALS、兼有 ALS 与 FTD、或偏 FTD；另有神经学正常对照。</td>
+<td>用作不同<strong>供者群体</strong>的比较。三组不是同一患者依次经过的时间点；把 C9-FTD 检出较多写成“晚于 C9-ALS”不符合研究设计。</td>
+</tr>
+<tr>
+<td>额叶与枕叶</td>
+<td>每位供者取额叶和枕叶；作者认为额叶在 FTD 中更受影响，枕叶相对较少受影响。</td>
+<td>作为<strong>解剖区域</strong>的并列轴；枕叶不是健康组织，也不保证完全无 TDP-43 功能障碍。</td>
+</tr>
+<tr>
+<td>cryptic exon 与 junction read</td>
+<td>CE 是本该从成熟 RNA 排除的内含子片段；若一个测序读段横跨正常外显子与 CE 的连接，说明这个核的 RNA 中存在该异常剪接。STMN2 查 exon1–CE，KALRN 查 exon56–CE 附近。</td>
+<td>作者检测的是<strong>预先指定连接</strong>，不是直接染 TDP-43 蛋白，也不是发现所有可能的 CE。一个核未检出该连接，可能只是没有相应测序覆盖。</td>
+</tr>
+<tr>
+<td>核数、连接读段数、阳性核数</td>
+<td>一位供者可贡献许多核；同一核可有多个 reads。图1e/h 及表2常统计<strong>检出的 CE junction 数</strong>；图3有些 panel 则统计<strong>至少读到一个指定连接的细胞核数</strong>。</td>
+<td>两种计数不能互称“多少 CE 阳性细胞”。如“8 次 CE junction／53 核”不是严格意义上的 8/53 真实病理细胞比例。</td>
+</tr>
+<tr>
+<td>L2–L3 IT 与 L5 ET</td>
+<td>L2–L3、L5 是皮质层次；IT 是 intratelencephalic，指投射主要留在端脑内的兴奋性神经元类别；ET 是 extratelencephalic，指向端脑外区域投射的兴奋性神经元类别。作者根据单核表达标志给簇命名，并未在本研究逐个追踪轴突。</td>
+<td>L2–L3 IT 是图2中 CE 检出核绝对数较多的大簇；L5 ET 是较小、按“检出次数÷簇核数”较突出的簇。两个簇的数量不能不看分母就比较易感性；L5 ET 也不自动等于形态学上已确认的 VEN。</td>
+</tr>
+<tr>
+<td>已知 CE 作为 TDP-43 代理</td>
+<td>STMN2、KALRN 的 CE 在此前工作中与 TDP-43 功能丧失有关。</td>
+<td>本文把 CE 检出当作<strong>疑似 TDP-43 功能障碍的 RNA 指示器</strong>，未在每一个测序核中同时测 TDP-43 的核内蛋白位置。</td>
+</tr>
+<tr>
+<td>DEG、GO、GSEA</td>
+<td>DEG 是两组核中 RNA 量达到统计差异条件的基因。GO 是把这些基因归入已有的生物过程注释，看某类功能词条是否比随机预期更集中；GSEA 则根据所有基因的表达差异排序，检查预先定义的基因集合是否整体偏向排序一端。</td>
+<td>图2、图3用它们描述 CE 检出核的<strong>伴随转录状态</strong>。一个通路的 q 值达到阈值，不表示作者直接测得 ATP、内质网运输或 NMD 活性，也不证明 CE 引起该通路变化。</td>
+</tr>
+</tbody>
+</table></div>
+<p>这一研究尤其受技术限制影响：10x 单核 RNA-seq 从 RNA 的 poly(A) 尾附近开始建库，读段偏向 3′ 端，又有单核读数稀疏问题。因此 STMN2、KALRN 能检出，不能推断其他基因若未检出就没有 CE。作者特别报告 UNC13A CE 在本数据里未检出；它离基因常规 3′ 端较远，且在本数据中的表达／覆盖不足。（Results 页7–8）</p>
+<h2 id="H-004-section-B">B｜样本设计和每种比较的单位</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>设计步骤</th>
+<th>材料与数字</th>
+<th>作者直接比较或计算什么</th>
+<th>读者要记住的分母</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1 供者与脑区</td>
+<td>12 位正常对照、25 位 C9ORF72 携带者：C9-ALS 10、C9-ALS/FTD 6、C9-FTD 9。每人提供额叶、枕叶。</td>
+<td>在同一平台上观察两个脑区的细胞类型与已知 CE。</td>
+<td>人数是 37；图中的脑区组织和核数都不是新增的独立患者。正文和图1图注写对照 n=12；原文表2列头出现 Control n=13，与前述不一致，本档案按方法／Results 的 n=12 报告，并保留此表头冲突。</td>
+</tr>
+<tr>
+<td>B2 单核图谱</td>
+<td>质控后额叶 270,731 核、枕叶 191,494 核；额叶无监督聚为 17 簇，依标志基因注释神经元层次／投射类型及胶质、内皮。</td>
+<td>为每个检测到 CE 的核确定它被划入哪种细胞类型；也可比较不同组别每类核数。</td>
+<td>核数大并不自动让供者组间比较更有独立样本量；每组供者只有 6–12 位。</td>
+</tr>
+<tr>
+<td>B3 已知连接查找</td>
+<td>在每个核的比对结果中找 STMN2、KALRN 的常规 junction 和 CE junction；按供者、脑区、簇汇总。</td>
+<td>一个跨 CE junction 的 read 是阳性证据；比较每位供者或每个簇的检测量。</td>
+<td><strong>未读到</strong>不等于没有该 RNA；读到 CE 也不是直接看到 TDP-43 蛋白丢失。</td>
+</tr>
+<tr>
+<td>B4 细胞类型内的表达比较</td>
+<td>先选 CE 较多的兴奋性神经元簇；在同簇中比较“有 CE junction 检出”与“未检出”核的表达，再做 GO／GSEA。</td>
+<td>探查 CE 检出状态伴随哪些转录通路。</td>
+<td>分组受测序深度和 STMN2／KALRN 本身表达影响；DEG／通路不一定是 CE 的因果后果。</td>
+</tr>
+<tr>
+<td>B5 技术敏感度再实验</td>
+<td>选 C9-FTD 4 同一个供者样本，把总 reads 从约 5.20 亿加到约 41.83 亿；每核平均 reads 从约 36,897 增至 252,629。</td>
+<td>重查相同材料的 CE junction 和可检出核，再做表达／通路比较。</td>
+<td>这是<strong>一个样本的加深测序</strong>，不是增加患者数或独立复制队列。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-004-section-C">C｜作者怎样从原始单核数据走到“易感细胞”</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>计算／检查顺序</th>
+<th>本文实际操作</th>
+<th>为什么要做；这一步仍没解决什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1 建立细胞坐标</td>
+<td>对额叶、枕叶各做单核 RNA 质控、降维、聚类；用标志基因识别兴奋／抑制神经元、少突、星形、小胶质等。</td>
+<td>先知道某个核属于什么细胞，才谈 CE 的细胞来源。UMAP 只是可视化相似表达，不直接显示病理蛋白。</td>
+</tr>
+<tr>
+<td>C2 确认可读到正常与 CE 连接</td>
+<td>在 STMN2、KALRN 基因轨迹上同时展示正常外显子连接和异常 CE 连接；对照、C9-FTD 兴奋神经元分别合并展示。</td>
+<td>先证明 10x 数据在目标位置确实有足够 reads 做指定 junction 检测；轨迹由多个核合并，不能把一个合并峰读成某个单核的全部 RNA。</td>
+</tr>
+<tr>
+<td>C3 比供者和脑区</td>
+<td>逐供者计算检测到的 CE junction，比较四个临床组及两个脑区；另记录“该组多少位供者至少有一次检出”。</td>
+<td>回答 CE 信号在哪些临床组更容易看见；不能把检出人数当成真实患病细胞比例。</td>
+</tr>
+<tr>
+<td>C4 细分神经元</td>
+<td>先在对照核中检查 TARDBP RNA 平均表达是否随神经元亚型大幅变化；再在各簇里看 CE junction 检出数，并除以该簇核数，挑出“总数多”或“每核检测量高”的簇；最后与既有 von Economo／fork cell marker 资料比对。</td>
+<td>对照神经元各亚型 TARDBP 平均 RNA 相近，不能用基线 TARDBP RNA 高低简单解释检出分布；但 RNA 均值也不是核内 TDP-43 蛋白定位。簇大小和检测密度仍需分开，marker 相似也不等于形态学证明为 VEN。</td>
+</tr>
+<tr>
+<td>C5 比状态</td>
+<td>在 L2–L3 IT 这类 CE 检出较多的簇中，比较有／无检出核的 RNA 与富集通路。</td>
+<td>产生关于代谢／RNA 处理状态的线索；但因“阴性”可能是假阴性，必须检查测序深度。</td>
+</tr>
+<tr>
+<td>C6 对一个病例加深测序</td>
+<td>在 C9-FTD 4 中重复 junction 检出及表达分析。</td>
+<td>直接量出检出率随深度改变的程度，并检验图2状态分析是否对技术条件敏感。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-004-section-D">D｜Results 的三段主线与主图职责</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Results 实际单元</th>
+<th>原文先给的前提</th>
+<th>这段新增什么</th>
+<th>主图</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>样本图谱、STMN2／KALRN CE 检出</td>
+<td>既有文献说这两个 CE 与 TDP-43 功能丧失有关。</td>
+<td>建额／枕叶单核图谱，展示正常与 CE junction 轨迹，按临床组和脑区报告检测频率；解释 UNC13A 为什么没检出。</td>
+<td>图1；UNC13A 与覆盖限制在相邻 Results、补图。</td>
+</tr>
+<tr>
+<td>CE 在哪些兴奋性神经元与什么表达状态同现</td>
+<td>图1证明“部分单核可以检测”，但总量不能指出较小亚群的相对富集。</td>
+<td>细分神经元，看 L5 ET 每核检测密度、VEN/fork marker 相似性，以及 L2–L3 IT 中 CE 检出核的表达通路。</td>
+<td>图2。</td>
+</tr>
+<tr>
+<td>加深测序检验前两图</td>
+<td>3′ 偏倚和稀疏 reads 可能把真实阳性核标成未检出。</td>
+<td>在同一病例显著增读数，观察 junction 次数、阳性核数与通路结果如何改变。</td>
+<td>图3；是对前两图的<strong>测量审计</strong>。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-004-section-E">E｜逐图：操作、分母、结果和证据限度</h2>
+<h3 id="H-004-fig-1">Fig. 1｜先证明指定 CE 能在单核平台中检出，再看临床组与脑区</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>输入、比较和如何数</th>
+<th>原文中的结果</th>
+<th>它允许得出的结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1a–c：给每个核标身份</td>
+<td>37 位供者的额叶／枕叶；额叶 270,731 核在 UMAP 上形成 17 簇，以已知 marker 注释。</td>
+<td>各临床组和性别的核分布在多个簇，并非一组独占某一簇。</td>
+<td>后面可给 CE junction 所在核标注神经元亚型；UMAP 本身不证明 CE 或 TDP-43 病理。</td>
+</tr>
+<tr>
+<td>1d–f：STMN2 正常与异常连接</td>
+<td>STMN2 正常 exon1–exon2 与 exon1–CE junction；先在汇总轨迹看覆盖，再对每位供者数 CE junction，最后数每组至少有一次 CE 的供者。</td>
+<td>额叶检出人数：C9-FTD 7/9、C9-ALS/FTD 6/6、C9-ALS 4/10、对照 1/12。额叶 C9-FTD 与对照 P=0.00079，C9-ALS/FTD 与对照 P=0.00048；枕叶 C9-FTD 与对照 P=0.044。</td>
+<td>这个平台对靠近 3′ 端的 STMN2 异常连接有可检测能力，且某些患者组检出较多；一位对照也有读段，不能说 CE 对疾病绝对特异。</td>
+</tr>
+<tr>
+<td>1g–i：换 KALRN 看同一种技术是否普适</td>
+<td>KALRN 正常 exon56–exon57 与相关 CE junction；用相同的轨迹、每供者读段和检出人数分析。</td>
+<td>额叶 C9-FTD 7/9、C9-ALS/FTD 1/6、C9-ALS 1/10、对照 1/12；C9-FTD 的每供者检出数较对照增加（P=0.00042）。枕叶检出更稀少。</td>
+<td>两个已知 TDP-43 相关 CE 的脑区／临床分布不同。作者讨论可能是靶基因表达、病理负荷或表型差异；本图未直接测试哪种解释正确。</td>
+</tr>
+<tr>
+<td>图1相邻的 UNC13A 负结果</td>
+<td>同样搜索 UNC13A 第20–21外显子间 CE，但本 snRNA-seq 里没有稳定读到。</td>
+<td>UNC13A CE 离常规 3′ 端约 5,627 bp；10x 3′ 建库该处覆盖低，UNC13A 在数据中表达也较低。相比之下 STMN2 CE 距其提前 poly(A) 位置约 227 bp。</td>
+<td><strong>没检出 UNC13A 不推翻 Ma 等人的 UNC13A 机制</strong>；它首先说明这个平台在该位点缺少检测能力。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图1的两类“数量”要分开读</strong>：7/9 等是供者中至少一次检出的比例；图1e/h 的 P 值比较每供者检测到的 junction 数。两种量都受某供者贡献核数和测序覆盖影响，不等于真实病理核比例。（页5–8）</p>
+<h3 id="H-004-fig-2">Fig. 2｜大簇“读到最多”和小簇“每核检测密度最高”不是一回事</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>作者怎样选细胞、做比较</th>
+<th>数据事实</th>
+<th>不能从图上直接断言什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图2前的排除检查</td>
+<td>对照供者的神经元各亚型中，先看编码 TDP-43 的 TARDBP RNA 平均表达是否差异很大；原文将这一检查放在图2分析前，数据见补充表4。</td>
+<td>各亚型平均 TARDBP RNA 接近；CE 检出较多的亚型没有对应的巨大 TARDBP RNA 高低差。</td>
+<td>这只排除一个简单的<strong>基线 RNA 丰度解释</strong>；没有在同一核测 TDP-43 蛋白是否从细胞核丢失。</td>
+</tr>
+<tr>
+<td>2a–d：把 CE 检出投到亚群</td>
+<td>在 C9-FTD 的四个兴奋性神经元簇显示 STMN2、KALRN 或两者的 CE junction 检出核：L2–L3 IT、L3–L5 IT type 2、L6 IT type 1、L5 ET。</td>
+<td>L2–L3 IT 因簇较大有最多<strong>检出 CE 的核</strong>（正文 n=58）；L5 ET 簇虽小，C9-FTD 中 53 个核对应 8 次 CE junction 检出，表2所示 8/53≈0.1509 次／核。该簇核数在 C9-FTD 比对照少，正文 P=0.043。</td>
+<td>58 是检出核数，8 是连接检出次数；两者不能直接相除或当同一种分母。0.1509 是<strong>检测数除以核数</strong>，不能直接称“15.09% 细胞真实有病理”；也不能由相对核数推算绝对脑内细胞丢失。</td>
+</tr>
+<tr>
+<td>2e：L5 ET 为什么让作者想到 VEN</td>
+<td>比较该簇表达与既有前岛叶第5层 von Economo／fork cell 相关 marker，如 GABRQ、ADRA1A、LYPD1。</td>
+<td>L5 ET 簇呈相似的转录 marker。</td>
+<td>本研究没有对每个核对应细胞做形态学验证；“VEN/fork-like”应理解为<strong>转录相似</strong>。</td>
+</tr>
+<tr>
+<td>2f–h：CE 检出核伴随什么状态</td>
+<td>选择有最多 CE 检出细胞的 L2–L3 IT 簇，比较“检出 STMN2 或 KALRN CE”与“未检出”的核。先算 DEG，并用 GO 找这些差异基因集中的注释词条；再对 q 值最低的两类通路做 GSEA，看相关基因在表达差异排序中是否整体偏向 CE 检出组。</td>
+<td>氧化磷酸化和 ATP 合成耦联电子传递两类词条的 GO q 值均为 0.0071；GSEA 排序图显示这些基因整体偏向 CE 检出核上调。</td>
+<td>它是伴随转录差异；没有测实际 ATP 产量或电子传递速率，也未证明 CE 本身导致代谢上调。未检出组混有假阴性核。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图2接图3的理由</strong>：当结论依赖“有读到 CE”和“没读到 CE”的二分，而单核数据很稀疏时，必须先知道这个分组是否会随测序更深而明显改变。（页8–10）</p>
+<h3 id="H-004-fig-3">Fig. 3｜同一病例加深测序，把“未检出”问题量出来</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／动作</th>
+<th>初始与加深读数怎样比较</th>
+<th>结果</th>
+<th>这一步如何重新界定前面结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>表3与 3a：先确定加深的是同一材料</td>
+<td>作者没有另招募患者，而是选原来 CE 较易检出的 <strong>C9-FTD 4 同一供者样本</strong>额外测序。表3列总 reads 约 5.20 亿→41.83 亿、每核平均 reads 约 36,897→252,629；3a 将这份样本中可检出 CE 的六个兴奋性神经元簇、共 5,202 个核画在 UMAP 上，给后面的“新增阳性核”提供细胞坐标。</td>
+<td>表3中该样本的 <strong>CE junction 检出次数</strong>：STMN2 33→252，KALRN 6→59；L5 ET 按 junction／核计算由约 0.16→0.65。</td>
+<td>加深后检出猛增，说明初始“未检出”包含技术漏检。33→252 是连接检出次数，不是“阳性细胞从 33 变 252”；3a 的 5,202 核是六个选中簇，不是新患者人数。</td>
+</tr>
+<tr>
+<td>3b–c、3e–f：真正有多少核被重新标为阳性</td>
+<td>在图3展示的六个兴奋性簇内，分别叠加正常与 CE junction 的<strong>核</strong>。</td>
+<td>STMN2 正常 junction 可检出核 46→213，CE junction 可检出核 21→58；KALRN 正常 junction 可检出核 159→438，CE 可检出核 5→14。</td>
+<td>注意这些是图3六个兴奋性簇的核数，和表3覆盖更多细胞的 33→252、6→59 不同口径。</td>
+</tr>
+<tr>
+<td>3d、3g：两个基因的总 RNA 后果一样吗</td>
+<td>在加深后的兴奋性神经元中，比较检出 CE junction 与检出正常 junction 的核的相应基因表达。</td>
+<td>STMN2 在 CE 组较低（P=0.000017）；KALRN 差异未达显著（P=0.17）。</td>
+<td>不能写成“所有 CE 都降低对应基因 RNA”；两基因的 RNA 后果不同，且观察仍受分组选样影响。</td>
+</tr>
+<tr>
+<td>3h–j：重做细胞状态比较</td>
+<td>在加深测序的该患者 L2–L3 IT 中，重新比较 CE 检出／未检出核的 DEG、GO 和 GSEA。</td>
+<td>“蛋白定位到内质网”相关通路 q=1.24×10⁻⁴，“无义介导 RNA 降解”（NMD）相关通路 q=0.008，相关基因表达偏高。</td>
+<td>通路在单个患者中观察到，不能作为全部 C9ORF72 患者的稳健状态；表达富集不是功能实验，也不是 CE 导致通路变化的直接证据。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图3在故事中的特殊位置</strong>：它不是最后再添一条疾病机制，而是返回图1、2的测量前提，展示测序深度怎样改变“阳性核”的定义。这也限制了整篇文章对细胞易感性的强度：检出密度同时由生物学和技术可见性决定。（页8–12）</p>
+<h2 id="H-004-section-F">F｜三张图的关系及本文没有证明的链条</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>连接</th>
+<th>真正相接的事实</th>
+<th>关系类型</th>
+<th>尚缺证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图1 → 图2</td>
+<td>图1先在单核中定位两个已知 CE，并建立供者、脑区、细胞簇坐标；图2才把信号放到兴奋性亚群和转录状态。</td>
+<td><strong>从供者／区域到亚群</strong>。</td>
+<td>不是图1已证明了 L5 ET 易损；图2仍要处理簇大小和表达差异。</td>
+</tr>
+<tr>
+<td>图1／2 → 图3</td>
+<td>两图均把“未读到 junction”用作比较状态；图3显示深度提高会显著扩大检出集合。</td>
+<td><strong>对核心测量的审计</strong>。</td>
+<td>加深只做一位患者，不能替所有供者校正真实 CE 阳性率。</td>
+</tr>
+<tr>
+<td>CE junction ↔ 核 TDP-43 蛋白</td>
+<td>两事件在先前文献有机制关系；本研究在单核 RNA 里读到 CE。</td>
+<td><strong>代理指标</strong>。</td>
+<td>未对每个测序核做 TDP-43 蛋白染色，不能把“CE 阳性核”与“已直接证明核 TDP-43 丢失”画等号。</td>
+</tr>
+<tr>
+<td>L5 ET ↔ VEN／fork cell</td>
+<td>L5 ET 的 marker 与外部 VEN／fork cell 转录特征相似。</td>
+<td><strong>跨数据集类比</strong>。</td>
+<td>未逐细胞形态学确认；也未用干预证明 CE 造成这一群细胞减少。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-004-section-G">G｜哪些结果是直接检出，哪些只是解释</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>容易误写成结论的话</th>
+<th>原文直接观察</th>
+<th>严格的说法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“C9-FTD 的 15% L5 ET 细胞有 TDP-43 病理”</td>
+<td>表2中 53 核对应 8 次 STMN2／KALRN CE junction 检出，算出 0.1509 次／核；没有同核蛋白测量。</td>
+<td>“该簇在本平台的 CE junction 检测密度较高”；不是病理细胞真实比例。</td>
+</tr>
+<tr>
+<td>“没有 UNC13A CE”</td>
+<td>10x 3′ 偏倚条件下没有读到它，位点离 3′ 端远且覆盖不足。</td>
+<td>“本数据对 UNC13A CE 不具备稳定检测能力”；不能否定其他材料已经证明的事件。</td>
+</tr>
+<tr>
+<td>“CE 导致代谢与 NMD 通路改变”</td>
+<td>CE 检出核与未检出核的 RNA 富集差异；加深后又见 ER 定位／NMD 词条。</td>
+<td>“CE 检出状态与这些表达特征伴随”；分组选样和测序深度可能参与差异。</td>
+</tr>
+<tr>
+<td>“枕叶未受影响”</td>
+<td>枕叶检出少于额叶，但部分 C9ORF72 病例仍有 STMN2、KALRN CE 读段。</td>
+<td>“该技术和样本中枕叶较少检出”；不能写为生物学上完全没有 TDP-43 功能异常。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>核对范围</strong>：依据出版社 PDF 全文 Results、Fig. 1–3 图注、表1–3及相关 Discussion。没有重算 FASTQ、junction reads 或深测序后的细胞状态。原文表2的对照列头 n=13 与正文／图1 n=12 不一致，已按相应出处标出；本档案避免将“junction 检出次数”偷换成“CE 阳性核数”。</p></article>
+      </section>
+      <section class="paper-panel" id="paper-H-005" data-paper="H-005" hidden>
+        <div class="article-topline"><span class="eyebrow">PAPER DOSSIER / H-005</span><span class="source-tag">沈提供</span></div>
+        <h2 class="paper-title">H-005｜Faura：FTLD–TDP 额叶 bulk 剪接图谱如何拆成亚型与隐匿事件</h2>
+        <div class="paper-actions"><span>自足式拆解 · 已重写待逐项复核</span><a href="file:///Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/4_artifact/3_document/H-005_Faura_%E8%87%AA%E8%B6%B3%E5%BC%8F%E8%AE%BA%E6%96%87%E6%8B%86%E8%A7%A3_v3.md" target="_blank" rel="noopener">打开 Markdown 档案 ↗</a></div>
+        <div class="figure-navigation"><div class="rail-heading"><span>档案结构</span><small>可直接跳到章节或主图</small></div><div class="figure-list"><a class="section-jump" href="#H-005-section-A"><b>A</b><span>先定义作者在数什么</span></a><a class="section-jump" href="#H-005-section-B"><b>B</b><span>材料、比较与混杂控制</span></a><a class="section-jump" href="#H-005-section-C"><b>C</b><span>三层清单怎样筛出来；不要把 30、2,996、17 混成一批</span></a><a class="section-jump" href="#H-005-section-D"><b>D</b><span>Results 按什么顺序讲，主图以外哪些表不可跳过</span></a><a class="section-jump" href="#H-005-section-E"><b>E</b><span>逐图证据：图1–3分别解决什么，哪些关键结果在表里</span></a><a class="section-jump" href="#H-005-section-F"><b>F</b><span>三张主图及主图之外证据的接续</span></a><a class="section-jump" href="#H-005-section-G"><b>G</b><span>本文哪些话只能写到证据所到之处</span></a><span class="fig-break">逐图直达</span><a class="fig-jump" href="#H-005-fig-1" aria-label="跳到 H-005 Fig. 1"><span>FIG</span><b>01</b></a><a class="fig-jump" href="#H-005-fig-2" aria-label="跳到 H-005 Fig. 2"><span>FIG</span><b>02</b></a><a class="fig-jump" href="#H-005-fig-3" aria-label="跳到 H-005 Fig. 3"><span>FIG</span><b>03</b></a></div></div>
+        <article class="dossier-body">
+<p><strong>原文</strong>：Faura J 等，<em>Analysis of the splicing landscape of the frontal cortex in FTLD-TDP reveals subtype specific patterns and cryptic splicing</em>，<em>Acta Neuropathologica</em> 149:59（2025），<a href="https://doi.org/10.1007/s00401-025-02901-7">DOI</a>。核对<a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/1_asset/H-005_Faura_2025.pdf">沈老师提供的出版社 PDF</a>。下文页码为 PDF 阅读器页序；主图1、2、3 图注分别在页6、8、14，表1在页7、表2在页10–11。</p>
+<p><strong>本文不是单细胞剪接研究</strong>。作者对死后额叶整块组织做 bulk RNA-seq，比较 FTLD–TDP 病例与对照的剪接连接使用。其核心困难是：病人额叶里的神经元、胶质等细胞比例本身会变化；bulk RNA 上一个剪接连接的比例差异，可能来自细胞类型组成，而不一定是同一细胞内部改了剪接。于是结果分三层：先给全部病例的剪接差异并控制组成；再拆成病理／遗传亚型；最后从大量差异里筛出 novel／cryptic 连接，用长读长、人源 TDP-43 扰动资料、AD 对照和跨研究精确坐标重合，判断哪些更像 TDP-43 功能障碍相关。（摘要、引言、Results）</p>
+<h2 id="H-005-section-A">A｜先定义作者在数什么</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>在本文的实际单位</th>
+<th>若不解释会怎样误读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>splice junction／剪接事件</td>
+<td>short-read 跨过两个 RNA 片段连接点；LeafCutter 从比对结果提取内含子切除连接，估计患者与对照使用比例差。一个基因可有不止一个事件。</td>
+<td>“1,818 事件”不是 1,818 个病人、细胞或基因。</td>
+</tr>
+<tr>
+<td>cluster</td>
+<td>互相重叠、代表同一局部剪接选择的一组 junction。显著性先评估 cluster，再筛其内部达到效应阈值的事件。</td>
+<td>一个 cluster 可包含多个事件；cluster 数和事件数不能互换。</td>
+</tr>
+<tr>
+<td>PSI／ΔPSI</td>
+<td>“某连接在相关剪接选择中被使用的比例”；ΔPSI 是病人组减对照组，0.10 约等于 10 个百分点的使用比例差。</td>
+<td>正负号是<strong>相对使用方向</strong>，不是基因总 RNA 上下调。本文要求 cluster FDR&lt;0.05 且事件绝对 ΔPSI&gt;0.10 才进入主清单。</td>
+</tr>
+<tr>
+<td>FTLD–TDP A／B／C 与 GRN、C9orf72</td>
+<td>前三组按脑组织 TDP-43 聚集物的分布与形态分型，A／B／C 是<strong>不同病理类型，不是轻到重的三个时点</strong>；后两组按已知遗传原因单列。GRN 携带者通常对应 A 型，C9orf72 可落在 A／B 型，但本文亚组分析将其作为单独的互斥比较队列处理。</td>
+<td>不能把“type A、GRN、C9”相加当独立病理类别，也不能把某组的高事件数直接当作病情更严重。</td>
+</tr>
+<tr>
+<td>novel／cryptic</td>
+<td>作者从未被 GENCODE v42 注释、患者组使用升高且 ΔPSI&gt;0.10 的连接中筛选候选。</td>
+<td>“未注释”先是数据库状态；不自动证明 TDP-43 直接调控或产生新蛋白。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>必须保留的原文数字冲突</strong>：摘要报告全队列 <strong>1,881 个事件、892 个基因</strong>；Results 第一节及 Table 1 报 <strong>1,818 个事件、1,054 个 clusters、842 个基因</strong>。本档案在分析图1／表1时采用 Results／Table 1 的口径，但不把摘要版本偷偷改成同一个数字。原文未在所核材料中解释差异。（摘要页1，Results 页6，表1页7）</p>
+<h2 id="H-005-section-B">B｜材料、比较与混杂控制</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>材料／动作</th>
+<th>准确分组与方法</th>
+<th>产生的读数</th>
+<th>证据性质与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1 发现队列</td>
+<td>Mayo 脑库额叶中额回 bulk short-read RNA：127 位 FTLD–TDP 与 22 位神经病理正常对照。127 分成 A 27、B 20、C 22、GRN 24、C9orf72 34。</td>
+<td>每人一块额叶组织的 RNA 剪接连接读段；用 LeafCutter 做总体或每亚组 vs 同一对照的差异剪接。</td>
+<td>生物学单位是供者／组织；不是单核。亚型样本数不同，事件数量也受功效与组织受累程度影响。</td>
+</tr>
+<tr>
+<td>B2 整体差异</td>
+<td>在所有 127 位患者与 22 位对照之间比较；模型已考虑死亡年龄、性别、RNA 完整度 RIN；cluster FDR&lt;0.05，事件绝对 ΔPSI&gt;0.10。</td>
+<td>未校正细胞比例时，Results／Table 1 为 1,818 事件、1,054 clusters、842 基因；其中 69 个事件有 novel 供体／受体连接。</td>
+<td>这是<strong>整块组织平均</strong>差异，包含细胞组成和细胞内剪接两类来源。</td>
+</tr>
+<tr>
+<td>B3 估计细胞组成并调整</td>
+<td>用 bulk RNA 中已知细胞类型 marker 估计神经元、星形、小胶质、少突、内皮等相对比例；将这些估计的前三个主成分作为协变量重新做剪接模型。</td>
+<td>患者神经元估计比例约 0.16 vs 对照 0.22；内皮、小胶质相对比例略高。调整后总体只剩 96 事件、67 clusters、59 基因达到同样阈值。</td>
+<td>估计比例不是直接细胞计数；调整后清单变短说明组成因素重要，<strong>不等于被移除事件都不是真实疾病现象</strong>，也不证明剩余事件全由 TDP-43 驱动。</td>
+</tr>
+<tr>
+<td>B4 亚型独立比较</td>
+<td>A、B、C、GRN、C9orf72 各自与 22 位对照比较，在校正前后统计事件、cluster、基因及重叠。</td>
+<td>Table 1 中 C9 组校正后 810 事件／529 clusters；type C 322／202；type A 83／49；GRN 105／51；type B 71／31。</td>
+<td>这些是每组 vs 对照的清单长度，不是“每位患者的剪接错误数”；不同样本数和构成不能靠数量本身解释机制。</td>
+</tr>
+<tr>
+<td>B5 脑组织长读长</td>
+<td>另取额叶 cDNA 长读长，9 位 FTLD–TDP、7 位对照，寻找短读长预测的 novel junction 是否处于完整转录本。</td>
+<td>30 个严格 cryptic 候选基因中，16 个基因见到含相应新连接的转录本，共 28 个 junction。</td>
+<td>支持这些结构确实存在；小队列与覆盖不足使未找到的候选不能被宣告不存在。没有直接测蛋白。</td>
+</tr>
+<tr>
+<td>B6 外部证据</td>
+<td>CLIPdb 的 TDP-43 结合线索；iPSC 皮质神经元的 TARDBP 降低梯度和长读长；六套 AD bulk RNA（MayoRNAseq 颞叶、ROSMAP 背外侧前额叶、MSBB 四个脑区）；此前 TDP-43 敲低神经元及核阴性患者数据。</td>
+<td>分别检查附近结合、扰动剂量趋势、是否也见于其他退行性病、剪接连接坐标是否精确重合。AD 比较不是六套数据先合成一个数字，须看每个队列实际检出了哪些连接。</td>
+<td>每一种只回答一个问题；有结合点、AD 也改变或坐标重复，均不能单独替代直接功能实验。AD 患者也可能合并 TDP-43 病理，不能把 AD 当成绝对没有这种病理的阴性对照。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-005-section-C">C｜三层清单怎样筛出来；不要把 30、2,996、17 混成一批</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>集合</th>
+<th>从哪个母集合、按什么条件得到</th>
+<th>数量与具体用途</th>
+<th>它不等于什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1 全队列主差异清单</td>
+<td>127 患者 vs 22 对照；显著 cluster 且绝对 ΔPSI&gt;0.10。</td>
+<td>Results／表1：1,818 事件；先画整体图谱、GO，并讨论细胞比例调整。</td>
+<td>不是 TDP-43 特异靶标清单。</td>
+</tr>
+<tr>
+<td>C2 严格 novel／cryptic 候选</td>
+<td>在全队列中再要求未被 GENCODE v42 注释、患者使用增加、ΔPSI&gt;0.10。</td>
+<td>30 个事件／30 个基因，列在 Table 2；随后查长读长、CLIP、KD 梯度、AD。</td>
+<td>不等于这 30 个都被证明有真实新肽，或都对 TDP-43 下降有剂量反应。</td>
+</tr>
+<tr>
+<td>C3 放宽效应后的跨研究候选</td>
+<td>为了不漏掉真实但在 bulk 中被无病理细胞稀释的事件，作者把差异门槛放宽为“显著 cluster 内、患者 ΔPSI&gt;0”，不再要求 &gt;0.10。</td>
+<td>2,996 个 cryptic 剪接事件可进入跨研究比对。它是<strong>另一个较宽的集合</strong>，不是 Table 2 的 30。</td>
+<td>不应把 2,996 都描述成效应&gt;10%或逐个经长读长核验。</td>
+</tr>
+<tr>
+<td>C4 先同基因，再同一连接</td>
+<td>先把 C3 的 2,996 个事件涉及的<strong>基因名</strong>与两项既有研究比：TDP-43 敲低神经元为 Seddighi 等，患者 TDP-43 核阴性神经元为 Ma 等。再要求跨研究的 splice junction <strong>起止坐标完全一致</strong>，以排除“同一个基因却是不同剪接事件”的宽松重合。</td>
+<td>基因层先得到与敲低神经元共有 <strong>52 个基因</strong>、与核阴性神经元共有 <strong>24 个基因</strong>；连接坐标层才缩为 <strong>17 个事件</strong>：3 个在三研究均出现，13 个只与敲低神经元重合，1 个只与核阴性研究重合；图3a。</td>
+<td>52、24 是<strong>基因数</strong>，17 是<strong>精确匹配的连接事件数</strong>，不能算 17/52 或 17/24 当验证率。17 也不是 Table 2 的 30 个严格候选里验证了 17 个；筛选母集合不同。除 STMN2、ARHGAP32 外，精确匹配事件在本 bulk 数据中的 ΔPSI 多 &lt;0.04。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-005-section-D">D｜Results 按什么顺序讲，主图以外哪些表不可跳过</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>原文结果单元</th>
+<th>起点问题</th>
+<th>实际分析动作与输出</th>
+<th>读者应看哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>DSA in FTLD-TDP brains identifies known and novel splicing alterations</em></td>
+<td>FTLD–TDP 脑组织整体有什么剪接差异？</td>
+<td>全队列 LeafCutter、功能词条、bulk 细胞比例估计与重新调整。</td>
+<td>图1、表1。</td>
+</tr>
+<tr>
+<td><em>FTLD-TDP subtypes exhibit distinct patterns…</em></td>
+<td>所有病例混在一起是否掩盖亚型？</td>
+<td>各病理／遗传组分别 vs 对照，比较重叠与细胞组成影响；展开 C9 与 type C 共同网络。</td>
+<td>图2、表1。</td>
+</tr>
+<tr>
+<td><em>Identification of novel cryptic splicing alterations…</em></td>
+<td>大量差异里，哪些是患者中增加且未注释的新连接？</td>
+<td>定义 30 个严格候选；展示 Table 2 的坐标、方向、PSI；16 位脑组织做长读长结构核对。</td>
+<td><strong>主要在 Table 2 与补图</strong>，不是一张独立主图。</td>
+</tr>
+<tr>
+<td><em>Characterization of the relationship…TDP-43 loss of function</em></td>
+<td>novel 是否等于 TDP-43 直接导致？</td>
+<td>查 CLIP、TARDBP 梯度、AD 六数据集；STMN2／ARHGAP32 获得较强但仍有限的 TDP-43 相关线索，其他不少事件也见于 AD。</td>
+<td>主要在正文、补图／表。</td>
+</tr>
+<tr>
+<td><em>Comparative analysis with other TDP-43 datasets</em></td>
+<td>高阈值清单为何漏掉许多已知 TDP-43 CE？</td>
+<td>放宽 ΔPSI&gt;0 得 2,996，再与其他研究对坐标，得 17 个精确重合；预测这些事件的 RNA／肽结构类型。</td>
+<td>图3、补表；图3之前必须先懂 Table 2 与放宽门槛。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-005-section-E">E｜逐图证据：图1–3分别解决什么，哪些关键结果在表里</h2>
+<h3 id="H-005-fig-1">Fig. 1｜全队列差异剪接的规模，以及 bulk 组成混杂</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／步骤</th>
+<th>输入、比较与读数</th>
+<th>原文结果</th>
+<th>如何承接下一步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1a–b：先算未调整差异</td>
+<td>127 患者 vs 22 对照的 bulk junction；LeafCutter 先判 cluster FDR，再筛事件绝对 ΔPSI&gt;0.10。</td>
+<td>Results／表1 计 1,818 事件、1,054 clusters、842 基因；69 个事件含 novel splice 位点组合。</td>
+<td>这是要解释的总体差异，既可能反映神经元丢失，也可能反映细胞内剪接异常。</td>
+</tr>
+<tr>
+<td>1c：这些基因落在哪些功能词条</td>
+<td>将差异基因送入 GO 过度富集分析，画相连词条模块。</td>
+<td>一组与突触信号有关，一组与树突／细胞突起有关；STMN2、SYNJ1 等有具体剪接例子。</td>
+<td>GO 只说明差异基因集合在这些注释中较集中，不证明突触功能已在本研究中被直接测量。</td>
+</tr>
+<tr>
+<td>1d：先检查样本中的细胞比例</td>
+<td>由 bulk marker 估计各大类细胞相对比例。</td>
+<td>患者估计神经元比例下降，内皮及小胶质相对比例上升。</td>
+<td>如果神经元与胶质本来使用不同剪接形式，整块组织中两类细胞比重改变就能造成总体 PSI 变化；必须重算模型。</td>
+</tr>
+<tr>
+<td>1e：加入组成协变量后重算</td>
+<td>用估计细胞组成前三主成分作协变量，保持 FDR／ΔPSI 规则。</td>
+<td>总体缩到 96 事件、67 clusters、59 基因；SYNJ1、MT3、STMN2 等仍满足条件。</td>
+<td>说明大量未经调整的“差异”与组成密切相关；不能把缩减解释为所有被删除者是技术伪影，也不能把剩余者自动标为 TDP-43 直接靶标。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>原文数字冲突的位置</strong>：图1对应的 Results／表1 是 1,818／842，摘要是 1,881／892。读图时不要把两组数字合并，也不能由档案自行决定哪组一定正确。（页1、6–7）</p>
+<h3 id="H-005-fig-2">Fig. 2｜将平均疾病组拆成病理／遗传亚组，细胞组成会改变“谁最突出”</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／步骤</th>
+<th>具体比较与分母</th>
+<th>结果</th>
+<th>如何读而不替作者推断过头</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2a：未调整时谁与谁重叠</td>
+<td>A、B、C、GRN、C9orf72 五个队列各自 vs 同一对照；UpSet 图数<strong>显著 cluster</strong>，不是事件或基因。</td>
+<td>type A 1,352 clusters、GRN 1,281、C9 754、type C 703、type B 77；A 与 GRN 有 457 个两者共享而其他组没有的 clusters。</td>
+<td>这可与 GRN 病理常属 A 型相呼应，但数值也受两组脑组织细胞组成影响。</td>
+</tr>
+<tr>
+<td>2b–c：调整后重排</td>
+<td>先估计每亚型的主要细胞比例，再把组成信息放进对应的差异剪接模型，重画 cluster 交集。</td>
+<td>A／GRN 神经元比例特别低；调整后 A 只余 49 clusters、GRN 51，二者共同仅 1 个；C9 仍有 529，type C 有 202，二者共同 78。</td>
+<td>“校正后 C9 最多”是本模型和阈值下的结果，不能直接等同 C9 的每个细胞都经历最多剪接失调。</td>
+</tr>
+<tr>
+<td>2d–f：为何单提 C9 与 type C</td>
+<td>对 78 个共同 cluster 相关基因做蛋白互作网络；选 NOTCH1 的一条剪接连接用 Sashimi 展示各组支持 reads，并用 PSI 分布比较。</td>
+<td>NOTCH1 与 KAT5、MIB2、ASPH、ANK2 等处于网络关系；NOTCH1 所示连接在患者相对少用（ΔPSI≈−0.115，较多见于对照）。</td>
+<td>网络是已知蛋白互作／注释连接，Sashimi 是 RNA 读段；没有在本文直接证明 Notch 信号功能被这条连接改变，或 C9 与 type C 病因相同。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图2的写作职责</strong>：图1中的 127 位患者总体平均不足以代表五组；图2展示病理／遗传异质性，并让读者看到校正组成后“最突出”的亚型发生变化。（页7–9）</p>
+<h3 id="H-005-fig-3">Fig. 3｜不是从所有差异直接跳到“17 个 TDP-43 靶标”</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel／前置步骤</th>
+<th>真正做了什么</th>
+<th>数字／结果</th>
+<th>推断边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图前：30 个严格 novel 候选</td>
+<td>从全队列选 GENCODE v42 未注释、患者较高、ΔPSI&gt;0.10 的连接，Table 2 给每个候选的 PSI、FDR 与预测结构。</td>
+<td>30 基因；长读长在 16 基因的转录本中找到共 28 个相应新 junction。</td>
+<td>长读长证实部分 RNA 结构存在；未检出者可能因覆盖不足。预测蛋白结构不是蛋白实测。</td>
+</tr>
+<tr>
+<td>图前：问是否与 TDP-43 特别有关</td>
+<td>30 基因中 20 个在 CLIPdb 有至少一个 TDP-43 结合位点线索；7 个在 cryptic 连接或邻近 500 bp 内。iPSC 神经元 TARDBP 降低梯度里，STMN2、ARHGAP32 的 cryptic RNA 与 TARDBP 负相关最明显，但相关 P 值分别 0.1、0.081。作者分别分析六套 AD bulk 数据：其中 <strong>MayoRNAseq 颞叶</strong>检出 16/30 个候选的显著 cryptic 差异；MSBB BA36 另有 2 个、ROSMAP 有 1 个相应线索，不能写成六套都验证了同一批 16 个。</td>
+<td>STMN2 CE 在六套 AD 数据中均未被识别，ARHGAP32 只以很低水平出现在部分 AD 数据；其他不少候选在 FTLD–TDP 与 AD 均变化，可能反映更广泛的退行性背景。</td>
+<td>CLIP 结合线索不等于直接功能证明；KD 梯度的相关性未达显著；“AD 也有”不能证明与 TDP-43 无关，因为 AD 也可能合并 TDP-43 病理。跨疾病比较是候选分层，不是因果判定。</td>
+</tr>
+<tr>
+<td>3a：跨研究先比基因，再比坐标</td>
+<td>因高效应阈值漏掉已知小效应 CE，作者扩大到 2,996 个显著 cluster 内、患者 ΔPSI&gt;0 的事件。先只问<strong>基因名</strong>是否出现在敲低神经元或核阴性患者神经元研究，再逐条要求 splice junction 起止坐标完全相同。</td>
+<td>宽松的基因名重合分别为 <strong>52 个基因</strong>（敲低神经元）和 <strong>24 个基因</strong>（核阴性神经元）；严格的连接重合仅 17 个事件：3 个在三研究同现（STMN2、KCNQ2、RAP1GAP），13 个只与敲低神经元重合，1 个只与阴性核重合。除 STMN2、ARHGAP32 在本队列 ΔPSI&gt;0.20 外，其余精确匹配多 &lt;0.04。</td>
+<td>“同基因”可能对应不同 RNA 连接，不能当成同一 cryptic 事件；17 是更严格的候选，而非 52／24 中某个可直接计算的验证率。小效应和 bulk 组织稀释仍限制它们作为液体标志物的实用性。</td>
+</tr>
+<tr>
+<td>3b–g：预测这些 RNA 的结构后果</td>
+<td>对这 17 个精确匹配事件按转录本序列分类：同框插入、移码插入、末端外显子、替代剪接位点、外显子跳过、起始外显子，并标出预测提前终止密码子。</td>
+<td>图3提供每一类的转录本示意，而非新的 RNA／蛋白实验。</td>
+<td>没有用质谱或抗体验证 17 个新肽；“可能形成蛋白新表位”仍停留在序列预测层。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图3的论证职责</strong>：最后不是宣布“所有 FTLD–TDP 剪接变化都由 TDP-43 造成”，而是把候选分级：哪些结构在患者脑存在，哪些与 TDP-43 资料精确重合，哪些在其他退行性数据也出现，哪些只有预测的肽后果。（页9–14；表2不可跳过）</p>
+<h2 id="H-005-section-F">F｜三张主图及主图之外证据的接续</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>从哪里到哪里</th>
+<th>前一步留下的具体问题</th>
+<th>后一步如何处理</th>
+<th>关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图1 → 图2</td>
+<td>全队列有差异，但细胞组成影响巨大，且 FTLD–TDP 异质。</td>
+<td>按五亚组分别 vs 对照，校正组成并比交集。</td>
+<td><strong>总体 → 亚型</strong>，图2依赖图1提出的组成问题。</td>
+</tr>
+<tr>
+<td>图1／2 → Table 2</td>
+<td>千级差异太宽，不能直接叫 cryptic／TDP-43 靶标。</td>
+<td>按未注释、患者方向、效应幅度收紧到 30 个严格候选。</td>
+<td><strong>筛选</strong>，不是任意选几个例子。</td>
+</tr>
+<tr>
+<td>Table 2 → long-read／CLIP／KD／AD</td>
+<td>30 个候选是否是真实转录本，是否更像 TDP-43 特异变化？</td>
+<td>分别检查结构存在、结合线索、扰动趋势、跨疾病普遍性。</td>
+<td><strong>不同性质的交叉核对</strong>；每个数据类型的结论不能相互代替。</td>
+</tr>
+<tr>
+<td>宽阈值清单 → 图3a–g</td>
+<td>严格 &gt;10% 门槛会漏掉已知、真实但被 bulk 稀释的小效应事件。</td>
+<td>放宽到 2,996 个后，先统计同基因的 52／24 个重合，再收紧到 17 个跨研究同坐标事件，画潜在转录本／肽后果。</td>
+<td><strong>另一轮候选识别</strong>；同基因与同一连接是两级证据，17 不应被写成 30 的简单子集。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-005-section-G">G｜本文哪些话只能写到证据所到之处</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>易被过度压缩的结论</th>
+<th>本文确实测到</th>
+<th>仍不能声称</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“FTLD–TDP 有 1,818 个细胞内剪接异常”</td>
+<td>整块组织未校正组成时 1,818 个事件；加入估计组成后 96 个达同阈值。</td>
+<td>未校正事件全是细胞内调节；校正后 96 个全由 TDP-43 直接造成。</td>
+</tr>
+<tr>
+<td>“C9orf72 亚型剪接最多”</td>
+<td>在同一模型与阈值下，C9 组校正后有 810 事件／529 clusters，多于其余亚组。</td>
+<td>每位 C9 患者病情最严重，或某一细胞类型必有相同事件量。</td>
+</tr>
+<tr>
+<td>“30 个新 cryptic 都是 TDP-43 靶标”</td>
+<td>30 是严格筛选候选；16 基因有脑长读长支持；部分有结合或扰动线索；其中 16 个在 MayoRNAseq AD 颞叶数据也显著。</td>
+<td>30 个都由 TDP-43 核丢失直接驱动，或已证明有蛋白新肽；也不能把 MayoRNAseq 的 16 个写成六套 AD 数据均重复。</td>
+</tr>
+<tr>
+<td>“17 个标志物已验证”</td>
+<td>17 个 junction 与已有 TDP-43 研究精确坐标重合，多数在本 bulk 组织里的 ΔPSI&lt;0.04；图3预测潜在蛋白结构。</td>
+<td>这些已具有经验证的临床灵敏度／特异度或液体检测性能。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>核对范围</strong>：依据出版社 PDF 摘要、完整 Results、Fig. 1–3 图注、Table 1–2 和正文引用的补充材料。没有复算 LeafCutter、长读长或肽预测；摘要与 Results／Table 1 的计数冲突原样保留，不用推测消解。</p></article>
+      </section>
+      <section class="paper-panel" id="paper-H-006" data-paper="H-006" hidden>
+        <div class="article-topline"><span class="eyebrow">PAPER DOSSIER / H-006</span><span class="source-tag">沈提供</span></div>
+        <h2 class="paper-title">H-006｜Baughn：从 STMN2 误加工机制到 RNA 纠正的五级证据</h2>
+        <div class="paper-actions"><span>自足式拆解 · 已重写待逐项复核</span><a href="file:///Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/4_artifact/3_document/H-006_Baughn_%E8%87%AA%E8%B6%B3%E5%BC%8F%E8%AE%BA%E6%96%87%E6%8B%86%E8%A7%A3_v3.md" target="_blank" rel="noopener">打开 Markdown 档案 ↗</a></div>
+        <div class="figure-navigation"><div class="rail-heading"><span>档案结构</span><small>可直接跳到章节或主图</small></div><div class="figure-list"><a class="section-jump" href="#H-006-section-A"><b>A</b><span>先建立读这篇论文所需的对象</span></a><a class="section-jump" href="#H-006-section-B"><b>B</b><span>实验体系、比较组和读数单位</span></a><a class="section-jump" href="#H-006-section-C"><b>C</b><span>Results 原文是怎样一步一步推进的</span></a><a class="section-jump" href="#H-006-section-D"><b>D</b><span>三个容易被混在一起的因果问题</span></a><a class="section-jump" href="#H-006-section-E"><b>E</b><span>逐图拆开：每个 panel 把哪一块证据补上</span></a><a class="section-jump" href="#H-006-section-F"><b>F</b><span>五图之间到底是怎样连接的</span></a><a class="section-jump" href="#H-006-section-G"><b>G</b><span>读完此文，哪些结论有证据，哪些仍是未知</span></a><span class="fig-break">逐图直达</span><a class="fig-jump" href="#H-006-fig-1" aria-label="跳到 H-006 Fig. 1"><span>FIG</span><b>01</b></a><a class="fig-jump" href="#H-006-fig-2" aria-label="跳到 H-006 Fig. 2"><span>FIG</span><b>02</b></a><a class="fig-jump" href="#H-006-fig-3" aria-label="跳到 H-006 Fig. 3"><span>FIG</span><b>03</b></a><a class="fig-jump" href="#H-006-fig-4" aria-label="跳到 H-006 Fig. 4"><span>FIG</span><b>04</b></a><a class="fig-jump" href="#H-006-fig-5" aria-label="跳到 H-006 Fig. 5"><span>FIG</span><b>05</b></a></div></div>
+        <article class="dossier-body">
+<p><strong>原文</strong>：Baughn MW 等，<em>Mechanism of STMN2 cryptic splice/polyadenylation and its correction for TDP-43 proteinopathies</em>，<em>Science</em> 379:1140–1149（2023），<a href="https://doi.org/10.1126/science.abq5622">DOI</a>。本档案以 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10148063/">PMC 作者稿全文</a>及<a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-004_paper_template_split/1_asset/H-006_Baughn_2023_PMC.html">本地作者稿</a>的 Results、图注和正文所述补图为依据；未把作者稿图页序冒充 Science 出版版页码。</p>
+<h2 id="H-006-section-A">A｜先建立读这篇论文所需的对象</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>对象</th>
+<th>在这里究竟是什么</th>
+<th>为什么决定后面的实验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TDP-43 与 TARDBP</td>
+<td>TARDBP 基因编码 RNA 结合蛋白 TDP-43。正常情况下，TDP-43 在细胞核内结合一部分前体 RNA；ALS／FTD 的 TDP-43 蛋白病理可伴核内功能丧失。本文以降低 TARDBP／TDP-43 或改变其结合位点模拟这种功能缺失的一部分。</td>
+<td>“TDP-43 下降”是实验操作；不能直接等同每位 ALS 患者的完整病理。</td>
+</tr>
+<tr>
+<td>STMN2／stathmin-2</td>
+<td>人 STMN2 基因经正常剪接形成可编码完整 stathmin-2 的 RNA。stathmin-2 与运动神经元轴突生长、再生有关。</td>
+<td>论文测的是 STMN2 RNA 加工、蛋白量及相关细胞功能，不是全转录组发现研究。</td>
+</tr>
+<tr>
+<td>exon 2a 与 cryptic 加工</td>
+<td>人 STMN2 第一内含子中有通常被抑制的隐匿外显子 2a。TDP-43 功能下降时，RNA 可以从正常 exon 1 接到 exon 2a，并在该区域附近提前加 poly(A) 尾，形成截短 RNA，减少能编码完整蛋白的全长 RNA。</td>
+<td>后面所有干预都想阻止这个错误 RNA 加工入口，让转录继续形成全长 RNA。</td>
+</tr>
+<tr>
+<td>GU-rich 结合区</td>
+<td>exon 2a 的隐匿剪接受体与 poly(A) 位点之间，有 24 碱基、含三个 GUGUGU 模体的 TDP-43 结合区域；原文引用 iCLIP 将其定位在第一内含子起点下游约 5.6 kb。</td>
+<td>作者先问：TDP-43 在这里的局部占据，是否足以挡住错误加工？</td>
+</tr>
+<tr>
+<td>两种用途不同的 ASO</td>
+<td>ASO 是与指定 RNA 序列互补结合的短链反义寡核苷酸。作者先用<strong>降解型 TARDBP ASO</strong> 降低 TDP-43，制造功能缺失条件；随后用经化学修饰、以改变剪接而非降解 STMN2 为目的的 <strong>rescue ASO（rASO）</strong> 遮挡 exon 2a 区域。</td>
+<td>同一实验里“使疾病相关缺陷出现”和“尝试纠正 STMN2”的 ASO 作用方向相反；不能把第二种 rASO 误解成继续压低 STMN2。</td>
+</tr>
+<tr>
+<td>三种不同的“恢复”</td>
+<td>分子恢复＝全长 RNA 和 stathmin-2 蛋白回升；细胞功能恢复＝培养的运动神经元轴突再生和溶酶体运输改善；体内靶标纠正＝给小鼠中枢 rASO 后脑／脊髓 RNA、蛋白改变。</td>
+<td>Fig. 3、4、5 分别对应这些层级；任一层级都不能自动替代下一层。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>论文从哪里起步</strong>：此前已知 TDP-43 缺失与 STMN2 截短 RNA 有关，但“为何该位置会被错误使用、如何具体阻断、阻断后能否在相关细胞和体内起作用”还需要实验拆开。作者围绕同一个位点按机制、模型、局部屏蔽、细胞功能、体内递送推进。这里的“机制”不是一句通路名，而是对 GU 位点、剪接受体、poly(A) 信号分别动手，观察哪种改动真正改变 RNA 结局。（引言；Results 第一至末节）</p>
+<h2 id="H-006-section-B">B｜实验体系、比较组和读数单位</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>体系</th>
+<th>原文如何操作和设对照</th>
+<th>真正测量什么</th>
+<th>此体系能／不能回答什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1 人 SH-SY5Y 神经母细胞瘤系，位点编辑</td>
+<td>把一条 STMN2 等位基因的 24 bp GU 区换成可结合 MS2 coat protein（MCP）的 19 bp MS2 aptamer。aptamer 是人工 RNA 结合结构，作用是在原 GU 位置给 MCP 一个固定“落点”。与未编辑细胞比，再在 MS2 位点分别锚定 MCP、缺少正常 RNA 识别结构域的 MCP–TDP-43ΔRRM，并与未诱导状态比。</td>
+<td>qRT-PCR 测全长、截短 STMN2 和 TARDBP RNA；生物读数来自独立处理的细胞孔。</td>
+<td>检验原结合区域必要性以及局部 RNA 占据是否足以抑制误加工；不是病人组织。</td>
+</tr>
+<tr>
+<td>B2 人 SH-SY5Y 细胞，两个隐匿元件分别编辑</td>
+<td>一组把 exon 2a 的 3′ splice acceptor 变为失活序列；另一组把第一个提前 poly(A) 信号 ATTAAA 改为 AGGAAA。各自再用 siRNA 降低 TARDBP，与对照 siRNA 比。</td>
+<td>全长和 exon 1→2a 截短 RNA。</td>
+<td>区分该剪接受体和<strong>这个特定近端</strong> poly(A) 信号对误加工的作用；不能说所有下游加尾位点均已删除。</td>
+</tr>
+<tr>
+<td>B3 小鼠 N2A 神经母细胞瘤系中的人源片段移植</td>
+<td>普通鼠 Stmn2 与插入约 3.2 kb 人 STMN2 第一内含子片段（含 exon 2a、GU→MS2）的细胞比；分别看单、双等位基因插入以及 MCP 锚定。</td>
+<td>鼠 exon 1→人 exon 2a 的嵌合截短 RNA、鼠全长 Stmn2 RNA／蛋白。</td>
+<td>证明这段人序列能把误加工带入鼠基因；此处是<strong>培养细胞</strong>，不是 Fig. 5 给药小鼠。</td>
+</tr>
+<tr>
+<td>B4 阻挡位置和 rASO 筛选</td>
+<td>TARDBP 双等位 N352S 的 SH-SY5Y 细胞已有部分 TDP-43 功能缺失。dCasRx 是失去切割能力、仍能结合 RNA 的 Cas13 蛋白；每条 guide RNA 通过互补配对把它带到 STMN2 前体 RNA 的一个指定位置。作者用 11 条 guide 覆盖 353 bp 的 cryptic 区域，逐位置测试；随后另合成覆盖这一区域的 250 条候选 rescue ASO（rASO）并筛选。</td>
+<td>每种靶位对应的截短与全长 STMN2 RNA 量，部分条件还测蛋白。</td>
+<td>这两轮是<strong>寻找可阻挡位置和候选分子</strong>，并非在病人身上测试 261 种疗法；给 Fig. 3 的五条候选 rASO 一个实验来源，主要证据位于补图 S2–S3。</td>
+</tr>
+<tr>
+<td>B5 人 iPSC 来源运动神经元</td>
+<td>iPSC 是可在体外诱导为神经元的人多能干细胞。先用能经 RNase H 路径降解 TARDBP RNA 的 ASO 降低 TDP-43，再给以空间遮挡方式修改 STMN2 加工的 rASO；设正常细胞和无效／对照 ASO。</td>
+<td>Fig. 3 测 RNA、蛋白；Fig. 4 在微流控室测切断后轴突再生和轴突中溶酶体运动。</td>
+<td>疾病相关的人细胞中检验分子与功能救援；培养体系不能替代人体结局。</td>
+</tr>
+<tr>
+<td>B6 两种不同人源化鼠背景</td>
+<td>先在含正常人 exon 2a 的 HumExon2a 小鼠原代神经元中试 TDP-43 依赖性（补图 S6）；Fig. 5 给药则用另建的 HumΔGU 鼠，插入含 exon 2a 但 GU 区已换成 MS2 的人片段，使该位点即使正常 TDP-43 存在也持续误加工。</td>
+<td>原代神经元 RNA；Fig. 5 中 2 月龄鼠脑室给药后皮质／脊髓 RNA 和脊髓蛋白。</td>
+<td>前者建立人序列的 TDP-43 依赖性；后者提供稳定可测的体内干预靶标。两种鼠不能混成一种，也不能当作 ALS 临床疗效模型。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>分母提示</strong>：Fig. 3 免疫印迹每一条泳道／点对应独立分化并接受 ASO 处理的神经元培养；Fig. 4 轴突再生每条件至少 450 条轴突，溶酶体运输每条件量化三个独立分化的微流控室；Fig. 5 蛋白印迹每一点对应一只小鼠。轴突数不是患者数，培养室数也不是被量化的溶酶体数。（Fig. 3–5 图注）</p>
+<h2 id="H-006-section-C">C｜Results 原文是怎样一步一步推进的</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>原文结果单元／位置</th>
+<th>前一单元留下的问题</th>
+<th>作者实际做的判别</th>
+<th>得到什么，如何导向下一单元</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>A GU-motif confers TDP-43 binding-dependent maturation of stathmin-2 pre-mRNA</em>；Fig. 1A–B</td>
+<td>已知 TDP-43 能结合附近，但这段序列是否真正有保护作用？</td>
+<td>在 TDP-43 仍正常时只替换一条等位基因的 GU 区。</td>
+<td>全长 RNA 约减少一半并出现截短 RNA；局部结合区域具有必要性，随后问保护靠 TDP-43 特殊结构还是“占住这里”。</td>
+</tr>
+<tr>
+<td><em>TDP-43 binding sterically blocks cryptic splicing and polyadenylation of STMN2</em>；Fig. 1C–F</td>
+<td>失去 GU 区造成异常，但仅凭编辑不能区分局部物理遮挡与更复杂招募。</td>
+<td>把不具原 RNA 识别能力的 TDP-43ΔRRM 经 MCP 锚回 MS2；另只锚 MCP。</td>
+<td>两者都使截短 RNA 约降 90%，全长恢复，TARDBP RNA 不变；局部占据足以提供保护，因此再问错误加工的哪一个元件是关键入口。</td>
+</tr>
+<tr>
+<td><em>Genomic disruption of exon 2a cryptic splice site protects against misprocessing</em>；Fig. 1G–I</td>
+<td>exon 2a 的 3′ 剪接受体与近端 poly(A) 信号相距约 203 bp，哪一处启动错误结果？</td>
+<td>在 TDP-43 被压低后，分别看剪接受体失活或首个 poly(A) 信号失活能否保护全长 RNA。</td>
+<td>剪接受体失活可保护；首个 poly(A) 信号失活未保护，因为仍有可用的下游加尾位点。随后问这一人类局部序列为什么在普通小鼠不可直接测试。</td>
+</tr>
+<tr>
+<td><em>Cryptic human STMN2 splice and pA sites induce misprocessing of murine Stmn2</em>；Fig. 2</td>
+<td>正常小鼠 Stmn2 对 TDP-43 降低不出现相同表型。</td>
+<td>将人第一内含子局部片段放入鼠基因，看错误加工是否随片段转移。</td>
+<td>移植后出现嵌合截短 RNA，MCP 可逆转，建立序列依赖性；下一步寻找能在未编辑人细胞中局部阻挡的工具。</td>
+</tr>
+<tr>
+<td><em>Targeting of dCasRx blocks misprocessing of STMN2 pre-mRNA</em> 与 <em>Antisense oligonucleotide suppression of STMN2 pre-mRNA misprocessing</em>；补图 S2–S3</td>
+<td>MCP/MS2 是遗传工程证明，普通未编辑细胞没有人工 MS2 落点。</td>
+<td>用 dCasRx–guide 定位与化学修饰的 rASO 覆盖 cryptic 区域，按截短／全长 RNA 筛位置。</td>
+<td>并非所有位置都有效，有些会更糟；筛得后续主图使用的 rASO。此桥梁让 Fig. 3 的干预选择有来源。</td>
+</tr>
+<tr>
+<td><em>Antisense oligonucleotide suppression of STMN2 pre-mRNA misprocessing</em> 接 <em>rASOs restore axonal regeneration capacity in TDP-43 deficient motor neurons</em>；Fig. 3</td>
+<td>候选 rASO 在疾病相关细胞、TDP-43 仍不足时能否救回目标？</td>
+<td>TARDBP ASO 先降低 TDP-43，再滴定 5 个候选 rASO。</td>
+<td>rASO-5 把全长 RNA 从正常约 30% 提到约 86%，蛋白接近正常；下一张图必须直接测细胞功能。</td>
+</tr>
+<tr>
+<td><em>rASOs restore axonal regeneration capacity in TDP-43 deficient motor neurons</em>；Fig. 4</td>
+<td>RNA／蛋白回升是否伴与 STMN2 有关的功能改变？</td>
+<td>微流控轴突切断后计再生，另追踪活细胞轴突溶酶体。</td>
+<td>rASO 在 TDP-43 仍降低时改善两个读数；还需确认中枢组织能否接触到干预并响应。</td>
+</tr>
+<tr>
+<td><em>rASO-mediated restoration of Stmn2 pre-mRNA processing in the mammalian CNS</em>；补图 S6–S7、Fig. 5</td>
+<td>普通小鼠没有可比较的 human exon 2a 应答，且细胞培养不回答体内递送。</td>
+<td>先验证 HumExon2a 对 TDP-43 降低敏感；另用持续误加工的 HumΔGU 鼠脑室注射 rASO。</td>
+<td>皮质／脊髓截短 RNA 降、全长增，脊髓蛋白回升；终点仍是靶标加工，不是 ALS 病程获救。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-006-section-D">D｜三个容易被混在一起的因果问题</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>哪个对照真正区分它</th>
+<th>作者数据支持到哪里</th>
+<th>不能从中推出什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TDP-43 的局部结合是否必要？</td>
+<td>TDP-43 水平正常、仅把一条 STMN2 等位基因 GU 区换成 MS2。</td>
+<td>该等位基因不再得到正常保护，整细胞全长 RNA 约减半。</td>
+<td>不能因为这一实验就说所有 TDP-43 相关 RNA 都靠相同的位阻机制。</td>
+</tr>
+<tr>
+<td>保护是 RNA 局部占据，还是必须有 TDP-43 特殊识别结构？</td>
+<td>同一 MS2 编辑背景分别锚 MCP–TDP-43ΔRRM 和 MCP 单独蛋白。</td>
+<td>MCP 单独即可明显抑制截短 RNA；作者据此提出局部空间位阻。</td>
+<td>没有排除所有蛋白间接效应，也没有证明患者体内天然 TDP-43 只靠位阻。</td>
+</tr>
+<tr>
+<td>“剪接”和“加尾”哪一环先可被阻断？</td>
+<td>分别破坏 cryptic 3′ splice acceptor 与<strong>第一个</strong> poly(A) 信号，再降低 TDP-43。</td>
+<td>前者保护全长 RNA，后者不保护；近端信号失活后截短 RNA 仍被加 poly(A) 尾。</td>
+<td>不能写成“polyadenylation 不存在／不重要”；原文在后续内含子找到 39 个典型 AATAAA 与 22 个 ATTAAA 候选信号，具体替代位点未逐一功能验证。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-006-section-E">E｜逐图拆开：每个 panel 把哪一块证据补上</h2>
+<h3 id="H-006-fig-1">Fig. 1｜先把人 STMN2 的错误加工入口找出来</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel</th>
+<th>输入与比较，读数是什么</th>
+<th>实际观察</th>
+<th>这一步在论证中的位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1A–B</td>
+<td>SH-SY5Y 的一条 STMN2 等位基因：24 bp GU→19 bp MS2；与野生型相比，qRT-PCR 分别测全长、截短 RNA。</td>
+<td>TDP-43 仍在，然而全长 RNA 减少约 50%，截短 RNA 增加。</td>
+<td>排除“必须先把全细胞 TDP-43 降低才可能误加工”；定位原位点必要性。</td>
+</tr>
+<tr>
+<td>1C–F</td>
+<td>在已编辑的 MS2 RNA 上诱导 MCP–TDP-43ΔRRM 或 MCP 单独结合；D 测截短 STMN2，E 测全长 STMN2，F 测内源 TARDBP RNA。</td>
+<td>两种锚定均使截短 RNA 约降 90%，全长大幅恢复，TARDBP RNA 未随之改变。</td>
+<td>比较“锚回一个 RNA 结合蛋白”和“锚回 TDP-43 一部分”；MCP 单独有效支持位阻解释。</td>
+</tr>
+<tr>
+<td>1G</td>
+<td>野生型人细胞降低 TDP-43 至起始约 30%，测全长／截短 STMN2。</td>
+<td>全长约降 85%，出现 cryptic RNA。</td>
+<td>设立两种元件编辑的阳性对照：通常 TDP-43 缺失会导致什么。</td>
+</tr>
+<tr>
+<td>1H</td>
+<td>两条等位基因的 3′ cryptic splice acceptor 均失活后再降低 TDP-43。</td>
+<td>全长 RNA 无显著下降，隐匿剪接／加尾被阻断。</td>
+<td>给剪接受体一个必要性检验。</td>
+</tr>
+<tr>
+<td>1I</td>
+<td>两条等位基因首个 poly(A) 信号 ATTAAA→AGGAAA 后再降低 TDP-43。</td>
+<td>全长仍明显减少，exon 1→2a RNA 仍形成且加尾。</td>
+<td><strong>只否定首个近端信号是唯一不可替代入口</strong>；不能否定下游 poly(A) 位点。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>读完 Fig. 1 才能问下一题</strong>：如果错加工需要人类 exon 2a 附近的这段序列，普通小鼠是否具备相同元件？原文说人鼠编码 RNA 高度相似，但鼠第一内含子局部调控序列不保守；因此 Fig. 2 不是重复 Fig. 1，而是给后续模型建立必要条件。（Fig. 1 图注；Results 前两节）</p>
+<h3 id="H-006-fig-2">Fig. 2｜普通鼠为何不能直接承载人 STMN2 机制</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel</th>
+<th>具体比较和读数</th>
+<th>实际观察</th>
+<th>推论边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2A</td>
+<td>野生型鼠 N2A 细胞降低 TDP-43 后测原生 Stmn2。</td>
+<td>原生鼠 Stmn2 没出现人类相同的 TDP-43 依赖误加工。</td>
+<td>鼠阴性不推翻人细胞现象；它提示物种调控区差异。</td>
+</tr>
+<tr>
+<td>2B</td>
+<td>在 N2A 的 Stmn2 第一内含子插入约 3.2 kb 人内含子片段，含 human exon 2a；其中 GU 位点已换成 MS2。</td>
+<td>形成单等位或双等位人源化细胞克隆。</td>
+<td>这是构建说明，不是临床样本或给药鼠。</td>
+</tr>
+<tr>
+<td>2C–F</td>
+<td>比较未插入、一条／两条等位基因插入的全长鼠 RNA、鼠 exon 1→人 exon 2a 截短 RNA及 stathmin-2 蛋白。</td>
+<td>插入后出现嵌合截短 RNA，全长 RNA 与蛋白随受影响等位基因数下降。</td>
+<td>证明该人序列可把错误加工现象转移到鼠基因；含 MS2 的构建有意去掉天然 TDP-43 保护。</td>
+</tr>
+<tr>
+<td>2G</td>
+<td>在上述人源化 N2A 细胞的 MS2 位点锚 MCP。</td>
+<td>全长鼠 Stmn2 RNA 得到恢复。</td>
+<td>与 Fig. 1 的局部占据结果相互支持；仍属细胞模型。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>主图间不能省略的桥梁：补图 S2–S3。</strong> Fig. 1 的 MS2/MCP 需要改造基因，不会自然存在于患者细胞；Fig. 2 仍在改造过的鼠细胞里。作者于是改用不切 RNA 的 dCasRx，在人 TARDBP N352S/N352S 细胞里把 11 条 guide 铺在 353 bp cryptic 区域：覆盖剪接受体、GU 位点附近或 poly(A) 信号的部分 guide 使截短 RNA 最多降低约 70%，但另两条 guide 进一步压低正常 STMN2。<strong>因此“结合到 RNA”本身并不必然有益，位置决定方向。</strong>接着作者筛了 250 条不以降解目标 RNA 为目的、而以阻挡加工为目的的 rASO；筛出的候选使全长 RNA 和蛋白回升。Fig. 3 使用这些候选，不是凭空选择“五条 ASO”。（Results <em>Targeting of dCasRx…</em> 与 <em>Antisense oligonucleotide suppression…</em>；Fig. S2–S3 正文描述）</p>
+<h3 id="H-006-fig-3">Fig. 3｜在人运动神经元中证明分子层面的纠正</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel</th>
+<th>具体操作与检测</th>
+<th>原文结果</th>
+<th>它没有回答的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3A</td>
+<td>标出 human exon 2a、TDP-43 结合区与五条代表性 rASO 所覆盖的位置。</td>
+<td>提供 RNA 局部屏蔽的靶区图，不是结果数值。</td>
+<td>位点图本身不能证明 rASO 有效。</td>
+</tr>
+<tr>
+<td>3B–C</td>
+<td>iPSC 来源运动神经元先用 TARDBP 降解型 ASO 降 TDP-43，再给 rASO；qRT-PCR 分别测全长和截短 STMN2，以 TFRC RNA 作内参。</td>
+<td>无 rASO 时全长只剩正常约 30%，截短 RNA 增；rASO-5 剂量反应使全长平均回升到正常约 86%，截短 RNA 几乎逆转。</td>
+<td>RNA 回升不直接等于蛋白回升或轴突可工作。</td>
+</tr>
+<tr>
+<td>3D</td>
+<td>比较对照、TDP-43 下降、再给 rASO-3／4／5 的蛋白印迹；同时看 TDP-43 与 stathmin-2。</td>
+<td>TDP-43 下降后 stathmin-2 低于检出限；候选 rASO 可把蛋白拉回。</td>
+<td>干预不需要先把 TDP-43 本身修好，但仍要问功能。</td>
+</tr>
+<tr>
+<td>3E–F</td>
+<td>对 rASO-5 做蛋白印迹与量化，附 25%／50% 对照样本上样量以检查抗体信号范围；每点是一份独立培养。</td>
+<td>stathmin-2 蛋白接近正常 TDP-43 对照神经元。</td>
+<td>这是培养神经元蛋白终点；Fig. 4 才测轴突。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="H-006-fig-4">Fig. 4｜同一纠正策略是否改变真实的细胞功能读数</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel</th>
+<th>实验如何运行；比较谁</th>
+<th>作者观察到什么</th>
+<th>可得出的准确结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4A</td>
+<td>人 iPSC 运动神经元在微流控室培养；细胞体一侧加入 TARDBP ASO，待 TDP-43 下降后加入 rASO，机械切断穿过微沟槽的轴突，再观察重长。</td>
+<td>时间线使 rASO 干预发生于 TDP-43 降低的背景。</td>
+<td>不是给 ALS 患者治疗，也不是自然病程终点。</td>
+</tr>
+<tr>
+<td>4B</td>
+<td>切断后 36 小时染 stathmin-2 与 NF-H，比较对照、TDP-43 下降、TDP-43 下降＋rASO 的远端轴突。</td>
+<td>TDP-43 降低使轴突 stathmin-2 和再生减少；rASO 使轴突蛋白与再生景象恢复。另以直接 STMN2 ASO 降低蛋白作功能参照。</td>
+<td>TDP-43 影响许多基因，但选择性救 STMN2 后改善轴突，为 STMN2 参与表型提供强证据。</td>
+</tr>
+<tr>
+<td>4C–E</td>
+<td>每条件至少 450 条轴突：计算相对于对照恢复的轴突比例、离切断处各距离的轴突密度、密度曲线下面积。</td>
+<td>rASO 处理后恢复轴突数与密度接近对照；直接 STMN2 降低几乎消除再生。补图 S4 另见残存约 25% 蛋白即可支持一定再生。</td>
+<td>这些是培养细胞损伤后再生指标；“接近对照”不是动物运动能力复原。</td>
+</tr>
+<tr>
+<td>4F–H</td>
+<td>另一组活细胞成像追踪轴突溶酶体，观察轨迹并计算运动比例；每条件三个独立分化微流控室。</td>
+<td>对照约 71% 溶酶体运动，STMN2 或 TDP-43 降低后约 50%，TDP-43 仍下降但加 rASO 后约 64%（原文 P=0.028）。</td>
+<td>与轴突再生并列的第二个细胞功能读数；仍不是临床运动功能。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>图外但属于本结果单元</strong>：作者还在补图 S5 比较突触电镜结构。整体突触形态若干指标未显示异常，但一些 TDP-43／STMN2 不足的突触有较多 presynaptic active zone 电子致密物，rASO 处理后这类突触比例回到对照。这个读数与 Fig. 4 的两项主功能数据性质不同，不能拿它取代再生或运输结果。（Results Fig. 4 后段）</p>
+<h3 id="H-006-fig-5">Fig. 5｜先弄清是哪种鼠，再读体内 rASO 结果</h3>
+<p><strong>Fig. 5 前的模型判断</strong>：作者先造 HumExon2a 鼠，把 394 bp 人 exon 2a 及上下游序列放进鼠 Stmn2 内含子。其杂合原代皮质神经元在 TDP-43 被降约 85% 时，来自人源化等位基因的全长 RNA 几乎消失，总 Stmn2 约减半，并出现鼠 exon 1→人 exon 2a 加尾 RNA（补图 S6）。把此等位基因放入 TDP-43 Q331K 鼠后，因该模型未失去核内 TDP-43，至 12 月龄也未见这条 cryptic RNA 或额外病程恶化（补图 S7）。这说明“有 TDP-43 突变”与“核内 TDP-43 功能丧失”不能混写。Fig. 5 真正给药用<strong>另一个</strong> HumΔGU 等位基因：插入较长的 3.2 kb 人片段，GU 位点换成 MS2，使正常 TDP-43 无法在此提供保护、持续产生截短 RNA。（Results <em>rASO-mediated restoration…</em>）</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>panel</th>
+<th>样本、处理和准确读数</th>
+<th>原文实际结果</th>
+<th>推断边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5A</td>
+<td>示意 HumΔGU 人源片段和基因编辑所得鼠系。</td>
+<td>两个 founder line 获得此类等位基因。</td>
+<td>示意图不是给药效果。</td>
+</tr>
+<tr>
+<td>5B–D</td>
+<td>未给药 HumΔGU/+ 杂合鼠 vs 野生型同窝鼠：B 全长鼠 Stmn2 RNA，C 鼠 exon 1→人 exon 2a 截短 RNA，D 鼠 Tardbp RNA。</td>
+<td>杂合鼠全长约为 WT 50%，持续产生截短 RNA，但 Tardbp RNA 维持正常；杂合鼠成熟且无明显神经症状。纯合鼠至断奶的存活显著减少，原文称约 80% 下降。</td>
+<td>这是人为去除 GU 结合位点造成的表型，不是自然 TDP-43 核丢失病程；纯合发育存活结果也不是 rASO 治疗结果。</td>
+</tr>
+<tr>
+<td>5E–H</td>
+<td>对 2 月龄 HumΔGU/+ 鼠脑室（ICV）注射三种 rASO；E／F 分别测皮质／脊髓截短 RNA，G／H 分别测两组织全长 RNA。</td>
+<td>三种 rASO 可减少 cryptic RNA；rASO-5 一次给药两周后，皮质／脊髓 exon 2a 包含分别约减 50%／35%。rASO-4、5 使全长明显回升；rASO-5 两次给药时，皮质／脊髓全长 RNA 分别增约 53%／45%，截短分别减约 55%／40%。</td>
+<td>脑和脊髓分开测，不能以皮质效果代替脊髓；百分比有各自原文比较基准，不是“治愈率”。</td>
+</tr>
+<tr>
+<td>5I–J</td>
+<td>脊髓蛋白印迹及每鼠量化：比较 PBS、rASO、WT，并设置 WT 蛋白 25%／50% 上样量。</td>
+<td>两次 ICV rASO-5 后，脊髓 stathmin-2 蛋白达到 WT 正常水平的近 80%。</td>
+<td>证明体内中枢靶标蛋白回升；Fig. 5 未量化运动表现、ALS 病程或给药后存活救援。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-006-section-F">F｜五图之间到底是怎样连接的</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>从 → 到</th>
+<th>前一步留下的具体缺口</th>
+<th>后一步怎样填</th>
+<th>关系性质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fig. 1 → Fig. 2</td>
+<td>已在人基因找到结合区和剪接受体，但常用鼠基因不具相同调控序列。</td>
+<td>在鼠细胞基因内插入人片段，看误加工能否随序列出现。</td>
+<td>机制检验 → 物种转移；Fig. 2 依赖 Fig. 1 定位。</td>
+</tr>
+<tr>
+<td>Fig. 1 → 补图 S2–S3 → Fig. 3</td>
+<td>MS2/MCP 锚定要求预先基因编辑，不能直接用于普通人神经元。</td>
+<td>先用 dCasRx 与 250 条 rASO 寻找有效屏蔽位置，再在人 iPSC 运动神经元检验候选。</td>
+<td>从人工机制工具到可直接作用 RNA 的干预工具；筛选桥梁不能省。</td>
+</tr>
+<tr>
+<td>Fig. 3 → Fig. 4</td>
+<td>RNA／蛋白回升可能没有功能后果。</td>
+<td>在相同 TDP-43 降低背景测轴突再生和溶酶体运输。</td>
+<td>分子终点 → 培养细胞功能终点；是递进。</td>
+</tr>
+<tr>
+<td>Fig. 2／补图 S6 → Fig. 5</td>
+<td>普通鼠没有人 cryptic exon 应答；培养神经元不能告诉中枢递送是否有效。</td>
+<td>分别确证正常人源 exon 2a 的 TDP-43 依赖性，并在稳定误加工的 HumΔGU 鼠脑室给 rASO。</td>
+<td>模型前提 → 体内靶标检验。</td>
+</tr>
+<tr>
+<td>Fig. 4 与 Fig. 5</td>
+<td>两图用相关干预，但终点不同。</td>
+<td>Fig. 4 给培养神经元功能证据；Fig. 5 给脑／脊髓 RNA 和蛋白证据。</td>
+<td>两条外推维度并列；Fig. 5 <strong>没有</strong>重复 Fig. 4 的功能终点。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="H-006-section-G">G｜读完此文，哪些结论有证据，哪些仍是未知</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>可核对的作者数据</th>
+<th>这允许怎样表述</th>
+<th>不能跨过的边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GU 区替换在 TDP-43 正常时造成误加工；MCP 单独锚定约抑制 90% 截短 RNA。</td>
+<td>这个人 STMN2 位点的局部 RNA 占据可抑制 cryptic 加工，支持位阻机制。</td>
+<td>不等于所有 TDP-43 病理效应都可被 STMN2 局部屏蔽逆转。</td>
+</tr>
+<tr>
+<td>剪接受体失活保护全长 RNA；首个 poly(A) 信号失活不保护，截短 RNA 仍有 poly(A)。</td>
+<td>剪接受体是此体系中必要的可干预入口；首个近端加尾信号不是唯一出路。</td>
+<td>不能说 poly(A) 无关，或作者已逐一验证所有下游替代位点。</td>
+</tr>
+<tr>
+<td>人运动神经元全长 RNA 30%→86%、蛋白从未检出至接近正常；轴突再生和运输相应改善。</td>
+<td>在培养人运动神经元中，局部 rASO 纠正伴随两类细胞功能改善，即使 TDP-43 继续下降。</td>
+<td>没有人体安全性、剂量、疾病进展或临床疗效数据。</td>
+</tr>
+<tr>
+<td>HumΔGU 鼠 ICV 后皮质／脊髓目标 RNA 改变，脊髓蛋白近 80% WT。</td>
+<td>在这个人为持续误加工的人源化位点，rASO 可在哺乳动物 CNS 达到分子靶标纠正。</td>
+<td>不能写成 ALS 模型存活获救；纯合鼠断奶存活降低是模型基线，并非给药结局。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>核对范围</strong>：本档案逐项依据 PMC 作者稿的 Results、Fig. 1–5 图注及正文明确记载的补图 S2–S7 结果；未重新分析原始 qPCR、免疫印迹、轴突图像或小鼠数据，也未核对 Science 出版版与作者稿的排版差异。</p></article>
+      </section></div><div class="footer">T-004 逐篇修订中</div></main>
+  </div>
+  <script>
+    (() => {
+      const buttons = [...document.querySelectorAll('.paper-button')];
+      const panels = [...document.querySelectorAll('.paper-panel')];
+      const known = new Set(buttons.map(button => button.dataset.target));
+      function show(code, preserveScroll = false) {
+        if (!known.has(code)) code = 'S-001';
+        buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.target === code)));
+        panels.forEach(panel => panel.hidden = panel.dataset.paper !== code);
+        document.title = `${code} · P015 ALS 论文结构档案`;
+        if (!preserveScroll) window.scrollTo({top:0, behavior:'instant'});
+      }
+      buttons.forEach(button => button.addEventListener('click', () => {
+        const code = button.dataset.target;
+        history.replaceState(null, '', `#${code}`);
+        show(code);
+      }));
+      window.addEventListener('hashchange', () => {
+        const fragment = decodeURIComponent(location.hash.slice(1));
+        const code = fragment.match(/^(S-\d{3}|H-\d{3})/)?.[1] || 'S-001';
+        const pointsInsidePaper = /-(?:fig-\d+|section-[A-G])$/.test(fragment);
+        show(code, pointsInsidePaper);
+        if (pointsInsidePaper) requestAnimationFrame(() => document.getElementById(fragment)?.scrollIntoView({block:'start'}));
+      });
+      const initial = decodeURIComponent(location.hash.slice(1));
+      show(initial.match(/^(S-\d{3}|H-\d{3})/)?.[1] || 'S-001', true);
+      if (/-(?:fig-\d+|section-[A-G])$/.test(initial)) {
+        requestAnimationFrame(() => document.getElementById(initial)?.scrollIntoView({block:'start'}));
+      }
+    })();
+  </script>
+</body>
+</html>

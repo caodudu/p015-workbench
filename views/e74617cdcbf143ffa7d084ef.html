@@ -1,0 +1,104 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015_两版研究结构与分析路径_v4</title><base href="/p015-workbench/files/3_phase_digestion/G-005_version_positioning/T-006_version_positioning/4_artifact/3_document/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P-015 两版研究结构与分析路径</h1>
+<p>核对日期：2026-09-23。本文是 T-006 的当前阅读入口，直接解释<strong>旧 Word 稿与较新 Overleaf 稿各自在做什么研究</strong>。T-001 只用于确认项目背景和用户角色；下面的分析单元来自两份稿件原文、Overleaf 图文件。Word 段落号 <code>Pxxx</code> 是按正文顺序生成的定位号；Overleaf 使用源文件行号。</p>
+<h2>先知道这项研究在问什么</h2>
+<p>这项工作研究 C9orf72 相关 ALS/FTD 患者的前额叶。稿件把六名供体分成 Control、TDPneg、TDPhigh，每组两名；后两个组以脑组织中 pTDP-43 病理水平区分。前期已发表的多组学研究主要看各类细胞的基因表达和染色质；这项未发表的长读长工作想把问题推进到<strong>RNA 转录本的具体形式</strong>：同一个基因是否换了剪接方式或 3′ 末端，这些变化集中在哪些细胞类型，是否与 pTDP-43 病理程度有关。测序主力是单核长读长 cDNA；稿件还写了组织层面的 direct RNA，拟用于核对转录本末端并观察 RNA 修饰。六名供体与前期大队列的逐人对应尚无表可核。[Word P027～P028、P034、P143～P154；Overleaf Results 4；Methods 6～22]</p>
+<p>下面把“<strong>稿件报告</strong>”与“<strong>已经核实</strong>”分开。结果句和图号说明作者当时打算如何讲论文；目前 T-006 没有分析代码、输出表或完整图版，不能把稿件中的数值当成独立复核结果。“<strong>为什么做</strong>”若是从相邻文字推出来的，会标作<strong>推断</strong>。</p>
+<h2>第一份：Word 主理人推进的分析</h2>
+<p><strong>它的研究链条：先知道读到了哪些细胞和完整转录本 → 比较三组中哪些转录本变了 → 把变化拆成剪接与 3′ 末端 → 尝试用 direct RNA 和修饰信号解释。</strong> 这是一份已写入大量结果句、但后半部还混有备忘录的稿件。文件属性记录 <code>Wang, Hsiao-Lin</code>，不能仅凭属性判断每项分析实际由谁运行。</p>
+<h3>W1 先建可比较的细胞图谱</h3>
+<ul>
+<li><strong>为什么做（稿件明示）：</strong> 后续要说某一种转录本在哪类脑细胞中改变，必须先识别每个细胞核属于哪一类，并检查六名供体的数据质量是否可比。</li>
+<li><strong>做法：</strong> 六供体的长读长基因计数进入 Seurat；按基因数、UMI、线粒体比例等过滤，聚类并用细胞标志基因注释。[Word P034、P148]</li>
+<li><strong>报告了什么：</strong> 稿件写总计 34,197 个核，常规 QC 后 15,996 个；去除小簇和无法明确注释的核后，把 15,828 个核称为 <code>REFERENCE</code>。它列出兴奋性/抑制性神经元、少突胶质细胞、星形胶质细胞、小胶质细胞等。指向 Figure 1A/B、Supplementary Figure 1。[P034]</li>
+<li><strong>到什么程度：</strong> 有完整结果与方法文字；没有接收到逐供体核数表、QC 原始输出或所引补充图的完整图版。<code>TDPneg-1</code> 和 <code>TDPhigh-1</code> 被写作质量较低，但不能仅据此认定它们就是会议里说的 rRNA 高的两个样本。</li>
+</ul>
+<h3>W2 尝试把 QC 淘汰的细胞核找回来</h3>
+<ul>
+<li><strong>为什么做（稿件明示）：</strong> 严格 QC 可能把含有疾病相关异常剪接的核也删掉，稿件举了 STMN2 隐匿外显子的例子；如果只看“好核”，后续疾病信号可能被低估。[P035]</li>
+<li><strong>做法：</strong> 用 W1 的高质量核当参照，为被过滤的核预测细胞类型，按预测分数筛选。[P035、P149]</li>
+<li><strong>报告了什么：</strong> 8,393 个被过滤的核得到可用细胞类型标签，称为 <code>INFERRED</code>；稿件引用 Supplementary Figure 2，并在正文写着图中还应补一条阈值线。[P035]</li>
+<li><strong>到什么程度：</strong> 有结果叙述；未见 mapping 输出和 Supplementary Figure 2 成套图。这里的“找回来”是为分析保留部分信息，不是样本补测或验证这些核一定可靠。</li>
+</ul>
+<h3>W3 建立这批脑样本自己的转录本目录</h3>
+<ul>
+<li><strong>为什么做（稿件明示）：</strong> 现有注释可能漏掉患者脑组织中的转录本形式；要比较剪接和 RNA 末端，先得知道有哪些完整形式。[P028、P038]</li>
+<li><strong>做法：</strong> 合并六名供体的长读长读数，用 IsoQuant 从头组装转录本；用 SQANTI3 按与参考注释的关系分类，包括参考匹配、5′/3′ 末端变化和剪接变化。[P038、P041、P146～P147]</li>
+<li><strong>报告了什么：</strong> 稿件主要在 Figure 1C 表示结构类别；没有在这一节给出可追溯的完整目录文件。[P038、P041]</li>
+<li><strong>到什么程度：</strong> 方法和类别解释较完整，但本项目包中没有组装 GTF、SQANTI3 输出或运行日志。</li>
+</ul>
+<h3>W4 找出哪些转录本在不同病理组、不同细胞类型中变化</h3>
+<ul>
+<li><strong>为什么做（稿件明示）：</strong> 要把长读长的价值从“看到很多新形式”推进到“疾病相关的形式在哪些细胞里改变”。[P039]</li>
+<li><strong>做法：</strong> 每核统计异构体，按供体×细胞类型汇总后做组间比较；正文写 DESeq2、校正显著性、效应大小和 direct RNA 读数支持等筛选条件。[P039～P040、P150]</li>
+<li><strong>报告了什么：</strong> 写到 7,401 个差异表达/使用的转录本，涉及 4,683 个蛋白编码基因；其中 TDPhigh 对 TDPneg 一侧的变化被叙述为远多于 Control 对 TDPneg。引用 Figure 1D/E。[P040]</li>
+<li><strong>到什么程度：</strong> 有结果数字，但没有差异表、设计矩阵和代码。文中交替使用“差异表达/使用”，这两种统计问题是否被同一套判定规则覆盖尚不清楚。</li>
+</ul>
+<h3>W5 比较“早一组变化”和“病理更重一组变化”是什么类型</h3>
+<ul>
+<li><strong>为什么做（稿件明示）：</strong> 项目想区分仅有 C9orf72 扩增时就出现的变化，与 pTDP-43 病理更重时出现的变化；还要看哪类细胞承受这些变化。[P043～P047]</li>
+<li><strong>做法：</strong> 分别比较 Control–TDPneg、TDPneg–TDPhigh，统计可变剪接和不同 3′ 末端的转录本，并拆到细胞类型。[P043～P047]</li>
+<li><strong>报告了什么：</strong> 第一组比较写 82 个剪接变化、69 个 3′ 末端变化，引用 Figure 1F；第二组比较写 1,967 个剪接变化、1,867 个 3′ 末端变化，引用 Figure 2D；细胞类型分布引用 Figure 2E/G。稿件倾向把前者讲成 C9 相关，后者讲成 pTDP-43 相关。[P043、P046～P047]</li>
+<li><strong>到什么程度：</strong> 这些是横断面组间比较的稿件解释，不能直接证明同一患者随时间经历该顺序，或证明变化分别由 C9 与 TDP-43 单独造成。稿件自己提醒：cDNA 的 5′ 端可能有技术性不完整，因此较聚焦 3′ 端。[P044]</li>
+</ul>
+<h3>W6 问变化是否汇聚到同一批生物功能</h3>
+<ul>
+<li><strong>为什么做（稿件明示）：</strong> 只有许多差异转录本，还不能说明这些变化之间有什么共同主题；稿件尝试用功能富集把它们组织起来。[P051]</li>
+<li><strong>做法：</strong> 比较两组差异转录本所对应基因的通路，方法写 gprofiler2、GO/KEGG/Reactome 等。[P051、P158]</li>
+<li><strong>报告了什么：</strong> 正文提到剪接体相关基因在部分细胞类型和两种比较中出现，另提到蛋白酶体相关富集；文中并未形成统一、完整的富集结果章节。[P051、P062、P109～P116]</li>
+<li><strong>到什么程度：</strong> 文首把 alt-3′ GO 图列为待补；P049 只有半句，P105 又写“Maybe just keep alt3′ GO”。这里可以看出主理人正在寻找故事线，但没有可用的完整富集表与定稿图。</li>
+</ul>
+<h3>W7 把 3′ 末端变化推进到 APA，并用 direct RNA 检查</h3>
+<ul>
+<li><strong>为什么做（明示 + 推断）：</strong> W5 已看到很多 3′ 末端变化；稿件想知道这些末端落在编码区还是 3′UTR，是否可能改变蛋白或 RNA 调控，并用另一种不依赖 cDNA 逆转录的测序方式支持 PAS 选择。[P081、P087～P096；后半句由前后文推断]</li>
+<li><strong>做法：</strong> 将替代多聚腺苷酸化（APA）位点相对终止密码子定位，比较候选替代 PAS 与常规 PAS 的 direct RNA 读数比例，并尝试把模式分组。[P090、P092～P096、P152～P154]</li>
+<li><strong>报告了什么：</strong> 稿件称较早比较中相关事件少，TDPhigh 一侧更多；写到 1,692、1,732、1,314 等不同口径的计数，以及三种 PAS 使用模式。段落引用 Fig. C/D/E，但这些图号没有完整图注。[P090、P092、P095～P096]</li>
+<li><strong>到什么程度：</strong> 这一段混有未写完的句子（P087、P094）和不同分母/集合；不能把几个计数拼成同一条已核实统计链。图稿里可见 APA 面板，但还不能可靠判定每个面板与上述数值一一对应。</li>
+</ul>
+<h3>W8 探索 RNA 修饰能否解释剪接或 PAS 变化</h3>
+<ul>
+<li><strong>为什么做（稿件明示）：</strong> 既然有 direct RNA，稿件想观察 m6A 等修饰在新旧 PAS、剪接位点附近是否不同，试探它们是否参与末端选择或剪接。[P074、P098、P154、P157]</li>
+<li><strong>做法：</strong> direct RNA 修饰 basecalling；围绕 PAS 和 3′ 剪接位点画修饰信号曲线。[P098、P154、P157]</li>
+<li><strong>报告了什么：</strong> PAS 段一方面写“替代/常规 PAS 周围总体无显著差异”，另一方面写替代 PAS 周围 m6A 比例较高，并在结尾说修饰没有显著贡献；引用 Fig. F/G。[P098]</li>
+<li><strong>到什么程度：</strong> 同一段里有观察、推测和否定性结语，统计对象与口径没有交代清楚；3′ 剪接位点 m6A 部分主要还是问题句与文献线索（P074～P075、P118～P125）。不能把它归为已经证实的机制。</li>
+</ul>
+<p><strong>Word 阶段图件的真实边界：</strong> 正文有 Figure 1、Figure 2 和多处 Fig. C–G 的引用，但 DOCX 内只写了 Figure 1、Supplementary Figure 1 的图注。DOCX 内嵌的两张图片位于后部文献笔记，显示 C9 RNA 与核仁相关的显微图，不是本研究 Figure 1/2 的完整结果图。T-001 收到的图截图及 Overleaf ZIP 中的组合图应分别作为图稿核对，不能倒填成 Word 已完成的正式图版。</p>
+<h2>第二份：Overleaf 主理人推进的分析</h2>
+<p><strong>它的研究链条有两层，必须分开看。第一层是已经写入 Results/Methods 的内容；第二层是主文件与 <code>plan_ver1.tex</code> 中准备扩展的故事。</strong> 从文件不能确定由谁实际运行了各项分析。尤其是 Results 的大段文字与 Word 相同，不能把它自动算成新主理人重做的结果。</p>
+<h3>O1 已写结果：仍从细胞图谱和转录本目录开始</h3>
+<ul>
+<li><strong>为什么做：</strong> 新故事仍要建立六供体的细胞类型与长读长转录本基础，否则后续无法讨论细胞类型特异的异常 RNA。[Results 2～15]</li>
+<li><strong>做法/报告：</strong> <code>Results.tex</code> 第 4、6、11、13、15、17、19～20 行依次写 QC/细胞类型、被过滤核的 reference mapping、从头组装、差异转录本总量/类别、Control–TDPneg 的早期剪接与 3′ 端变化。方法文件给出 cDNA 处理、IsoQuant/SQANTI3、Seurat 等步骤。[Methods 9～30]</li>
+<li><strong>图与状态：</strong> Results 引 Figure 1A–F、Supplementary Figure 1/2。包内 <code>fig1.png</code> 的 A–G 面板实际显示流程图、UMAP、细胞标志、样本分布和转录本统计/结构类别；但源码没有把它插入主稿，也没有完整图注。上述 Results 前七个主要段落与 Word 的对应段落在规范化后完全相同；它们是<strong>新稿保留的旧结果文字</strong>，不是新分析完成的独立证据。</li>
+</ul>
+<h3>O2 新增方法：用供体×细胞类型的 PSI 找异常外显子</h3>
+<ul>
+<li><strong>为什么做（稿件明示）：</strong> 主文件计划特别关注隐匿外显子；方法试图在每组只有两名供体、长读长覆盖不均的情况下，从旧版“差异转录本”推进到“具体哪个外显子异常包含”。[Methods 32～42]</li>
+<li><strong>做法：</strong> 先按供体和细胞类型计算外显子包含比例（PSI），三组两两比较；用数值不等式挑出上升的外显子，再与参考注释相交，把未注释的外显子标成候选异常事件。方法明说此处<strong>不做正式统计检验</strong>。[Methods 38～42]</li>
+<li><strong>结果/状态：</strong> 没有与这套新规则对应的结果表或已写 Results 小节。<code>Results.tex</code> 第 13 行仍保留 Word 体系的 DESeq2/padj 差异异构体判定；两者可能针对不同分析问题，但文稿没有解释它们如何衔接。不能把 O2 的候选规则当成 O1 那些结果数字的计算依据。</li>
+</ul>
+<h3>O3 计划中的关键转向：量化“哪类细胞失去了 TDP-43 功能”</h3>
+<ul>
+<li><strong>为什么做（主文件明示）：</strong> 病理分组反映组织层面的 pTDP-43 水平，但单核测序里没有逐细胞核的 TDP-43 蛋白测量；作者想构造细胞类型层面的<strong>功能受损指标</strong>，让后续 APA/剪接变化能与 TDP-43 功能状态相联系。[Research_report 311～314]</li>
+<li><strong>设计：</strong> 计划合用三类长读长线索：已知隐匿外显子的出现比例、<code>TARDBP</code> 自调控 PAS 使用、外部 CLIP 已定义的 TDP-43 事件；只在三类读数一致、覆盖足够时给某细胞类型一个排序。[Research_report 325～535]</li>
+<li><strong>结果/状态：</strong> 这里连示例数字都注明是 illustrative；没有对应测算表或 Results 正文。它是一个<strong>详细设计的研究节点</strong>，不能说已建成 TDP-43 功能轴。</li>
+</ul>
+<h3>O4 计划中的主体：从“哪里变了”追到“为什么变、有什么后果”</h3>
+<ul>
+<li><strong>为什么做（由主文件的研究问题明示）：</strong> 不满足于列差异转录本；想检验异常剪接、APA、隐匿外显子和修饰是否由不同调控因素驱动，并可能影响 RNA 稳定性或蛋白功能。[Research_report 80～82、138～253]</li>
+<li><strong>设计：</strong> 先画各病理组的转录本使用/剪接/APA 全景；再看 APA 位点附近 TDP-43 结合、其他 RNA 结合蛋白、染色质和 poly(A) 尾；单独分析隐匿外显子、内含子保留、RNA 修饰；最后预测 RNA 稳定性、蛋白截短或结构域变化。[Research_report 537～724]</li>
+<li><strong>图与状态：</strong> 主文件提出应展示的数量、对照和图形，但这些章节标为 <code>Results Plan</code>、<code>Result section outlines</code>；实际 <code>Results.tex</code> 只到 O1。包内 <code>fig2.png</code> 有 TDP-43 peak/3′ 端附近的图，<code>fig3-01.png</code> 有细胞类型 GO 点图，另外还有 <code>Fig1_v1.jpg</code>、<code>Fig2_v1.jpg</code>、<code>Fig3_v1.jpg</code> 等组合草图。它们说明有人制作过图面板，<strong>但无对应数据表、运行记录、正文结果和正式图号映射</strong>，不能据图文件反推整套机制分析已经完成。</li>
+</ul>
+<h3>O5 独立长计划：比主稿更宽的候选分析清单</h3>
+<p><code>plan_ver1.tex</code> 从 General QC、异构体目录、每核定量和细胞类型差异筛选开始，后续细列 cryptic exon、ALE、APA、diff-PSI、TDP-43 motif/CLIP、修饰，再延伸到 RNA 稳定性、运输、蛋白功能和局部翻译。前四项旁有勾号；这是<strong>计划文件内的标记</strong>，没有对应验收记录。它也没有被主稿 <code>\input</code>，故不能并入 O1 已写结果。[plan_ver1 1～838]</p>
+<p><strong>Overleaf 图件的真实边界：</strong> <code>Fig1_v1.jpg</code> 的画面顶部实际写着“Figure 2”，且与 <code>fig1.png</code> 的 A–G 面板不是同一版式；<code>Fig2_v1.jpg</code> 以 APA/direct RNA/修饰为主，<code>fig2.png</code> 则是另一组 TDP-43 peak 相关面板；<code>Fig3_v1.jpg</code> 是剪接/修饰等未整理完的组合图。主稿没有 <code>\includegraphics</code> 调用，也没有完整图注。这里存在多个图稿方向，但<strong>无法仅凭文件名判断顺序、作者或正式编号</strong>。</p>
+<h2>把两条研究链放回项目历史</h2>
+<p>Word 主理人已把“长读长发现转录本变化，尤其在病理更重组出现更多剪接/APA变化，并尝试用 direct RNA 与修饰解释”写成一条初步结果故事。这个故事有数字和图号，也有缺图、断句、未统一的计数以及未经核对的因果解释。</p>
+<p>Overleaf 主理人保留了这条故事<strong>前半部</strong>的结果文字，同时设计了一条更复杂的路径：先建细胞类型的 TDP-43 功能轴，再检验 APA、隐匿外显子、内含子保留和功能后果。它解决的是“应该怎样把项目讲得更有机制和层次”的组织问题；目前文件不能证明这些新节点都已经运行并得到结果。<code>Results.tex</code> 比 Word 的实际结果叙述范围更短，计划范围却大得多。</p>
+<p>所以当下真实状态不是“新版替代旧版”，也不是“只有一个尚未整理的完整结果包”。更准确的是：<strong>旧稿有一批尚需核验的结果主张；新稿保存其前段，另有一套宽大的分析设计和若干图稿，但缺少把每个设计节点与运行结果、正式图件连起来的证据。</strong> 是否重跑、由谁做、哪些旧结果后来被认为不可用，仍需交接记录、分析表和代码才能判断。</p>
+<h2>本文使用的原件</h2>
+<ul>
+<li><a href="/p015-workbench/views/dbb9b0fc4929d21b4d69a521.html">Word 原件</a>：本任务 A-008；段落定位沿用 T-003 的正文顺序编号。</li>
+<li>Overleaf <a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/Sections/Results.tex">Results</a>、<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/Sections/Methods.tex">Methods</a>、<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/Research_report.tex">主文件</a>、<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/plan_ver1.tex">独立计划</a>：本任务 A-010、A-011、A-009、A-012。</li>
+<li>Overleaf 图件：<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/Figures/fig1.png">fig1.png</a>、<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/Figures/fig2.png">fig2.png</a>、<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/fig3-01.png">fig3-01.png</a>、<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/Figures/Fig1_v1.jpg">Fig1_v1.jpg</a>、<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/Figures/Fig2_v1.jpg">Fig2_v1.jpg</a>、<a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/overleaf_2026-09-22_ALSAS_PNAS_052926/Figures/Fig3_v1.jpg">Fig3_v1.jpg</a>。图件按画面内容检查，未把文件名当成正式图号。</li>
+<li><a href="/p015-workbench/files/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/Wang-pTDP-43%20levels%20correlate%20with%20cell%20type%E2%80%93specific%20molecular%20alterations%20in%20the%20prefrontal%20cortex%20of%20C9orf72%20ALS-FTD%20patients-2025-Proceedings%20of%20the%20National%20Academy%20of%20Sciences.pdf">已发表的前期论文</a>：本任务 A-020；只作研究背景，不当作当前稿件版本。</li>
+</ul></main></body></html>

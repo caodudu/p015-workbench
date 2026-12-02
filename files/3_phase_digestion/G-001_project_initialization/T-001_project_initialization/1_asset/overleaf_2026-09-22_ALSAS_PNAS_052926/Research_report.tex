@@ -1,0 +1,744 @@
+\documentclass[9pt,twocolumn,twoside]{pnas-new}
+% Use the lineno option to display guide line numbers if required.
+
+\articletype{CLASSIFICATION}%%%% Article topic/classification
+
+\templatetype{pnasresearcharticle} % Choose template
+% {pnasresearcharticle} = Template for a two-column research article
+% {pnasmathematics} %= Template for a one-column mathematics article
+% {pnasinvited} %= Template for a PNAS invited submission
+\usepackage{pifont}
+\usepackage{threeparttable}
+\usepackage{tabularx}
+\usepackage{soul}
+\usepackage{xcolor}
+
+\newcommand{\rednote}[1]{\textcolor{red}{#1}}
+
+\setlength{\parindent}{0pt}
+
+
+\begin{document}
+
+
+\title{High levels of frontal cortical pTDP-43 cause extensive cell type specific alternative splicing and alternative polyadenylation in C9orf72 ALS/FTD}
+
+% Use letters for affiliations, numbers to show equal authorship (if applicable) and to indicate the corresponding author
+\author[1,2]{Hsiao-Lin V. Wang}
+\author[2,3,4]{Marla Gearing}
+\author[2,3]{Jonathan D. Glass}
+\author[1,2]{Victor G. Corces}
+
+\affil[1]{Department of Human Genetics}
+\affil[2]{Emory Center for Neurodegenerative Diseases}
+\affil[3]{Department of Neurology}
+\affil[4]{4Department of Pathology and Laboratory Medicine, Emory University School of Medicine,Atlanta, GA 30322}
+
+% Please give the surname of the lead author for the running footer
+\leadauthor{Lead author last name}
+
+% Please add a significance statement to explain the relevance of your work
+\significancestatement{Authors must submit a significance statement between 50 and 120 words in length about the significance of their research paper written at a level understandable to an undergraduate educated scientist outside their field of speciality. The primary goal of the significance statement is to explain the relevance of the work in broad context to a broad readership. If submitting a Direct Submission, please add a significance statement to explain the relevance of your work. Brief Reports do not publish with a significance statement, and should be omitted for this article type.}
+
+% Please include corresponding author, author contribution and author declaration information
+\authorcontributions{Please provide details of author contributions here.}
+\authordeclaration{Please declare any competing interests here.}
+\equalauthors{\textsuperscript{1}A.O.(Author One) contributed equally to this work with A.T. (Author Two) (remove if not applicable).}
+\correspondingauthor{\textsuperscript{2}To whom correspondence should be addressed. E-mail: author.two\@email.com}
+
+% At least three keywords are required at submission. Please provide three to five keywords, separated by the pipe symbol.
+\keywords{Keyword 1 $|$ Keyword 2 $|$ Keyword 3 $|$ ...}
+
+\begin{abstract}
+Please provide an abstract of no more than 250 words in a single paragraph. Abstracts should explain to the general reader the major contributions of the article. References in the abstract must be cited in full within the abstract itself and cited in the text.
+\end{abstract}
+
+\dates{This manuscript was compiled on \today}
+\doi{\url{www.pnas.org/cgi/doi/10.1073/pnas.XXXXXXXXXX}}
+
+
+\maketitle
+\thispagestyle{firststyle}
+\ifthenelse{\boolean{shortarticle}}{\ifthenelse{\boolean{singlecolumn}}{\abscontentformatted}{\abscontent}}{}
+
+\Firstpage
+
+%The \Firstpage command is used to format the first page text column size. The same size will be maintained for subsequent paragraph until the \Endparasplit or \Parasplit command is encountered.
+
+Amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) are debilitating neurodegenerative disorders that result in the progressive degeneration of neurons in the brain and spinal cord. Although they manifest with distinct clinical symptoms, ALS and FTD share overlapping genetic, clinical, and pathological features \cite{hardiman2017amyotrophiclateral,warren2013frontotemporal}, suggesting a potential link between the two conditions. A key genetic factor linking both disorders is a G4C2 repeat expansion in the C9orf72 gene \cite{dejesus2011expanded}. Patients with this repeat expansion can present with either ALS, FTD, or both. \rednote{Pineda et al. found that cell-type-specific alterations across ALS and FTLD are conserved within the same brain region, including the prefrontal cortex. And C9orf72 repeat expansion acts upstream of a shared late-stage cortical degeneration program rather than defining most end-stage neuronal expression changes \cite{pineda2024single}.} To explore the molecular changes in the frontal cortex of C9orf72 ALS/FTD patients, we recently compared brain tissue from these individuals with healthy controls using short read single nucleus multiomics analysis \cite{wang2025ptdp}. \rednote{To distinguish early stage molecular changes directly related to C9orf72 (why do we want to know that) from late stage terminal program,} We specifically grouped the C9orf72 samples based on the levels of frontal cortical phosphorylated TDP-43 (pTDP-43) to stage disease progression and sequential cascade of molecular alterations that take place in different cortical cell types, which have not been reported before. Specifically, we found early disease associated with molecular dysregulation such as microglial dysfunction and activation of the complement system, which become more pronounced as pTDP-43 aggregates accumulated. Additionally, a reduction in cortical projection neurons expressing CUX2/LAMP5 was evident early on and became more pronounced with increased pTDP-43 levels. Late-stage alterations included changes in chromatin accessibility in oligodendrocytes, microglia, and astrocytes, high numbers of premature oligodendrocytes, and elevated levels of the noncoding RNA NEAT1 in both astrocytes and neurons. These results highlight key molecular events in major cell types within the frontal cortex of C9orf72 ALS/FTD patients, shedding light on the mechanisms driving disease progression and the role of pTDP-43 accumulation in neurodegeneration across different stages \rednote{(do we want to emphasize on the difference between c9 impact and pTDP-43 impact OR early stage driver and late-stage downstream program) } of the disease. 
+
+A major limitation of our recent single-cell multiomics study \cite{wang2025ptdp} and other recent studies on ALS/FTD (5-7)  is that the short-read sequencing based single-cell and/or nucleus RNA libraries only capture the 3' or 5' ends of transcripts. This method provides accurate gene counts but offers limited information on RNA splicing or the specific RNA isoforms expressed in each cell. Therefore, it would not detect the dysregulation of alternative splicing and/or RNA processing, which has been shown to be significantly associated with C9orf72 ALS/FTD and pTDP-43 proteinopathy (8-12). Additionally, the standard analysis pipeline only quantifies sequencing reads mapped to transcripts annotated in the human genome, which were primarily derived from healthy tissue annotations. Therefore, to address these limitations, we utilized single-cell long-read transcriptome sequencing (13, 14), to specifically assemble de novo full-length transcriptome that is unique to the frontal cortex from age matched (aging) control and C9orf72 ALS/FTD, and have the ability to compare differential isoform expression at the single cell resolution. Specifically, we employed the Nanopore ONT-cDNA platform (15-17) because it can yield hundreds of millions of reads per flow cell, providing adequate coverage that is essential to conduct quantitative and qualitative comparative analysis of single-cell transcriptomes that is superior to PacBio ScISOr-Seq (18, 19) based methods in terms of throughput. One of the unique features\Parasplit of Nanopore sequencing is that each PCR-amplified cDNA molecule can be directly sequenced after ligating sequencing adapters to both ends of the full-length cDNA, without the need for additional assembly of a circular construct, as required in PacBio-based methods. While Nanopore ONT-cDNA sequencing has some disadvantages compared to PacBio cDNA sequencing, including a higher error rate and shorter read lengths, recent advancements in super-accuracy base calling models, updated chemistries, and error correction algorithms have significantly reduced the error rate of Nanopore sequencing. As a result, the error rates of cDNA sequencing between Nanopore and PacBio have become more comparable (14, 20). Given the high throughput yield that is required to study the full-length transcriptome at single-cell resolution, Nanopore sequencing remains the optimal to address this question. Additionally, to validate and address potential issues arising from reverse transcription during cDNA production, we generated a direct RNA sequencing dataset by sequencing the same set of samples using Nanopore direct RNA sequencing (ONT-dRNA). This independent approach allowed us to validate the de novo assembled transcriptome and investigate the relationship between RNA modifications—unique to ONT-dRNA technology—and the regulation of alternative splicing and RNA 3' end processing. To minimize the error rate associated with ONT-dRNA technology, we specifically employed the latest super high accuracy RNA base calling models and ONT-dRNA chemistry (SQK-RNA004), which utilizes the complementary cDNA strand synthesized during library construction forming the RNA-cDNA hybrids. In this method, the RNA strand is directly sequenced instead of the cDNA strand, with the cDNA acting to stabilize the RNA and enable efficient translocation through the nanopore.
+[the summary/conclusion section at the end of introduction – still missing] Using the cutting-edge method described above, we have uncovered… 
+
+
+\input{Sections/Results}
+
+\Parasplit
+
+\section*{Results Plan}
+
+\textbf{Central question}
+
+How does C9/pTDP-43 progression drive cell-type-specific, stage-associated aberrant transcript isoforms in the frontal cortex of \textit{C9orf72} ALS/FTD patients, and do early- and late-stage isoforms reflect distinct RNA regulatory architectures with different downstream molecular consequences?\\
+
+\textbf{1. Single-nucleus long-read sequencing defines a cell-type-resolved isoform atlas across C9-ALS/FTD staging axis}
+
+
+
+
+\textbf{1.1} Describe the study design and data quality.
+
+To gain single-nucleus resolution of specific isoforms in different stages of C9orf72 disease progression based on the degree of frontal cortical pTDP-43 accumulation, we leverage the single-cell Nanopore RNA-seq approach to profiles more than 34,197 nuclei from six donor samples, 2 in each group in Control, pTDP-43 negative and pTDP-43 high. 
+
+
+\textbf{1.2} Long-Read Sequencing Resolves Full-Length Aberrant Transcripts Across Disease Stages
+
+In this section, we first assemble candidate transcripts from long-read data, then validate them using direct RNA sequencing support and structural feature-based filtering. This workflow helps retain high-confidence transcripts and remove likely artifacts.
+
+\begin{itemize}
+\item Number of canonical and novel transcripts detected in each stage\\
+Show the total number of full-length transcripts identified in control, early-stage, and late-stage samples. Report how many transcripts match known annotations and how many represent novel or aberrant structures.
+\item Structural classification of aberrant transcripts\\
+Summarize the structural composition of aberrant transcripts, such as exon skipping, intron retention, alternative splice donor/acceptor usage, cryptic exons, truncated transcripts, or fusion-like structures if relevant.
+
+\end{itemize}
+
+\textbf{1.3} Single-cell sequencing enables cell-type-specific differential isoform analysis between stages
+
+Single-cell sequencing enables cell-type annotation and allows cell-type-specific differential isoform analysis. This strategy helps to reveal isoform changes that may be masked in bulk analysis.
+
+\begin{itemize}
+    \item Celltype annotation
+\item Celltype-specific differential transcript expression analysis
+\item Celltype-specific differential transcript usage analysis
+
+\end{itemize}
+
+Aberrant isoforms were defined as isoforms with low usage in controls ($<10$\%) but significantly increased usage in disease stages.
+
+\textbf{1.4} Cluster-specific aberrant isoform burden
+
+burden type:
+cryptic exon, apa, intron retention, alternative start
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\textbf{2. TDP-43 Pathology Drives EXTENSIVE Late-Stage splicing dysregulation in neuron C9-ALS/FTD}
+
+
+
+\textbf{2.1} Late-Stage Aberrant Isoforms Are Enriched Near TDP-43 Binding Motifs
+\begin{itemize}
+\item Number and percentage of late-stage aberrant isoforms with nearby TDP-43 binding motifs / peaks.
+\item Comparison of TDP-43 motif enrichment between early- and late-stage aberrant isoforms.
+\item Representative examples of late -stage aberrant isoforms with nearby TDP-43 motifs.
+\end{itemize}
+
+\textbf{2.2} Late-Stage Aberrant Isoforms Recapitulate Events from TDP-43 Knockout Studies
+
+\begin{itemize}
+\item Number of TDP-43 knockout-associated aberrant events found in previous literature recovered in the current dataset.
+\item Comparison of recovered TDP-43 knockout events between early- and late-stage samples.
+\item Representative overlapping events between late-stage aberrant isoforms and prior TDP-43 knockout studies.
+\end{itemize}
+
+\textbf{2.3} TDP-43-Associated Aberrant Isoforms Show Cell-Type- and Cluster-Specific Enrichment
+
+\begin{itemize}
+\item Number of TDP-43-associated aberrant isoforms detected in each annotated cell type.
+\item Comparison of TDP-43-associated aberrant isoform burden between neuronal and glial populations.
+\item Identification of cell types or subclusters significantly enriched for TDP-43-associated aberrant isoforms.
+\item Assessment of whether TDP-43-associated events are broadly distributed across a cell type or concentrated in specific disease-associated subclusters.
+
+\end{itemize}
+
+\textbf{2.4} m6A Modification Distinguishes TDP-43 early/ late Target Aberrant Isoforms
+
+\begin{itemize}
+\item Comparison of m6A modification between TDP-43 target and non-target aberrant isoforms.
+\item Comparison of m6A modification between TDP-43 early and late target aberrant isoforms.
+\item Representative examples showing m6A modification patterns near TDP-43-associated aberrant transcript regions.
+
+\end{itemize}
+
+\textbf{2.5} TDP-43-Associated Aberrant Isoforms Reveal Cryptic Exon and Alu exon inclusion
+
+\begin{itemize}
+\item Number and percentage of TDP-43-associated aberrant isoforms with cryptic exon in early and late stage
+\item Some new aspects on Alu exonization 
+
+\end{itemize}
+
+\textbf{2.6} Mechanistic Features Associated with TDP-43-associated APA Site Choice
+
+Here, we examined whether APA events are associated with local TDP-43 motif architecture, RNA modification. APA events were separated into those with increased versus decreased alternative PAS usage in TDPhigh compared with TDPneg samples. We then tested whether these two groups differ in TDP-43 motif enrichment near the PAS, motif enrichment downstream of the PAS, PAS-to-motif distance, m6A enrichment around alternative versus canonical PAS sites. This analysis will help determine whether sequence context and RNA modification jointly influence APA site selection under reduced nuclear TDP-43 conditions.
+
+\begin{itemize}
+\item Number of APA events with increased versus decreased alternative PAS usage in TDPhigh compared with TDPneg samples.
+\item Comparison of PAS-to-TDP-43 motif distance between APA events with increased versus decreased alternative PAS usage.
+\item m6A enrichment around alternative PAS and canonical PAS sites in late-stage samples.
+\end{itemize}
+
+\textbf{3. TDP-43-Independent RNA dysregulation in early stage}
+Hypothesis 1: early stage RNA dysregulation / modification is paving path for late stage EXTENSIVE impact? 
+Hypothesis 2: 
+
+
+\textbf{4. Splicing dysregulation reshapes functional gene expression}
+
+\rednote{Show late stage RNA dysregulation is causing the ALS/FTD clinical phenotype, and early stage RNA dysregulation / modification is paving path / preparing for it}
+
+\textbf{4.1} Aberrant Isoforms Alter Gene Expression Through Transcript Stability Changes
+
+\begin{itemize}
+\item Putatively unstable aberrant isoforms: increased aberrant isoform usage, decreased total gene expression or decreased canonical isoform expression
+\item Putatively stable aberrant isoforms: increased aberrant isoform usage and increased aberrant isoform expression, with little or no increase in canonical isoform expression
+\item Show how many down-regulated DEGs has an unstable aberrant that's causing the down regulation
+\item Show structural features that possibly explain unstable versus stable aberrant isoforms, such as shorter/longer 3’UTR, premature stop codons, change of m6A modification, polyA length.
+\item Use the model stability prediction score as another level of evidence
+\end{itemize}
+
+\textbf{4.2} Isoform-Level Changes Reveal Functional Gene Disruption Beyond DEGs\\
+Some genes may not be differentially expressed at the total gene level, but their function may still be altered because they produce more aberrant stable isoforms, non-coding isoforms, or loss-of-function isoforms.
+\begin{itemize}
+\item Number of genes with upregulated stable aberrant isoforms but no gene-level differential expression.
+\item Number of aberrant isoforms with predicted non-coding or loss-of-function aberrant isoforms.
+\item Overlap and non-overlap between DEGs and isoform-disrupted genes.
+\item Representative examples of non-DEG genes whose function may be altered by aberrant isoform usage.
+
+\end{itemize}
+
+\textbf{4.3} Expanded DEG Lists Reveal Cell-Type- and Stage-Specific Pathways
+\begin{itemize}
+\item Pathway enrichment using standard DEG lists versus expanded isoform-informed gene lists.
+\item New pathways detected only after adding isoform-disrupted genes.
+Cell-type-specific pathways affected in neurons, astrocytes, oligodendrocytes, microglia, or other annotated cell types.
+\item Differences between early- and late-stage pathway signatures.
+Contribution of TDP-43-associated aberrant isoforms to late-stage gene expression and pathway changes.
+\item Examples of key genes or pathways uncovered only by the expanded DEG approach.
+
+\end{itemize}
+
+\textbf{5. Aberrant Isoforms May impact protein translation and may generate novel peptides}
+
+\textbf{5.1} Identification of Aberrant Isoforms with Noncanonical Open Reading Frames
+\begin{itemize}
+\item Number of aberrant isoforms with predicted noncanonical ORFs.
+\item Number of candidate novel peptides predicted from aberrant isoforms.
+\item Ribo-seq evidence of novel peptides
+\item Overlap with the micropeptide database
+
+\end{itemize}
+
+\textbf{5.2} Altered Protein Features Predicted from Aberrant Isoforms
+
+\begin{itemize}
+\item Number of candidate peptide/protein products with altered signal peptides or localization signals.
+\item Number of candidate products with gained, lost, or disrupted functional domains.
+\item Number of candidate products with altered intrinsically disordered regions.
+\item Representative examples in each celltype and each stage
+
+\end{itemize}
+
+
+
+
+
+
+
+\input{Sections/Methods}
+
+\Parasplit
+
+
+
+
+\matmethods{Please describe your materials and methods here. This can be more than one paragraph, and may contain subsections and equations as required. If your research involved human or animal participants, please identify the institutional review board and/or licensing committee that approved the experiments. Please also include a brief description of your informed consent procedure if your experiments involved human participants.}
+
+\showmatmethods{} % Display the Materials and Methods section
+
+\dataavail{To allow others to replicate and build on work published in PNAS, authors must make materials, data, and associated protocols, including code and scripts, available to readers in a public repository upon publication. Restrictions on full or partial access to these materials and requests for legal, ethical, and logistical (e.g., size) exceptions must be noted at submission. If requested, these materials must be made available to editors and reviewers during submission for the purpose of evaluating the manuscript. A statement detailing sharing plans will be included in the published article as provided within the submission form. Research datasets, whether original or previously published, must be cited in the references as a condition for publication. Please refer to our full \href{https://www.pnas.org/author-center/editorial-and-journal-policies\#materials-and-data-availability}{policy}.}
+
+
+
+\acknow{Please include your acknowledgments here, set in a single paragraph. Please do not include any acknowledgments in the Supporting Information, or anywhere else in the manuscript.}
+
+\showacknow{} % Display the acknowledgments section
+
+\subsection*{Supplementary}
+\begin{itemize}
+    \item ref mapping plot
+\end{itemize}
+
+
+\bibsplit[3]
+%Use \bibsplit to split the references from the body of the text. Value "[3]" represents the number of reference in the left column (Note: Please avoid single column figures & tables on this page.)
+
+
+
+
+
+
+
+\section{Result section outlines}
+
+
+\subsection{1. Construction of a single-nucleus, full-length isoform atlas of the C9orf72 ALS/FTD prefrontal cortex across pTDP-43 disease stages}
+
+
+\begin{itemize}
+\item Introduce samples (6 donors: 2 Control, 2 TDPneg, 2 TDPhigh) used in this study and how disease stages are defined. 
+    \item Introduce the main data types of this study, including the short-read single-cell multiome, single-cell Nanopore cDNA, bulk Nanopore dRNA, RNA modifications (modification types).
+    \item Introduce how cell types are identified, including the reference-mapping rescue of QC-failed nuclei (e.g., STMN2-2A cells). Validate that long-read cell clustering matches short-read clustering.
+    \item Assemble the de novo transcriptome from pseudobulk-pooled cDNA across 6 donors using IsoQuant; confirm assembled isoforms with SQANTI3 QC features (canonical splice site, polyA peak/motif at the end, etc.)  and orthogonal bulk Nanopore dRNA support.
+    \item Identify events in isoforms with SQANTI3, such as reference-matched, alternative start, alternative polyadenylation, exon-skipping, cryptic exon inclusions, intron retentions and other categories. (Cryptic exon, APA, m6a, LINE)
+    % \item TDP43 level per cell type — the cryptic-exon-positive fraction (STMN2-2a, UNC13A, etc.) is a \textit{functional} readout of nuclear TDP-43 loss. Cell types with more cryptic-exon inclusion have lost more functional TDP-43. This is elegant because it's derived from your own long-read data and is a direct functional consequence of TDP-43 loss. 
+    \item TDP43 level per cell type % Requires: amsmath, amssymb, booktabs, enumitem (all standard on Overleaf)
+% Drop into the Results/Methods source; adjust \subsection level to match.
+
+\subsection{A per-cell-type index of nuclear TDP-43 loss of function}
+
+Nuclear TDP-43 protein cannot be measured in a single-nucleus preparation, and \textit{TARDBP} (TAR DNA-binding protein, the gene encoding TDP-43) mRNA is autoregulated, so neither protein level nor transcript abundance can serve as a per-cell-type TDP-43 axis. We therefore quantify \emph{loss of TDP-43 function}
+using three mechanistically independent full-length-read readouts and take their concordance as validation. All numbers in the examples below are illustrative.
+
+\subsubsection*{Notation}
+
+\begin{itemize}[nosep]
+  \item Stages $s \in \{\mathrm{C}, \mathrm{N}, \mathrm{H}\}$: Control, TDPneg, TDPhigh; donors $d \in \{1,\dots,6\}$, two per stage.
+  \item Cell types $k \in \{1,\dots,K\}$, $K = 7$; nuclei $i$, each with cell type $k(i)$ and donor $d(i)$.
+  \item Cryptic-exon panel events $e \in \mathcal{E}$ (Step 1); external TDP-43-dependent events $g \in \mathcal{G}$ (Step 3).
+  \item For nucleus $i$ and event $e$: $m_{i,e}$ = number of full-length molecules \emph{spanning} $e$; $c_{i,e}$ = number of those that are \emph{cryptic}.
+\end{itemize}
+
+%----------------------------------------------------------------------
+\subsubsection*{Step 1. Readout (i): coverage-conditioned cryptic-splicing prevalence and severity}
+
+\paragraph{1a. Panel construction.}
+$\mathcal{E}$ consists of 10--15 validated TDP-43 cryptic exons whose host genes are detected in every population, including glia. Example: neuronal hosts \textit{STMN2} (exon 2a), \textit{UNC13A} (intron-20 cryptic exon), \textit{KALRN}, \textit{CAMK2B}; broadly expressed hosts \textit{HDGFL2}, \textit{PFKP}, \textit{ATG4B}, \textit{GPSM2}, \textit{RAP1GAP}. For each event the \emph{diagnostic region} is the pair of flanking annotated exons plus the intronic segment containing the cryptic exon. A host gene is retained for population $k$ only if it is detected in $\geq 20\%$ of nuclei of type $k$ in Control.
+
+\paragraph{1b. Molecule-level calls (using cDNA).}
+A molecule spans $e$ if its alignment covers both flanking exons of $e$; it is cryptic if it additionally contains the cryptic exon (junction-level match, $\pm 5$~nt tolerance). Molecules that cover only one flank are uninformative
+and are not counted in $m_{i,e}$.
+
+\paragraph{1c. Evaluability (coverage conditioning).}
+Let $m_i = \sum_{e \in \mathcal{E}} m_{i,e}$. Nucleus $i$ is \emph{evaluable} iff $m_i \geq \tau$, with $\tau = 3$. Non-evaluable nuclei are excluded, not scored as negative. The evaluable fraction $f_{k,d} = |\{i : k(i)=k, d(i)=d, m_i \geq \tau\}| / |\{i : k(i)=k, d(i)=d\}|$ is reported for every population; a population with $f_{k,d} < 0.30$ is labeled low-confidence.
+
+\paragraph{1d. Prevalence.}
+Define the nucleus-level indicator
+\[
+  y_i = \mathbb{1}\!\left[\, \textstyle\sum_{e} c_{i,e} \geq 1 \,\right],
+  \qquad i \ \text{evaluable}.
+\]
+Prevalence for population $(k,d)$ is
+\[
+  \hat{\pi}_{k,d} = \frac{\sum_{i \in \mathcal{I}_{k,d}} y_i}{|\mathcal{I}_{k,d}|},
+  \qquad \mathcal{I}_{k,d} = \{ i : k(i)=k,\ d(i)=d,\ m_i \geq \tau \},
+\]
+with a Wilson 95\% interval. Prevalence is the primary quantity because nuclear TDP-43 clearance is close to binary per cell, so the fraction of cells that have lost TDP-43 is the natural population-level measure and is less depth-sensitive than a pooled inclusion ratio.
+
+\paragraph{1e. Severity.}
+Among positive nuclei only, severity is the pooled inclusion ratio
+\[
+  \hat{\psi}_{k,d} =
+  \frac{\sum_{i \in \mathcal{I}^{+}_{k,d}} \sum_{e} c_{i,e}}
+       {\sum_{i \in \mathcal{I}^{+}_{k,d}} \sum_{e} m_{i,e}},
+  \qquad \mathcal{I}^{+}_{k,d} = \{ i \in \mathcal{I}_{k,d} : y_i = 1 \}.
+\]
+Prevalence and severity are reported separately; a single ``level'' would conflate how many cells are affected with how far affected cells have progressed.
+
+\paragraph{1f. Background floor.}
+Control defines the empirical false-positive floor
+$\hat{\pi}^{\mathrm{bg}}_{k} = \tfrac{1}{2}\sum_{d \in \mathrm{C}} \hat{\pi}_{k,d}$
+(mispriming, misassembly, residual annotation error). TDPneg is expected at the floor; if it is not, that is reported as a finding.
+
+\paragraph{1g. Inference.}
+Prevalence is modeled at nucleus level by a binomial GLMM with donor as a random effect and log spanning-molecule count as a depth covariate:
+\[
+  y_i \sim \mathrm{Bernoulli}(\pi_i), \qquad
+  \operatorname{logit}\pi_i = \beta_{k(i)} + \delta_{s(i)} + \gamma \log m_i + u_{d(i)},
+  \qquad u_d \sim \mathcal{N}(0,\sigma_u^2).
+\]
+Cell-type contrasts are Wald tests on $\beta_k - \beta_{k'}$ within stage H.
+Severity is modeled at the (nucleus, event) level by a beta-binomial with event and donor random effects:
+\[
+  c_{i,e} \sim \mathrm{BetaBinomial}(m_{i,e}, \mu_{i,e}, \phi), \qquad
+  \operatorname{logit}\mu_{i,e} = \alpha_{k(i)} + v_e + u_{d(i)}, \qquad i \in \mathcal{I}^{+}.
+\]
+Fallback when the GLMM does not converge: pseudobulk $\hat{\pi}_{k,d}$ per donor and a paired comparison across the two donors per stage.
+
+\paragraph{1h. Depth-independence check.}
+Downsample molecules of the deepest population to the per-nucleus depth
+distribution of the shallowest and recompute $\hat{\pi}$; the ranking must be
+unchanged.
+
+\paragraph{Example (TDPhigh donor 1).}
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Population & Nuclei & Evaluable & Positive & $\hat{\pi}$ & $\hat{\psi}$ \\
+\midrule
+Excitatory neurons & 4{,}200 & 2{,}900 & 810 & 0.28 & 0.25 \\
+Inhibitory neurons & 1{,}800 & 1{,}300 & 190 & 0.15 & 0.40 \\
+Oligodendrocytes & 3{,}000 & 2{,}100 & 95 & 0.045 & 0.12 \\
+Oligodendrocytes, neuronal hosts only & 3{,}000 & 210 & 8 & 0.038 & -- \\
+Excitatory neurons, Control donor 1 & 3{,}500 & 2{,}600 & 12 & 0.005 & -- \\
+\bottomrule
+\end{tabular}
+\end{center}
+The two oligodendrocyte rows show the effect of coverage conditioning ($f = 0.70$ with the broad panel versus $0.07$ with neuronal hosts only); the Control row is the background floor; the inhibitory-neuron row shows why prevalence and severity are kept separate (fewer cells affected, but affected cells further along).
+
+%----------------------------------------------------------------------
+\subsubsection*{Step 2. Readout (ii): \textit{TARDBP} autoregulatory PAS-usage ratio}
+
+\paragraph{2a. Mechanism and definition.}
+TDP-43 binds a GU-rich element in its own 3$'$UTR (the TDP-43 binding region), blocking the proximal polyadenylation site pA1 and forcing read-through to the distal site pA4; the resulting long-3$'$UTR transcript is destabilized. Loss of nuclear TDP-43 makes pA1 accessible and stabilizes the message. The readout is
+therefore a single-gene PAS-usage ratio (PUR),
+\[
+  \mathrm{PUR}_{k,d} = \frac{n^{\mathrm{pA1}}_{k,d}}{n^{\mathrm{pA1}}_{k,d} + n^{\mathrm{pA4}}_{k,d}},
+\]
+where $n^{\mathrm{pA}\cdot}_{k,d}$ counts \textit{TARDBP} molecules in population $(k,d)$ whose 3$'$ end falls within $\pm 25$~nt of the respective
+site. Molecules ending elsewhere are excluded. Because the binding region is GU-rich, internal-priming artifacts at pA1 are unlikely; the standard SQANTI3 internal-priming filter is still applied.
+
+\paragraph{2b. Resolution.}
+\textit{TARDBP} is moderately expressed, so the ratio is computed at
+pseudobulk level per (cell type, donor), requiring
+$n^{\mathrm{pA1}} + n^{\mathrm{pA4}} \geq 200$. The effect is the stage
+difference
+\[
+  \Delta\mathrm{PUR}_{k} = \overline{\mathrm{PUR}}_{k,\mathrm{H}} - \overline{\mathrm{PUR}}_{k,\mathrm{C}},
+\]
+with donor averages; uncertainty from a beta-binomial with donor random
+effect. The bulk dRNA provides an orthogonal, composition-confounded
+confirmation of the direction of the shift.
+
+\paragraph{2c. Housekeeping.}
+\textit{TARDBP} is removed from the genome-wide APA event set in the APA section, since it is now part of the axis.
+
+\paragraph{Example.}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Population & PUR, Control & PUR, TDPhigh & $\Delta\mathrm{PUR}$ \\
+\midrule
+Excitatory neurons & 0.30 & 0.56 & $+0.26$ \\
+Inhibitory neurons & 0.31 & 0.45 & $+0.14$ \\
+Oligodendrocytes & 0.32 & 0.35 & $+0.03$ \\
+Microglia & 0.29 & 0.30 & $+0.01$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The ranking matches readout (i) through a mechanism (PAS choice on a single
+autoregulated transcript) that shares nothing with cryptic-exon derepression.
+
+%----------------------------------------------------------------------
+\subsubsection*{Step 3. Readout (iii): externally defined, CLIP-bound event score}
+
+\paragraph{3a. Event set.}
+$\mathcal{G}$ is defined \emph{without} using the present data: splicing and APA
+events that shift on TDP-43 knockdown in external datasets (e.g.\ iPSC-derived
+neuron knockdown), intersected with TDP-43 iCLIP peaks within $\pm 500$~nt of
+the regulated site. The cryptic-exon panel $\mathcal{E}$ and \textit{TARDBP}
+are removed. Each event $g$ carries a knockdown direction
+$\sigma_g \in \{-1,+1\}$. Illustratively $|\mathcal{G}| \approx 350$.
+
+\paragraph{3b. Per-event oriented shift.}
+For event $g$ and cell type $k$, let $u_{g,k,s}$ be the usage statistic
+(PSI for splicing, PUR for APA) at pseudobulk level in stage $s$, averaged
+over the two donors. The oriented shift and its standardized form are
+\[
+  \Delta_{g,k} = \sigma_g\left(u_{g,k,\mathrm{H}} - u_{g,k,\mathrm{C}}\right), \qquad
+  z_{g,k} = \frac{\Delta_{g,k}}{\widehat{\mathrm{SE}}(\Delta_{g,k})},
+\]
+with the standard error from the beta-binomial fit. An event is evaluable in
+$k$ if its host gene has $\geq 30$ spanning molecules in every donor; let
+$\mathcal{G}_k$ be the evaluable subset.
+
+\paragraph{3c. Aggregate score.}
+\[
+  S_k = \operatorname{median}_{g \in \mathcal{G}_k} z_{g,k}, \qquad
+  F_k = \frac{1}{|\mathcal{G}_k|}\sum_{g \in \mathcal{G}_k} \mathbb{1}[\Delta_{g,k} > 0].
+\]
+Under no TDP-43 effect, $S_k \approx 0$ and $F_k \approx 0.5$. Significance is
+by a null in which $\mathcal{G}$ is replaced by expression-matched, non-CLIP-bound
+events (1{,}000 draws), giving an empirical $p$ for $S_k$.
+
+\paragraph{3d. Why external.}
+Defining $\mathcal{G}$ from the in-house TDPneg$\to$TDPhigh contrast would bias
+it toward events detectable in the population that dominates the pseudobulk,
+building part of the ``consistency'' into the test. If no external set covers
+APA adequately, a leave-one-cell-type-out definition from in-house data is the
+stated fallback.
+
+\paragraph{Example.}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Population & $|\mathcal{G}_k|$ & $S_k$ & $F_k$ \\
+\midrule
+Excitatory neurons & 310 & 0.62 & 0.78 \\
+Inhibitory neurons & 280 & 0.41 & 0.69 \\
+Oligodendrocytes & 240 & 0.15 & 0.55 \\
+Microglia & 150 & 0.04 & 0.51 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%----------------------------------------------------------------------
+\subsubsection*{Step 4. Concordance and definition of the TDP-43 axis}
+
+\paragraph{4a. Rank concordance.}
+Let $r^{(1)}_k, r^{(2)}_k, r^{(3)}_k$ be the ranks of cell type $k$ under
+$\hat{\pi}_{k,\mathrm{H}}$, $\Delta\mathrm{PUR}_k$, and $S_k$ respectively.
+Report pairwise Spearman $\rho$ across the three rankings and Kendall's $W$
+across all three.
+
+\paragraph{4b. Resolution rule.}
+Cell type $k$ is \emph{resolved} iff
+(a) $\max_{a,b}\,|r^{(a)}_k - r^{(b)}_k| \leq 2$ and
+(b) it is not low-confidence under any readout
+(Step 1c; $n < 200$ in Step 2b; $|\mathcal{G}_k| < 100$ in Step 3b).
+Unresolved cell types are reported as such and excluded from the axis rather
+than forced into it.
+
+\paragraph{4c. The axis.}
+For resolved cell types, the TDP-43 loss-of-function axis is the consensus
+ordinal rank $\bar{r}_k = \operatorname{median}(r^{(1)}_k, r^{(2)}_k, r^{(3)}_k)$.
+It is treated as ordinal throughout; no continuous ``TDP-43 level'' is
+claimed.
+
+\paragraph{4d. Circularity firewall.}
+The axis $\bar{r}_k$ is used for non-cryptic readouts only: APA, intron
+retention, and single-molecule splicing--APA coupling. Cryptic-exon analyses
+use the within-cell-type TDPneg$\to$TDPhigh staging contrast instead.
+Readout (iii) is a validation figure and is never the axis for the
+genome-wide differential sections, which test the same class of events.
+
+\paragraph{4e. Reporting.}
+Main panel: cell type $\times$ stage grid of $\hat{\pi}$, $\Delta\mathrm{PUR}$,
+and $S_k$ with the consensus rank. Supplement: per-donor values of every
+quantity, evaluable fractions $f_{k,d}$, the downsampling check, the
+background floor per cell type, and the null distribution for $S_k$. Absence
+of direct protein measurement is stated once in the Discussion as a
+limitation.
+\end{itemize}
+
+\subsection{2.  Landscape of RNA processing alteration across pTDP-43 disease stages  }
+\begin{itemize}
+    \item Report the landscape of genes with altered canonical isoform across stages. 
+    \item Report the landscape of DTU isoforms usage across stages. 
+    \item Report the landscape of differential PSI events (e.g., alterantive polyadenylation, cryptic exon inclusion, exon skipping, intron retention) across stages.
+    \item Report the landscape of contributing events to DTU isoforms across stages. 
+    \item Event co-occurrence analysis of DTU isoforms across stages
+    \item Report the landscape of differential RNA modification (e.g., m6A, I-to-A) across stages. 
+
+
+
+
+    % \item  C9-HRE (CvN) vs pTDP-43 (NvH) attribution to DTU isoform (via DTU) and events (via PSI). 
+
+% Particularly, the events identified by other studies yet without knowing 
+    % \item By comparing NvH, identify the aberrant isoform + PSI analysis to identify differential splice sites or PASs. Analyze the TDP43 peak position and strength around these sites so to investigate TDP-43 binding as a determinant. 
+    % \item Identified aberrant isoforms recapitulate and extend known TDP-43-regulated splicing events
+
+    % \item Overall isoform change (DTU analysis) across stages (different isoform classes changes). Should have a trend that isoforms increase as transition from control to TDPhigh. 
+    % \item     Identify novel alternative isoforms.
+    % \item Which types of isoform increases most during stage transitions, and associate them with C9orf72 or TDP43. 
+    % \item Isolate most changed isoforms during neg to high transition and check TDP43 peak distance and strength around the major differential PSI of each isoform for each isoform type (identifying which isoform types are most affected by TDP43). 
+    % \item Isolate most changed isoforms during neg to high transition and check m6A number in the neighborhood of the major differential PSI of each isoform for each isoform type. (identifying which isoform types are most affected by m6A). 
+
+\end{itemize}
+\subsection{3. APA analysis}
+\begin{itemize}
+    \item Identify cell type-specific APA-induced DTU isoforms and associated genes (NvH vs CvN). Which cell types have the most APA-induced DTU isoforms in NvH and contrast with cell type-specific TDP43 level.
+
+    \item  PAS characteristics:
+    \begin{itemize}
+        \item Sequence strength (Aparent 2) and proximity across all NvH and CvN gained alt-PAS.
+        \item  Sequence strength and proximity of cell type-specific gained alt-PAS. E.g., neurons use distal/strong PAS while glia us proximal/weak PAS.
+    \end{itemize}
+
+    \item TDP43 binding and PAS: 
+    \begin{itemize}
+        \item TDP43 binding proximity and strength around NvH-gained (TDP-43-dependent), CvN-gained (C9-HRE, TDP-43-independent), and unchanged (the control) PAS. %Prediction: NvH-gained show close/characteristic TDP-43 binding, NvH-lost show distal binding, CvN-gained and unchanged show neither. 
+    \end{itemize}
+    \begin{itemize}
+        \item For cell type specific gained alt-PAS in NvH, investigate TDP43 binding proximity and strength. Associate these characteristics with cell type-specific TDP43 level.
+
+    \end{itemize}
+
+    \item  RBP binding and PAS:
+    \begin{itemize}
+        \item NvH vs CvN gained PAS: Test whether GU-rich CstF2 motifs are enriched downstream of NvH-gained PAS (relative to unchanged/lost PAS), and whether these motifs overlap TDP-43 binding sites — the three-way co-occurrence (CstF2 motif + TDP-43 site + gain-upon-loss) that evidences TDP-43↔CstF2 competition. Test whether G-rich hnRNP H motifs are enriched in windows flanking CvN-changed PAS (examine both gained and lost, both directions — hnRNP H direction isn't fixed). Contrast the distinct motif identity (G-rich hnRNP H vs GU-rich TDP-43/CstF2) as the basis for separating the two drivers. 
+% CstF2 motifs enriched downstream of NvH gained PAS (CstF2 promotes PAS) and their overlap with TDP43 binding sites (TDP43 and CstF2 competition)? For CvN gained and lost PAS, are hnRNP H motifs enriched in the flanking windows (C9-HRE sequesters hnRNP H). Take unchanged PAS as control. 
+        \item For cell-type-specific NvH-gained CstF2-motif PAS, test whether the cell types that gain them express higher CstF2 (snRNA-seq). 
+    \end{itemize}
+
+    \item   Chromatin state and PAS: 
+    \begin{itemize}
+        \item For NvH-gained alt-PAS, test whether the proximal-vs-distal choice correlates with gene-body nucleosome occupancy (NucleoATAC) in the inter-PAS region, per cell type, controlling for expression level. For example, distal-PAS gain at genes with \textit{reduced} gene-body occupancy.  Repeat for CvN-gained alt-PAS to test if such association is TDP-43-specific or general.
+        \item Identify which cell types show the strongest chromatin–PAS-choice correlation, and test whether these are the cell types with the greatest chromatin disruption in TDPhigh as established in our prior multiome data (e.g., oligodendrocytes). 
+
+    \end{itemize}
+
+    \item   Co-occurrence of alt-splicing and alt-APA on single molecules: 
+    \begin{itemize}
+        \item Identify coupling events (e.g., cryptic exon) with alt-APA in NvH DTU isoforms. The coupling is stage-dependent: the odds ratio for co-occurrence increases from TDPneg→TDPhigh, and is minimal in CvN.
+        \item Report which cell types show the most coupling (per-event, well-powered cell types: EX, ODC). Within each cell type, show coupling increases TDPneg→TDPhigh (and potential link with cell type specific TDP43 level?). 
+
+
+
+    \end{itemize}
+
+    \item  CR-APA vs UTR-APA analysis:
+    \begin{itemize}
+        \item Check CR/UTR ratio across isoforms of genes and if the ratio changes across TDP43 stages.
+        \item Test the directional prediction that CR-APA gained sites have closer/stronger TDP-43 binding than UTR-APA. (CR-APA gained sites have closer/stronger TDP-43 binding than UTR-APA sites, consistent with TDP-43 strongly repressing intronic/coding cryptic PAS)
+        \item Check cell type-specific CR/UTR ratio (reveal cell type vulnerability) and link to cell type specific TDP43 level. 
+        \item For specific DTU isoform with CR-APA in NvH: NMD-susceptibility (isoformSwitchAnalyzeR + SQANTI3, 50-nt rule on the isoform's own junctions); then, for NMD-escapees only, truncation severity and Pfam-domain loss; For specific DTU isoform with UTR-APA in NvH (e.g., TMEM106B, ELP1, NEFL):  directional 3′UTR length change, and consequences for \textit{both} stability (miRNA/ARE/RBP sites) \textit{and} translation. 
+
+    \end{itemize}
+
+    \item Poly(A) tail length analysis:
+    \begin{itemize}
+        \item Compare poly(A) tail-length distributions between NvH-gained alt-PAS isoforms and normal-PAS counterparts, pooled across genes. Contrast with CvN-gained isoforms.
+        \item Cell type-specific (via maximum cDNA polyA length) polyA length and link them to cell type specific TDP43 level. 
+    \end{itemize}
+% \textbf{Outcome A — relationship strengthens with TDP-43 loss (dose-response present).} The binding-distance relationship is tightest in high-TDP-43-loss cell types and looser in low-loss cell types. → Strong evidence for \textbf{direct TDP-43 loss-of-function} as the cause of APA changes. This is the result that lets you claim mechanism, not just correlation. Headline-worthy.
+% \textbf{Outcome B — relationship present but uniform across cell types (no dose-response).} The relationship exists everywhere, regardless of TDP-43 loss magnitude. → Weaker. Consistent with direct regulation, but the lack of dose-dependence leaves room for the relationship reflecting some constant property rather than active TDP-43 loss. Interpret cautiously.
+% \textbf{Outcome C — relationship absent, or unrelated to TDP-43 loss.} APA changes occur regardless of TDP-43 binding position, and the pattern doesn't track TDP-43 loss. → Suggests the APA changes are largely \textbf{indirect} — downstream cascades, not direct TDP-43 de-repression. Still publishable, but it reframes your mechanism away from direct loss-of-function toward a network/indirect model.
+% \textbf{Outcome D — cell-type dissociation (the most interesting).} The relationship is strong in some cell types (e.g., excitatory neurons, where TDP-43 loss is high) but absent in others (e.g., oligodendrocytes), even after accounting for loss magnitude. → Suggests APA is \textbf{direct} TDP-43 loss-of-function in some cell types but \textbf{indirect} in others. That's a genuinely novel, mechanistically rich finding — it would say the \textit{same} disease produces APA through \textit{different mechanisms} in different cell types. No existing paper could show this.
+
+
+    % \item Investigate cell type-specific trans-factors in gained alt-PAS, including TDP43 levels and binding site proximity and strength, m6a modification sites, RBP levels (implied from snRNA-seq) and binding site proximity and strength, and elongation rate (inferred from chromatin accessibility of gene body region with NucleoATAC). 
+
+    % \item Cell type-specific co-occurred events (e.g., cryptic exon) with alt-APA in late stage DTU isoforms. Meaningful to antisense oligonucleotides (ASO) therapy, as if two events are coupled, you may only need to target one of them to fix both.
+
+    % \item Cell type-specific CR-APA vs UTR-APA analysis. Quantify cell type-specific CR/UTR ratio (reveal cell type vulnerability). For specific DTU isoform with CR-APA, using SQANTI3 to check truncation severity, Pfam domian loss, and NMD-susceptibility (NMD-target vs -escape). For specific DTU isoform with UTR-APA, examine 3′UTR length change and miRNA/RBP site gain/loss (Stability).
+
+    % \item Cell type-specific Poly(A) tail length with alt-APA in late stage DTU isoforms.  
+
+
+
+    % \item If different cell types favor different strength regimes (e.g., neurons lengthen via strong distal sites; glia shorten via strong proximal sites) → cell-type-specific APA mechanism caused by trans factors (e.g., TDP43 level, RBP levels implied from snRNA-seq, elongation rate inferred from chromatin accessibility using snATAC-seq ). Slow elongation favors proximal/weak PAS; fast elongation favors distal sites. Elongation rate differs by cell type and is influenced by chromatin state. If APA shifts track those chromatin changes cell-type-by-cell-type, that links chromatin state → elongation → APA.
+
+    % \item Which cell type preferentially generate protein-truncating (CR-APA) vs UTR-only (UTR-APA) events, and what are the proteoform consequences? Quantify the CR/UTR ratio; for CR-APA, run SQANTI3 ORF predictions → truncation severity, Pfam-domain loss (lost one or more functional protein domains compared to the full-length protein), NMD-susceptibility (NMD-target vs NMD-escape: a stop codon triggers NMD if it lies more than \~50 nucleotides upstream of the last exon–exon junction of that transcript); for UTR-APA, examine 3′UTR length change and miRNA/RBP site gain/loss.
+
+
+
+
+
+\end{itemize}
+
+\subsection{4. Cryptic exon analysis}
+\begin{itemize}
+    \item Identify gained cryptic exon events and  cryptic exon-induced DTU isoforms across stages. Show which events and DTU isoforms are TDP43 dependent (mainly in NvH) and check with validated panel like STMN2, KALRN, and the 65-event set in Seddighi 2024. Recovery of cryptic events not detectable in prior short-read snRNA-seq of the same cohort.
+
+    \item Cell-type-specific cryptic exon burden:
+    \begin{itemize}
+        \item Identify cell type specific cryptic exon events and DTU isoforms in NvH.  For each cryptic event, the fraction of cryptic-positive nuclei per cell type. Link to cell type spcific TDP43 level. 
+        \item Select specific DTU isoforms and associate them to cell type dysfunction, such as a) vulnerability linkage — are cryptic-positive cells the PNAS-vulnerable populations (CUX2+ neurons)?; b) gene-function linkage — do cryptic-hit genes impair that cell type's function (synaptic in neurons, myelin in ODCs)?; c) functional consequence. NMD susceptibility: For each cryptic-exon isoform, apply the 50-nt rule on the isoform's own junctions. Most cryptic exons introduce premature stops with downstream junctions → NMD-target. NMD-target validated via snRNA-seq; NMD-escape consequence: truncation severity + Pfam-domain loss + novel peptide potential. 
+
+    \end{itemize}
+
+    \item TDP-43 binding determinants of cryptic exons:
+    \begin{itemize}
+        \item Binding proximity and strength. Compare TDP-43 CLIP proximity and strength at gained cryptic 3′SS in NvH vs unchanged splice sites vs CvN events. TDP-43 normally binds the intronic region flanking the cryptic exon to suppress it, so gained cryptic exons should have closer/stronger TDP-43 binding in the flanking intron than control junctions. 
+        \item Positioning. TDP-43 represses cryptic exons by binding UG-rich motifs in the flanking introns, typically downstream of the cryptic 3′SS. Examine binding in windows flanking the cryptic splice site. 
+        \item Within each cell type, test whether the binding–cryptic relationship strengthens TDPneg→TDPhigh. And check if such binding–cryptic relationship varies with TDP43 levels across cell types.
+    \end{itemize}
+        
+
+\end{itemize}
+
+\begin{itemize}
+    \item Coupling of multiple cryptic exons:
+    \begin{itemize}
+        \item Eligible-gene identification first: identify genes with ≥2 cryptic exons and sufficient single-molecule coverage. Perform 2×2 independence test on per-molecule cryptic-exon co-occurrence. Test whether coupling increases Control→TDPneg→TDPhigh. 
+        % \item Investigate the number of co-occurred cryptic exon events in DTU isoforms across cell types. 
+        \item For specific disease-related DTU isoforms (e.g., STMN2), compare TDP-43 binding proximity/strength and splice-site strength between cryptic exons that co-occur and vs cryptic exon not included.
+
+    \end{itemize}
+\end{itemize}
+
+\subsection{5. Intron retention analysis}
+\begin{itemize}
+    \item IR landscape and TDP-43-dependence:
+    \begin{itemize}
+        \item Quantify IR per intron from full-length reads: Classify each spanning read as retained vs spliced, requiring mature transcript context (fully spliced elsewhere + polyadenylated); compute the IR ratio per molecule. The mature-context requirement distinguishes true IR isoforms from pre-mRNA/nascent contamination — a distinction short-read IR quantification cannot make.
+        \item Differential IR across staging: identify gained IR events and test whether IR ratio increases Control→TDPneg→TDPhigh. Attribute by driver: CvN-gained (C9-HRE) vs NvH-gained (TDP-43). 
+        \item Spliceosome-gene enrichment: Test whether gained IR is enriched in splicing-factor/spliceosome genes and whether this enrichment is specifically CvN (C9-HRE). 
+        % \item Quantify intron retention per intron using the IR ratio. 
+        % \item Identify gained IR events across stages
+        % \item Check if IR ratio increases with stages
+        % \item Identify CvN gained IR events (C9-HRE induced) and NvH gained IR events (TDP43-induced)
+        % \item Check if gained IR events are enriched in genes encoding splicing factors and splicesome components.
+    \end{itemize}
+    \item TDP-43 binding and RBP determinants of IR:
+    \begin{itemize}
+        \item Check the splice-site strength of gained retained introns vs spliced introns (via MaxEntScan 5'SS and 3'SS scores). 
+        \item Compare TDP-43 CLIP proximity/strength at retained introns (gained in NvH) vs spliced introns (control). TDP-43 binds introns to regulate splicing, so directly-regulated retained introns should have flanking TDP-43 binding.
+        \item hnRNP/spliceosome motif analysis. 
+        \begin{itemize}
+            \item             CvN-retained introns → test for hnRNP H (G-rich) motifs→ C9-HRE/sequestration-driven IR. 
+            \item NvH-retained introns → test for TDP-43 (GU-rich) binding → TDP-43-loss-driven IR.
+        \end{itemize}
+
+
+    \end{itemize}
+\end{itemize}
+     \begin{itemize}
+         \item Cell-type-specific IR
+         \begin{itemize}
+             \item Per-cell-type IR burden: IR ratio per intron per cell type; which cell types show most IR. Test whether cell-type IR burden tracks the TDP-43-loss axis or the C9-HRE/spliceosome-stress axis. Link the burden to cell type TDP43 level in NvH.
+             \item Spliceosome dysregulation timing differs by cell type (early in microglia/EX/ODC, late in ASC/IN). Does cell-type IR burden match this timing? E.g., test whether the cell types with early spliceosome dysregulation show early IR.
+             \item Vulnerability linkage: are high-IR cell types the PNAS-vulnerable (degenerating) populations or the spliceosome-stressed ones.
+         \end{itemize}
+     \end{itemize}
+\begin{itemize}
+    \item Functional consequences of IR.
+    \begin{itemize}
+        \item NMD susceptibility: Retained introns usually introduce premature stops → apply the 50-nt rule (isoformSwitchAnalyzeR) to IR isoforms. Validate predictions against dRNA levels (NMD-targets depleted). For any NMD-escapees, apply truncation/Pfam-domain-loss reasoning (intron-encoded sequence → aberrant protein).
+        \item Nuclear retention: Gene transcripts with retained introns and similar expression level in snRNA-seq are likely to be nuclear detained. 
+        \item Spliceosome feedback: IR in spliceosome genes → reduced spliceosome components → more IR.
+        \item Expression-decoupling cross-check: Do IR-affected genes generally show preserved gene-level expression despite retention? If so, this both replicates Conlon and demonstrates that gene-level analysis misses IR dysfunction. 
+        % \item Compensation effects: are splicesome gene with IR show increased expressions in snRNA-seq?
+
+
+    \end{itemize}
+
+\end{itemize}
+\subsection{6. RNA modifications}
+
+\subsection{?. RNA stability }
+% \paragraph{Paragraph 1.1}
+% \begin{itemize}
+%     \item Recap in one sentence: short-read multiome (PNAS 2025) revealed stage-dependent, cell-type-specific molecular changes staged by pTDP-43, but short-read 3′-capture cannot resolve isoforms, splicing, or RNA processing
+%     \item State the solution in one sentence: here we apply single-nucleus long-read sequencing to the same staging framework
+%     \item Figure 1A (overall study design)
+% \end{itemize}
+
+% \paragraph{Paragraph 1.2}
+
+% \subsection{2. }
+
+
+
+
+
+
+% Bibliography
+\bibliography{pnas-sample}
+
+\end{document}

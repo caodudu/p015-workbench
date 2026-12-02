@@ -1,0 +1,337 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015-T008-002_Results第一部分_原文与图文核对_v1</title><base href="/p015-workbench/files/3_phase_digestion/G-007_results_part1/T-008_results_part1_digestion/4_artifact/2_persist/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P015-T008-002 Results 第一部分：逐段原始内容与图文对应核对 v1</h1>
+<p>核对日期：2026-10-10。对象是当前在线项目下载快照 S001，范围止于第二个<strong>未注释</strong>小节之前（Results.tex 第1–70行），不整理后续 APA 或其他结果。本文保留原文，不重写结果正文；核对意见是材料消化记录，不替作者补结果。</p>
+<h2>来源与版本</h2>
+<p>用户在本轮补充原文：“她的图和文字目前比较混乱。图在不停改动”。本次图文对应关系仅记录下载快照S001的实际状态，不视作最终面板安排，也不据当前图件改写正文。</p>
+<ul>
+<li>旧来源：T-001/A-014（2026-09-25 的 ALSAS-PNAS-082826 ZIP）；Results 为 T-001/A-014-10。读取旧版两段 Results 小节，未修改原件。</li>
+<li>本 task 的输入登记：A-009链接旧T-001/A-014；A-010链接当前S001原包。两个task的A编号属于各自任务，不能混用。</li>
+<li>当前来源：S001，2026-10-10 从用户 Edge 的 <a href="https://www.overleaf.com/project/6a91e712baaa2c6b681dbdb1">Overleaf 项目</a> 下载完整 source ZIP。下载前页面先显示 offline，随后恢复在线、History/Share 可用后下载；采用下载快照，不把缓存页面当服务器最新版。</li>
+<li>取得时点：<code>2026-10-10T14:23:20.149136+08:00</code>。这是当次下载版本，不证明此后协作者没有继续修改；不能仅据版本变化确定修改者是沈雨萱。</li>
+<li>快照共14个文件，ZIP CRC 检查通过；文件来源子号与 SHA-256 在同目录 <code>P015-T008-003_Overleaf_S001_来源与哈希_v1.json</code>。</li>
+<li>本文原文：<code>S001-F07</code> = Sections/Results.tex；实际图件：<code>S001-F01</code> = Figures/Fig1.pdf（1页）。只查看 Figure 1，不读取 Figure 2。</li>
+<li>原包与解压目录位于 <code>3_execution/01_Overleaf_2026-10-10/</code>；源文严格截取为 <code>S001_Results_part1_exact.tex</code>，实际图已渲染并目视核对。</li>
+<li>包内 Research_report.pdf 的 SHA-256 与旧 T-001/A-014-08 相同，不能当作当前编译版。本文以当前 tex 与 Figure 1 PDF 为准。</li>
+</ul>
+<h2>与归档 A-014 的实际变化</h2>
+<p>旧版前两个未注释小节依次为“Single-nucleus long-read sequencing identifies major frontal cortical cell types in the C9orf72 ALS/FTD study cohort”和“Long-read de novo assembly defines an isoform-resolved transcript catalog from C9orf72 ALS/FTD frontal cortex”；随后进入 APA。当前第一部分是一个未注释小节：</p>
+<pre><code class="language-latex">\subsection*{Single-nucleus long-read sequencing resolves isoform profiles across celltypes and disease states}
+</code></pre>
+<p>旧版先写 cohort/细胞注释，再写 catalog；当前正文先写两条测序路线，再写 catalog、细胞注释，之后出现 DTU 等草稿段落。旧版 catalog 总数仍为 <code>[xxx]</code>，当前填入115,173和21,071。旧版 direct RNA 写“same six samples”，当前首段改为4/3/3的全队列。旧版第一部分没有当前 Figure 1 的 includegraphics/caption 环境，当前加入 Figures/Fig1.pdf 和占位 caption。当前大量旧正文仍留在 <code>%</code> 注释中，必须与正在使用的正文区分。</p>
+<h2>作者保留的标题和草稿标记</h2>
+<p>标题之前仍有如下注释标题（第3行，不是当前小节）：</p>
+<pre><code class="language-latex">% \subsection*{Construction of a single-nucleus, full-length isoform atlas of the C9orf72 ALS/FTD prefrontal cortex across pTDP-43 disease stages}
+</code></pre>
+<p>第12行的原始标记如下。它处于 P03 后、P04 前；P04–P08 均在该标记以下，第一部分结束前未见撤销该标记的文字。本轮不把其后完整英语句式等同于已完成分析。</p>
+<pre><code class="language-text">[BELOW ARE STILL HUMAN-IDEA-BUT-AI-GENERATED-WRITING WAITING FOR ORGANIZATION]
+</code></pre>
+<h2>正文逐段对应</h2>
+<p>以下 P01–P08 为本次定位编号，顺序与源文一致。原文保留 LaTeX、数字、占位、错拼、尖括号和重复图号。每段后的核对说明与原文分开。</p>
+<h3>P01 · S001-F07:L6</h3>
+<pre><code class="language-latex">In our previous 10x single-nucleus multiomics analysis, sequencing reads cover only a short region near the 3' end of each RNA molecule. While sufficient for gene-level quantification, this approach cannot distinguish transcript isoforms of the same gene whose splicing structures differ outside the captured 3' region. To characterize transcript isoform alterations associated with pTDP-43 accumulation in C9orf72 ALS/FTD, we performed Nanopore long-read sequencing on existing 10x single-nucleus cDNA libraries from six donors in our previous multiomic cohort \cite{wang2025ptdp}: two age-matched controls without ALS/FTD, two C9orf72 ALS/FTD cases without detectable frontal cortical pTDP-43 accumulation (TDPneg), and two cases with high pTDP-43 accumulation (TDPhigh) (Supplementary Table 1). By reading through full-length cDNA molecules, long-read sequencing enables de novo transcript assembly as well as isoform-level quantification at single-cell resolution. In parallel, we performed Nanopore direct RNA sequencing (ONT-dRNA) of bulk frontal cortex RNA across the full cohort (4 controls, 3 TDPneg, 3 TDPhigh), providing orthogonal native-RNA support for newly assembled transcript models while enabling isoform-resolved RNA modification profiling (Fig. 1a).
+</code></pre>
+<p><strong>消化与核对</strong></p>
+<p>本段从既往 10x 3′端短读段无法区分捕获区域之外的剪接结构，转入本次已有 10x cDNA 文库的 Nanopore 长读长测序。文中 cDNA 为6位供体：2 control、2 TDPneg、2 TDPhigh；bulk ONT-dRNA 为10位：4 control、3 TDPneg、3 TDPhigh。两类数据的供体规模必须分别保留，不能把“同六个样本”沿用到当前 dRNA 全队列。正文用 dRNA 支撑转录本模型并描述修饰分析能力；此处不是每条模型都已获得验证的逐条证据。来源引用为 <code>wang2025ptdp</code>、Supplementary Table 1 和 Fig. 1a。</p>
+<p>实际 A 面板确有 cDNA/dRNA 两条路线，但 Samples 三组均写 n=2，未显示正文 dRNA 的4/3/3分组。图上“Disease Progression”是示意图标签，正文当前为 disease states；现有横断面分组本身没有提供个体纵向转变证据。正文“reading through full-length cDNA”是原文主张，本快照的 Figure 1 没有读长分布或全长覆盖比例，不能据示意图核实该主张。</p>
+<h3>P02 · S001-F07:L8</h3>
+<pre><code class="language-latex">We first constructed a unified transcript catalog from the long-read cDNA data. To maximize transcript discovery, reads from all six samples were pooled and assembled with IsoQuant \cite{isoquant} in reference-guided mode, recovering both annotated isoforms and isoforms absent from the GENCODE v44 reference annotation. We then used SQANTI3 \cite{sqanti3} to classify the the assembled models by their structural differences from GENCODE v44 annotation, categorizing them into reference matches, isoforms with alternative 3'/5' ends compared with reference, novel-in-catalog (NIC) isoforms that combine known splice sites in new configurations, and novel-not-in-catalog (NNC) isoforms containing at least one unannotated splice site. To minimize technical artifacts from cDNA synthesis and establish a high-confidence transcript catalog, candidate models were filtered using SQANTI3 junction- and terminus-quality criteria alongside orthogonal validation from ONT-dRNA sequencing (See [xxx], Methods). We also excluded transcript differing from another only at the 5' end, as incomplete 5' capture could not be reliably distinguished from genuine alternative transcription initiation.The resulting high-confidence catalog comprised 115,173 isoforms from 21,071 genes, including 45.8\% reference match, 16.4\% alternative 3'end, 7\% NIC and 29.7\% NNC isoforms (Fig. 1b). Thus, more than half of the high-confidence isoforms were not exact matches to existing GENCODE transcripts, including 36.7\% with novel splice-site combinations or previously unannotated splice sites, indicating substantial transcript diversity not captured by current annotations in control and C9orf72 ALS/FTD prefrontal cortex.
+</code></pre>
+<p><strong>消化与核对</strong></p>
+<p>本段先将六份 cDNA 的 reads 合并，以 IsoQuant reference-guided 模式组装，再用 SQANTI3 对照 GENCODE v44 分类并以 junction/terminus quality 和 ONT-dRNA 进行过滤。正文明确排除仅5′端不同的模型。数值是115,173 isoforms、21,071 genes，reference match 45.8%、alternative 3′end 16.4%、NIC 7%、NNC 29.7%；“novel splice-site combinations or previously unannotated splice sites”合计36.7%，等于7+29.7。</p>
+<p>四个类别比例相加为98.9%，与100%差1.1个百分点；源文没有解释余下类别或比例口径。B 面板只有结构示意且含 alt 5′end，既没有这些总数/类别比例，又与正文排除仅5′端差异的说法存在展示口径疑问。不能把 C 面板中上调 isoforms 的类别比例挪来填这个 catalog 构成。<code>See [xxx], Methods</code> 保留为原文未定位引用；本轮不扩展读 Methods。原文的 <code>the the</code> 和 <code>initiation.The</code> 原样保留。</p>
+<h3>P03 · S001-F07:L10</h3>
+<pre><code class="language-latex">To assign cell identities for downstream isoform analyses, we generated a gene-level expression matrix from the long-read cDNA data. After quality filtering, [N] nuclei were retained with a median of [X] genes and [Y] UMIs detected per nucleus (Supplementary Fig. 1a), confirming sufficient gene-level coverage for cell-type identification. We integrated the six samples, performed unsupervised clustering, and annotated the resulting clusters based on canonical marker expression (See [xxx], Methods). This resolved [xxx] clusters, including [xxx] neuronal, [xxx] oligodendrocyte precursor cell, [xxx] oligodendrocyte, [xxx] astrocyte, and [xxx] microglial clusters. Among the [xxx] neuronal clusters, [xxx] showed excitatory signatures and [xxx] showed inhibitory signatures, whereas one cluster expressed neuronal markers but lacked a clear excitatory or inhibitory profile. Clusters without a clear cell-type identity were labeled UnAss (unassigned; n = [xxx]) (Fig. 1c). For nuclei with cell-type annotations available from our previous multiomic analysis, the long-read-based assignments showed high concordance with the previous labels (Supplementary Fig. 1b).
+</code></pre>
+<p><strong>消化与核对</strong></p>
+<p>本段为长读长 cDNA 生成 gene-level matrix，质控后 <code>[N]</code> nuclei、中位 <code>[X]</code> genes / <code>[Y]</code> UMIs；整合六样本后做聚类和 canonical-marker 注释。总 cluster 数、五大类 cluster 数、神经元中兴奋/抑制 cluster 数和 UnAss 数全部仍是 <code>[xxx]</code>。一个带 neuronal markers 但无明确 EX/IN profile 的 cluster 是源文陈述，未给具体 cluster 编号。本段不能从已注释掉的旧段落提取18,417等数字补入当前正文。</p>
+<p>正文指 Fig. 1c；实际 C 为上调 isoform 柱图，细胞注释 UMAP 在 E。E 可辨认 EX、IN、OPC、ODC、ASC、MG、Endo、Neu；正文的当前类群列举没有 Endo。E 图例未见 UnAss，F 图例却有 Unassigned，标签不能自行合并。Supplementary Fig. 1a 的 QC、1b 的既往标签一致性在下载包内无独立补图文件，无法核对 <code>[N]/[X]/[Y]</code> 或“high concordance”的具体数值。</p>
+<h3>P04 · S001-F07:L14</h3>
+<pre><code class="language-latex">We next quantified the assembled transcript isoforms across individual nuclei and generated donor-by-cell-type pseudobulk profiles to evaluate disease-stage differences within specific cell populations. We first performed gene-level differential transcript usage (DTU) analysis within each major cortical cell type to identify genes exhibiting changes in their relative isoform proportions (see [xxx], Method). Specifically, we compared controls with TDPneg samples to capture isoform alterations arising prior to overt frontal cortical pTDP-43 accumulation, and contrasted TDPneg with TDPhigh samples to identify changes associated with the transition to high pTDP-43 burden. These alterations showed limited overlap across cell types, with [xx]\% of DTU genes in the control-to-TDPneg comparison and [yy]\% in the TDPneg-to-TDPhigh comparison detected as significant in only one major cortical cell type. &lt;To account for differences in detection power, we restricted comparisons to genes with sufficient isoform coverage across cell types and confirmed the robustness of these patterns through depth-matched sensitivity analyses (Supplementary Fig. Xa–c). We further tested cell type × disease stage interactions to determine whether changes in isoform usage differed significantly between cortical cell populations, identifying [N] genes with significant cell-type-dependent responses (Supplementary Fig. Ya–b).&gt; Notably, the cellular patterns of DTU differed between disease transitions, with [specific early-stage finding] in the control-to-TDPneg comparison and [specific high-pTDP-43 finding] in the TDPneg-to-TDPhigh comparison (Fig. 1d). These findings reveal distinct cell-type-associated patterns of isoform dysregulation across pTDP-43-defined disease states.
+</code></pre>
+<p><strong>消化与核对</strong></p>
+<p>本段的分析单位是 donor-by-cell-type pseudobulk，检测基因内部相对 isoform proportions 的 DTU，表述的比较为 control→TDPneg 与 TDPneg→TDPhigh。仅一个细胞类型显著的比例 <code>[xx]%/[yy]%</code> 未给出；两个具体阶段发现仍是 <code>[specific early-stage finding]</code> 与 <code>[specific high-pTDP-43 finding]</code>。</p>
+<p>尖括号内整段描述足够覆盖基因限制、depth-matched sensitivity analyses、cell type × disease stage interaction test，引用 Supplementary Fig. Xa–c、Ya–b，并留 <code>[N]</code>。这些是待组织标记之后的草稿句子；当前快照没有对应图或输出可证实分析实际已完成。Fig. 1d 在源文指细胞类型 DTU 模式，实际 D 是上调 isoforms 的跨组 Venn 图：单位、比较对象和所画内容均不一致。</p>
+<h3>P05 · S001-F07:L16</h3>
+<pre><code class="language-latex">    We first examined whether disease-associated changes in isoform usage were shared between neuronal and glial populations. Among 1,849 genes with sufficient isoform coverage for testing in both cell classes and disease comparisons, 89.6\% of DTU genes in TDPneg samples were significant in both neuronal and glial populations, compared with only 34.1\% in TDPhigh samples (Fig. 1d). We further examined whether the same genes underwent similar isoform-usage changes in the two cell classes. Focusing on 358 genes exhibiting significant DTU in both neuronal and glial populations across both disease comparisons, we found highly concordant isoform-usage changes in TDPneg samples (median cosine similarity = 0.957), whereas concordance was markedly reduced in TDPhigh samples (median cosine similarity = 0.038; Fig. 1e). This difference persisted after depth-matched subsampling and exclusion of genes with substantial within-class heterogeneity (Supplementary Fig. Y). Together, these findings reveal a marked difference in neuronal–glial isoform-usage responses across pTDP-43-defined pathological states, with highly concordant alterations in TDPneg giving way to substantially more divergent patterns in TDPhigh. One possibility is that C9orf72-associated RNA-processing disturbances produce relatively similar responses across cell populations before substantial cortical pTDP-43 accumulation, whereas the high-pTDP-43 burden is more celltype specific, giving different patterns in each celltype
+</code></pre>
+<p><strong>消化与核对</strong></p>
+<p>本段单独给出 neuron/glia 两个 cell classes 的结果：1,849个两类与两项比较均有足够覆盖的基因；TDPneg 下89.6%的 DTU genes 在两类都显著，TDPhigh 为34.1%；进一步限定358个在两类、两项比较中均显著 DTU 的基因，isoform-usage changes 的 median cosine similarity 分别为0.957和0.038。这里的1,849与358是不同筛选集，不能互作分母；“DTU genes”的两组百分比各自实际分母没有给出。</p>
+<p>本段用了“TDPneg samples / TDPhigh samples”和“both disease comparisons”，未在本段明确基准；邻段比较写 control→TDPneg 和 TDPneg→TDPhigh，实际 C/D 是标注 TDPneg/TDPhigh 的上调 isoforms，不能推定所有句子用了同一基准。正文 Fig. 1d、1e 实际分别是 Venn 与 UMAP，没有89.6%、34.1%或cosine图。depth-matched subsampling、排除 within-class heterogeneity 及 Supplementary Fig. Y 均未有可定位图件。最后“One possibility”是机制解释假设；不能作为已证明因果结论。该段整体仍位于源文待组织标记以下。</p>
+<h3>P06 · S001-F07:L18</h3>
+<pre><code class="language-latex">We next asked whether these disease-associated changes in isoform usage were accompanied by alterations in overall gene expression. To address this, we reanalyzed the short-read single-nucleus RNA-seq data from the same six donors, performing gene-level differential expression analysis within each major cortical cell type using the same disease-stage comparisons. Among genes exhibiting significant DTU, [xx]\% in the control-to-TDPneg comparison and [yy]\% in the TDPneg-to-TDPhigh comparison showed no significant changes in overall gene expression (Fig. 1e). Furthermore, [xx]\% of these genes exhibited only modest gene-level expression differences (|log2FC| &lt; [x]; Supplementary Fig. X). These findings indicate that a substantial fraction of disease-associated changes in transcript isoform composition would not have been detected through gene-level expression analysis alone.
+</code></pre>
+<p><strong>消化与核对</strong></p>
+<p>本段要比较 DTU 与 matched short-read gene-level differential expression，说明使用同六位供体、各主要 cell type、相同 disease-stage comparisons。DTU 基因中无显著总表达变化的 <code>[xx]%/[yy]%</code>、仅 modest difference 的 <code>[xx]%</code>、<code>|log2FC| &lt; [x]</code> 都未给数字。正文再次引 Fig. 1e，实际 E 是细胞注释 UMAP，同时该图号在上一段用于 cosine similarity。Supplementary Fig. X 无可定位图件。</p>
+<p>这段关心的是相对 isoform 使用与总表达的关系；不是 DTE 或“上调 isoforms”计数本身。未显著表达变化也不自动等于证明表达完全不变。当前不能由具体柱图值推算本段比例。</p>
+<h3>P07 · S001-F07:L20</h3>
+<pre><code class="language-latex">We next examined whether isoform-usage alterations associated with the TDPneg state persisted or underwent further changes with high cortical pTDP-43 accumulation. Within each cell type, we compared the DTU genes identified in the control-to-TDPneg and TDPneg-to-TDPhigh comparisons. Of these, [xx]\% were significant only in the first comparison, [yy]\% only in the second, and [zz]\% in both (Fig. 1g). To further characterize these differences, we examined the usage patterns of individual isoforms across all three groups. Among genes exhibiting DTU in both comparisons, [xx]\% showed continued changes in the same isoforms, [yy]\% exhibited reversals in isoform usage, and [zz]\% involved different isoforms across the two transitions (Fig. 1h). Notably, [specific finding highlighting distinct trajectories in particular cell types]. These results suggest that isoform dysregulation associated with increasing cortical pTDP-43 burden involves changes in the identity and usage of affected transcripts, rather than simply an amplification of alterations already present in the TDPneg state.
+</code></pre>
+<p><strong>消化与核对</strong></p>
+<p>本段在每个 cell type 中比较两项 DTU gene sets，拟记录仅第一比较、仅第二比较、二者均显著的 <code>[xx]/[yy]/[zz]%</code>（Fig. 1g）；再在双比较显著的基因中区分 same isoforms 持续变化、reversal、different isoforms 的 <code>[xx]/[yy]/[zz]%</code>（Fig. 1h），并留 <code>[specific finding highlighting distinct trajectories in particular cell types]</code>。正文仅给问题和未填的结果位，源图无 G/H 面板。</p>
+<p>同一段两组 <code>[xx]/[yy]/[zz]</code> 对应不同统计集合，不能混成同一组数值。此处仍属作者标注的待组织草稿，不能按完成结果写成疾病进展轨迹。</p>
+<h3>P08 · S001-F07:L23</h3>
+<pre><code class="language-latex">Together, these findings reveal a previously unresolved layer of RNA dysregulation in C9orf72 ALS/FTD, characterized by cell-type-dependent changes in transcript isoform usage that are not fully captured by gene-level expression analysis and differ across pTDP-43-defined pathological states.
+</code></pre>
+<p><strong>消化与核对</strong></p>
+<p>该段是当前源文第一部分的收束句，汇集 cell-type-dependent isoform usage、gene-level analysis 未完全捕获和 pTDP-43 states 间差异。句中没有新数字或图号。它依赖前述段落，但前述图号不一致、数字占位及分析证据缺失仍存在；本轮只保留其原文位置与论证依赖，不将该句作为核实结论。</p>
+<h2>对应图注原文</h2>
+<p>唯一与 Figure 1 对应的 figure 环境在 Results.tex 第43–48行：</p>
+<pre><code class="language-latex">\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{Figures/Fig1.pdf}
+    \caption{Enter Caption}
+    \label{fig:placeholder}
+\end{figure}
+</code></pre>
+<p><code>Enter Caption</code> 与 <code>fig:placeholder</code> 是源文原有占位，不是本次整理补写。当前没有真实的逐面板图注。Figure 1 PDF 仅包含各面板标题、图例和流程示意，没有补充正文式 legend。不能将下面目视读取的面板内容伪称作者图注，也不补写缺失图注。</p>
+<h2>实际 Figure 1 与正文引用逐项核对</h2>
+<table>
+<thead>
+<tr>
+<th>实际面板</th>
+<th>PDF 中实际内容</th>
+<th>正文所指内容</th>
+<th>核对结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>n=2/n=2/n=2的三组样本；bulk direct RNA 与10x cDNA两路线；RNA modification、isoform assembly、DTU &amp; DTE、cell type annotation；末列为机制/功能解释示意</td>
+<td>P01 双路线与 dRNA 支撑（1a）</td>
+<td>路线主题相符；dRNA 4/3/3与图的统一2/2/2不符。流程图末列是研究示意，不证明机制或功能分析已完成</td>
+</tr>
+<tr>
+<td>B</td>
+<td>reference matched、alt 5′end、alt 3′end、Novel in catalog、Novel not in catalog的结构示意</td>
+<td>P02 catalog 115,173 / 21,071与类别比例（1b）</td>
+<td>结构分类有对应，但没有catalog数量比例；alt 5′end与正文5′排除标准口径未统一</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Upregulated isoforms across disease stages，TDPneg/TDPhigh的四类isoform柱图</td>
+<td>P03 细胞类型注释（1c）</td>
+<td>不对应；C的单位是isoforms，不是nuclei或cluster</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Overlap of upregulated isoforms in TDPhigh and TDPneg，四类Venn图</td>
+<td>P04 细胞类型DTU模式、P05 neuron/glia共享DTU比例（1d）</td>
+<td>不对应；D比较组之间上调isoform集合，不是跨celltype DTU gene集合</td>
+</tr>
+<tr>
+<td>E</td>
+<td>celltype annotation UMAP</td>
+<td>P05 cosine similarity、P06 DTU与DE关联（两处1e）</td>
+<td>均不对应；这个实际面板主题对应P03的细胞注释</td>
+</tr>
+<tr>
+<td>F</td>
+<td>celltype composition，ctrl/neg/high的细胞比例堆叠柱图</td>
+<td>当前有效正文无1f引用</td>
+<td>图已存在，当前第一部分正文没有对应描述；旧注释正文曾描述比例变化</td>
+</tr>
+<tr>
+<td>G、H</td>
+<td>当前PDF无此面板</td>
+<td>P07 DTU集合与isoform轨迹（1g、1h）</td>
+<td>引用目标不存在</td>
+</tr>
+</tbody>
+</table>
+<p>大小写 a–h / A–F 仅按来源记录，不自行修正编号。P03 的 Supplementary Fig. 1a、1b，P04 的 Xa–c、Ya–b，P05 的 Y，P06 的 X：下载包没有独立补图文件，正文没有可用补图定位，故本轮图文关系未验证。</p>
+<h2>实际 Figure 1 数值逐项记录</h2>
+<p>以下数字来自实际PDF面板读图，与正文中的 catalog 构成及 DTU 数字分开。没有图注解释对照基准、显著性标准、百分比完整分母；TDPneg/TDPhigh对应两组柱和两侧Venn集合的关系可由相同类别/近似总数辅助核对，但Venn没有直接标明左、右组名，因此两侧按“左/右”保留。</p>
+<h3>C：上调 isoforms</h3>
+<table>
+<thead>
+<tr>
+<th>结构类别</th>
+<th>TDPneg柱：n（原图百分比）</th>
+<th>TDPhigh柱：n（原图百分比）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reference match</td>
+<td>1,271（52.0%）</td>
+<td>2,494（41.7%）</td>
+</tr>
+<tr>
+<td>Alternative 3end</td>
+<td>315（12.9%）</td>
+<td>1,205（20.1%）</td>
+</tr>
+<tr>
+<td>NNC</td>
+<td>705（28.9%）</td>
+<td>1,831（30.6%）</td>
+</tr>
+<tr>
+<td>NIC</td>
+<td>151（6.2%）</td>
+<td>451（7.5%）</td>
+</tr>
+</tbody>
+</table>
+<p>人工算术检查：TDPneg四类计数合计2,442，比例合计100.0%；TDPhigh计数合计5,981，比例合计99.9%。这里的接近100%与一位小数舍入相容，但不能据此确定作者精确统计分母。图中没有上调的基准、FDR或logFC阈值。</p>
+<h3>D：上调 isoforms 的跨组 Venn</h3>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>左侧独有n（原图百分比）</th>
+<th>交集n</th>
+<th>右侧独有n（原图百分比）</th>
+<th>左集合总数（计算）</th>
+<th>右集合总数（计算）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reference match</td>
+<td>869（68.4%）</td>
+<td>401</td>
+<td>2,092（83.9%）</td>
+<td>1,270</td>
+<td>2,493</td>
+</tr>
+<tr>
+<td>Alt 3′ end</td>
+<td>159（50.6%）</td>
+<td>156</td>
+<td>1,049（87.0%）</td>
+<td>315</td>
+<td>1,205</td>
+</tr>
+<tr>
+<td>NNC</td>
+<td>454（64.3%）</td>
+<td>251</td>
+<td>1,580（86.2%）</td>
+<td>705</td>
+<td>1,831</td>
+</tr>
+<tr>
+<td>NIC</td>
+<td>86（57.2%）</td>
+<td>64</td>
+<td>386（85.6%）</td>
+<td>150</td>
+<td>450</td>
+</tr>
+</tbody>
+</table>
+<p>D的Reference match左/右总数分别比C的1,271/2,494少1；NIC左/右总数分别比C的151/451少1。Alt 3′end与NNC一致。按D可见计数计算的独有比例：NIC左86/150≈57.3%，与标注57.2%不同；NNC左454/705≈64.4%，与64.3%不同。保留原图值，不自行校正；不同计数版本、统计口径或绘图标签是否造成差异，在本快照无法确认。</p>
+<h3>E、F与标签</h3>
+<p>E可见八种标签：ASC、Endo、EX、IN、MG、Neu、ODC、OPC。坐标为umap_1/umap_2，不将坐标值当表达量。F组名为ctrl/neg/high，纵轴Mean fraction of cells，刻度0%、25%、50%、75%、100%；图例为ASC、ENDO、MG、ODC、OPC、IN、EX、Unassigned。图中未标注每类精确百分比、供体级点或误差，不从柱高读取伪精确比例。E的Neu和F的Unassigned是否同一集合，源文没有解释。</p>
+<h2>本轮保留的疑问与证据边界</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>对应来源</th>
+<th>具体疑问／已检查的缺口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q01</td>
+<td>P01 / Fig A</td>
+<td>cDNA为6、dRNA为10位供体；图仍统一三组n=2，缺少dRNA队列分开标注。不能从该图核实供体重叠关系</td>
+</tr>
+<tr>
+<td>Q02</td>
+<td>P01</td>
+<td>full-length cDNA读段覆盖程度未展示；既往速记关于读长的疑问未由本图回答</td>
+</tr>
+<tr>
+<td>Q03</td>
+<td>P02 / Fig B</td>
+<td>98.9%类别总和余下1.1个百分点未解释；是否另有类别、排除模型或不同分母未知</td>
+</tr>
+<tr>
+<td>Q04</td>
+<td>P02 / Fig B</td>
+<td>alt 5′end示意保留，而正文排除仅5′端区别；分类和过滤的最终展示口径不明</td>
+</tr>
+<tr>
+<td>Q05</td>
+<td>P03</td>
+<td>当前QC/cluster数量仍空；旧注释数值不是当前填数依据；UnAss/Neu/Endo标签未统一</td>
+</tr>
+<tr>
+<td>Q06</td>
+<td>P04–P07 / Fig C–H</td>
+<td>DTU gene、上调isoform、DE gene是不同对象；多个图号内容错配，G/H不存在</td>
+</tr>
+<tr>
+<td>Q07</td>
+<td>P05</td>
+<td>1,849测试基因集与358交叉显著基因集的条件不同，百分比与cosine的计算基准、向量定义、两比较的参照尚无图文说明</td>
+</tr>
+<tr>
+<td>Q08</td>
+<td>P04–P07</td>
+<td>depth-matched、interaction、heterogeneity过滤等有英语叙述，但没有对应输出/补图可验证。作者待组织标记仍在</td>
+</tr>
+<tr>
+<td>Q09</td>
+<td>Figure环境</td>
+<td>真图注缺失，仅Enter Caption；图本身未交代上调的比较基准、检验、阈值或重复单位</td>
+</tr>
+<tr>
+<td>Q10</td>
+<td>Fig C/D</td>
+<td>Reference match和NIC总数相差1；D有两处比例与可见计数算术不一致，原值完整保留</td>
+</tr>
+<tr>
+<td>Q11</td>
+<td>Fig F / P03</td>
+<td>UMAP的Neu与堆叠图Unassigned、Endo/ENDO的关系没有说明；F未在当前有效正文中描述</td>
+</tr>
+<tr>
+<td>Q12</td>
+<td>源文附图引用</td>
+<td>Supplementary Table 1与所引补图没有在下载包中作为独立内容出现；本轮不凭正文陈述代验</td>
+</tr>
+</tbody>
+</table>
+<p>上述疑问是当前材料的具体核对结果，不是新增待办、研究路线或后续任务提示。</p>
+<h2>第一部分中仍留存的注释原文</h2>
+<p>这些行在LaTeX中以<code>%</code>注释，不进入当前有效正文；保留其数值、旧图号和文字，不能用来填当前空值。下列编号C01起只用于定位。第二个有效小节及其后的注释不在本轮范围。</p>
+<h3>C01 · Results.tex:L25（已注释）</h3>
+<pre><code class="language-latex">% Differential transcript abundance was then tested within each cell type using DESeq2, treating donors as biological replicates. Across the two disease-stage comparisons, we identified [N] differentially abundant transcripts, with [xx] detected between controls and TDPneg and [xx] between TDPneg and TDPhigh. To determine whether these transcript-level changes simply reflected alterations in overall gene expression, we reanalyzed the short-read single-nucleus RNA-seq data from the same six donors and performed matched gene-level differential expression analysis. Only [xx]\% of the differentially abundant transcripts arose from genes that were also significantly altered at the gene level, whereas [xx]\% were encoded by genes without significant gene-level changes 
+</code></pre>
+<h3>C02 · Results.tex:L32（已注释）</h3>
+<pre><code class="language-latex">% We next asked whether major cortical cell types expressed distinct isoform repertoires and differed in their diversity of unannotated transcripts.
+</code></pre>
+<h3>C03 · Results.tex:L38（已注释）</h3>
+<pre><code class="language-latex">% Using SQANTI3 \cite{sqanti3}, we classified the assembled models by their structural differences from GENCODE v44 transcripts: reference matches; isoforms with alternative 3' or 5' ends; novel in catalog (NIC) isoforms, which combine known splice sites in new ways; and novel not in catalog (NNC) isoforms, which contain at least one unannotated splice site. Representative structures for each category are illustrated in Fig. 1b. We combined SQANTI3 annotations with direct RNA evidence from the same samples, independent of cDNA reverse transcription and PCR, to assess splice structures and transcript-end reliability (see [xxx], Methods). We also excluded transcript differing from another only at the 5' end, as incomplete 5' capture could not be reliably distinguished from genuine alternative transcription initiation. Using this catalog, we applied DESeq2 to identify transcripts with increased expression in TDPneg and TDPhigh relative to controls (see [xxx], Methods). TDPhigh showed more upregulated transcripts than TDPneg in each of the alternative 3'-end, NIC and NNC categories (Fig. 1c), indicating that higher pTDP-43 burden is accompanied by broader changes in alternative transcript ends and splice structures. These changes were not simply an expansion of those seen in TDPneg: within each category, many upregulated transcripts were specific to TDPhigh or TDPneg (Fig. 1d), suggesting that the TDPneg and TDPhigh stages involve partly distinct splicing regulations changes.
+</code></pre>
+<h3>C04 · Results.tex:L40（已注释）</h3>
+<pre><code class="language-latex">% These sample-level comparisons do not indicate which cells carry the altered isoforms, a question the retained cell barcodes allowed us to address. After quality filtering and doublet removal, [18,417] of [34,197] nuclei were retained, with [35,407] genes detected (Supplementary Fig. 1a; Methods). Integration of the six samples, unsupervised clustering and canonical marker expression identified excitatory neurons (EX), inhibitory neurons (IN), oligodendrocyte precursor cells (OPC), oligodendrocytes (ODC), astrocytes (ASC) and microglia (MG) (Fig. 1e); nuclei expressing neuronal markers without a clear excitatory or inhibitory signature were labeled Neu. Comparing the relative abundance of these populations across groups revealed a shift in cell-type composition with disease stage: the proportion of neuronal nuclei decreased progressively from controls to TDPneg and TDPhigh (Fig. 1f). Together, the high-confidence catalog and cell-type annotations provide a single-nucleus, full-length isoform atlas in which isoform expression and usage can be compared across cell types and pTDP-43 stages, which we examine in the following sections.
+</code></pre>
+<h3>C05 · Results.tex:L51（已注释）</h3>
+<pre><code class="language-latex">% To characterize cell-type-specific isoform expression across groups stratified by frontal cortical pTDP-43 burden in the C9orf72 ALS/FTD study cohort, we performed single-nucleus Nanopore cDNA sequencing on frontal cortex samples from 6 donors. The cohort included 2 age-matched controls without ALS/FTD, 2 C9orf72 ALS/FTD cases without detectable frontal cortical pTDP-43 accumulation (TDPneg), and 2 cases with high pTDP-43 accumulation (TDPhigh) (Supplementary Table 1). In total, we profiled [34,197] nuclei. Each sample was sequenced on 2 PromethION R9.4.1 flow cells, yielding more than [200] million cDNA reads per sample (Supplementary Table 2).
+</code></pre>
+<h3>C06 · Results.tex:L53（已注释）</h3>
+<pre><code class="language-latex">% We processed the Nanopore reads using the EPI2ME Labs wf-single-cell workflow (v2.1.0)\cite{wf_single_cell} to identify and correct cell barcodes and UMIs, align reads to the reference genome, and generate a gene-by-cell UMI count matrix. We imported the per-sample gene-by-cell UMI matrices into Seurat v5 to calculate standard quality-control metrics and perform downstream single-nucleus analysis, including filtering, data integration, dimensionality reduction and unsupervised clustering, followed by marker-based cell-type annotation. After merging the six samples, the dataset comprised [xxx] nuclei and [xxx] genes. Quality-control metrics varied across samples, with TDPneg-1 and TDPhigh-1 showing fewer detected genes per nucleus and higher mitochondrial transcript fractions than the other samples (Supplementary Fig. 1a). We therefore excluded nuclei with [$&lt;$ 200] detected genes, [$&lt;$ 200] UMIs, mitochondrial transcript fractions above [5]\%, or transcriptome-complexity scores below [0.8], and removed predicted doublets using scDblFinder. After quality filtering, we retained [18,417] nuclei expressing [35,407] genes. We integrated the retained nuclei across samples using SCT and performed unsupervised clustering. Cluster marker genes were identified using Seurat’s \texttt{FindAllMarkers()} function, and cell identities were manually assigned on the basis of canonical cortical markers (see Methods, \nameref{cell-type-annotation}). This analysis resolved [xxx] clusters, including [xxx] neuronal clusters, [xxx] oligodendrocyte precursor cell clusters, [xxx] oligodendrocyte clusters, [xxx] astrocyte clusters and [xxx] microglial clusters. Among the [xxx] neuronal clusters, [xxx] showed excitatory signatures and [xxx] showed inhibitory signatures, whereas one cluster expressed neuronal markers but lacked a clear excitatory or inhibitory profile. Clusters without a clear cell-type identity were labeled UnAss (unassigned; n = [xxx])((Fig. 1b-c)).
+</code></pre>
+<h3>C07 · Results.tex:L57（已注释）</h3>
+<pre><code class="language-latex">% \subsection*{Long-read de novo assembly defines an isoform-resolved transcript catalog from C9orf72 ALS/FTD frontal cortex}
+</code></pre>
+<h3>C08 · Results.tex:L59（已注释）</h3>
+<pre><code class="language-latex">% To construct a unified transcript catalog for subsequent isoform-level analyses, we combined long-read cDNA sequencing data from all six frontal cortex samples into a pseudobulk dataset. Pooling the samples increased overall transcript coverage and read support for transcript assembly across the study cohort. We then used IsoQuant \cite{isoquant} to perform reference-guided de novo transcript assembly on the pooled long-read cDNA dataset. This approach uses the reference genome and gene annotation to guide transcript reconstruction while allowing the identification of isoforms absent from the reference annotation (See \nameref{assembly_and_quantification}, Methods).
+</code></pre>
+<h3>C09 · Results.tex:L61（已注释）</h3>
+<pre><code class="language-latex">% We annotated and evaluated the assembled transcript models using SQANTI3 \cite{sqanti3} relative to the GENCODE v44/Ensembl 110 gene annotation included in the 10x Genomics GRCh38-2024-A reference. SQANTI3 characterizes splice-junction structures, transcript ends, predicted open reading frames and poly(A)-associated features. Based on splice-junction concordance, isoforms were classified as full-splice matches (FSMs), in which all splice junctions match those of a reference transcript; incomplete-splice matches (ISMs), in which a consecutive subset of reference splice junctions is retained; novel in catalog (NIC), which contain no novel splice sites but combine annotated splice sites into an unannotated junction chain; or novel not in catalog (NNC), which contain at least one unannotated splice donor or acceptor (Fig. 1d). Remaining models were assigned to other structural categories, including genic, genic-intron, fusion and antisense transcripts.
+</code></pre>
+<h3>C10 · Results.tex:L63（已注释）</h3>
+<pre><code class="language-latex">% Using the initial assembly as a fixed reference, we quantified direct RNA reads from the same six samples with IsoQuant, without additional transcript-model construction. This analysis provided transcript-level support independent of the reverse-transcription and PCR steps used to generate the cDNA libraries.
+</code></pre>
+<h3>C11 · Results.tex:L65（已注释）</h3>
+<pre><code class="language-latex">% We then integrated direct RNA support with the SQANTI3 annotations to apply structural-class-specific filtering. Because FSM and ISM isoforms contain only annotated splice junctions, filtering focused primarily on transcript-end reliability. Mono-exon ISMs were excluded, whereas models affected by potential intrapriming or intron retention were retained only when supported by direct RNA evidence. All retained FSM and ISM isoforms were also required to have at least one form of 3'-end evidence: a poly(A) motif, an annotated polyadenylation site, proximity to an annotated transcription termination site or direct RNA end support. More stringent splice-structure criteria were applied to NIC and NNC isoforms because they contain unannotated junction chains or splice sites. These models were required to lack evidence of reverse-transcription switching, contain canonical splice junctions and show no intron retention, unless the corresponding feature was independently supported by direct RNA reads. The same intrapriming and 3'-end evidence criteria were applied to these novel isoforms. Across all structural classes, isoforms distinguished only by alternative 5' ends were excluded because incomplete 5' capture could not be reliably distinguished from genuine alternative transcription start sites. Genic, genic-intron, fusion and antisense models were excluded from the final catalog.
+</code></pre>
+<h3>C12 · Results.tex:L67（已注释）</h3>
+<pre><code class="language-latex">% After applying these filters, the final high-confidence catalog comprised [xxx] isoforms from [xxx] genes, including [xxx] FSM, [xxx] ISM, [xxx] NIC and [xxx] NNC isoforms. Of these, [xxx] isoforms were independently detected in the direct RNA sequencing data (Fig. 1e). Among the retained FSM and ISM isoforms, [xxx] ([xxx]\%) were classified as having alternative 3' ends relative to their corresponding reference transcripts (Fig. 1f).
+</code></pre></main></body></html>

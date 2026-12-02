@@ -1,0 +1,177 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015-T011_ALS_Conda环境与使用管理</title><base href="/p015-workbench/files/4_phase_development/G-009_analysis_infrastructure/T-011_analysis_environment/4_artifact/2_persist/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P015 / T011 ALS 专用 Conda 环境与使用管理</h1>
+<!-- WF_COMPLETION_CURRENT -->
+<h2>当前软件部署结果（2026-12-01）</h2>
+<p>筛选后的20项原稿/用户明确软件已全部安装，39项运行配套已安装。SW-003 wf-single-cell 2.1.0在计算节点job66638921/node012完成；两个官方镜像均已构建为服务器本地SIF，启动、R/Python隔离、workflow-glue help、Nextflow流程入口和本地容器配置解析全部exit0。本次验收针对安装与启动，未运行项目数据分析或下载参考基因组。</p>
+<p>继续使用原有main与RNAmods两个ALS分析环境；wf-single-cell复用main中的Nextflow和系统Apptainer，没有新建环境。两个SIF合计1,981,751,296字节；持久保留为两个文件，构建临时展开目录不作为环境保留。服务器直接Docker拉取的证书链失败已通过外部验证下载、计算节点离线构建解决，未关闭TLS校验。</p>
+<table>
+<thead>
+<tr>
+<th>对象</th>
+<th>服务器唯一位置/校验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>源码</td>
+<td><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/tools/wf-single-cell-2.1.0</code></td>
+</tr>
+<tr>
+<td>入口</td>
+<td><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/envs/p015_als_main/bin/wf-single-cell</code></td>
+</tr>
+<tr>
+<td>本地容器映射</td>
+<td><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/4_phase_development/G-009_analysis_infrastructure/T-011_analysis_environment/3_execution/subtraction_recovery/source_inventory_project/remaining_targets/wf_single_cell_local_containers.config</code></td>
+</tr>
+<tr>
+<td>wf-single-cell</td>
+<td><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/cache/apptainer/wf-single-cell-sha0fcdf10929fbef2d426bb985e16b81153a88c6f4.sif</code>；1267994624字节；SHA256 <code>124899db44d24e549f4e420b8644faf925179ead3984e49d365e414c5416e2a2</code></td>
+</tr>
+<tr>
+<td>wf-common</td>
+<td><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/cache/apptainer/wf-common-sha338caea0a2532dc0ea8f46638ccc322bb8f9af48.sif</code>；713756672字节；SHA256 <code>a1898911b6184ea356176d86646779f550211fd2c8de69cb7177b0a2583b68c4</code></td>
+</tr>
+</tbody>
+</table>
+<p>计算节点使用（只显示软件帮助）：</p>
+<pre><code class="language-bash">/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main wf-single-cell --help
+</code></pre>
+<p>正式分析从对应任务的服务器<code>3_execution</code>运行，由该任务指定输入、参数和参考版本；Nextflow已映射这两个本地容器，不再自动拉取Docker镜像。入口清除宿主R/Python注入变量；容器使用<code>--cleanenv --no-home</code>及禁用个人R启动配置。全部安装证据位于本任务<code>3_execution/subtraction_recovery/source_inventory_project/remaining_targets/wf_single_cell_install_receipt.json</code>，官方来源、镜像摘要与逐项状态已回填原软件清单。其它未选软件与明确排除项继续停止安装。</p>
+<p>清理已完成：服务器两份OCI传输归档及重封装临时文件均已移除，Apptainer临时解包目录为空；本机对应下载临时目录42个文件、1,974,746,007字节已删除。只保留正式SIF、来源元数据和安装收据。清理证据为<code>wf_software_temp_cleanup_receipt.json</code>及<code>wf_local_completed_download_cleanup.json</code>，均在上述执行记录目录。</p>
+<!-- CURRENT_PROJECT_SCOPE_GATE -->
+<h2>当前最高优先规则：先按P015任务筛选（2026-12-01）</h2>
+<p>用户明确：本项目没有实验操作、没有图像分析；论文作者自定义代码不需要安装。实验/仪器控制、显微图像、神经元图像追踪、论文专用脚本与专用项目复现代码排除。外部论文软件清单只提供来源，不自动形成P015的安装目标。</p>
+<p>原220项队列已停止全量执行，不再用它计算当前必装软件完成率。当前279个来源对象均已回填筛选决定：原稿/用户明确的软件、必要运行配套、相关但未选用的候选、明确排除、参考资源。权威逐项决定见软件清单MD及software_catalog.json::scope_screening。已按用户后续明确授权补齐SW-003；其它新下载和安装保持停止，不按历史队列恢复铺装。</p>
+<p>已按精确白名单移除14个不保留应用：DESJ作者脚本、Bismark、methylKit、SomaticSignatures、spatialLIBD、Scaden、scCODA、TensorFlow、Keras、CellBender、Intervene，以及PacBio的CCS/lima/IsoSeq。额外移除TF专属伴随包与这些软件已无引用的自有缓存，不递归删除共享依赖。Fiji未装，仅其32MB未完成下载已删。误扩下载的BulkR/NETTAG/LeafCutter源码及归档已清。</p>
+<p>当前主环境继续保留Scanpy1.11.5及项目原稿所需RNA/异构体/剪接/修饰数据处理软件；删除后Scanpy、scvi与NumPy/SciPy导入通过。R survival由Seurat→fitdistrplus依赖，lifelines由LIQA依赖，它们属于通用运行库，不等同于作者成像生存分析代码。</p>
+<p>旧TF/Keras/Scaden/scCODA安装及验证记录只作历史证据，禁止据旧记录补装。正式通用软件包按其P015用途筛选；论文作者专用脚本不纳入软件环境。</p>
+<!-- CURRENT_PROJECT_SCOPE_GATE_END -->
+
+<!-- 20261201_SOFTWARE_PROGRESS -->
+<h2>2026-12-01 当前安装清单与执行方式</h2>
+<p>历史安装队列为原<code>P015-T011_此前粗标运行条目_220条.csv</code>的220个SW目标；总册279条全部保留。当前必装范围已按项目筛选重定，旧库存数字不再用作必装目标进度。原135不是总依赖包数。逐项实际状态与证据以<code>P015-T011_软件编号与分析任务及Pipeline.md</code>和<code>software_catalog.json</code>为准；安装与功能验收分别记录。</p>
+<p>Scanpy1.11.5已在<code>als_conda/envs/p015_als_main</code>，anndata0.11.4、UMAP0.5.12、Leidenalg0.12.0；QC/归一化/PCA/邻居/UMAP/Leiden已知三群ARI=1.0、H5AD counts读写通过。保持NumPy1.26.4/SciPy1.12.0/statsmodels0.14.5；未替换已有包、未新建环境。计算节点用<code>als_conda/bin/p015-als main python 分析脚本.py</code>。</p>
+<p>SUPPA2 2.3独立源码部署并通过<code>main/bin/suppa.py</code>使用，已生成预期SE事件；Cufflinks/Cuffdiff2.2.1为官方二进制，通过main/bin入口使用。独立工具仍保留一个canonical目录。</p>
+<p>固定按原清单推进，用户指定基础包优先。多个代理可同时下载不同软件到唯一下载目录；所有现有环境写入持<code>als_conda/.environment-management.lock</code>串行；下载不得占着环境写锁等待网络。不为失败创建新prefix/测试环境/重复缓存，不按论文旧版本复制环境。安装后立即回填原清单，不再以局部队列报告整体剩余数。</p>
+<!-- CURRENT_RUNTIME_20261201 -->
+<p>当前main运行组合：Python3.10.22、R4.4.2、NumPy1.26.4、SciPy1.12.0、statsmodels0.14.5、ggplot2 3.5.2、Java17.0.14-internal。TensorFlow/Keras/Scaden/scCODA已按当前筛选卸载；scvi-tools1.2.2保留相关候选身份，不自动产生新分析任务；Setuptools80.9.0、wrapt1.14.2、rpy2 3.5.17为共同兼容单版。</p>
+<p>main的激活hook必须设置<code>LD_LIBRARY_PATH=&lt;main绝对路径&gt;/lib</code>，清除外部路径；退出时使用原有备份机制恢复。已通过普通<code>p015-als main</code>入口实测，无需调用者额外设置变量。权威生成脚本为<code>3_execution/subtraction_recovery/source_inventory_project/prepare_three_env_isolation.py</code>；历史安装日志中的旧模板不再重跑。修复证据为<code>main_loader_hook_receipt.json</code>及<code>als_specs/wheel_preparation/framework_launcher_receipt.json</code>。</p>
+<p>Torch作为一个SW目标记录：main使用2.4.1+cpu供现代scvi；RNAmods使用1.6.0满足m6anet2.1.0官方Python&lt;3.9及Torch1.6硬依赖。两者为不同ABI运行库，不能跨版本链接；未新增环境。相同构建的37个公共包、5943个文件已在main/RNAmods/唯一缓存之间硬链接复用。</p>
+<p>scNanoGPS1.1和SQANTI3 5.2.2复用唯一canonical源码，已补实际缺失依赖并接main入口；9条入口help通过。完整项目数据分析未执行。当前环境共2个分析prefix，管理器独立；禁止为重试增建prefix/缓存。</p>
+<h2>历史传输中断与当时检查点（已被本页顶部当前状态覆盖）</h2>
+<ul>
+<li>User SSH socket disappeared: ControlMaster check exit255, No such file. User has been asked to reconnect in their own terminal. No agent may open a new transport. Resume by checking existing original Slurm jobs/receipts first; do not assume SSH255 means remote software failure or resubmit blindly.</li>
+<li>Main commit remains verified successful: job66584569, 1098 Conda records, zero planned LINK/removal differences. Actual analysis prefixes remain2.</li>
+<li>Six A R sources installed/namespace-checked. Harmony, WGCNA, Augur and MOFA2 real duties PASS. A job66585519 exit1 preserves two fixture FAILs: Signac missing peak separator and ArchR needs BGZF. Targeted unchanged-criteria fixture retry66586132 queued.</li>
+<li>B66585592 last retrieved successes: exomePeak2 1.16.2, MeTPeak1.0.0, gUtils0.2.0, omniCLIP0.2.0. MeTDiff proxy503 and CLIPper archive symlink rejection recorded; remaining outcomes await original receipts.</li>
+<li>Shared-build mutation66585951 had allocated a node when transport failed; no deletion/relink result is claimed. Receipt job66586179 and core validation66586023 require retrieval. Python framework dry-run has no submission receipt: check existing matching job before resubmit.</li>
+<li>No further remote mutation until the user-established SSH is restored. All prior global-lock/node/one-cache/max-three-analysis-prefix rules remain in force. Full software stage remains active, not complete.</li>
+</ul>
+<h2>Current execution checkpoint: 2026-12-01</h2>
+<p>This checkpoint overrides historical installation status below.</p>
+<ul>
+<li>Main commit 66584569 completed with exit 0 after 959.8 seconds. All 650 planned LINK versions/builds and UNLINK-only removals match. Actual main Conda record count: 1,098 (packages plus dependencies, not analysis-software count).</li>
+<li>Actual analysis prefixes: p015_als_main and p015_als_B_m6anet_v2 (logical rnamods). Own manager/base is separate administrative infrastructure. No third analysis prefix created; ceiling remains one main plus at most two supplements.</li>
+<li>Cleanup receipts: 40 redundant prefixes, 43 old/dispersed caches, manager embedded cache, 4 identical legacy tool trees, 5 retired R overlays and obsolete enrichplot1.24.4 source archives removed. SQANTI/GPS unique source archives moved in place to current tools/downloads. Incomplete wf archive replaced in place from member-hash-verified intact original. T009 originals untouched.</li>
+<li>Resource gate 66584466 passed: manifests for all 650 packages cover 75,575 payload paths. Current fileset at gate:410753. Conservative projected count including copies/bytecode/dirs and100000 later pip/source allowance:653465, below self ceiling1000000 and GPFS hard limit1999872.</li>
+<li>One package-cache root: als_conda/pkgs-main. micromamba2.9 uses URL namespace https/conda.anaconda.org/channel/subdir/package; existing older flat entries still back retained packages. Read info/files OR info/paths.json. Do not create another cache when lookup format differs.</li>
+<li>Current main selected intersection: R4.4.2, SciPy1.12.0, Statsmodels0.14.5, MOFA2 1.16.0 / mofapy2 .7.5. Existing Seurat5.2.1 / SeuratObject5.0.2 / ggplot2 3.5.1 / enrichplot1.26.1 retained. Actual post-commit duties remain under test.</li>
+<li>A source job66585519/node018 is installing5 R sources plus APALORD. B66585592 depends on main success AND A end. Shared-build audit66585415 completed; mutation job66585951 pending A success. All mutation uses exclusive flock on als_conda/.environment-management.lock. No agent may add environments or upgrade core versions without root review.</li>
+<li>Python framework stage is only prepared for pip dry-run; not yet installed. HiCPlot candidates not deployed. Earlier RPCA accuracy0.66 versus fixed0.90 remains FAIL. Five isolation checks passed before latest main transaction; biological/GPU/model coverage is separate.</li>
+<li>Only reuse SSH socket /Users/dudu/.ssh/12028025939961513478 with ControlMaster=no ProxyCommand=false BatchMode=yes. No new transport. All remote data inspection/parsing/hash/build/testing uses own compute allocation.</li>
+<li>Authority: recovery/main_installed_inventory.json, main_install_receipt.json, main_resource_gate.json and cleanup receipts under3_execution/subtraction_recovery. T011 remains active. Full-stage completion is NOT recorded.</li>
+</ul>
+<h2>当前执行约束（2026-11-30，覆盖下方历史环境组织方式）</h2>
+<p>统一入口已实测：<code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als</code>。只能在已分配的Slurm计算节点使用；<code>p015-als main &lt;命令&gt;</code> 与 <code>p015-als rnamods &lt;命令&gt;</code> 分别进入真实主prefix及现有m6anet prefix。逻辑longread仅为空槽，未创建环境。作业66579866五项隔离测试全部通过：已设置/未设置变量切换恢复、stack退出恢复、外来Conda元数据和BASH_ENV隔离、拒绝退休/其他项目prefix。该结果是环境隔离验证，不代替各软件分析职责验证。</p>
+<p>清理实绩：独立作业66577437与66578289均正常结束，40个非主新缓存、40个冗余分析/管理prefix已逐项删除，无失败。当前真实分析prefix为主环境与 <code>p015_als_B_m6anet_v2</code> 两个；管理器base另计一套，不作为分析环境。环境登记文件仅注销38条命中已删白名单的条目，其他条目原样保留。清理期间fileset文件计数实测从1,999,743降至342,590，余量恢复；该计数包含账户其他任务，最终总数按完整回收后的新核查记录更新。旧ALS根3缓存另有独立回收作业66578540已成功清完3套旧缓存；其结束时fileset文件计数310,683。所有精确删除清单及逐项回执在 <code>3_execution/subtraction_recovery/</code>。</p>
+<p>当前已核实增量：enrichplot统一保留主环境Conda版 <strong>1.26.1</strong>，其5/5已知重叠的超几何p值实测与预期均为1.3282413871515485e-08，dotplot已输出；重复的R overlay版1.24.4已删除。计算作业66578796复核共享base及其他项目共4个环境的Conda包登记哈希、5份全局配置，均与安装前一致。核对范围为包登记及配置，未扩张为全部payload哈希结论。</p>
+<ul>
+<li>用户要求以现有安装做减法，保留一个覆盖大部分软件的主环境；先以最多两个补充环境收敛，总分析环境数不超过三个。两个补充环境仍无法容纳时，提交实际依赖求解或功能失败证据，由用户再决定；不得自行扩建第四个分析环境。</li>
+<li>每个分析软件只保留一个选定版本，不按论文逐版复制。优先调整依赖取共同兼容组合，补充环境只承载已核实的硬冲突工具。相同构建的底层依赖通过项目唯一包缓存和Conda硬链接复用；禁止手工串接不兼容lib或site-packages。</li>
+<li>当前保留主prefix为 <code>als_conda/envs/p015_als_main</code>。其余prefix正按精确白名单、引用检查和保留软件来源记录分批回收；下方旧ENV表是历史安装状态，不是当前交付清单。</li>
+<li>独立计算作业66577437/node025正在删除40套非主包缓存，仅保留 <code>als_conda/pkgs-main</code>。清理前fileset文件计数1,999,743/1,999,872；最终释放量以作业结束后的GPFS计数为准。所有42个已审查prefix内7,091条Conda包记录均为硬链接，候选缓存无环境软链接引用。</li>
+<li>当前CLI合成验证结果为3通过、0失败；modkit使用显式MM标记修正测试输入，50%预期未改。旧输入失败记录保留。R基线13通过；追加的Seurat迁移测试准确率0.66，低于原定0.90，保持失败。</li>
+</ul>
+<p>更新：2026-11-30。<strong>本阶段尚未通过全量验收，当前先做占用修复。</strong> 软件与分析编号见同目录《P015-T011_软件编号与分析任务及Pipeline.md》；现行依据为document中的<a href="/p015-workbench/views/b1447d100e7c07439548ee73.html">阶段执行目标v2</a>。v1仅保留历史，执行授权和用户纠正见 <code>3_execution/literature_environment_stage/approval_baseline.json</code>。</p>
+<h2>对话表达纪律（2026-11-30用户明确要求）</h2>
+<p>后续回复直接给出核实后的事实、数字、依据和执行结果。未完成的检查逐项列明检查内容、缺失记录和执行状态；表达具体、简洁。禁用澄清式否定开场、含混推测和无依据估计。适用于本对话所有后续回复。真实性和证据要求保留，数字与完成状态据实登记。</p>
+<h2>最新用户纠正：版本与环境组织规则</h2>
+<p>2026-11-30 用户明确纠正：最初并未要求软件版本与论文完全一致；中间依赖版本可以调整。此前逐版铺设是助手自行增加并过严执行的限制，不记作用户原始要求或用户反复变更需求。应先寻找可兼容的组合，而不是默认遇到版本差异就拆环境。本条覆盖原目标v1中与其冲突的版本执行约束，原目标文件保留原样作为历史依据。</p>
+<ul>
+<li>论文版本保留为来源事实，不自动转成必须逐个安装的版本清单。实际运行以P015需要的功能、数据接口和经验证的兼容组合为准。</li>
+<li>先求依赖支持范围的交集；默认版本或首先尝试的版本不同不等于真实冲突。只有必需功能/接口的约束确实不能共存、并有证据时才增加独立环境。</li>
+<li>不再按每篇论文/每个历史版本/每次失败分别铺环境；不继续建立v2/v3/v5等失败重试prefix。一次求解失败先定位约束，再调整同一份安装规格。</li>
+<li>ALS项目内部共享包缓存，必要的并发操作用锁或串行事务控制；不得再用每个环境单独建缓存解决并发问题。不借用用户其他项目的环境或缓存。</li>
+<li>多环境应按实际功能和依赖体系归组，业务软件尽量不重叠；不能把大部分软件相同、只分别增加冲突软件A/B的两套完整环境复制出来，也不能每篇论文一套。公共工具统一管理、提供经验证的调用入口，不在各环境重复铺设。</li>
+<li>不可避免的相同基础包，应优先通过同文件系统的项目共享缓存让Conda管理硬链接复用；不得手工把不同环境的整个lib/site-packages软链接串在一起。共享只适用于兼容且可统一管理生命周期的文件，不用链接掩盖ABI/版本不兼容。官方依据：<a href="https://docs.conda.io/projects/conda/en/stable/user-guide/configuration/settings.html">Conda linking设置</a>、<a href="https://docs.conda.io/projects/conda/en/stable/commands/clean.html">缓存清理与软链接限制</a>。</li>
+<li>当前这批安装保持冻结，不追加软件、不自动删除目录。重置前要保留实际版本/测试/失败记录，核查运行任务和引用关系，明确哪些目录由本对话创建、哪些可安全回收。原件、其他项目环境和T009作业不在清理范围。</li>
+</ul>
+<p>用户随后要求优先回收冗余并修订MD。当前按v2第0节执行清理门禁：自有且经过精确白名单、活动作业/引用/链接检查的可回收安装产物，可以在授权范围内分批清理；上条“冻结”限制新增安装和未经核查的删除，不阻止必要回收。必须先实测恢复文件数余量，再按收敛后的软件清单恢复安装。</p>
+<p>原有软件来源、明确失败和未验证记录不能因版本规则放宽而删除；兼容版本仍须按实际分析职责验证，不能把换版本当成已经通过验收。</p>
+<h2>最新组织规则与保留依据</h2>
+<p>用户明确：每个软件只安装一个版本；优先把大部分软件装进一套兼容主环境，依赖检查失败先调整兼容版本；少量补丁环境只放主环境外的必需工具和最小依赖，公共分析软件不重复铺设。</p>
+<p>现有可复用基线为服务器<code>als_conda/envs/p015_als_main</code>。已归档证据：13项R检查通过、3条命令行合成链通过。R证据覆盖Seurat归一化/PCA/SCTransform、scuttle稀疏导入、scran归一化、DESeq2差异统计及绘图；命令行证据覆盖modkit已知修饰比例、BigWig/deepTools已知信号、minimap2/samtools/IsoQuant已知输入输出。扩展SCT/RPCA标签映射测试准确率0.66，固定验收要求0.90，该项失败继续保留。</p>
+<p>基于这些证据，助手建议采用做减法的修复方式：保留主环境的有效能力和现有文献/软件来源证据；对多余版本、失败prefix和独立缓存按白名单回收；选定每软件一个兼容版本后接入主环境，补丁部分保持最小规模。此次记录没有执行删除、重建或新增安装。</p>
+<h2>当前有效规则</h2>
+<p>用户明确要求“不得使用我本来的 Conda 环境，必须为 ALS 单独构建”。本轮从空目录安装了独立 Miniforge 管理器，分析 prefix、运行库和包缓存均属于新 ALS 根；不克隆、不激活、不借用旧 ALS 或其他项目环境。已保存的官方源码安装包可以在计算节点重新校验后作为安装输入；这不等于复用旧 Conda 环境或依赖。旧记录中的 <code>1_environment/conda/envs/...</code> 仅是历史，不是当前使用入口。</p>
+<p>服务器项目根：<code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS</code>。</p>
+<p>新 ALS 根：<code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda</code>，下文记作 <code>ALS_ROOT</code>。</p>
+<p>新管理器：<code>ALS_ROOT/manager/bin/conda</code>，实际版本 <strong>26.9.4</strong>；Miniforge 发布版 <strong>26.9.4-2</strong>，官方安装包 128,272,241 字节，SHA-256 <code>bbaf16b3897da24c4be50315934ba74848f617b4495982841d6a0a60e0edbbdf</code>。独立计算作业 <strong>66547038 / node085</strong> 完成校验及安装。官方来源：<a href="https://github.com/conda-forge/miniforge/releases/tag/26.9.4-2">Miniforge 发布页</a>。本轮未执行 <code>conda init</code>，不修改全局 condarc 或用户启动文件。</p>
+<h2>本轮已经核实的环境</h2>
+<p>以下状态只覆盖列明的能力；后续将以完整库存、来源版本映射和逐项功能验证证据更新本表。</p>
+<table>
+<thead>
+<tr>
+<th>环境编号</th>
+<th>prefix（相对 ALS_ROOT）</th>
+<th>本轮事实与当前限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ENV-001</td>
+<td><code>envs/p015_als_main</code></td>
+<td>全新安装。Seurat 5.2.1、ggplot2 3.5.1、enrichplot 1.24.4；原版 enrichplot 以独立 R overlay 安装。13 项 R 合成检查通过；minimap2→samtools→IsoQuant 3.4.2、BigWig→deepTools 合成链通过。modkit 0.4.2 的已知修饰比例测试失败，仍在调查。不能称整套 pipeline 已验收。</td>
+</tr>
+<tr>
+<td>ENV-002</td>
+<td><code>envs/p015_als_scnanogps_1_1</code></td>
+<td>独立新 prefix；首次下载中断，正在重试。需核实原定 pandas 1.4.2 等版本及 LIQA/lifelines 依赖，不能引用旧 prefix 的包版本作为本轮结果。</td>
+</tr>
+<tr>
+<td>ENV-003</td>
+<td><code>envs/p015_als_sqanti3_5_2_2</code></td>
+<td>新环境及官方 v5.2.2 源码安装步骤已完成；尚需职责功能验证。</td>
+</tr>
+<tr>
+<td>ENV-004</td>
+<td><code>envs/p015_als_APA</code></td>
+<td>新环境已安装 DEXSeq 及公开同名 APALORD 实现，包加载已通过；尚需功能验证。原稿未报告 APALORD 版本、bib 与该公开实现的确切对应仍保留未知。</td>
+</tr>
+<tr>
+<td>ENV-005</td>
+<td><code>envs/p015_als_admin</code></td>
+<td>新建管理工具环境，含 Python、pypdf、Poppler、YAML/HTTP 工具，用于材料获取、计算节点解析和管理；不能冒称论文直接使用这些管理工具。</td>
+</tr>
+</tbody>
+</table>
+<p>A 组文献软件使用新的 <code>p015_als_A*</code> prefix，B 组使用新的 <code>p015_als_B*</code> prefix；其实际版本、失败与验收仍在收集，不能把目录存在算作安装完成。ENV 编号将在完整库存时追加，既有编号不重排。</p>
+<h2>已解决与未解决的问题</h2>
+<p>主环境保留论文/原稿钉死的版本，通过 patchwork 1.2.0、aplot 0.2.3 解决 <code>ggplot2::is_ggplot</code> 冲突。首轮实测发现 SeuratObject 5.4.0 的 defunct <code>slot</code> 接口破坏 SCTransform；改用兼容依赖 5.0.2 后，原来的 13 项合成检查全部通过，未修改预期或 Seurat 5.2.1。</p>
+<p>Dorado 0.8.3 已独立安装并枚举模型，指定模型正在获取；GPU/basecalling 不能据此标为验证通过。wf-single-cell 2.1.0 源码已取得，但两个锁定容器拉取遭遇 registry TLS 信任错误，尚不可称流程已安装可运行。不会关闭证书校验绕过。</p>
+<p>服务器继承的 <code>SSL_CERT_FILE</code> 曾错误指向本机不存在的 <code>/usr/local/etc/scholartools/certs/scholar.crt</code>。本轮下载脚本仅在自身进程中显式使用服务器有效 CA <code>/etc/pki/tls/certs/ca-bundle.crt</code>，保留集群代理；官方 GitHub API 和 Conda 渠道已实际成功验证 TLS。全局配置未改。</p>
+<h2>使用边界</h2>
+<h3>当前资源阻断：文件数量配额</h3>
+<p>后续安装出现 <code>Disk quota exceeded</code>。2026-11-30 以 GPFS <code>mmlsquota -j acct-caojundudu</code> 重新核实：fileset 字节用量 <strong>215.9G / 硬限5T</strong>，文件计数 <strong>1,999,648 / 硬限1,999,872</strong>。因此不能称“磁盘字节容量已满”；全盘 <code>df</code> 也不能替代账户/fileset配额检查。原始输出见本地执行目录 <code>quota_current_raw.txt</code>。</p>
+<p>本阶段已停止新增安装。独立计算作业66565205按inode去重统计新ALS根，已核出 <code>envs</code> 目录 <strong>1,076,238 个唯一inode</strong>（1,177,670个目录项，不能把硬链接重复项全算入配额）。该只读扫描保留了已核子目录结果后停止，没有完成整个ALS根的计数，不能把整个账户文件数都归因于本次安装。</p>
+<p>独立作业66565372和66565699进一步核对：本阶段有 <strong>41个包缓存目录</strong>，解包后的包登记共5,554份，对应2,512个不同“名称/版本/构建”组合，存在 <strong>3,042份重复构建缓存记录</strong>；压缩归档5,655份、2,559种文件名、3,096份同名重复记录。例如同一libgcc构建缓存26份。该结果确认缓存安排存在冗余，但登记路径数/相同文件名不等于实测唯一inode数，也不冒称已经逐文件核对内容SHA相同。不能把该占用解释成安装软件必然需要这么多文件，或据此直接要求扩容。可恢复核查记录为执行目录 <code>quota_diagnosis_checked.json</code>、<code>cache_duplication_metadata.log</code>、<code>cache_archive_repetition.json.log</code>。</p>
+<p>此前仅清理本阶段下载缓存的尝试在调用Conda之前因系统Python3.6参数不兼容失败，<strong>没有执行缓存删除</strong>。核查期间不删除原始数据、旧环境或T009资产，不借用/取消T009作业。文件数量问题与20G RNA原件的字节大小不是同一限制。</p>
+<h3>完整归属计数：补充核查</h3>
+<p>独立计算作业 <strong>66567795 / node017</strong> 已完整统计本对话建立的服务器 <code>2_project_asset/1_environment</code> 和 T011 任务目录，按 <code>(设备号,inode号)</code> 去重、不跟随符号链接、包含文件/目录/链接自身，扫描无错误。本轮新ALS根 <strong>1,557,000</strong> 个；此前由T011建立的旧ALS Conda根 <strong>301,808</strong> 个；此前工具目录 <strong>418</strong> 个；环境父目录 <strong>1</strong> 个；T011任务目录 <strong>1,388</strong> 个。各范围没有交叉硬链接，合计 <strong>1,860,615</strong> 个唯一inode，约占用户引用的1,999,648个的 <strong>93.05%</strong>。</p>
+<p>此前1,076,238只是新ALS根内<code>envs</code>子目录，不能充当本对话产生的总量；新ALS根还有480,762个其他安装inode（包括缓存、管理器、工具等，不能全部称缓存）。该完整归属计数不包括其他任务原件与未追踪的历史镜像父目录，不声称账户剩余全部由别人产生。原始结果与范围定义见执行目录 <code>owned_inode_complete_audit_v2.log</code> 和 <code>owned_inode_attribution_checked.json</code>。本次只核查，未删除任何原件、环境或缓存。</p>
+<p>安装、求解、构建、材料查看/解析/解压/哈希及功能测试全部在本任务独立 Slurm 计算作业执行。登录节点只作基本 Linux 操作及调度。只能复用用户已经建立的上交 SSH ControlMaster；本轮核实 socket 为 <code>/Users/dudu/.ssh/12028025939961513478</code>，PID 89711，入口 <code>sylogin.hpc.sjtu.edu.cn</code>。通道失效时不得回退新 transport，不建 SSH 配置或密钥。</p>
+<p>T009 的 canonical 69 原件、作业、目录和清理由 T009 管理；本轮没有借用其作业或启动新的 ALS 科研分析。论文原件在服务器 T011 的 <code>1_asset/ALS_method_papers</code> 扁平保存；本地只留档案、软件与方法索引、安装/核验记录及报告输出。</p>
+<p>统一激活/退出 hooks 和节点运行入口正在安装及验证，<strong>此时不将尚未核实的入口当成可用命令交付</strong>。最终使用说明将写入实际验证后的命令、环境锁定文件、切换/退出恢复证据及各功能限制。</p>
+<h2>证据与恢复入口</h2>
+<p>本阶段执行目录：<code>3_execution/literature_environment_stage/</code>。主要证据包括 <code>approval_baseline.json</code>、<code>fresh_manager_transfer.json</code>、<code>fresh_manager_info.json</code>、<code>protected_before_fresh_install.json</code>、<code>fresh_main_explicit.txt</code>、<code>r_validation_summary.json</code>、<code>cli_validation_summary.json</code>，以及各计算作业日志和 A/B 子目录的安装状态。</p>
+<p>2026-11-30 用户新增限制前已提交过旧 P015 专用环境修复：66546636 在进入 Conda 安装前因 CA 路径失败；66546638 在收到新增限制后取消，此前已启动旧 P015 scNanoGPS prefix 的 pip 卸载/恢复步骤，不能把该旧 prefix 称为可用。之后环境工作全部转入上述新 ALS 根。保护检查最终还需前后复查，不把“未主动修改其他项目”代替核对证据。</p></main></body></html>

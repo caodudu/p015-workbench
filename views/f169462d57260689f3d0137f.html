@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015-T011_current_server_assets</title><base href="/p015-workbench/files/4_phase_development/G-009_analysis_infrastructure/T-011_analysis_environment/4_artifact/2_persist/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P015-T011_current_server_assets.json</h1><pre>{
+  &quot;record_role&quot;: &quot;current_authoritative_location_pointer&quot;,
+  &quot;updated_date&quot;: &quot;2026-11-30&quot;,
+  &quot;server_id&quot;: &quot;sjtu_sy&quot;,
+  &quot;host&quot;: &quot;sylogin.hpc.sjtu.edu.cn&quot;,
+  &quot;user&quot;: &quot;caojundudu&quot;,
+  &quot;project_root&quot;: &quot;/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS&quot;,
+  &quot;canonical_asset_directory&quot;: &quot;/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/C9ALS&quot;,
+  &quot;storage_layout&quot;: &quot;flat_until_individual_catalogue_and_review_complete_and_user_requests_organization&quot;,
+  &quot;one_original_one_address&quot;: true,
+  &quot;original_assets_location&quot;: &quot;server_only&quot;,
+  &quot;canonical_file_count&quot;: 69,
+  &quot;canonical_total_bytes&quot;: 26353978014,
+  &quot;authoritative_manifest_local&quot;: &quot;/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/4_artifact/2_persist/20261130_严格资产建档/canonical_manifest.json&quot;,
+  &quot;authoritative_manifest_remote&quot;: &quot;/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/3_execution/20261130_strict_assets/server/canonical_manifest.json&quot;,
+  &quot;source_validation&quot;: {
+    &quot;reported_by&quot;: &quot;T009&quot;,
+    &quot;date&quot;: &quot;2026-11-30&quot;,
+    &quot;compute_hostname&quot;: &quot;node015.pi.sjtu.edu.cn&quot;,
+    &quot;slurm_job_id&quot;: &quot;66541513&quot;,
+    &quot;all_69_canonical_verified&quot;: true,
+    &quot;old_physical_files_covered&quot;: 77,
+    &quot;all_old_physical_paths_accounted_for_in_provenance&quot;: true,
+    &quot;remaining_old_directory_files&quot;: [],
+    &quot;T011_remote_recheck_this_handoff&quot;: false
+  },
+  &quot;compute_policy&quot;: {
+    &quot;data_viewing&quot;: &quot;compute_node_only&quot;,
+    &quot;data_parsing&quot;: &quot;compute_node_only&quot;,
+    &quot;data_hashing&quot;: &quot;compute_node_only&quot;,
+    &quot;login_node&quot;: &quot;basic_linux_and_job_submission_management_only&quot;
+  },
+  &quot;existing_ssh&quot;: {
+    &quot;control_socket&quot;: &quot;/Users/dudu/.ssh/12028025939961513478&quot;,
+    &quot;source&quot;: &quot;T009_current_handoff&quot;,
+    &quot;new_transport_forbidden&quot;: true,
+    &quot;T011_checked_this_handoff&quot;: false,
+    &quot;reuse_only_after_future_authorized_local_ownership_and_socket_check&quot;: true
+  },
+  &quot;do_not_touch_T009_jobs&quot;: {
+    &quot;controller&quot;: &quot;66541513/node015&quot;,
+    &quot;writer&quot;: &quot;66541722/node021&quot;,
+    &quot;reviewer&quot;: &quot;66541723/node027&quot;,
+    &quot;prohibition&quot;: &quot;Do not cancel, attach to, or reuse these jobs; ownership stays with T009. Status is as reported in handoff, not a live T011 query.&quot;
+  },
+  &quot;local_original_cleanup_owner&quot;: &quot;T009_only_exact_authorized_list_after_server_verification&quot;,
+  &quot;local_evidence_and_catalogue&quot;: &quot;retain_local&quot;,
+  &quot;handoff_actions_executed&quot;: [
+    &quot;local_manifest_consistency_checks&quot;,
+    &quot;current_record_and_entrypoint_update&quot;
+  ],
+  &quot;handoff_actions_not_executed&quot;: [
+    &quot;SSH_connection_or_new_transport&quot;,
+    &quot;remote_data_read_parse_or_hash&quot;,
+    &quot;file_migration_or_duplicate_upload&quot;,
+    &quot;job_control_or_reuse&quot;,
+    &quot;local_cleanup&quot;,
+    &quot;environment_installation_or_analysis&quot;
+  ],
+  &quot;conda_state&quot;: &quot;last_verified_main_prefix_created_but_compatibility_and_validation_incomplete; this handoff does not change environment state&quot;
+}</pre></main></body></html>

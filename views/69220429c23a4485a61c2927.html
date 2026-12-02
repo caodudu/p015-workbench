@@ -1,0 +1,193 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015_已有分析板块登记_v2</title><base href="/p015-workbench/files/3_phase_digestion/G-003_material_digestion/T-003_material_digestion/4_artifact/3_document/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P-015 已有分析板块登记 v2：按材料作者体系分开</h1>
+<p>修订日期：2026-09-23。本版替代 v1 的混合编号及 Word–Overleaf“对应分析”栏。<strong><code>bw-xxx</code> 只登记 A-009 Word 稿件；<code>bo-xxx</code> 只登记 A-010 Overleaf 项目。两套编号互不对应、不能互相证明完成。</strong>即使分析名称、数值或文字相同，也只说明材料内容相近，不能推定为同一人执行、同一版结果或连续修订。</p>
+<h2>来源与交接界线</h2>
+<p>用户本轮明确补充：Word 与 LaTeX 由不同的人做；最初负责 Word 的人已完全退出；后续 LaTeX 人员应是重新开展工作。前两点按用户提供的项目事实记录；“应是重新做了”保留为用户当前判断，尚无运行日志、代码、数据输出及版本记录可证明每个分析是否从头重跑。用户说明两人处理的是同一项目数据；各项分析实际输入的文件版本、过滤结果与代码仍未核对。</p>
+<p>编号表示在<strong>该作者体系材料里出现的独立分析单元</strong>，不表示结果经验证。状态分为“结果叙述”“方法描述”“碎片/想法”“计划文字（带勾）”；计划中的勾仅是文档标记，不能凭此确认实际完成。A-004～A-006 三张图的制作人和对应文稿尚不明，暂不附到任何编号。</p>
+<h2>Word 体系：<code>bw-001</code>～<code>bw-014</code></h2>
+<p>来源：A-009 <code>C9_longRead_manuscript_v3.docx</code>。Pxxx 为 T-003 按正文顺序生成的临时段落定位号，见 <code>3_execution/word_paragraphs_numbered.txt</code>。</p>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>板块</th>
+<th>Word 定位</th>
+<th>文稿状态与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bw-001</td>
+<td>长读长核级基因计数 QC、降维聚类及细胞类型注释</td>
+<td>P033～P034；方法 P148；稿件引 Figure 1A/B、Supplementary Figure 1</td>
+<td>有结果叙述和方法；缺逐样本 QC 与数据输出。</td>
+</tr>
+<tr>
+<td>bw-002</td>
+<td>QC 未通过核的 reference mapping、预测分数筛选及 INFERRED 集合</td>
+<td>P035；方法 P149；稿件引 Supplementary Figure 2</td>
+<td>有结果叙述；缺映射输出。</td>
+</tr>
+<tr>
+<td>bw-003</td>
+<td>合并六样本后的 de novo 异构体组装</td>
+<td>P037～P038；方法 P146～P147</td>
+<td>有结果/方法叙述；GTF、组装 QC 未接收。</td>
+</tr>
+<tr>
+<td>bw-004</td>
+<td>异构体核级计数、细胞类型×供体 pseudobulk 和差异异构体筛选</td>
+<td>P039～P040；方法 P150；稿件引 Figure 1D/E</td>
+<td>Word 报告 7,401 个转录本、4,683 个蛋白编码基因；统计表与脚本未接收。</td>
+</tr>
+<tr>
+<td>bw-005</td>
+<td>SQANTI3 异构体结构分类</td>
+<td>P041；稿件引 Figure 1C</td>
+<td>有类别定义和结果叙述；分类表未接收。</td>
+</tr>
+<tr>
+<td>bw-006</td>
+<td>Control 对 TDPneg 的剪接与转录本端点变化</td>
+<td>P043～P044；稿件引 Figure 1F</td>
+<td>Word 写 82 个可变剪接、69 个 3′ 端变化异构体；5′ 端解释受技术片段化限制。</td>
+</tr>
+<tr>
+<td>bw-007</td>
+<td>TDPneg 对 TDPhigh 的剪接与 3′ 端变化</td>
+<td>P046；稿件引 Figure 2D</td>
+<td>Word 写 1,967 与 1,867 个异构体；比较结果尚未独立核验。</td>
+</tr>
+<tr>
+<td>bw-008</td>
+<td>按细胞类型拆分 3′ 端与剪接变化</td>
+<td>P047；稿件引 Figure 2E/G</td>
+<td>有结果叙述；逐细胞类型表未接收。</td>
+</tr>
+<tr>
+<td>bw-009</td>
+<td>差异异构体基因的功能富集及剪接体通路</td>
+<td>P049～P051、P105、P109～P116；方法 P158</td>
+<td>混有结果句、占位与讨论；富集结果表未接收。</td>
+</tr>
+<tr>
+<td>bw-010</td>
+<td>外显子包含/跳跃与 ΔPSI 事件筛选</td>
+<td>P064～P074、P155</td>
+<td>方法/作图碎片，未见完整结果。</td>
+</tr>
+<tr>
+<td>bw-011</td>
+<td>APA 在 3′UTR 与编码区的位置分类</td>
+<td>P077～P090</td>
+<td>定义、文献背景与少量结果句混合；图号和统计口径未明。</td>
+</tr>
+<tr>
+<td>bw-012</td>
+<td>direct RNA 支持的 alternative PAS 使用量比较</td>
+<td>P092～P096；稿件引 Fig. D</td>
+<td>有结果叙述及未完成句；逐事件计数未接收。</td>
+</tr>
+<tr>
+<td>bw-013</td>
+<td>PAS 邻域 RNA 修饰信号</td>
+<td>P098；方法 P154、P157；稿件引 Fig. F–G</td>
+<td>有结果叙述；修饰种类、位点统计与图件未逐项核对。</td>
+</tr>
+<tr>
+<td>bw-014</td>
+<td>3′ 剪接位点邻域 m6A 线索</td>
+<td>P074～P075、P118～P125</td>
+<td>问题句和文献线索；不登记为已完成结果。</td>
+</tr>
+</tbody>
+</table>
+<h2>Overleaf 体系：<code>bo-001</code>～<code>bo-012</code></h2>
+<p>来源：A-010 ZIP 内的独立文稿体系。<code>Sections/Results.tex</code> 为 A-010-11，<code>Sections/Methods.tex</code> 为 A-010-12，<code>Research_report.tex</code> 为 A-010-01，<code>plan_ver1.tex</code> 为 A-010-13。以下编号<strong>只依据 Overleaf 自身内容</strong>，不以 Word 段落给其补结果。</p>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>板块</th>
+<th>Overleaf 定位</th>
+<th>文稿状态与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bo-001</td>
+<td>长读长核级数据 QC、聚类及细胞类型注释</td>
+<td><code>Sections/Results.tex</code> 2～4；<code>Sections/Methods.tex</code> 24～27</td>
+<td>有结果和方法叙述；未见独立运行输出。</td>
+</tr>
+<tr>
+<td>bo-002</td>
+<td>QC 未通过核的 reference mapping 与 INFERRED 集合</td>
+<td><code>Sections/Results.tex</code> 6；<code>Sections/Methods.tex</code> 28～30</td>
+<td>有结果和方法叙述；Methods 第 30 行写 34,149 个总核，与 Results 第 4 行的 34,197 不同。</td>
+</tr>
+<tr>
+<td>bo-003</td>
+<td>六样本合并后的 de novo 异构体组装</td>
+<td><code>Sections/Results.tex</code> 9～11；<code>Sections/Methods.tex</code> 18～22</td>
+<td>有组装叙述；GTF 与日志未接收。</td>
+</tr>
+<tr>
+<td>bo-004</td>
+<td>异构体核级计数、细胞类型×供体汇总及差异转录本叙述</td>
+<td><code>Sections/Results.tex</code> 13～15</td>
+<td>有结果叙述，包括 7,401 和 4,683；不能因 Word 出现相同数字就认定此人重跑或沿用哪份表。</td>
+</tr>
+<tr>
+<td>bo-005</td>
+<td>异构体结构分类</td>
+<td><code>Sections/Results.tex</code> 17</td>
+<td>有结果叙述；分类输出未接收。</td>
+</tr>
+<tr>
+<td>bo-006</td>
+<td>Control 对 TDPneg 的剪接及端点变化</td>
+<td><code>Sections/Results.tex</code> 19～20</td>
+<td>有结果叙述；底层比较输出未接收。</td>
+</tr>
+<tr>
+<td>bo-007</td>
+<td>细胞类型×供体 pseudobulk PSI 和新外显子包含候选筛选</td>
+<td><code>Sections/Methods.tex</code> 32～42</td>
+<td>有独立方法规则（每组两供体、数值型候选筛选）；<code>Sections/Results.tex</code> 当前未见该规则产生的完整结果。不可并入 bo-004。</td>
+</tr>
+<tr>
+<td>bo-008</td>
+<td>每供体的 cDNA 条形码/UMI 处理、比对与基因计数</td>
+<td><code>Sections/Methods.tex</code> 9～16</td>
+<td>有处理方法，无对应运行记录；作为此体系的数据处理板块登记。</td>
+</tr>
+<tr>
+<td>bo-009</td>
+<td>供体与细胞类型定义、重复样本整理</td>
+<td><code>plan_ver1.tex</code> 1～10</td>
+<td>计划文字带 <code>\ding{51}</code> 标记；实际输出未接收。</td>
+</tr>
+<tr>
+<td>bo-010</td>
+<td>异构体目录构建及 QC</td>
+<td><code>plan_ver1.tex</code> 11～19</td>
+<td>计划文字带 <code>\ding{51}</code> 标记；实际输出未接收。</td>
+</tr>
+<tr>
+<td>bo-011</td>
+<td>每核异构体定量</td>
+<td><code>plan_ver1.tex</code> 20～24</td>
+<td>计划文字带 <code>\ding{51}</code> 标记；实际输出未接收。</td>
+</tr>
+<tr>
+<td>bo-012</td>
+<td>细胞类型特异的差异转录本表达筛选</td>
+<td><code>plan_ver1.tex</code> 25～35</td>
+<td>计划文字带 <code>\ding{51}</code> 标记；实际输出未接收。</td>
+</tr>
+</tbody>
+</table>
+<h2>此版未登记为“已有分析”的 Overleaf 内容</h2>
+<p><code>Research_report.tex</code> 第 78～253 行明确标题为 <code>Results Plan</code>，第 295 行起为 <code>Result section outlines</code>；<code>plan_ver1.tex</code> 第 36 行起还列出 cryptic exon、ALE、APA、diff-PSI、TDP-43 motif、iCLIP/eCLIP、RNA 修饰、mRNA 稳定性/运输、蛋白功能和局部翻译等方案。这些内容数量多、层级交叉，当前仅保留源文件定位，<strong>不能以主题出现或文字详细程度判定已执行</strong>。后续如果需要逐个方案编号，应在 Overleaf 体系内另行扩充 <code>bo-xxx</code>，并标清“计划”。</p>
+<h2>本版纠错记录</h2>
+<p>v1 的 <code>B-001</code>～<code>B-014</code> 及“Overleaf 对应位置”栏已撤回，不再用于讨论或引用。<code>bw-xxx</code> 与 <code>bo-xxx</code> 是两份独立登记；未来若拿到代码、图、表或交接记录，再在各自条目中补证据，不预设二者继承关系。</p></main></body></html>

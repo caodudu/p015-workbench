@@ -1,0 +1,888 @@
+\section{General QC} 
+\subsection{Define cell types and donor replicates} \ding{51}
+\begin{enumerate}
+\item \textbf{Select reference genome} 
+Choose one genome + annotation pair, consistent with your alignments (e.g., GRCh38/hg38 + GENCODE v44). 
+\item \textbf{Recover disease-informative nuclei (REFERENCE + INFERRED)} 
+Build REFERENCE atlas and map low-QC nuclei to it  
+\item Assign each nucleus: donor, stage , cell type, REFERENCE/INFERRED.
+\end{enumerate}
+
+\subsection{Build an isoform catalog and QC it} \ding{51}
+
+\begin{enumerate}
+      
+\item Assemble isoforms using \textbf{IsoQuant}. 
+\item Run \textbf{SQANTI3 QC} on the resulting GTF to get per-isoform structure + novelty + QC features (junctions, ends, polyA signals, etc.). 
+\end{enumerate}    
+\textbf{Output:} (i) isoform GTF, (ii) SQANTI3 classification table.
+
+\subsection{Quantify isoforms per nucleus}\ding{51}
+\textbf{Output:}: cell × isoform count matrix\\
+\verb|/mnt/nanonas1/3_IsoQuant/nanoP_IQ_DB_CBs_all|
+
+
+\subsection{Identify cell-type specific DTEs}\ding{51}
+\begin{enumerate}
+\item Generate donor × cell-type pseudobulk
+\item Perform DEseq2. based on the negative binomial distribution with dispersion shrinkage
+\item Direct RNA validation \verb|FL>3|
+\end{enumerate}
+\textbf{Output:}\verb|/mnt/nanonas1/5_seurat/0_files/2_DTU/DTU_final_n14988.txt|
+(though named DTU this is actually DTEs, not DTU)
+
+
+
+\section{Calling alternative splicing events}
+
+\subsection{cryptic exons}
+
+\begin{enumerate}
+\item SQUANTI3 filtering
+        \begin{table}[ht]
+        \centering
+        \begin{threeparttable}
+        % \caption{Filtering criteria for high-confidence novel isoforms}
+        \begin{tabular}{ll}
+        \hline
+        Criterion & Requirement \\
+        \hline
+        Structural category & \verb|structural_category = NNC|\tnote{2} \\
+        RT switching artifact & \verb|RTS_stage = FALSE| \\
+        Splice site type & \verb|all_canonical = canonical| \\
+        Full-length support\tnote{1} & \verb|FL >= 2 | \\
+        intraP & \verb|perc_A_downstreamTTS < 0.59|\\
+        no bite junction & \verb|bite_junction = FALSE|\\
+        \hline
+        \end{tabular}
+        \label{tab:nnc_filter}
+        \begin{tablenotes}
+        \footnotesize
+        \item[1] We didn't have this data. Should we run SQUANTI3 again to get FL?
+        \item[2] can actually also be \verb|genic_intron|. Ignore for now.
+        \end{tablenotes}
+        \end{threeparttable}
+        \end{table}
+\item direct RNA filtering \verb|FL > 3|
+\end{enumerate}
+\textbf{Output:} i) a table of isoforms with cryptic exon event. ii) a list of cryptic exons
+
+
+% b. Run \textbf{gffcompare}: your assembled isoform GTF vs GENCODE GTF.
+% b. Parse the isoforms labeled as novel (e.g., NIC/NNC-like) and extract \textbf{novel internal exons}.
+% c. Define a cryptic exon if it satisfies all of:
+% \begin{itemize}
+%     \item exon is \textbf{not annotated} as an exon in GENCODE
+%     \item exon lies \textbf{fully inside an annotated intron} of the same gene (intronic “pseudoexon”),
+%     \item flanked by canonical splice motifs (\textbf{GT–AG}, strand-aware),
+%     \item meets minimum length (e.g., 30–300 bp) and minimum support. 
+% \end{itemize}
+
+\subsection{ALE (alternative last exon)}
+\begin{enumerate}
+    \item SQUANTI3 3'filter
+        \begin{table}[ht]
+        \centering
+        % \caption{Filtering criteria for high-confidence novel isoforms}
+        \begin{tabular}{ll}
+        \hline
+        Criterion & Requirement \\
+        \hline
+        RT switching artifact & \verb|RTS_stage = FALSE| \\
+        Splice site type & \verb|all_canonical = canonical| \\
+        Full-length support\tnote{1} & \verb|FL >= 2 | \\
+        intraP & \verb|perc_A_downstreamTTS < 0.59|\\
+        PAS site & \verb|polyA_motif_found = True|\\
+        \hline
+        \end{tabular}
+        \label{tab:3prime_filter}
+        \end{table}
+    \item ALE-specifc filter\\
+    \verb|structural_category = NIC|\\
+     check junction.txt file to see\\
+    \verb|count(novel junction) = 1|\\
+    \verb|novel junction = last junction|\\
+    \verb|all upstream junction = known|
+    \item direct RNA filtering \verb|FL > 3|
+\end{enumerate}
+\textbf{Output:} i) a table of isoforms with ALE event. ii) a list of matching canonical last exons v.s. alternative last exons
+
+%  \subsubsection{“event definitions from transcript annotation” using \textbf{SUPPA2}}
+% \textbf{For ALE}:
+% SUPPA2 can generate classic alternative splicing events directly from a GTF, including:
+% \begin{itemize}
+%     \item \textbf{AL} = Alternative Last Exon (\textbf{ALE})
+%     \item (AF = Alternative First Exon, plus SE/MXE/RI/A3/A5)
+% \end{itemize}
+% \textbf{How:}
+% \begin{enumerate}
+%     \item Feed your \textbf{assembled isoform GTF} to SUPPA2 to generate ALE events (AL).
+%     \item Use your donor×celltype transcript abundances to compute PSI per event (SUPPA2 has \verb|psiPerEvent|, typically expects TPM).
+% \end{enumerate}
+
+
+\subsection{APA (alterative polyadenylation}
+\begin{enumerate}
+\item SQUANTI3 filtering \begin{verbatim}
+[structural_category = FSM AND 
+(subcategory = alternative_3end OR alternative_3end5end)]
+OR [structural_category = ISM AND 
+subcategory = 5prime_fragment OR internal_fragment)]
+\end{verbatim}
+\item Cluster transcript 3' ends (TES) within ±10–25 nt into \textbf{PAS clusters} within the same terminal exon.
+\item get standard \verb|stop_codon| from associated \verb|protein_coding| transcript of each isoform from GENCODE v44 file
+\item calculate distance to stop codon for each isoform transcript, remember the difference for +- strand
+\item UTR-APA: \verb|distance_to_stopCodon > 0(+)or < 0(-)|, else: CR-APA
+% \item better pratice: use \textbf{SQANTI3 ORF prediction} per isoform (lets you define the stop codon for that isoform).
+\item direct RNA filtering
+\end{enumerate}
+\textbf{Output:} i)a table of isoforms with UTR-APA events. ii) a list of matching alt-TES and normal-TES for each UTR-APA isoform. iii) a table of isoforms with CR-APA events. IV)a list of matching alt-TES and normal-TES for each CR-APA isoform.
+  
+
+\section{Compute diff-PSI (event-level) per donor×cell type}
+    
+\subsection{cryptic exons}
+\begin{enumerate}
+    \item Pick out cryptic exons from \\
+\verb|/mnt/nanonas1/3_IsoQuant/nanoP_IQ_DB_CBs_all/exon_ct|
+\item compute \textbf{donor×cell type} pseudobulk of inclusion reads and exclusion reads
+\item do a coverage filtering (include + exclude $\geq$ 10 reads)
+\item for each exon: $PSI = \frac{Inclusion}{Inclusion + Skipping}$ 
+\end{enumerate}
+    
+% For a cryptic exon treated as a cassette exon between exons A and C:
+
+% \begin{itemize}
+%     \item \textbf{Inclusion support}: reads supporting A→cryptic and cryptic→C
+%     \item \textbf{Skipping support}: reads supporting A→C
+% \end{itemize}
+% Then:
+
+\subsection{ALE}
+\begin{enumerate}
+    \item Pick out last exons from\\
+    \verb|/mnt/nanonas1/3_IsoQuant/nanoP_IQ_DB_CBs_all/exon_ct|
+    \item compute \textbf{donor×cell type} pseudobulk of alt-supporting reads and normal-supporting reads
+    \item do a coverage filtering
+    \item For each cassette exon:$\Psi_{ALE} = \frac{\text{counts supporting last-exon A}}{\text{counts(A)} + \text{counts(B)}}$
+\end{enumerate}
+
+\subsection{APA}
+\begin{enumerate}
+    \item pick out UTR-APA and CR-APA events.
+    \item compute expression \textbf{donor×cell type} pseudobulk of reads covering +-50 bp around alt/normal TES\\
+    \verb|deeptools computeMatrix reference-point --referencePoint TES|
+    
+    \item do a coverage filtering
+    \item For each APA event: $\Psi_{APA} = \frac{\text{reads/UMIs ending at TES}_k}{\sum_j \text{reads/UMIs ending at TES}_j}$
+\end{enumerate}
+\hl{dealing with bam takes a lot of time, maybe just use DTU here since for APA one isoform corresponds to one splicing event}
+
+We do the differential analysis based on beta-binomial / Dirichlet-multinomial and dispersion shrinkage
+(DRIMSeq, edgeR + diffSplice / diffSpliceDGE, DEXSeq), compute $\Delta$PSI(Control→TDPneg), $\Delta$PSI(TDPneg→TDPhigh)\\
+
+diff-PSI selection rules:
+\begin{itemize}
+    \item $|\Delta PSI|\text{(Control→TDPneg)}\leq 0.05$
+    \item $|\Delta PSI|\text{(TDPneg→TDPhigh)}\geq 0.20$
+    \item same direction in both donors
+    \item p-value
+\end{itemize}
+
+\textbf{Output}: i) a set of "TDP-43-influenced-PSI" cryptic exons, and corresponding isoforms ii) a set of "TDP-43-influenced-PSI" alternative last exons, and corresponding isoforms iii) a set of "TDP-43-influenced-PSI" APA events
+
+
+\section{TDP-43 Motif enrichment}
+
+\subsection{Prepare target sequence and background sequences}
+
+\subsubsection{Cryptic exons}
+\begin{itemize}
+    \item target:
+    % \item Upstream intron near cryptic exon \textbf{3'SS}: -250..-1 nt
+    % \item Downstream intron near cryptic exon \textbf{5'SS}: +1..+250 nt
+    % \item Optionally add ±50 nt into exon body as sensitivity analysis.
+    a. this article use just the exon sequence rather than intron \cite{nguyen2025aberrant,humphrey2017quantitative}
+\item background:
+a. intron windows from the same genes (best), matched for length/GC/distance-to-exon\\
+b. non-significant cryptic exons\\
+c. use the background sequence HOMER provide
+\end{itemize}
+
+\subsubsection{ALE}
+\begin{itemize}
+    \item target:\\
+    a. upstream intron near \textbf{3'SS}: -250..-1, downstream intron near \textbf{5'SS}: +1..+250\\
+    b. Optionally include ±50 nt into exon body as sensitivity analysis.
+ \item background: other introns in the same gene, or non-significant last exon? with matched length/GC/distance
+\end{itemize}
+
+\subsubsection{APA}
+Use two windows around the cleavage site (strand-aware):
+\begin{itemize}
+    \item \textbf{Near-PAS window} (repression zone candidate): e.g., -75..+25 (or -100..0)
+    \item \textbf{Downstream window} (enhancement zone candidate): e.g., +25..+200 (or +75..+250)
+    \item background: other introns in the same gene, or non-significant 3'end? with matched length/GC/distance
+\end{itemize}
+
+
+\subsection{De novo motif discovery}
+
+\begin{itemize}
+    \item HOMER - Best match seed sequence (5mer)\cite{nguyen2025aberrant} (2mer)\cite{humphrey2017quantitative}
+    \item DREME
+\end{itemize}
+\textbf{Output:} enriched k-mer (that's matching TDP-43 motif hopefully) for each event
+
+\subsection{iCLIP/eCLIP validation}
+
+calculated the percentage of target sequences that overlapped with at least one high-confidence TDP-43 iCLIP peak, compared with background sequence with Fisher’s Exact Test \cite{humphrey2017quantitative}
+\textbf{Output:} TDP-43 iCLIP peak overlapping significance.
+% Known motif enrichment:
+% \begin{itemize}
+%     \item ATtRACT
+%     \item CISBP-RNA
+%     \item RBPDB 
+% \end{itemize}
+
+% RBP-binding motif database:
+% \begin{itemize}
+%     \item AME
+%     \item HOMER
+%     \item PWMEnrich 
+% \end{itemize}
+
+
+\subsection{Distance-to-motif analysis for APA}
+
+
+\begin{enumerate}
+\item Split APA events into those with \textbf{alt usage increases} in TDPhigh vs TDPneg and those with \textbf{alt usage decreases}.\\
+\item Test:
+\begin{itemize}
+\item \textbf{increased PAS usage} events has a higher TDP-43 motif enrichment score for \textbf{near-PAS window} (consistent with loss of repression)
+\item \textbf{decreased PAS usage} events has a higher TDP-43 motif enrichment score for \textbf{downstream window}
+\hl{or another PAS downstream with TDP-43 motif nearby}
+\end{itemize}
+\item calculate PAS-TDP-43 motif distance to see if there's a significant difference between dtu-increases group v.s. dtu-decreases group
+
+\end{enumerate}
+
+\subsection{RNA modification analysis for APA}
+\begin{enumerate}
+    \item for each gene with dtu events, collect its alt-PAS, normal-PAS sites\\
+    \item  in late stage, when tdp-43 level is low in nucleus, most events has more alt usage, but more increase more significantly, is it because for these events m6A is more enriched in alt site
+\end{enumerate}
+
+\subsection{Binding Affinity analysis}
+for alternative splicing site with tdp-motif, some site show big dtu up / some site show small dtu up/ some site show down. \\
+can this be related to motif content affecting binding affinity?\\
+can this be related to m6A presence (with lower level -nucleus tdp, those m6A site still got the binding ,while those no-m6A site lose the binding)\\
+
+% \section{Confounder modeling}
+
+% \subsection{Transport machinery state (snRNA, donor×celltype)}
+
+% From snRNA pseudobulk per donor×cell type, create a \textbf{transport module score} (curated list):
+
+% \begin{itemize}
+%     \item motors/adaptors: kinesins/dynein adaptors, trafficking adaptors, granule components, etc. (you’ll curate gene lists)
+%     \item compute per donor×celltype score (mean z-scored expression of module genes)
+% \end{itemize}
+
+% \subsection{RNA modification}
+
+% \subsection{A4) Control for stress/translation state (so transport inferences aren’t confounded)}
+
+% Compute per donor×celltype:
+
+% \begin{itemize}
+%     \item \textbf{ISR/stress score} (ATF4/DDIT3/HSPA axis)
+%     \item \textbf{ribosome biogenesis score}
+%     \item optional \textbf{mTOR/translation proxy score}
+% \end{itemize}
+% Then for each event (within a cell type), fit a simple donor-level model:
+
+% $\Psi_{event} \sim \text{stage} + \text{ISR} + \text{ribosome} + \text{mTOR}$
+
+% With n=2/group you’ll treat this as \textit{supportive}, but it helps classify events as:
+
+% \begin{itemize}
+%     \item stage-linked beyond stress
+%     \item stress-coupled rewiring
+% \end{itemize}
+
+
+=====================================================\\
+Here we can use DTUs and PSIs enriched with TDP-43 motifs as double evidence. Find an overlapping set between both, define it as "TDP-43 induced isoforms" (TIIs) \\
+we also kinda validate the mechanism suggested in previous literature using motif enrichment\\
+Next we further classify these events based on the inferred impact on mRNA stability / NMD, post-transcription regulation(transport, localization and translation efficiency), and protein function change, and see what transcript show a strong change of signal of these events and specially focus on those genes\\
+and m6A better serves as an evidence/signal for post-transcription change (AS / APA change → RNA sequence/context change → m6A landscape change → post-transcription change)\\
+Another potential perspective to study m6A is to find isoforms with enriched TDP-43 motifs but without significant DTU or PSI change. compare the m6A landscape between these isoforms and TIIs to see if m6A works with TDP-43 together to regulate AS.
+=====================================================\\
+
+
+
+
+
+\section{TIIs with inferred impact on mRNA stability}
+
+\subsection{Select stability-affected isoforms}
+\begin{enumerate}
+
+\item select isoforms from TII set with \\
+upregulated DTU\\
+down/up regulated total gene counts
+
+
+\item Extract the differential 3'UTR segment
+define the sequence that changes:
+
+\begin{itemize}
+    \item If UTR shortens: \textbf{lost distal segment} = (canonical long UTR) minus (alt short UTR)
+    \item If UTR lengthens: \textbf{gained distal segment} = (alt long UTR) minus (canonical short UTR)
+    \item For ALE: the \textbf{unique part(s)} of each last exon’s 3'UTR (often mostly non-overlapping)
+\end{itemize}
+
+\end{enumerate}
+
+
+\subsection{Enrichment analysis of 3'UTR features that relate to stability}
+
+ \textbf{backgound:} same length, similar GC 3'UTR sequence from genes without significant total expression change\\
+
+ 
+
+% \textbf{length change} (bp)
+\textbf{miRNA seed site site} \\
+seed site database from TargetScan, scan through sequence and calculate seed density, do Wilcoxon rank-sum test\\
+\textbf{RBPs motifs enrichment} \\
+Enrich stabilizing RBP motifs on lost distal segment, destabilizing RBP on gained distal segment\\
+\textbf{Poly A length}\\ 
+CHECK IF WE HAVE THIS DATA\\
+\textbf{m6A distribution}\\
+calculate density and do Wilcoxon rank-sum test\\
+\textbf{AU-rich elements / U-rich runs} \\
+calculate density and do Wilcoxon rank-sum test\\
+\textbf{premature stop codon}\\
+check if  stop > 50–55 nt upstream of last junction
+
+
+\subsection{Compute stabililty score and select top stability-affected genes}
+\begin{verbatim}
+    stability score = 
+    3'UTR length + miRNA seed site density
+    + RBP motif density + m6A density + 
+    AU-rich elements / U-rich element density
+    + premature stop codon flag
+\end{verbatim}
+
+ 
+
+
+
+
+
+
+% \item Link these features to the direction of expression change
+% \begin{itemize}
+%     \item “Events that \textbf{gain} predicted miRNA/decay-RBP sites in the added distal segment tend to show \textbf{reduced mature mRNA}.”
+%     \item “Events that \textbf{lose} stabilizing-RBP sites show reduced mRNA.”
+% \end{itemize}
+
+% \item Use a nascent-vs-mature proxy from snRNA-seq (if available)
+%     In nuclei you often have both:
+    
+%     \begin{itemize}
+%         \item \textbf{intronic} signal (nascent/pre-mRNA proxy)
+%         \item \textbf{exonic} signal (mature proxy)
+%     \end{itemize}
+%     If after staging:
+    
+%     \begin{itemize}
+%         \item intronic (nascent) stays \~same, but exonic (mature) drops → supports \textbf{reduced stability / increased decay}
+%         \item both drop → more consistent with \textbf{reduced transcription} or cell state loss
+%     \end{itemize}
+    
+% \end{enumerate}
+
+     
+% \item Poly(A) tail length (optional, if you can estimate from ONT dRNA)
+
+% Shorter poly(A) tails often correlate with reduced stability/translation. If you can estimate tail lengths for isoforms (harder isoform-resolved, but sometimes possible).
+
+
+\section{TIIs with inferred mRNA Transport change}
+
+
+\subsubsection{ Extract the differential 3'UTR segment}
+
+\begin{itemize}
+    \item If UTR shortens: \textbf{lost distal segment} = (canonical long UTR) minus (alt short UTR)
+    \item If UTR lengthens: \textbf{gained distal segment} = (alt long UTR) minus (canonical short UTR)
+    \item For ALE: the \textbf{unique part(s)} of each last exon’s 3'UTR (often mostly non-overlapping)
+\end{itemize}
+
+
+
+\subsection{Compute stabililty score and select top transport-affected genes}
+\begin{verbatim}
+    stability score = 
+    3'UTR length + APA distance
+    + Localization RBP motif density + m6A density + 
+    beta-actin zipcode + AU-rich density
+\end{verbatim}
+
+% \subsection{validation on transport-related RBP clip-data}
+% not sure we have that data. skip now
+
+
+% \begin{enumerate}
+%     \item \textbf{ORA (Fisher/hypergeometric)} → odds ratio, p-value
+%     \item \textbf{Matched permutation enrichment} (recommended):
+%     \begin{itemize}
+%         \item match background genes by expression, gene length/UTR length proxy, \# isoforms detected
+%         \item empirical p-value for overlap
+%     \end{itemize}
+% \end{enumerate}
+% \textbf{Output:} heatmap of odds ratios: (cell types × transported/localized sets), split early vs late.
+
+% \subsection{A3) “Zipcode” content change in rewired segments (RBP motif / eCLIP)}
+
+% Transport depends heavily on \textbf{RBP binding in 3′UTRs}.
+
+% For each event, define the \textit{sequence that changes}:
+
+% \begin{itemize}
+%     \item UTR-APA: \textbf{gained/lost distal segment}
+%     \item ALE: \textbf{unique last-exon 3′UTR sequence}
+% \end{itemize}
+% Scan those segments for:
+
+% \begin{itemize}
+%     \item RBP motif density (sites/kb; focus on known transport/localization RBPs)
+% \end{itemize}
+% Test enrichment against matched background segments (length/GC matched).
+
+% \textbf{Output:} which RBPs’ motifs/CLIP sites are preferentially gained/lost in late-stage rewiring (per cell type).
+
+
+
+% \section{TIIs with inferred mRNA localization change}
+
+% Localization is conceptually narrower than transport: it’s “where RNAs end up” (soma vs dendrite/axon/synapse).
+
+% \subsection{B1) Cell-type–specific localization enrichment}
+
+% Same as A2 but use localization sets more explicitly:
+
+% \begin{itemize}
+%     \item RNALocate “dendrite/axon/synapse/cytoplasm/…” gene sets (as available)
+%     \item APEX-seq compartment sets (ER, mitochondria, periphery, etc.) as proxies
+%     \item optional: neuronal dendritic/axonal mRNA lists
+% \end{itemize}
+% Run enrichment \textbf{per cell type} and compare \textbf{late vs early} event gene lists.
+
+% \textbf{Key interpretation pattern you want:}
+
+% strongest enrichment in neuronal cell types for late-stage rewiring
+
+% \subsection{B2) Localization “zipcode” motif analysis}
+
+% Perform RBP motif enrichment, but emphasize RBPs known for localization/zipcodes.
+
+% \textbf{Report:} which localization RBPs’ binding potential is gained/lost specifically in late-stage rewiring events.
+
+% \subsection{B3) Tie localization to the \textbf{type} of rewiring}
+
+% Summarize separately:
+
+% \begin{itemize}
+%     \item ALE-driven localization rewiring (often swaps whole 3'UTRs)
+%     \item UTR-APA-driven rewiring (trims/adds distal zipcodes)
+%     \item CR-APA/cryptic termination (often destroys normal localization by truncation)
+% \end{itemize}
+% This makes the story mechanistically clean.
+
+% \section{TIIs with inferred mRNA translation efficiency change}
+% translation was mainly affected by 5'UTR.skipped
+
+\section{TIIs with inferred protein function change}
+
+not affected in mRNA level, but affect protein level
+see what genes belong to this category\\
+
+IsoformSwitchAnalyzeR
+
+\subsubsection{coding potential change} Use TransDecoder to predict ORFs to find:
+\begin{itemize}
+    \item Frameshift 
+    \item In-frame Insertion
+    \item Neo-epitopes
+    \item premature stop\\
+    a) NMD-sensitive\\
+    b) Truncated protein\\
+\end{itemize}
+
+\subsubsection{protein domain change}
+Exam with Pfam or InterProScan to find:
+\begin{itemize}
+    \item Domain loss
+    \item Domain gain
+    \item Domain disruption
+\end{itemize}
+
+\subsubsection{Biophysical Properties}
+\begin{itemize}
+    \item IDRs -  IUPred3 or Prion-like Domain (PrLD)
+    \item Aggregation Propensity - TANGO or PASTA 2.0
+\end{itemize}
+
+\subsubsection{Structural modeling}
+Use alphafold to predict main structural change, use pLDDT to determine if the structural is stable
+
+
+
+
+\subsubsection{protein localization change}
+\begin{itemize}
+    \item NLS (Nuclear Localization Signal) - cNLS Mapper
+    \item NES (Nuclear Export Signal) - LocNES
+    \item MTS (Mitochondrial Targeting Sequence) - TargetP 2.0
+    \item Signal Peptide (SP) - SignalP 6.0
+    \item TM Domain (Transmembrane) - DeepTMHMM
+    \item GPI-anchor - NetGPI 1.0
+    \item Palmitoylation - CSS-Palm 4.0
+\end{itemize}
+
+=======================================\\
+Note that we are selecting cell-specific TIIs that could cause post-translation / protein function change. \hl{Maybe use these genes to try to explain the phenomenon we find in the multiome paper? (high numbers of premature oligodendrocytes, and elevated levels of the noncoding RNA NEAT1 in both astrocytes and neurons, etc.)}
+
+
+
+% \begin{enumerate}
+
+% \item Build external transported/localized RNA gene sets:
+
+% \begin{itemize}
+%     \item RNALocate categories that correspond to neurite/transport-related compartments (as available)
+%     \item optional: APEX-seq “cell periphery” sets (proxy for trafficking/localization)
+% \end{itemize}
+% For each \textbf{cell type} and \textbf{stage set} (late vs early):
+
+% \begin{itemize}
+%     \item \textbf{Query set:} genes with late-stage ALE/APA events in that cell type
+%     \item \textbf{Universe:} genes expressed + event-callable in that cell type
+% \end{itemize}
+
+% \end{enumerate}
+
+\section{Section C — \textbf{Local translation} (translation control context + 3′UTR regulatory content)}
+
+Here you cannot directly measure translation rate, but you can show 3′UTR rewiring is coherent with \textbf{translation control programs} and add \textbf{dRNA layers} (m6A, poly(A) tails).
+
+\subsection{C1) Compute donor×celltype translation-context module scores (snRNA)}
+
+You asked how to use these—here’s the standard approach:
+
+\subsubsection{Module scoring}
+
+For each cell, compute module scores (e.g., \verb|AddModuleScore| or mean z-score), then average within donor×celltype.
+
+\begin{itemize}
+    \item \textbf{Ribosome biogenesis module:} RPL/RPS + assembly factors
+    \item \textbf{ISR/stress module:} ATF4, DDIT3, HSPA/HSPB, PPP1R15A, etc.
+    \item \textbf{mTOR/translation proxy module:} curated mTORC1/translation initiation genes (proxy only; RNA ≠ phosphorylation)
+\end{itemize}
+\textbf{Use cases}
+
+\begin{enumerate}
+    \item \textbf{Confound control:} does stage effect on Ψ persist after accounting for ISR/ribo/mTOR (same model as A4)?
+    \item \textbf{Stratification:} are certain PAS/ALE shifts larger in ISR-high donors within a cell type?
+\end{enumerate}
+
+\subsection{C2) Translation regulatory content change in 3′UTR segments}
+
+For each gained/lost segment (UTR-APA) or swapped last exon (ALE):
+
+\begin{itemize}
+    \item miRNA seed-site burden (sites/kb)
+    \item RBP motif burden for translation regulators (sites/kb)
+    \item optional: enrich for known translational repressors/activators
+\end{itemize}
+\textbf{Interpretation rules}
+
+\begin{itemize}
+    \item If added segment gains many miRNA/translation-repressor motifs and mRNA decreases → consistent with repression/decay.
+    \item If shortening removes many miRNA/repressor motifs → consistent with derepression (but not proof).
+\end{itemize}
+
+\subsection{C3) Integrate \textbf{m6A} (direct RNA)}
+
+Use m6A as a “post-transcriptional mechanism layer”:
+
+\subsubsection{What to compute}
+
+For each event, summarize m6A signal per donor in:
+
+\begin{itemize}
+    \item PAS windows (e.g., near-PAS and downstream windows)
+    \item gained/lost 3′UTR segment (if you can map modifications there)
+\end{itemize}
+
+\subsubsection{What to test}
+
+\begin{itemize}
+    \item Are late-stage rewired events enriched for m6A-marked regions?
+    \item Does ΔΨ correlate with Δm6A signal across donors (supportive, not definitive)
+\end{itemize}
+\textbf{Use:} prioritize “anchor loci” where PAS/ALE switch + m6A context co-occur.
+
+\subsection{C4) Integrate \textbf{poly(A) tail length} (direct RNA; if available)}
+
+If you can estimate tail lengths (requires appropriate ONT outputs/tools):
+
+\begin{itemize}
+    \item assign tail length per read → gene and (if possible) PAS cluster
+    \item compare tail length distributions across stage groups and between canonical vs alt PAS
+\end{itemize}
+\textbf{Interpretation}
+
+\begin{itemize}
+    \item shorter tails often align with reduced stability/translation potential (context-dependent)
+    \item strong support when combined with mRNA abundance shifts + ISR context
+\end{itemize}
+
+\subsection{C5) Stage- and cell-type specificity for translation hypotheses}
+
+Repeat the enrichment logic:
+
+\begin{itemize}
+    \item evaluate translation-context correlations \textbf{per cell type}
+    \item emphasize that “local translation relevance” should be strongest in neuronal types (EX/IN) and late-stage.
+\end{itemize}
+
+\section{How to report “enrichment in specific cell types and specific stage”}
+
+Use a 2×2 design per cell type:
+
+\begin{itemize}
+    \item Early gene list (Control→TDPneg)
+    \item Late gene list (TDPneg→TDPhigh)
+\end{itemize}
+For each external set:
+
+\begin{itemize}
+    \item compute ORA OR matched-permutation enrichment for both lists
+    \item present:
+    \begin{itemize}
+        \item a heatmap of odds ratios (cell types × sets) for \textbf{late}
+        \item a “late minus early” enrichment contrast (difference in log OR) per cell type
+    \end{itemize}
+\end{itemize}
+This directly answers: “is localization/transport/translation coherence specific to TDPhigh stage and specific cell types?”
+
+
+\end{itemize}
+
+\subsection{Minimal outputs (what you should end with)}
+
+\begin{enumerate}
+    \item \textbf{Event catalog} (ALE/UTR-APA/CR-APA) with donor×celltype usage (Ψ) and stage-specific classification
+    \item \textbf{Gene-set enrichment heatmaps} per section (transport/localization/translation), early vs late
+    \item \textbf{Motif enrichment} results on gained/lost segments, per cell type
+    \item \textbf{Module-score plots} showing which events persist beyond ISR/ribosome context
+    \item \textbf{m6A and tail-length overlays} for prioritized anchor loci
+\end{enumerate}
+
+
+
+
+
+Three types of events: ALE, UTR-APA, CR-APA
+Step 1-5 is same as above.
+
+6. Build localization gene sets 
+
+  \begin{itemize}
+      \item From \textbf{RNALocate}: sets by compartment (e.g., dendrite/axon/synapse if available; otherwise broader compartments).
+      \item From \textbf{APEX-seq}: “cell periphery/neurite-like” proxies (not neuron-specific but informative).
+  \end{itemize}
+    
+7. \textbf{Test whether rewired genes are enriched for localized RNAs}
+Do this per cell type and per stage contrast.
+
+    \subsubsection{a) Define “universe” properly}
+    For each cell type, define the universe as genes that are:
+\begin{itemize}
+    \item expressed/detected in that cell type in your data
+    \item and have sufficient coverage to call events
+\end{itemize}
+This avoids bias where neuron sets look enriched just because neurons have more expressed genes.
+ b) Matched permutation enrichment
+ 
+\begin{itemize}
+    \item For each query gene, sample a background gene matched on:
+    \begin{itemize}
+        \item mean expression in that cell type
+        \item gene length / 3′UTR length (approx)
+        \item isoforms detected
+
+    \end{itemize}
+    \item Repeat 10k times, compute overlap distribution → empirical p-value
+\end{itemize}
+\textbf{Stage- and cell-type specificity:}
+\begin{itemize}
+    \item Run enrichment separately for:
+    \begin{itemize}
+        \item early rewiring genes
+        \item late rewiring genes
+    \end{itemize}
+    \item Compare effect sizes (odds ratios) across cell types: heatmap of OR (rows=gene sets, cols=cell types) for early vs late
+
+\end{itemize}
+\textbf{Deliverable:} an enrichment heatmap that shows \textbf{“late-stage rewiring in neurons is enriched for localized RNA sets.”}
+
+8. \textbf{“Zipcode” sequence analysis: RBP/miRNA motif}
+
+\subsubsection{A) Define the \textit{differential} sequence segments}
+
+\begin{itemize}
+    \item For UTR-APA: the \textbf{gained/lost distal segment} between canonical and alt PAS
+    \item For ALE: the \textbf{unique 3′UTR portions} of each alternative last exon
+\end{itemize}
+
+\subsubsection{B) Scan for:}
+
+\begin{itemize}
+    \item \textbf{RBP motifs} (motif databases; count per kb)
+    \item \textbf{miRNA seed sites} (TargetScan-like seed counting; count per kb)
+\end{itemize}
+
+\subsubsection{C) Enrichment test}
+
+Compare:
+
+\begin{itemize}
+    \item gained/lost segments from late-stage events
+
+ vs
+    \item matched background segments (same length/GC and from same genes if possible)
+\end{itemize}
+Report:
+\begin{itemize}
+    \item motif density change (Δ sites/kb)
+    \item enrichment significance (permutation)
+\end{itemize}
+\textbf{Deliverable:} which RBPs/miRNAs are preferentially gained/lost in late-stage rewiring, per cell type.
+
+9.  \section{Add donor×celltype “translation/stress context” using multiome snRNA}
+
+\subsubsection{9A) Compute module scores per donor×cell type}
+
+From snRNA pseudobulk (or averaged cell-level scores then donor-average):
+
+\begin{itemize}
+    \item \textbf{Ribosome biogenesis / ribosomal genes module:} RPL/RPS + assembly factors (choose a curated list; keep consistent)
+    \item \textbf{ISR/stress module:} ATF4, DDIT3/CHOP, HSPA family, PPP1R15A/GADD34, etc. (translation suppression)
+    \item \textbf{mTOR/translation signaling proxies:} EIF4E/EIF4EBP, RPS6KB, MTOR pathway genes (proxy only; RNA doesn’t measure phosphorylation)
+\end{itemize}
+Compute per donor×cell type:
+
+score=mean(z-scored expression of module genes)\textbackslash{}text\{score\} = \textbackslash{}text\{mean\}(z\textbackslash{}text\{-scored expression of module genes\})score=mean(z-scored expression of module genes)
+
+\subsubsection{9B) Use module scores in two ways}
+
+\textbf{(i) As confounders/covariates}
+
+ For each event (per cell type), model:
+
+$Ψ_{event}∼stage+ISR+ribosome+(other\ covariates)$
+
+This answers: “does stage still predict PAS/ALE usage after accounting for stress programs?”
+
+\textbf{(ii) As stratifiers (interaction)}
+
+ Classify donors within a cell type into high vs low ISR (median split), then ask:
+
+\begin{itemize}
+    \item Is the PAS shift bigger in ISR-high?
+    \item stage × ISR interaction (even with n=2/group, use this mainly descriptively)
+\end{itemize}
+\textbf{Deliverable:} a panel showing that key rewiring events persist beyond stress modules, and/or are amplified under ISR-high context.
+
+This step ’s purpose is to \textbf{separate “3′ end rewiring driven by TDP-43 pathology” from “3′ end rewiring that’s just a byproduct of stress/translation-state changes”}. 
+
+\subsection{(a) Controls for a major confound}
+
+In neurodegeneration, many cell types (especially neurons and glia) show strong shifts in:
+
+\begin{itemize}
+    \item \textbf{ISR/stress programs} (ATF4/DDIT3/HSPAs)
+    \item \textbf{ribosome biogenesis/ribosomal gene expression}
+    \item \textbf{mTOR/translation-related programs}
+\end{itemize}
+Those programs can change \textbf{RNA processing, stability, and cell composition}, which can indirectly shift PAS/ALE usage.
+
+\subsection{(b) Helps interpret directionality (translation up vs down is not obvious)}
+
+“Ribosome genes up” does \textbf{not} necessarily mean translation is up. Under ISR, translation can be globally suppressed while ribosome-related transcripts change.
+
+Module scores let you say:
+
+\begin{itemize}
+    \item “Events occur in ISR-high context” (suggesting stress-coupled regulation),
+    \item or “Events persist even when ISR is low” (more likely a direct pathology-linked processing shift).
+\end{itemize}
+
+\subsection{(c) Lets you prioritize the most mechanistically interesting events}
+
+You can rank 3′ end events into buckets:
+
+\begin{itemize}
+    \item \textbf{stage-driven (TDP-43–linked)}: strong stage effect, weak dependence on ISR/ribosome modules
+    \item \textbf{stress-coupled}: effect is strongest in ISR-high donors/cell types
+    \item \textbf{translation-program-coupled}: tracks mTOR proxy
+\end{itemize}
+
+
+\textbf{(d) }\subsubsection{What you should report from this step}
+
+A simple, reviewer-friendly deliverable is:
+
+\begin{itemize}
+    \item for each cell type, a scatterplot or heatmap showing \textbf{ΔPAS usage vs ISR score} (per donor),
+    \item and a regression summary showing the stage effect remains (or not) when ISR/ribosome are included.
+\end{itemize}
+In short: this step is there to \textbf{avoid misattributing stress-driven RNA processing changes to TDP-43}, and to make your interpretation of transport/local translation hypotheses much more credible.
+
+
+
+ Best \textit{in silico} checks you can do with your data
+\textbf{Alt vs canonical absolute expression} (per donor×cell type)
+
+show: canonical drops? alt rises? both?
+
+ This tells you whether the “alt usage↑” is driven by \textit{gain} or \textit{loss}.
+
+\textbf{Nascent vs mature proxy (if using snRNA)}
+
+ In nuclei, you often have \textbf{intronic (unspliced) reads}.
+
+If intronic (nascent) signal is \textbf{stable}, but exonic (mature) signal drops → consistent with \textbf{reduced stability / increased decay} rather than reduced transcription.
+
+ This is a strong indirect clue in postmortem settings.
+
+\textbf{Poly(A) tail length (if you can estimate it from ONT)}
+
+ Shorter poly(A) tails often correlate with reduced stability/translation.
+
+If you can estimate poly(A) tail length from your ONT reads, compare tail length distributions for long-UTR vs short-UTR isoforms.
+
+\textbf{Regulatory element gain/loss}
+
+ For the long vs short 3′UTR segment (the “extension” part), check enrichment of:
+
+AREs (AU-rich elements), Pumilio motifs, miRNA sites, etc.
+
+ If the longer UTR gains strong decay motifs and the gene drops, that’s consistent.

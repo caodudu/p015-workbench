@@ -1,0 +1,2 @@
+$ENV{'TEXINPUTS'} = './formats//:' . ($ENV{'TEXINPUTS'} // '');
+$ENV{'BSTINPUTS'} = './formats//:' . ($ENV{'BSTINPUTS'} // '');

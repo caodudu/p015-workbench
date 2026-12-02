@@ -1,0 +1,289 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RNA40_是什么数据_处理到哪一步_18列说明_v1</title><base href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/2_persist/02_RNA40%E6%95%B0%E6%8D%AE%E7%90%86%E8%A7%A3_20261130/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>沈博士40个RNA修饰文件：数据层级、处理进度与逐列说明</h1>
+<p>P015 / T012；核对日期：2026-11-30。本文只处理当前40文件的数据理解，不开展组间差异或机制分析。</p>
+<h2>1. 先确定手中是什么</h2>
+<p>这批是Nanopore direct RNA修饰的<strong>逐样本、逐参考基因组位点、分链、分修饰代码的pileup计数表</strong>，采用modkit扩展bedMethyl的18列格式，gzip压缩保存。它们已将单条read的修饰判读汇总到参考位置；不是POD5原始电信号，也不是逐read的modBAM，更不是单细胞表达矩阵或组间差异显著位点表。</p>
+<p>一行可读为：在这个样本、这条染色体、这个碱基位置、这条链上，对指定修饰，有多少有效调用、多少被判修饰、多少判为未修饰，以及被过滤或未调用的计数。本表没有细胞barcode、read ID、转录本ID、基因名、组间P值或FDR；不能从这一行直接恢复修饰来自哪个细胞或哪个转录本。</p>
+<p>上述格式判断来自本轮实际首部读取，并与modkit v0.4.2官方格式说明对照；bulk direct RNA来源及软件版本来自项目既有稿件。两种证据分别列出，未将稿件当成这40个文件的原始执行日志。</p>
+<h2>2. 40个文件如何组成</h2>
+<p>每个样本标签各4份：</p>
+<table>
+<thead>
+<tr>
+<th>文件名前缀</th>
+<th style="text-align: right;">标签数</th>
+<th style="text-align: right;">每个标签的文件数</th>
+<th style="text-align: right;">合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CTL1、CTL2、CTL3、CTL4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>TDPneg1、TDPneg2、TDPneg3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>TDPhigh1、TDPhigh2、TDPhigh3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">40</td>
+</tr>
+</tbody>
+</table>
+<p>例如<code>CTL1_set1_m6A.pileup.bed.gz</code>可拆为CTL1（样本标签）、set1（模型/处理分支标记）、m6A（该分支标签）、pileup（按位点聚合）、bed.gz（gzip压缩表）。set1–4与四类模型标签一一对应，不是四个额外生物学重复。现有稿件描述对同一direct RNA数据分四个模型分支运行；是否有额外重测或批次关系，不能只凭文件名判定。</p>
+<p><strong>10个标签不等于本轮已证实10名独立供体。</strong> T001/T003早期材料主要描述6名供体、每组2名；这批是4/3/3。当前没有可定位的10标签→供体→文库→批次对应表来解释差异，因此不把它改写成“新发现10名独立供体”，也不把多出来的4个标签自行归为技术重复或增补病例。</p>
+<p>文件总量20,365,188,643字节，约20.37 GB。逐文件名、远端路径、大小、本轮观察代码与历史哈希见<a href="/p015-workbench/views/8f3291c761217892fa3a2ac9.html">40文件与样本标签</a>。旧下载后缀.pileup.txt实际为gzip；归档已恢复.pileup.bed.gz，字节未因后缀调整而改变。</p>
+<h2>3. 四个分支到底统计什么</h2>
+<table>
+<thead>
+<tr>
+<th>文件分支</th>
+<th>每个文件首1000行实际观察的第4列</th>
+<th>解释</th>
+<th>已有稿件P154写的模型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>set1_m6A</td>
+<td>a</td>
+<td>m6A</td>
+<td>rna004_130bps_sup@v5.1.0_m6A_DRACH@v1</td>
+</tr>
+<tr>
+<td>set2_m5C</td>
+<td>m</td>
+<td>m5C</td>
+<td>rna004_130bps_sup@v5.1.0_m5C@v1</td>
+</tr>
+<tr>
+<td>set3_InoA</td>
+<td>a、17596，抽样各500行</td>
+<td>同时含m6A及inosine；同一个位置可能有两行，按第4列区分</td>
+<td>rna004_130bps_sup@v5.1.0_inosine_m6A@v1</td>
+</tr>
+<tr>
+<td>set4_pseU</td>
+<td>17802</td>
+<td>假尿苷pseudouridine，ψ</td>
+<td>rna004_130bps_sup@v5.1.0_pseU@v1</td>
+</tr>
+</tbody>
+</table>
+<p>代码含义与<a href="https://software-docs.nanoporetech.com/dorado/latest/basecaller/mods/">Dorado官方修饰表</a>对照。17596/17802是修饰标识码，不是基因编号或异常值。</p>
+<p><strong>InoA文件不能整份叫作A-to-I编辑位点表。</strong> 本轮实际看到了a与17596两类行，a行是该联合模型给出的m6A计数。也不能将InoA的a行与set1_m6A直接拼成新的独立样本：稿件称set1采用DRACH上下文模型，set3是inosine/m6A联合模型；两者的可调用范围和分类背景不同。这里是对材料身份的解释，没有选定任何后续分析方案。</p>
+<p>DRACH是m6A模型的序列上下文标签，通常写作D=A/G/U、R=A/G、H=A/C/U（用DNA字母表达时U写T），中心A是被考察的位置。当前表没有序列列，未在本轮逐位点验证motif。pseU在SAM约定中写为T+17802，不代表此处研究的是DNA胸腺嘧啶修饰。</p>
+<h2>4. 已处理到哪一步</h2>
+<p>按既有Word方法P152/P154所述流程，可定位为：</p>
+<p><code>冻存脑组织RNA → direct RNA建库/测序 → POD5电信号 → Dorado碱基及修饰调用、比对 → 带修饰信息的BAM → modkit按位点汇总 → 当前18列pileup表</code></p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>当前证据</th>
+<th>能确认到的范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RNA004 direct RNA建库和测序</td>
+<td>稿件P152写SQK-RNA004、PromethION、POD5</td>
+<td>项目方法描述，未读取这40文件所对应的仪器运行日志</td>
+</tr>
+<tr>
+<td>修饰调用与参考比对</td>
+<td>P154写Dorado v0.8.3、RNA004 sup v5.1.0、四分支模型、10x/GENCODE v44参考</td>
+<td>文件代码与四分支描述吻合；准确命令、模型实际路径、参考FASTA哈希未从原始日志核实</td>
+</tr>
+<tr>
+<td>位点汇总</td>
+<td>实际文件18列，坐标、计数及百分比关系吻合；P154写modkit v0.4.2</td>
+<td>已到逐位点、分链的修饰计数层级；软件具体版本仍是稿件记载</td>
+</tr>
+<tr>
+<td>调用过滤</td>
+<td>实际有N_fail和N_nocall；官方定义说明了含义</td>
+<td>存在过滤/缺调用计数，不能凭表反推出具体阈值、是否用默认分位数、是否去重</td>
+</tr>
+<tr>
+<td>进一步筛位点/生成轨道</td>
+<td>稿件P157说覆盖/支持至少5，转bedGraph/bigWig用于metagene；资源清单另列col11&gt;20派生表</td>
+<td>这些是另外的下游分支；不能把条件自动套给当前40份文件</td>
+</tr>
+<tr>
+<td>组间比较或基因注释</td>
+<td>当前18列没有比较组、效应、P值、FDR、基因注释</td>
+<td>这40份本身不是已完成差异分析的结果；其他材料是否有下游结果需另按其来源识别</td>
+</tr>
+</tbody>
+</table>
+<p>本轮抽样中确实存在有效覆盖1、修饰率0%的行。这证明这批不能称为“已按有效覆盖≥5统一筛完的表”，也不能称为“只剩修饰率&gt;20%的表”。它仍可包含其他未知预处理，不能据此断言完全未经任何筛选。稿件旧结果涉及APA附近m6A/编辑，属于既往作者分析陈述，不能直接继承为用户已验证结论。</p>
+<h2>5. 18列逐列解释：用一条真实m6A记录作例子</h2>
+<p>来源：CTL1_set1_m6A.pileup.bed.gz，本轮读取的第3行：</p>
+<pre><code class="language-text">chr1 14414 14415 a 90 - 14414 14415 255,0,0 90 67.78 61 29 0 0 13 1 0
+</code></pre>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">列</th>
+<th>字段</th>
+<th>本例值</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>chrom</td>
+<td>chr1</td>
+<td>参考序列/染色体名；与BAM参考一致，名称本身不能证明具体参考版本。</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>start</td>
+<td>14414</td>
+<td>0起算的起点。</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>end</td>
+<td>14415</td>
+<td>右端不包含；[14414,14415)是一个碱基，即1起算第14415位。</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>modification code</td>
+<td>a</td>
+<td>本行统计的修饰代码；RNA中a=m6A，m=m5C，17596=inosine，17802=假尿苷。</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>score</td>
+<td>90</td>
+<td>这里重复有效覆盖数，不是Phred质量分数、P值或置信度。</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>strand</td>
+<td>-</td>
+<td>相对于参考序列的链；不能把负链改成“未修饰”，也不是细胞/疾病分组。</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>thickStart</td>
+<td>14414</td>
+<td>为BED显示兼容保留的起点；本例等于第2列。</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>thickEnd</td>
+<td>14415</td>
+<td>为BED显示兼容保留的终点；本例等于第3列。</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td>itemRgb</td>
+<td>255,0,0</td>
+<td>显示颜色；不是三项实验测量。</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>N_valid_cov</td>
+<td>90</td>
+<td>通过修饰调用过滤、可归入当前标准碱基状态的有效计数。等于第12+13+14列，不等于所有比对reads数。</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td>percent_modified</td>
+<td>67.78</td>
+<td>100×第12列/第10列。本例61/90×100=67.78%。单位是百分数，不是0–1小数，也不是单read的修饰概率。</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td>N_mod</td>
+<td>61</td>
+<td>通过过滤并被判为第4列所指定修饰的计数。</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td>N_canonical</td>
+<td>29</td>
+<td>通过过滤并判为对应未修饰标准碱基的计数。本行a对应A。</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td>N_other_mod</td>
+<td>0</td>
+<td>相同标准碱基上被判为另一种修饰的通过计数；例如InoA模型下当前a行的另一修饰可为inosine。</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td>N_delete</td>
+<td>0</td>
+<td>该参考位置呈缺失的reads数。</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td>N_fail</td>
+<td>13</td>
+<td>该位置有调用但没有通过概率过滤的计数；不能并入未修饰计数。</td>
+</tr>
+<tr>
+<td style="text-align: right;">17</td>
+<td>N_diff</td>
+<td>1</td>
+<td>该位置读出的碱基与当前修饰对应的标准碱基不同的reads数；不是特定的A-to-I计数。</td>
+</tr>
+<tr>
+<td style="text-align: right;">18</td>
+<td>N_nocall</td>
+<td>0</td>
+<td>对应标准碱基对齐到此处，但没有修饰调用的reads数；不能自动解释为未修饰。</td>
+</tr>
+</tbody>
+</table>
+<p>定义依据：<a href="https://github.com/nanoporetech/modkit/blob/v0.4.2/book/src/intro_pileup.md">modkit v0.4.2官方bedMethyl说明</a>。</p>
+<p>本例核心关系：<strong>90=61+29+0；67.78%=61÷90×100。</strong> 即90个通过过滤的有效调用中61个被模型判为m6A。另有13个失败调用和1个不同碱基调用；它们不在90这个分母中。</p>
+<p>因此67.78%不是“该位点有67.78%的概率是真的m6A”，也不是“67.78%的细胞带m6A”。准确说法是该样本、位置和链上，在此模型及过滤条件下的<strong>通过调用中的m6A比例估计</strong>。本表没有逐read概率、细胞数或独立化学验证。</p>
+<h2>6. 用真实记录澄清容易混淆的数</h2>
+<h3>修饰率0不等于该处完全没有reads</h3>
+<p>CTL1_set1_m6A第2行：</p>
+<pre><code class="language-text">chr1 14403 14404 a 21 - 14403 14404 255,0,0 21 0.00 0 21 0 0 5 0 71
+</code></pre>
+<p>有效调用21个，其中0个m6A、21个canonical，所以第11列0%。此外还有5个fail和71个nocall，不能把这76个统统并入未修饰。该行不能解释为“没有测到RNA”。表里完全没有某行也不能自动填作修饰率0；缺行与有覆盖的0%是不同情况。</p>
+<h3>100%可能只来自一个有效调用</h3>
+<p>本轮CTL1 InoA首1000行找到一条：</p>
+<pre><code class="language-text">chr1 14353 14354 17596 1 + 14353 14354 255,0,0 1 100.00 1 0 0 0 0 0 0
+</code></pre>
+<p>这里只是1/1=100%，不能仅凭百分比判断证据很强。与前例61/90的计数信息不同。本轮不据此制定新覆盖阈值。</p>
+<h3>第11列不是覆盖深度；第17列不是A-to-I编辑计数</h3>
+<p>如果材料/脚本写<code>col11 &gt;20</code>，按本格式是修饰百分比&gt;20%，不是覆盖&gt;20，更不是P值阈值。覆盖在第10列，修饰支持计数在第12列。第17列汇总“非对应标准碱基”，不能当作第4列17596所指定的inosine。若第4列是17596，第12列才是本行的通过inosine调用数。</p>
+<h2>7. 本轮实际核对与仍未证明的部分</h2>
+<p>2026-11-30复用用户已存在的上交ControlMaster连接，节点sylogin1.pi.sjtu.edu.cn。只读取得40文件的大小和gzip文件头，并分别读取首1000行；共40000行，全部为18个空白分隔字段。每条抽样记录均满足一碱基区间、第5=第10列、第10=第12+13+14列及百分比四舍五入关系。40个当前文件大小与T011历史迁移清单逐项一致。</p>
+<p>这是40个文件的<strong>首部结构检查</strong>，不是全文件扫描、全文件SHA256复验、全局位点/修饰代码统计或修饰准确性验证；代码分布和正负链比例仅表示抽样首部。无解压落地、无新数据大副本、无上游重跑或组间统计。</p>
+<p>当前没有解决：10标签的供体与批次对应；这批文件精确的模型/参考版本运行凭据；modkit调用参数和阈值；是否去重、是否另有区域/位点过滤；逐位点基因/转录本归属；修饰调用的生物学准确性。文件身份和18列含义已可解释，不把这些未知改写成已核实事实。</p>
+<p>本轮停在数据理解。T012继续active，后续具体动作由用户指定。</p>
+<h2>来源与本轮产物</h2>
+<ul>
+<li><a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-001_project_initialization/T-001_project_initialization/1_asset/C9_longRead_manuscript_v3.docx">原始Word稿件</a>：既有材料；P编号为既往提取时按文档段落生成的定位号，并非原稿自带编号。</li>
+<li><a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/3_execution/20261115_readable_archive/C9_longRead_manuscript_v3.txt">Word可检索提取文本</a>：重点P152、P154、P157；本轮未修改原稿。</li>
+<li><a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-003_material_digestion/4_artifact/3_document/P015_样本与测序模态核对_v1.md">既有样本/模态核对</a>：早期6供体信息及其证据边界。</li>
+<li><a href="/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/C9ALS_2026-11-07/C9ALS_重要文件整理.md">合作方资源整理文件</a>：另列修饰BAM及col11&gt;20派生表，清单不等于全部本体已取得。</li>
+<li><a href="/Users/dudu/Documents/3_Project/15_ALS/4_phase_development/G-009_analysis_infrastructure/T-011_analysis_environment/4_artifact/2_persist/20261116_T009_RNA40补传/transfer_manifest.json">T011历史40文件迁移清单</a>：正式远端路径、大小、历史哈希与原下载名。</li>
+<li><a href="/p015-workbench/views/c48571af5f62b9fd89066a3a.html">40文件首部实读证据</a>：实际行与首部检查。</li>
+<li><a href="/p015-workbench/views/8f3291c761217892fa3a2ac9.html">40文件与样本标签</a>：40文件逐项身份。</li>
+<li><a href="/Users/dudu/Documents/3_Project/15_ALS/4_phase_development/G-010_rna_modification/T-012_rna_modification/3_execution/02_RNA40_file_inspection_20261130/inspect_prefix_remote.py">本轮首部读取脚本</a>。</li>
+<li><a href="https://github.com/nanoporetech/modkit/blob/v0.4.2/book/src/intro_pileup.md">modkit v0.4.2官方格式</a>、<a href="https://software-docs.nanoporetech.com/dorado/latest/basecaller/mods/">Dorado修饰代码</a>：2026-11-30访问。</li>
+</ul></main></body></html>

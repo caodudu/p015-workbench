@@ -1,0 +1,115 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015-T008-007_Part1计划理解与Jaccard澄清_2026-10-10_v1</title><base href="/p015-workbench/files/3_phase_digestion/G-007_results_part1/T-008_results_part1_digestion/4_artifact/2_persist/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P015-T008-007 Part1计划理解与Jaccard澄清</h1>
+<p>记录日期：2026-10-10。项目：P-015 ALS；G-007 / T-008。来源：本聊天用户对TO-DO归属及Jaccard目的的澄清，以及用户要求保存的助手对part1计划的理解。</p>
+<p>本文记录计划与对应判断，不重写论文正文。没有取得新的Jaccard图、矩阵或分析输出；原始结果证据仍限于已保存的S001快照。</p>
+<h2>一、用户澄清原文</h2>
+<h3>U03：安排者与两张Jaccard矩阵的目的</h3>
+<blockquote>
+<p>这是我和她讨论后安排她去做的。</p>
+<p>这里jaccrd本身不够哦。其实意思是两个阶段的jaccrd距离矩阵构成对比。neg应该高重合。tdp-high应该低重合。这个意思</p>
+</blockquote>
+<h3>U04：本轮记录与修正要求</h3>
+<blockquote>
+<p>把刚才对part1计划的理解和Jaccard的澄清更新到persist里，修正之前的对应判断。明确TO-DO是我们讨论后我安排她做的，两张矩阵是比较neg高重合、high低重合的跨阶段模式，预期和已验证结果要分开。不要重写正文，也不要加后续建议。</p>
+</blockquote>
+<h2>二、TO-DO的归属</h2>
+<p>10.9–10.15 TO-DO是用户与沈雨萱讨论后，由用户安排沈雨萱去做的工作。不能记录为沈雨萱单方面提出的计划，也不能因清单已有文字就视为工作完成。</p>
+<p>六条英文原文保留在006文档，其措辞不作改写。此次修正的是对其安排来源和第5条意图的理解。</p>
+<h2>三、对part1计划的理解</h2>
+<p>以下是助手根据用户U01/U02/U03形成、按用户本轮要求保存的理解，不冒充用户逐字原话，也不作为已经验证的研究结论。</p>
+<p>part1的组织逻辑是一条逐步具体化的证据链：先展开总体可变剪切的信息，再区分细胞类型，最后考察细胞类型相关的异常模式如何随病理阶段变化。每加一层观察维度，都回应前一层尚不能充分解释的问题。</p>
+<p>第一层体现长读长意义，但“有长读长、发现很多isoforms”不足以单独说明单细胞价值，因为bulk三代也能做总体观察。第二层通过不同细胞类型的差异体现单细胞分辨率的意义，但读者仍可以把差异理解为神经元与胶质本来不同。第三层加入病理阶段，使观察不仅关心有哪些细胞差异，也关心这些差异及细胞类型之间的关系是否随阶段改变。由此逐步展开ALS分子病理事件图谱。</p>
+<p>用户原有三个维度保持为：总体看可变剪切；分细胞类型看可变剪切；进一步对细胞类型分阶段看可变剪切。第三维度的三个层面仍是事件重合率、事件使用率、事件富集条目。重合、使用和富集分别观察涉及哪些对象、使用方式如何变化及关联哪些功能；这句话是组织理解，不补定计算方法或结果。</p>
+<p>两张Jaccard矩阵给第三层提供的是跨阶段overview：比较细胞类型之间的共享关系在neg和high是否不同。因此，第二层的“细胞不同”和第三层的“阶段不同”能够通过矩阵整体模式相连。具体模式仍由结果决定，不由组织逻辑预先决定。</p>
+<h2>四、两张矩阵究竟比较什么</h2>
+<table>
+<thead>
+<tr>
+<th>比较层次</th>
+<th>用户澄清后的含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每张矩阵内部</td>
+<td>在一个病理阶段／对应分析比较下，比较不同细胞类型的DTU gene集合之间的Jaccard关系；行列为细胞类型</td>
+</tr>
+<tr>
+<td>两张矩阵之间</td>
+<td>将neg矩阵与high矩阵的整体模式作对比，观察跨细胞类型的共享程度是否随阶段改变</td>
+</tr>
+<tr>
+<td>用户预期</td>
+<td>neg应高重合，high应低重合</td>
+</tr>
+<tr>
+<td>在part1中的作用</td>
+<td>跨阶段overview，连接细胞类型差异与阶段差异，属于第三维度的重合层面相关设计</td>
+</tr>
+</tbody>
+</table>
+<p>清单第2条为TDPneg vs control与TDPhigh vs control；第5条两张矩阵按此次澄清分别对应neg和high。矩阵输入在清单中称DTU genes，用户此次没有将其改成已定义的可变剪切事件集合，本文不自动更换统计对象。</p>
+<p>每张矩阵是“阶段内跨细胞类型比较”，两张矩阵的对照是“跨阶段比较细胞类型之间的关系”。它不同于逐个固定celltype直接比较neg/high事件集合，但这一差别不构成排除其第三维度意义的理由。</p>
+<h3>相似度与距离的方向</h3>
+<p>原英文清单写Jaccard similarity heatmaps，用户澄清说jaccrd距离矩阵；两种称呼均保留。</p>
+<table>
+<thead>
+<tr>
+<th>预期重合模式</th>
+<th>若展示Jaccard相似度</th>
+<th>若展示Jaccard距离（1−相似度）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>neg高重合</td>
+<td>跨细胞类型配对相似度较高</td>
+<td>跨细胞类型配对距离较低</td>
+</tr>
+<tr>
+<td>high低重合</td>
+<td>跨细胞类型配对相似度较低</td>
+<td>跨细胞类型配对距离较高</td>
+</tr>
+</tbody>
+</table>
+<p>这里的高／低关系针对不同细胞类型之间的配对，不靠矩阵自身对角线判定。最终图件实际使用相似度还是距离尚未有新图可核对。</p>
+<h2>五、预期、解释与已验证材料分开</h2>
+<table>
+<thead>
+<tr>
+<th>内容</th>
+<th>当前证据状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用户安排沈雨萱执行TO-DO；第5条旨在对比neg/high两张矩阵</td>
+<td>用户直接明确，属于已确认的工作安排和设计意图</td>
+</tr>
+<tr>
+<td>neg高重合、high低重合</td>
+<td>用户所说“应该”的预期模式；没有新增矩阵或数值验证，不能改写为已经观察到</td>
+</tr>
+<tr>
+<td>若该模式成立，异常响应由较共享转向更具细胞类型差异的模式</td>
+<td>助手对该模式的条件性解释，不是已成立的发现；不据此推出病理机制或个体纵向变化</td>
+</tr>
+<tr>
+<td>S001 P05：1,849 genes，89.6%／34.1%的neuron/glia共享DTU；358 genes，cosine 0.957／0.038</td>
+<td>已确认这些数字写在草稿中，但没有对应图／输出验证；不是Jaccard数值，也不能代替两张矩阵</td>
+</tr>
+<tr>
+<td>S001实际Fig1 D</td>
+<td>是总体上调isoforms的Venn，不是细胞类型Jaccard矩阵；此事实不因设计澄清改变</td>
+</tr>
+<tr>
+<td>两张Jaccard矩阵是否已经算出、结果是否符合预期</td>
+<td>本轮没有提供或读取新矩阵／图／分析记录，未知</td>
+</tr>
+</tbody>
+</table>
+<h2>六、修正之前的对应判断</h2>
+<p>006 v1把第5条主要归到跨celltype比较，并据此判断第三维度重合层面“不能认定已落实”。问题在于只看单张矩阵内部的比较轴，遗漏了两张矩阵之间的跨阶段对照。</p>
+<p>修正为：第5条在设计意图上明确对应第三维度的跨阶段共享模式overview；不能因单张矩阵比较celltypes，就判为与第三维度无关。它仍处于安排／预期层面，未成为已验证结果，也不等同逐celltype跨阶段事件集合的直接重合率。</p>
+<p>005 v1对S001没有对应矩阵、现有Venn不能替代、P05数字尚未验证的事实判断保持。其对第三维度的解释与P05共享比例的意义补充为：跨cell class共享关系随阶段改变与这项overview相关；缺的是验证材料，不能因比较对象跨cell class就否定其阶段意义。</p>
+<p>修正后的对应文档为：<a href="/p015-workbench/views/2e0432fdc522f7350b06dcd6.html">005 v2 三维度材料对应</a>、<a href="/p015-workbench/views/a3a542f09ab45e6bb353adff.html">006 v2 TO-DO原文与对应</a>。v1保留为历史记录。</p></main></body></html>

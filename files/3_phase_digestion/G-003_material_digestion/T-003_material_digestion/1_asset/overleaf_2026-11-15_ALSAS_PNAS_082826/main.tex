@@ -1,0 +1,136 @@
+\documentclass[9pt,twocolumn,twoside]{pnas-new}
+% Use the lineno option to display guide line numbers if required.
+
+\articletype{CLASSIFICATION}%%%% Article topic/classification
+
+\templatetype{pnasresearcharticle} % Choose template
+% {pnasresearcharticle} = Template for a two-column research article
+% {pnasmathematics} %= Template for a one-column mathematics article
+% {pnasinvited} %= Template for a PNAS invited submission
+\usepackage{pifont}
+\usepackage{threeparttable}
+\usepackage{tabularx}
+\usepackage{soul}
+\usepackage{xcolor}
+
+\newcommand{\rednote}[1]{\textcolor{red}{#1}}
+\makeatletter
+\newcommand{\methodssection}[2]{%
+  \phantomsection
+  \subsection*{#1}%
+  \def\@currentlabelname{#1}%
+  \label{#2}%
+}
+\makeatother
+
+\begin{document}
+
+
+\title{High levels of frontal cortical pTDP-43 cause extensive cell type specific alternative splicing and alternative polyadenylation in C9orf72 ALS/FTD}
+
+% Use letters for affiliations, numbers to show equal authorship (if applicable) and to indicate the corresponding author
+\author[a,b]{Hsiao-Lin V. Wang}
+\author[b,c,d]{Marla Gearing}
+\author[b,c]{Jonathan D. Glass}
+\author[a,b]{Victor G. Corces}
+
+\affil[a]{Department of Human Genetics}
+\affil[b]{Emory Center for Neurodegenerative Diseases}
+\affil[c]{Department of Neurology}
+\affil[d]{Department of Pathology and Laboratory Medicine, Emory University School of Medicine, Atlanta, GA 30322}
+
+% Please give the surname of the lead author for the running footer
+\leadauthor{Lead author last name}
+
+% Please add a significance statement to explain the relevance of your work
+\significancestatement{Authors must submit a significance statement between 50 and 120 words in length about the significance of their research paper written at a level understandable to an undergraduate educated scientist outside their field of speciality. The primary goal of the significance statement is to explain the relevance of the work in broad context to a broad readership. If submitting a Direct Submission, please add a significance statement to explain the relevance of your work. Brief Reports do not publish with a significance statement, and should be omitted for this article type.}
+
+% Please include corresponding author, author contribution and author declaration information
+\authorcontributions{Please provide details of author contributions here.}
+\authordeclaration{Please declare any competing interests here.}
+\equalauthors{\textsuperscript{1}A.O.(Author One) contributed equally to this work with A.T. (Author Two) (remove if not applicable).}
+\correspondingauthor{\textsuperscript{2}To whom correspondence should be addressed. E-mail: author.two\@email.com}
+
+% At least three keywords are required at submission. Please provide three to five keywords, separated by the pipe symbol.
+\keywords{Keyword 1 $|$ Keyword 2 $|$ Keyword 3 $|$ ...}
+
+\begin{abstract}
+Please provide an abstract of no more than 250 words in a single paragraph. Abstracts should explain to the general reader the major contributions of the article. References in the abstract must be cited in full within the abstract itself and cited in the text.
+\end{abstract}
+
+\dates{This manuscript was compiled on \today}
+\doi{\url{www.pnas.org/cgi/doi/10.1073/pnas.XXXXXXXXXX}}
+
+
+\maketitle
+\thispagestyle{firststyle}
+\ifthenelse{\boolean{shortarticle}}{\ifthenelse{\boolean{singlecolumn}}{\abscontentformatted}{\abscontent}}{}
+
+\Firstpage
+
+%The \Firstpage command is used to format the first page text column size. The same size will be maintained for subsequent paragraph until the \Endparasplit or \Parasplit command is encountered.
+
+Amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) are debilitating neurodegenerative disorders that result in the progressive degeneration of neurons in the motor and frontotemporal systems, respectively. Although they manifest with distinct clinical symptoms, ALS and FTD share overlapping genetic, clinical, and pathological features \cite{hardiman2017amyotrophiclateral,warren2013frontotemporal}, and are considered to lie along a common disease spectrum [ref].
+A major genetic link across the ALS–FTD spectrum is a G4C2 repeat expansion in the C9orf72 gene \cite{dejesus2011expanded}. Individuals carrying this expansion can develop ALS, FTD, or a combination of both. C9orf72-associated ALS/FTD is typically accompanied by TDP-43 proteinopathy, characterized by loss of nuclear TDP-43 and accumulation of phosphorylated TDP-43 (pTDP-43) in cytoplasmic inclusions \cite{neumann2006ubiquitinated,mackenzie2014c9neuropathology}. The burden of pTDP-43 pathology in the frontal cortex has been associated with the severity of cognitive and behavioral impairment across the ALS–FTD spectrum \cite{gregory2020frontal-cortex-tdp43patho,slaghekke2026ba9-tdp43patho}, suggesting that it may serve as a neuropathological indicator of disease state.
+
+To examine how molecular alterations vary with this pathological dimension, we recently stratified C9orf72 ALS/FTD samples according to frontal cortical pTDP-43 burden and performed single-nucleus multiomic profiling of the dorsolateral prefrontal cortex (BA9) \cite{wang2025ptdp}. At an early disease state characterized by little or no frontal pTDP-43 burden, we observed microglial dysfunction, complement activation, and a reduction in CUX2/LAMP5-expressing cortical projection neurons, with these alterations becoming more pronounced with increasing pTDP-43 burden. By contrast, the pTDP-43-high disease state was characterized by altered chromatin accessibility in oligodendrocytes, microglia, and astrocytes, an increased abundance of immature oligodendrocytes, and elevated NEAT1 expression in both astrocytes and neurons. These findings highlight key molecular events in major cell types within the frontal cortex of C9orf72 ALS/FTD patients, shedding light on the mechanisms driving disease progression. 
+
+
+However, the 10x short-read RNA libraries used in our previous single-nucleus multiomics study capture only a short region near the 3' end of each transcript. While sufficient for gene-level quantification, this approach cannot reliably distinguish isoforms of the same gene that share the captured region but differ in their splicing patterns elsewhere. This limitation is particularly important in C9orf72 ALS/FTD, where C9orf72 repeat RNA can perturb RNA-processing factors \cite{cooper2014sequestration,conlon2016c9orf72}, while loss of nuclear TDP-43 can give rise to aberrantly processed transcripts \cite{buratti2001characterization,tollervey2011characterizing,melamed2019STMN2,seddighi2024mis,ling2015tdp-ce}. Because different isoforms can differ in their coding potential, stability or translational potential, these RNA-processing abnormalities may have functional consequences that are not apparent from changes in total gene expression alone. Moreover, isoform-level alterations may provide a closer view of RNA-processing defects associated with C9orf72 repeat expansion and TDP-43 dysfunction, beyond the broader gene-expression changes that accompany neurodegeneration. 
+% However, a major limitation of this single-nucleus multiomics study is that the short-read RNA libraries only capture the 3' ends of transcripts, which provides accurate gene counts but offers limited information on RNA splicing or the specific RNA isoforms expressed in each cell. This is particularly relevant in C9orf72 ALS/FTD, as the C9orf72 repeat RNA can perturb RNA-processing factors \cite{cooper2014sequestration,conlon2016c9orf72}, while TDP-43 is itself a nuclear RNA-binding protein that directly regulates pre-mRNA processing whose loss of function can give rise to aberrant transcript isoforms \cite{buratti2001characterization,tollervey2011characterizing,melamed2019STMN2,seddighi2024mis,ling2015tdp-ce}. Such alterations can occur without substantial changes in total gene expression and may therefore be missed by gene-level analyses. \rednote{More importantly, isoform-level abnormalities provide a more direct view of molecular defects linked to C9orf72 repeat expansion and TDP-43 dysfunction than the broader gene-expression changes that accompany neurodegeneration.} 
+We therefore sought to identify disease-associated isoforms across pTDP-43-defined disease states and cortical cell types. To this end, we applied Oxford Nanopore long-read sequencing \cite{monzo2025longreadreview} to the existing 10x single-nucleus cDNA libraries from our previous multiomics study.By spanning multiple exons and splice junctions within individual cDNA molecules, this approach enabled us to construct a transcript isoform catalog of the dorsolateral prefrontal cortex from age-matched controls and C9orf72 ALS/FTD donors and quantify isoform usage at single-nucleus resolution. In parallel, we profiled the same samples by Oxford Nanopore direct RNA sequencing (ONT-dRNA), generating an orthogonal native-RNA dataset free from reverse-transcription or PCR-amplification artifacts. This dataset provided independent validation for the de novo assembled transcript models and enabled us to examine associations between RNA modifications and transcript isoform variation.
+
+
+%and other recent studies on ALS/FTD \cite{li2023divergent,gittings2023cryptic,pineda2024single}
+
+
+% shedding light on the mechanisms driving disease progression and the role of pTDP-43 accumulation in neurodegeneration across different stages of the disease. 
+
+% \rednote{Pineda et al. found that C9orf72 repeat expansion acts upstream of a shared late-stage cortical degeneration program rather than defining most end-stage neuronal expression changes \cite{pineda2024single}.} 
+
+% To explore the molecular changes in the frontal cortex of C9orf72 ALS/FTD patients, we recently compared brain tissue from these individuals with healthy controls using short read single nucleus multiomics analysis \cite{wang2025ptdp}. We specifically \rednote{grouped the C9orf72 samples based on the levels of frontal cortical phosphorylated TDP-43 (pTDP-43) to stage disease progression and sequential cascade of molecular alterations that take place in different cortical cell types}, which have not been reported before. Specifically, we found early disease associated with molecular dysregulation such as microglial dysfunction and activation of the complement system, which become more pronounced as pTDP-43 aggregates accumulated. Additionally, a reduction in cortical projection neurons expressing CUX2/LAMP5 was evident early on and became more pronounced with increased pTDP-43 levels. Late-stage alterations included changes in chromatin accessibility in oligodendrocytes, microglia, and astrocytes, high numbers of premature oligodendrocytes, and elevated levels of the noncoding RNA NEAT1 in both astrocytes and neurons. These results highlight key molecular events in major cell types within the frontal cortex of C9orf72 ALS/FTD patients, shedding light on the mechanisms driving disease progression and the role of pTDP-43 accumulation in neurodegeneration across \rednote{different stages} of the disease. 
+
+% A major limitation of our recent single-cell multiomics study \cite{wang2025ptdp} and other recent studies on ALS/FTD \cite{li2023divergent,gittings2023cryptic,pineda2024single} is that the short-read sequencing based single-cell and/or nucleus RNA libraries only capture the 3' or 5' ends of transcripts. This method provides accurate gene counts but offers limited information on \rednote{RNA splicing or the specific RNA isoforms expressed} in each cell. Therefore, it would not detect the dysregulation of alternative splicing and/or RNA processing, which has been shown to be significantly associated with C9orf72 ALS/FTD and pTDP-43 proteinopathy \cite{buratti2001characterization,tollervey2011characterizing,melamed2019STMN2,seddighi2024mis,ling2015tdp-ce}. Additionally, the standard analysis pipeline only quantifies sequencing reads mapped to transcripts annotated in the human genome, which were primarily derived from healthy tissue annotations. Therefore, to address these limitations, we utilized single-cell long-read transcriptome sequencing \cite{monzo2025longreadreview,dong2023benchmarkinglongread}, to specifically assemble de novo full-length transcriptome that is unique to the frontal cortex from age matched (aging) control and C9orf72 ALS/FTD, and have the ability to compare differential isoform expression at the single cell resolution. Specifically, we employed the Nanopore ONT-cDNA platform \cite{singh2019nanoporeref1,tian2021nanoporeref2,lebrigand2020nanoporeref3} because it can yield hundreds of millions of reads per flow cell, providing adequate coverage that is essential to conduct quantitative and qualitative comparative analysis of single-cell transcriptomes that is superior to PacBio ScISOr-Seq \cite{gupta2018scisor-seq,shi2023pacbio} based methods in terms of throughput. One of the unique features of Nanopore sequencing is that each PCR-amplified cDNA molecule can be directly sequenced after ligating sequencing adapters to both ends of the full-length cDNA, without the need for additional assembly of a circular construct, as required in PacBio-based methods. While Nanopore ONT-cDNA sequencing has some disadvantages compared to PacBio cDNA sequencing, including a higher error rate and shorter read lengths, recent advancements in super-accuracy base calling models, updated chemistries, and error correction algorithms have significantly reduced the error rate of Nanopore sequencing. As a result, the error rates of cDNA sequencing between Nanopore and PacBio have become more comparable \cite{dong2023benchmarkinglongread,pardo2024longread-assessment}. Given the high throughput yield that is required to study the full-length transcriptome at single-cell resolution, Nanopore sequencing remains the optimal to address this question. Additionally, to validate and address potential issues arising from reverse transcription during cDNA production, we generated a direct RNA sequencing dataset by sequencing the same set of samples using Nanopore direct RNA sequencing (ONT-dRNA). This independent approach allowed us to validate the de novo assembled transcriptome and investigate the relationship between RNA modifications—unique to ONT-dRNA technology—and the regulation of alternative splicing and RNA 3' end processing. To minimize the error rate associated with ONT-dRNA technology, we specifically employed the latest super high accuracy RNA base calling models and ONT-dRNA chemistry (SQK-RNA004), which utilizes the complementary cDNA strand synthesized during library construction forming the RNA-cDNA hybrids. In this method, the RNA strand is directly sequenced instead of the cDNA strand, with the cDNA acting to stabilize the RNA and enable efficient translocation through the nanopore.
+% [the summary/conclusion section at the end of introduction – still missing] Using the cutting-edge method described above, we have uncovered… 
+
+\Parasplit
+
+
+\input{Sections/Results}
+
+
+
+
+\matmethods{\input{Sections/Methods}}
+
+\showmatmethods{} % Display the Materials and Methods section
+
+\dataavail{To allow others to replicate and build on work published in PNAS, authors must make materials, data, and associated protocols, including code and scripts, available to readers in a public repository upon publication. Restrictions on full or partial access to these materials and requests for legal, ethical, and logistical (e.g., size) exceptions must be noted at submission. If requested, these materials must be made available to editors and reviewers during submission for the purpose of evaluating the manuscript. A statement detailing sharing plans will be included in the published article as provided within the submission form. Research datasets, whether original or previously published, must be cited in the references as a condition for publication. Please refer to our full \href{https://www.pnas.org/author-center/editorial-and-journal-policies\#materials-and-data-availability}{policy}.}
+
+
+
+\acknow{Please include your acknowledgments here, set in a single paragraph. Please do not include any acknowledgments in the Supporting Information, or anywhere else in the manuscript.}
+
+\showacknow{} % Display the acknowledgments section
+
+\subsection*{Supplementary}
+\begin{itemize}
+    \item ref mapping plot
+\end{itemize}
+
+
+\bibsplit[3]
+%Use \bibsplit to split the references from the body of the text. Value "[3]" represents the number of reference in the left column (Note: Please avoid single column figures & tables on this page.)
+
+
+
+
+
+
+
+
+
+% Bibliography
+\bibliography{pnas-sample}
+
+\end{document}

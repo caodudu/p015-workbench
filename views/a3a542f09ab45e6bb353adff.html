@@ -1,0 +1,103 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015-T008-006_10.9-10.15讨论TO-DO原文与三维度对应_v2</title><base href="/p015-workbench/files/3_phase_digestion/G-007_results_part1/T-008_results_part1_digestion/4_artifact/2_persist/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P015-T008-006 10.9–10.15讨论TO-DO：原文与三维度对应 v2</h1>
+<p>接收日期：2026-10-10。项目：P-015 ALS；G-007 / T-008。来源：用户本聊天提供，并随后明确：“这是我和她讨论后安排她去做的。”清单是用户与沈雨萱讨论后，由用户安排沈雨萱执行；不是沈单方面提出的计划。原文日期范围保留，不自行补定年份或实际完成日期。</p>
+<p>本文记录讨论产生的工作清单及其与用户part1逻辑的关系；清单不是完成记录，也不证明相应结果已经成立。本轮未执行清单中的文献检索、分析、改图或正文修改。</p>
+<h2>一、清单原文</h2>
+<ol>
+<li>Look for some articles on how previous studies have demonstrated the advantages of long-read over short-read sequencing, and consider adding an illustrative figure.</li>
+<li>Elaborate on the meaning of two comparison settings : TDPneg vs contorl and TDPhigh vs control</li>
+<li>Add two UMAP plots showing the expression patterns of novel isoforms across cortical cell types.</li>
+<li>Refine the transition from cell-type annotation to DTU analysis, clearly explaining the shift from identifying cell types to examining isoform-usage changes across disease stages within each cell type.</li>
+<li>Add two Jaccard similarity heatmaps to illustrate the reduced overlap of DTU genes across cell types in the high-pTDP-43 state.</li>
+<li>Add GO/KEGG enrichment plots to highlight biological pathways associated with early- and late-stage DTU genes.</li>
+</ol>
+<p><code>contorl</code>、<code>settings :</code>及各条原有措辞保留。下文T01–T06仅为本记录的来源定位编号，对应上述1–6条，不创建新task。</p>
+<h2>二、逐项对应用户的三个维度</h2>
+<p>逻辑来源：<a href="/p015-workbench/views/43abfdd08facda4d9d42e194.html">004 Part1逻辑与分层理由</a>。现有稿件核对依据：<a href="/p015-workbench/views/2e0432fdc522f7350b06dcd6.html">005 三维度材料对应与证据状态</a>，其中S001为已固定的在线下载快照。</p>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>清单具体动作及对象</th>
+<th>对应用户逻辑</th>
+<th>与既有材料的关系及边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T01</td>
+<td>找既往研究中长读长相对短读长优势的文章，并考虑示意图</td>
+<td>第一维度：长读长意义</td>
+<td>对应005的D1-01、D1-06；清单意图是补充优势的依据／展示。既往研究与示意图可以解释技术能力，但不能自动证明本项目实际新增多少可变剪切事件；当前没有新增论文或图件。原文是“consider”，不记录为图已确定或已完成</td>
+</tr>
+<tr>
+<td>T02</td>
+<td>解释TDPneg vs contorl与TDPhigh vs control两项比较的意义</td>
+<td>第三维度的比较设置；也影响第二维度中按病理状态展示的结果</td>
+<td>两项均以control为基准，与S001 P04/P06/P07写的control→TDPneg、TDPneg→TDPhigh不同。此处记录为新讨论清单中的设置，不静默替换旧快照。清单要求解释意义，没有提供具体解释，也未提供重算结果</td>
+</tr>
+<tr>
+<td>T03</td>
+<td>新增两个UMAP，展示novel isoforms在皮层细胞类型间的expression patterns</td>
+<td>第二维度：细胞类型差异与单细胞意义</td>
+<td>对应D2-03；与现有细胞注释UMAP不同，展示对象明确转向novel isoforms。但原文没有指定两个图的分别内容、哪些isoforms、表达量定义或novel判定。expression patterns不自动等于可变剪切事件使用率或其差异统计；图尚未提供</td>
+</tr>
+<tr>
+<td>T04</td>
+<td>改善从cell-type annotation到DTU的过渡，说明从辨认cell types进入各celltype内跨阶段的isoform-usage changes</td>
+<td>第二维度向第三维度的过渡</td>
+<td>与用户“仅跨细胞类型不够，还要看同类细胞跨阶段”在组织方向上相符。它是叙述过渡的修改要求，不新增结果证据；DTU/isoform usage与可变剪切事件使用率的对象对应仍未在本清单定义</td>
+</tr>
+<tr>
+<td>T05</td>
+<td>用户安排做neg与high两张Jaccard矩阵，比较两张矩阵的构成模式；预期neg高重合、high低重合</td>
+<td>第三维度的跨阶段共享模式overview，连接第二维度与第三维度</td>
+<td>单张矩阵内部比较不同celltypes的DTU genes集合，两矩阵之间比较跨阶段模式。对应005 v2的D3-O04；不能仅因内部轴为celltype排除其第三维度意义。两图尚未提供，预期未验证。对象仍是清单中的DTU genes，不自动替为事件；统计阈值与gene universe未给</td>
+</tr>
+<tr>
+<td>T06</td>
+<td>新增GO/KEGG富集图，突出early-/late-stage DTU genes相关通路</td>
+<td>与第三维度“富集条目”主题接近</td>
+<td>对应D3-E01，但清单对象是DTU genes，未明确按celltype分层，也未说明early/late对应的统计集合。若只合并所有celltypes，不能据清单认定已有“同一celltype分阶段的事件富集条目”。目前无条目、图或结果统计量；清单不能填补S001富集材料缺失</td>
+</tr>
+</tbody>
+</table>
+<h2>三、这份清单明确带来的新信息</h2>
+<h3>1. 比较基准出现变化</h3>
+<p>清单T02明确列出两项疾病组相对control的比较：TDPneg vs contorl、TDPhigh vs control。S001有效正文P04/P06/P07则描述control与TDPneg、TDPneg与TDPhigh两次比较。两者回答的比较问题不同，不能在对应材料时当成同一套结果。</p>
+<p>这份材料说明讨论清单采用了前一设置，但没有证明源稿、现有图件或实际分析已经统一改为这套设置。现有图C/D没有真实图注说明比较基准；S001旧注释C03曾写TDPneg和TDPhigh各自相对controls，与T02接近，但旧注释仍不是当前分析执行记录。</p>
+<h3>2. 两张跨细胞类型矩阵的对照体现跨阶段意义</h3>
+<p>T04明确写“across disease stages within each cell type”。用户澄清T05是两个阶段的矩阵构成对比，neg应高重合、high应低重合：内部比较轴是细胞类型，矩阵之间的比较轴是阶段。因此T05明确回应第三维度的跨阶段overview，不能只凭单张矩阵跨celltype就判为不对应。它与逐celltype直接比较跨阶段集合的统计不同；这个区别保留，但不否定其组织意义。</p>
+<p>T06具有阶段富集的主题，却没有明确“within each cell type”；因此只能记录为与第三维度富集层面相关的动作，不能认为它完整落实了用户指定的层次。</p>
+<h3>3. 结果对象尚未统一到可变剪切事件</h3>
+<p>用户逻辑的对象为可变剪切及事件。清单分别使用novel isoforms的expression、DTU genes的集合重合、DTU genes的GO/KEGG以及isoform-usage changes。这些可以与用户逻辑相关，但清单本身没有提供它们与事件的逐项对应，不将相关对象自动互换。</p>
+<h2>四、当前材料状态</h2>
+<p>本记录已加入用户对安排者、两矩阵及预期的澄清，没有新增分析结果、图件或论文。第一维度的长读长意义、第二维度的novel isoform细胞分布、第二至第三维度的过渡均有对应动作；第三维度三个层面在清单中的落实程度分别为：</p>
+<table>
+<thead>
+<tr>
+<th>用户第三维度层面</th>
+<th>清单对应</th>
+<th>当前判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第三维度的重合层面与跨阶段overview</td>
+<td>T05为neg/high两张跨celltype DTU gene Jaccard矩阵的模式对照</td>
+<td>设计意图已由用户明确：neg高重合、high低重合；实际矩阵未提供，预期尚未验证。它与逐celltype跨阶段事件集合的直接重合率不同</td>
+</tr>
+<tr>
+<td>同一celltype跨阶段的事件使用率</td>
+<td>T04提及该方向的isoform-usage changes</td>
+<td>有叙述过渡要求，未提供具体事件使用结果或新图</td>
+</tr>
+<tr>
+<td>同一celltype跨阶段的事件富集条目</td>
+<td>T06为early-/late-stage DTU gene GO/KEGG</td>
+<td>主题接近，但celltype分层与事件映射未说明，未提供富集结果</td>
+</tr>
+</tbody>
+</table>
+<p>以上是当前清单与用户逻辑的对应核对，不据此改写正文，也不追加新的行动清单。</p>
+<h2>v2修订依据</h2>
+<p>用户澄清原文与part1计划理解见<a href="/p015-workbench/views/10789ed1289855d468c30300.html">007</a>。六条英文原文未改动；修正安排归属、T05对应与第三维度判定。v1保留作历史记录。</p></main></body></html>

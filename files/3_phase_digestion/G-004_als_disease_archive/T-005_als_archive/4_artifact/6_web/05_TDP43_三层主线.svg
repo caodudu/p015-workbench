@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1060" viewBox="0 0 1100 1060" role="img" aria-labelledby="title desc">
+<title id="title">TDP-43 型 ALS 的三层机制主线</title>
+<desc id="desc">上游致病压力 → TDP-43 稳态失衡 → 核内 RNA 事件与胞质细胞过程 → 神经元、胶质病理｜局部反馈</desc>
+<defs>
+  <style>
+    .bg{fill:#f7faf7}.outer{fill:#fff;stroke:#c9dcd2;stroke-width:2}.up{fill:#eef6e9;stroke:#9abf99;stroke-width:2}.hub{fill:#ecf2f9;stroke:#8aaac5;stroke-width:2}.lof{fill:#f1f7ea;stroke:#94bb8a;stroke-width:2}.gof{fill:#f1f4fa;stroke:#9fb4d0;stroke-width:2}.out{fill:#f7efe7;stroke:#d0ad8c;stroke-width:2}.line{stroke:#557b70;stroke-width:3;fill:none;marker-end:url(#arrow)}.dashed{stroke:#9b9c8d;stroke-width:2;fill:none;stroke-dasharray:7 6;marker-end:url(#arrow)}
+    text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;fill:#183a38}.label{font-size:21px;font-weight:700}.title{font-size:30px;font-weight:800}.body{font-size:19px}.small{font-size:16px;fill:#526b68}.tiny{font-size:14px;fill:#5e7371}.white{fill:#fff}
+  </style>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#557b70"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1100" height="1060" rx="22"/>
+<text class="title" x="52" y="57">多数 ALS 的 TDP-43 病理主线</text>
+<text class="small" x="52" y="87">病因异质 → TDP-43 病理收敛｜箭头：具体分子连接</text>
+
+<rect class="up" x="45" y="115" width="1010" height="214" rx="18"/>
+<text class="label" x="70" y="152">第一层｜上游压力怎样打破 TDP-43 稳态</text>
+<rect class="outer" x="68" y="170" width="295" height="126" rx="12"/>
+<text class="body" x="87" y="201">遗传与重复产物</text><text class="small" x="87" y="230">C9orf72 扩增／DPR／重复 RNA</text><text class="small" x="87" y="258">TARDBP 变异</text>
+<rect class="outer" x="401" y="170" width="296" height="126" rx="12"/>
+<text class="body" x="420" y="201">细胞内稳态系统</text><text class="small" x="420" y="230">核孔与核质转运／蛋白清除</text><text class="small" x="420" y="258">RNA 结合环境／RNP 装配</text>
+<rect class="outer" x="735" y="170" width="295" height="126" rx="12"/>
+<text class="body" x="754" y="201">年龄与细胞压力</text><text class="small" x="754" y="230">氧化／代谢／线粒体压力</text><text class="small" x="754" y="258">应激反应与细胞类型背景</text>
+
+<path class="line" d="M550 331 V372"/>
+<rect class="hub" x="45" y="375" width="1010" height="248" rx="18"/>
+<text class="label" x="70" y="413">第二层｜TDP-43 的具体病理状态</text>
+<rect class="outer" x="68" y="437" width="295" height="145" rx="12"/>
+<text class="body" x="87" y="470">定位与剂量</text><text class="small" x="87" y="500">核内可用蛋白减少</text><text class="small" x="87" y="528">胞质错位、积累</text><text class="small" x="87" y="556">核质循环／核内滞留改变</text>
+<rect class="outer" x="401" y="437" width="296" height="145" rx="12"/>
+<text class="body" x="420" y="470">装配与构象</text><text class="small" x="420" y="500">动态凝聚、异常相分离</text><text class="small" x="420" y="528">寡聚体／纤维／包涵体</text><text class="small" x="420" y="556">状态关系：并存／分支</text>
+<rect class="outer" x="735" y="437" width="295" height="145" rx="12"/>
+<text class="body" x="754" y="470">修饰与周转</text><text class="small" x="754" y="500">磷酸化／泛素化／截短</text><text class="small" x="754" y="528">清除与可溶性改变</text><text class="small" x="754" y="556">RNA 结合功能改变</text>
+
+<path class="line" d="M295 625 V678"/><path class="line" d="M805 625 V678"/>
+<rect class="lof" x="45" y="680" width="485" height="220" rx="18"/>
+<text class="label" x="69" y="720">第三层 A｜核内功能下降（LOF）</text>
+<text class="body" x="69" y="754">RNA 加工与命运异常</text>
+<text class="small" x="69" y="786">cryptic exon／异常剪接／APA</text>
+<text class="small" x="69" y="816">RNA 稳定性、定位与翻译改变</text>
+<text class="small" x="69" y="848">STMN2、UNC13A 等是具体实例</text>
+<rect class="gof" x="570" y="680" width="485" height="220" rx="18"/>
+<text class="label" x="594" y="720">第三层 B｜胞质异常（GOF）</text>
+<text class="body" x="594" y="754">异常相互作用与细胞过程</text>
+<text class="small" x="594" y="786">蛋白清除／线粒体／轴突运输</text>
+<text class="small" x="594" y="816">应激响应与细胞器损伤</text>
+<text class="small" x="594" y="848">同细胞关系：可与核内功能下降并存</text>
+<path class="line" d="M280 902 V937"/><path class="line" d="M820 902 V937"/>
+<rect class="out" x="45" y="940" width="1010" height="80" rx="18"/>
+<text class="body" x="70" y="973">神经元功能下降 → 轴突／突触退变 → 细胞损伤</text>
+<text class="small" x="70" y="999">神经元—小胶质／星形胶质互作 → 炎症放大</text>
+<path class="dashed" d="M1065 840 C1095 830 1095 280 1064 271"/>
+<text class="tiny" x="977" y="653">反馈</text>
+<text class="tiny" x="45" y="1048">适用：多数 TDP-43 型 ALS｜例外：典型 SOD1、FUS 蛋白病理亚型</text>
+</svg>

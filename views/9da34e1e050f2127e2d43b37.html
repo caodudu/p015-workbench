@@ -1,0 +1,91 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ALS_数据资源探索_2026-09-28_核订</title><base href="/p015-workbench/files/3_phase_digestion/G-006_als/T-007_pending_t007/4_artifact/3_document/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>ALS 研究数据资源探索</h1>
+<p><strong>核查日期：2026-09-28</strong><br />
+<strong>本资料范围：</strong> ALS 人群/临床队列、临床试验、遗传与 QTL、多组学、单细胞/单核、组织资源。研究论文的“已经回答什么”仅按论文摘要或资源论文摘要转述；平台当前收录与访问规则按平台/官方说明记录。两者分开，避免把平台规模误写成单篇论文样本量，也不把相关性当作因果结论。</p>
+<h2>先看资源类型</h2>
+<ul>
+<li><strong>人群与临床表型：</strong> CDC National ALS Registry、PRO-ACT、Answer ALS、CAPTURE ALS、ALL ALS / ALS Knowledge Portal。</li>
+<li><strong>遗传及分子 QTL：</strong> Project MinE、NYGC ALS Consortium、AMP-ALS/ALS Knowledge Portal；另外可用 GWAS Catalog 与 eQTL Catalogue 查找跨研究汇总统计，但它们本身不是 ALS 专属队列。</li>
+<li><strong>组织转录组/多组学：</strong> Answer ALS（患者来源 iPSC 神经元及临床纵向数据）、Target ALS Data Engine（尸检组织、体液、干细胞等）、NYGC ALS Consortium（多脑区/脊髓 RNA-seq + WGS）。</li>
+<li><strong>单细胞/单核：</strong> CELLxGENE 上有 ALS/FTLD 人脑运动皮层与脊髓数据集；应回到对应论文与原始数据页判断供体数、组织、病例亚型，不能把细胞数当作独立样本数。</li>
+</ul>
+<h2>资源目录与论文证据</h2>
+<h3>1. PRO-ACT：临床试验纵向数据</h3>
+<p><strong>适合的问题：</strong> ALSFRS-R、肺功能、基线临床/实验室指标与疾病进展或生存的关联；历史试验数据重分析、对照/预测模型探索。它来自临床试验和观察性研究，不等同普通人群自然史队列。</p>
+<ul>
+<li><strong>数据与入口：</strong> 16 项已完成 II/III 期 ALS 临床试验和 1 项观察性研究，约 8,600 人、超过 800 万个去标识化纵向数据点。可在 <a href="https://ncri1.partners.org/ProACT/">PRO-ACT 数据库</a>申请/注册访问；平台账户和具体下载条件以其当前页面为准。</li>
+<li><strong>资源论文：</strong> Atassi et al., <em>Neurology</em> (2014), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/25298304/">25298304</a>, DOI 10.1212/WNL.0000000000000951。</li>
+<li><strong>论文摘要报告的发现：</strong> 平均 ALSFRS-R 下降约 1.02 分/月、预测肺活量下降约 2.24%/月。较高基线尿酸、肌酐与较慢功能/肺活量下降和较长生存相关；较高 BMI 与较长生存相关。论文摘要报告多重检验阈值 p=0.003，ALSFRS-R下降和生存模型中若干尿酸/肌酐关联的p值为0.01或0.02，未达到该阈值；不要把这些结果笼统当作均通过多重校正。摘要中的关联也不能解释为干预这些指标会改善预后。</li>
+<li><strong>解释边界：</strong> 试验入组标准、治疗暴露、随访时长和跨试验变量标准化会影响代表性；用作“普通 ALS 患者人群分布”时应谨慎。</li>
+</ul>
+<h3>2. Project MinE：GWAS/WGS 遗传资源</h3>
+<p><strong>适合的问题：</strong> 常见/罕见变异、风险位点、基因负担、遗传结构，以及遗传结果和表达/QTL数据的整合。</p>
+<ul>
+<li><strong>数据与入口：</strong> <a href="https://databrowser.projectmine.com/">Project MinE Databrowser</a> 提供浏览器及部分汇总统计下载；Project MinE 说明的个体级数据访问需符合其数据共享规则/申请要求。在线浏览器当前列出 ALS 外显子组数据 13,138 例 ALS、69,775 对照；这是当前网页展示的外显子组集合，不是早期资源论文的样本数。</li>
+<li><strong>资源/设计论文：</strong> van Rheenen et al., <em>European Journal of Human Genetics</em> (2018), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/29955173/">29955173</a>。早期试点为 1,169 ALS、608 对照的 WGS。</li>
+<li><strong>试点论文摘要报告的发现：</strong> 罕见变异非常丰富，绝大多数未见于当时公共数据；荷兰样本的遗传变异呈现地理聚集，外部对照若祖源匹配不足可导致假阳性关联。这是遗传研究设计/人群结构的重要警示，不是单一致病基因发现。</li>
+<li><strong>配套数据论文：</strong> Project MinE Databrowser 论文 (2019), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/31280677/">31280677</a>，描述可视化/查询/下载工具及当时浏览器数据（4,366 ALS、1,832 对照）。其摘要主要说明资源用途；不能用这组旧数量替代当前网页数量。</li>
+<li><strong>高信息量遗传研究：</strong> van der Spek et al., <em>Nature Genetics</em> (2021), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/34873335/">34873335</a>。跨祖源 GWAS 纳入 29,612 ALS、122,656 对照，识别 15 个风险位点；结合 WGS、eQTL 等证据优先定位多个位点的候选基因，并报告谷氨酸能神经元富集、囊泡运输/自噬相关信号。该论文是分析研究，不应与 Project MinE 单一数据集等同。</li>
+</ul>
+<h3>3. NYGC ALS Consortium：尸检组织、WGS、RNA-seq 与 QTL</h3>
+<p><strong>适合的问题：</strong> 脊髓/脑区差异表达、剪接、细胞组成、遗传变异如何影响表达（eQTL）或剪接（sQTL），以及与 ALS GWAS 的共定位/基因优先级整合。</p>
+<ul>
+<li><strong>数据与入口：</strong> 新版资源论文汇总表、基因表达/剪接计数与 QTL 统计量见 <a href="https://zenodo.org/communities/nygc_als">NYGC ALS Zenodo 社区</a>；WGS 通过 dbGaP/AnVIL 按数据访问类别申请。原脊髓项目也整理了 RNA-seq、处理后计数、QTL 统计量与工作流入口：<a href="https://github.com/jackhump/ALS_SpinalCord_QTLs">ALS Spinal Cord QTL 数据门户</a>。不同文件的开放/受控状态不同，不能把“摘要统计可下载”理解成所有个体级 WGS 均开放。</li>
+<li><strong>较早的 QTL 研究：</strong> Humphrey et al., <em>Nature Neuroscience</em> (2023), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/36482247/">36482247</a>，分析 154 名 ALS 与 49 名对照的 380 份颈/胸/腰段脊髓样本。</li>
+<li><strong>论文摘要报告的发现：</strong> ALS 脊髓中小胶质细胞、星形胶质细胞相关表达上升，少突胶质细胞相关表达下降；活化小胶质细胞共表达模块与回顾性病程负相关。QTL 分析提出 FNBP1、ACSL5、SH3RF1、NFASC 等可能受脊髓表达/剪接调控，并讨论 C9orf72 剪接信号与扩增的代理关系及 ATXN3 候选作用。摘要用语为候选/提示，不代表每项均已因果验证。</li>
+<li><strong>新版资源论文：</strong> NYGC ALS Consortium (2026, 预印本), PMID/正式卷期信息需以 PubMed 后续收录为准；摘要报告 4,746 名供体 WGS、695 名供体 8 个脑/脊髓区域的 RNA-seq。识别可能致病突变占 ALS 病例 15.6%；脊髓转录组提示小胶质细胞和 T 细胞失调；多组织 QTL 关联 6 个 ALS 风险位点。论文称数据已开放；详细访问分层与版本见论文数据可用性声明及 Zenodo/dbGaP。</li>
+</ul>
+<h3>4. Answer ALS / Neuromine：临床纵向 + iPSC 多组学</h3>
+<p><strong>适合的问题：</strong> 临床表型与患者来源细胞分子特征的联合分析、散发/家族 ALS 亚型探索、iPSC 神经元分子表型，以及临床数字化纵向指标。</p>
+<ul>
+<li><strong>数据与入口：</strong> <a href="https://dataportal.answerals.org/home">Answer ALS Data Portal</a>。资源论文描述患者来源 iPSC 及其运动神经元、全基因组、转录组、ATAC-seq、蛋白组、纵向临床/智能手机数据。当前门户要求账户及研究用途/数据使用流程；以门户当下条款为准。2025 年整合 Neuromine/ALS TDI ARC 的总体数据量是平台更新，不等于 2022 论文队列样本量。</li>
+<li><strong>资源论文：</strong> Baxi et al., <em>Nature Neuroscience</em> (2022), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/35115730/">35115730</a>, DOI 10.1038/s41593-021-01006-0。</li>
+<li><strong>论文摘要回答了什么：</strong> 建立了超过 1,000 名 ALS 参与者的临床—生物学资源框架，并指出数字化采集可覆盖精细运动、语音、呼吸及语言/认知；将患者临床纵向资料与血源 iPSC 神经元的多组学结合，目标是发现临床—分子—生化特征及亚型。该资源论文主要描述数据体系和研究用途，摘要没有报告一个已验证的疾病分型或因果机制结论。</li>
+</ul>
+<h3>5. Target ALS Data Engine：多组织、多模态资源</h3>
+<p><strong>适合的问题：</strong> 尸检脑/脊髓 bulk RNA-seq、空间转录组和组织病理联合分析；遗传/转录组/蛋白组与临床、自然史及干细胞数据联用。</p>
+<ul>
+<li><strong>数据与入口：</strong> <a href="https://targetals.org/research/target-als-data-engine/">Target ALS Data Engine</a>；官方说明其为无附加条件的研究访问。数据集合包括尸检组织、纵向体液自然史、干细胞等；页面提及 WGS（短读长/长读长）、RNA-seq、体液蛋白组、运动皮层 Visium 空间转录组及临床数据。数据逐步更新；部分模态并非每位参与者都有。</li>
+<li><strong>目前可见示例：</strong> 2024 更新公告列出 100 例 ALS 的 pTDP-43 病理图像及半定量资料、ALS/FTLD bulk RNA-seq、运动皮层空间转录组和处理后 RNA-seq counts。组织库页面与 Data Engine 的实时清单可能变化，下载前核对样本/组织/模态覆盖。</li>
+<li><strong>论文所回答的问题：</strong> 本轮找到的官方资料是平台/数据发布说明，描述数据类型和访问方式，不是报告新生物学发现的论文。因此此项目前记录为“数据资源已发布；对应数据的分析结论需按具体研究论文另行核对”，不把平台愿景写成已证实发现。</li>
+</ul>
+<h3>6. CELLxGENE：可直接探索的 ALS 单细胞/单核表达矩阵</h3>
+<p><strong>适合的问题：</strong> 细胞类型注释、差异表达、细胞组成/亚群探索；下载标准化矩阵后用于 Scanpy/Seurat 等分析。细胞级数据仍须以供体为统计单位，避免伪重复。</p>
+<ul>
+<li><strong>数据与入口：</strong> <a href="https://cellxgene.cziscience.com/collections/0986e4cd-7a58-405d-9b91-4b199bb4124e">CELLxGENE ALS motor cortex and spinal cord multiome collection</a> 提供运动皮层 75,583 个核、腰段脊髓 62,711 个核的处理后数据；含 snRNA-seq/snATAC-seq 相关模态和细胞注释。页面关联 Takeuchi et al. (2026；该数据集在门户中标注为2025)。</li>
+<li><strong>论文：</strong> Takeuchi et al., <em>Brain</em> (2026), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/41218062/">41218062</a>, DOI <a href="https://doi.org/10.1093/brain/awaf426">10.1093/brain/awaf426</a>。样本为 6 名散发 ALS 与 6 名对照的尸检组织；核数很大但独立供体数较小。</li>
+<li><strong>论文摘要报告的发现：</strong> 脊髓运动神经元 GRM5 上调、谷氨酸信号增强；整合 GWAS 后在调控区发现 ALS 风险 SNP，提示风险富集可能具有细胞类型差异，尤其涉及小胶质细胞。研究作者提出这些变化可能参与病理；小样本尸检观察不能单独证明时间顺序或因果。</li>
+<li><strong>其他单核数据入口：</strong> NCBI BioProject <a href="https://www.ncbi.nlm.nih.gov/bioproject/729486">PRJNA729486</a>（页面提示后续项目替代为 PRJNA1073234）关联早期约 380,000 个运动皮层核、64 名 ALS/FTLD/对照个体研究。其组织包含 ALS、FTLD 与 C9orf72 相关亚组，筛选时注意疾病标签与研究版本。</li>
+</ul>
+<p><strong>另一可用的人脑单细胞资源：</strong> Pineda et al., <em>Cell</em> (2024), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/38521060/">38521060</a>，比较初级运动皮层和背外侧前额叶皮层的 ALS/FTLD 单细胞图谱。论文摘要报告皮层第5层存在此前未识别的易感群体，ALS/FTLD 相关运动神经元与纺锤神经元分子身份相近，且第5层神经元丢失更贴近转录身份而非形态。<strong>全文/数据入口核对补充：</strong> 全文报告 73 名供体（33 ALS、24 FTLD、16 病理正常对照）、145 份组织样本和 625,973 个高质量单核表达谱；原始序列在 <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1073234">SRA BioProject PRJNA1073234</a>，处理后矩阵和补充结果在 <a href="https://www.synapse.org/Synapse:syn51105515">Synapse syn51105515</a>，分析代码在 <a href="https://github.com/decomverse/ACTIONet">ACTIONet</a>。该研究包含 FTLD/C9orf72 病例，下载后须按亚型和脑区选样。</p>
+<h3>7. CAPTURE ALS：深度表型纵向队列与生物样本库</h3>
+<p><strong>适合的问题：</strong> 多模态临床、神经心理/语言、MRI 与生物样本的纵向整合；需注意这是建设中的队列，入组规模和随访成熟度尚有限。</p>
+<ul>
+<li><strong>数据与入口：</strong> <a href="https://captureals.ca/">CAPTURE ALS</a>；官方说明可通过 C-BIG 平台申请数据/样本，受控资料可能需要注册、研究伦理批准及委员会审核，也可能涉及成本回收费用。</li>
+<li><strong>研究方案论文：</strong> Saunders et al., <em>PLOS ONE</em> (2025), PMID <a href="https://pubmed.ncbi.nlm.nih.gov/41343582/">41343582</a>, DOI 10.1371/journal.pone.0332430。</li>
+<li><strong>论文摘要回答了什么：</strong> 这是一篇方案/资源建设论文，报告多中心前瞻性纵向设计，采集临床、神经/认知检查、语音、先进 MRI 与生物样本；目标入组 120 名 ALS/相关疾病参与者和 50 名健康对照，论文发表时仍在招募。它建立了研究平台，并没有在该摘要中报告疾病生物学发现；不能把目标样本量当作已经完成入组数。</li>
+</ul>
+<h3>8. ALL ALS 与 ALS Knowledge Portal：跨研究临床/分子数据汇集</h3>
+<p><strong>适合的问题：</strong> 搜索和整合分散的 ALS 临床与分子数据集，作为数据发现入口；具体可下载内容、许可和数据使用要求按每个 dataset 单独核实。</p>
+<ul>
+<li><strong>入口：</strong> <a href="https://als-knowledge-portal.org/">ALS Knowledge Portal</a>；帮助页说明可浏览公开内容，下载需 Synapse 账户，部分数据另需数据访问申请。2025 初始发布报道汇集 13 个既有临床/分子数据集及 ALL ALS 前瞻性数据、超过 1,600 个文件。这个数字是门户初始发布规模，应视为会变动的文件计数，不是参与者数。</li>
+<li><strong>论文/发现状态：</strong> 本轮核对到的是门户发布和数据说明，未把其汇总的数据误称为单篇研究的发现。ALL ALS 前瞻队列后续论文需按具体子研究、版本和队列定义分别建档。</li>
+</ul>
+<h3>9. CDC National ALS Registry 与 National ALS Biorepository</h3>
+<p><strong>适合的问题：</strong> 美国 ALS 流行病学、登记参与者风险因素调查、招募连接和生物样本研究；并非开放下载的单细胞/多组学矩阵库。</p>
+<ul>
+<li><strong>入口：</strong> <a href="https://www.cdc.gov/als">CDC National ALS Registry</a>、<a href="https://www.cdc.gov/als/hcp/proijects/index.html">研究者项目与研究列表</a>、<a href="https://www.cdc.gov/als/abouttheregistrymain/faqs.html">Biorepository</a>。登记系统链接国家数据库与自愿登记/问卷；生物样本库收集登记参与者的样本。</li>
+<li><strong>访问边界：</strong> CDC FAQ 当前说明研究者目前不能直接访问 National ALS Registry 的个体级登记数据；研究者可按项目申请/与 Registry 合作，样本研究另行审核。公开 Dashboard、已发表报告与个体数据不是同一层级。请以 CDC 当前研究者流程核实申请条件。</li>
+<li><strong>已有回答：</strong> Registry 的年度发病/患病率报告和风险因素研究分别回答特定年份、定义与数据源下的人群问题；本资料不将它们简化成一个统一“美国 ALS 队列发现”。Biorepository 页面用于确认样本资源存在，不等于它已经生成可下载分子组学数据。</li>
+</ul>
+<h2>跨资源使用时的关键区分</h2>
+<ol>
+<li><strong>供体数、样本数、细胞/核数、文件数不能互换。</strong> 例如 CELLxGENE 页面上超过 13 万个核来自 12 位供体；不能把细胞当独立患者样本计算统计功效。</li>
+<li><strong>开放摘要统计不等于开放个体数据。</strong> Project MinE、NYGC、ALS Knowledge Portal 等均可能对汇总结果和个体级基因型/临床资料设置不同访问条件。</li>
+<li><strong>平台当前状态与资源论文发表时状态分开记录。</strong> Answer ALS、Project MinE、Target ALS 等不断追加数据；旧论文的样本量只描述论文所用版本。</li>
+<li><strong>资源论文不一定报告发现。</strong> PRO-ACT、Project MinE 的试点论文和部分多组学队列论文确实报告了统计结果；Target ALS Data Engine、ALS Knowledge Portal 的官方介绍首先是资源说明；CAPTURE ALS 2025 是方案论文。分别标注，避免把数据的潜在用途写成结果。</li>
+<li><strong>关联与机制证据有层级。</strong> GWAS/eQTL 共定位、差异表达、通路富集和细胞类型富集可以帮助提出候选机制，但本身不自动证明因果，也不能直接推出临床可干预性。</li>
+</ol>
+<h2>资料来源与核查方法</h2>
+<p>题录和论文结论优先取 PubMed/期刊摘要；数据类型、现时入口和访问边界取资源门户/官方项目页面。标题/摘要层面的总结不代表全文方法审查。页面实时变化，本文保留本次核查日期；访问条件、可用样本和版本应在实际下载前再次按官方页面确认。检索与写作过程中尝试调用本机 DSH，但默认 DeepSeek 线路缺少本地凭据，SJTU route 的凭据未持久化；因此本版没有把 DeepSeek 输出作为证据或代替人工核查。</p>
+<h2>本轮摘要批处理记录</h2>
+<p>本轮使用 DSH 默认 <code>deepseek-official/deepseek-v4-flash</code> 对 10 条资源/关键分析论文题名和摘要进行字段提取；其中 9 条来自 PubMed，1 条为 NYGC 资源论文的 medRxiv 预印本摘要。模型结果仅为结构化初稿，已按对应摘要逐项核对；字段缺失保留为空/未报告。经核对的表格见 <a href="/p015-workbench/views/70846f8bbdd571fefa1ab956.html">ALS_数据资源论文摘要提取_2026-09-28.csv</a>。SJTU 路由目录当前未列出 DeepSeek-v4-flash（仅列 deepseek-chat 与 deepseek-reasoner），因此 v4-flash 批次由 DSH 官方线路执行；SJTU 凭据仍保存在本机 DSH 私有凭据文件。</p></main></body></html>

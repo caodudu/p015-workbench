@@ -1,0 +1,117 @@
+\section*{Results}
+
+\subsection*{Single-nucleus long-read sequencing identifies major frontal cortical cell types in the C9orf72 ALS/FTD study cohort}
+
+
+
+To characterize cell-type-specific isoform expression across groups stratified by frontal cortical pTDP-43 burden in the C9orf72 ALS/FTD study cohort, we performed single-nucleus Nanopore cDNA sequencing on frontal cortex samples from 6 donors. The cohort included 2 age-matched controls without ALS/FTD, 2 C9orf72 ALS/FTD cases without detectable frontal cortical pTDP-43 accumulation (TDPneg), and 2 cases with high pTDP-43 accumulation (TDPhigh) (Supplementary Table 1). In total, we profiled [34,197] nuclei. Each sample was sequenced on 2 PromethION R9.4.1 flow cells, yielding more than [200] million cDNA reads per sample (Supplementary Table 2).
+
+We processed the Nanopore reads using the EPI2ME Labs wf-single-cell workflow (v2.1.0)\cite{wf_single_cell} to identify and correct cell barcodes and UMIs, align reads to the reference genome, and generate a gene-by-cell UMI count matrix. The initial matrix comprised [xxx] nuclei and [xxx] genes. We imported the per-sample gene-by-cell UMI matrices into Seurat v5 to calculate standard quality-control metrics and perform downstream single-nucleus analysis, including filtering, data integration, dimensionality reduction and unsupervised clustering, followed by marker-based cell-type annotation. After merging the six samples, the dataset comprised [xxx] nuclei and [xxx] genes. Quality-control metrics varied across samples, with TDPneg-1 and TDPhigh-1 showing fewer detected genes per nucleus and higher mitochondrial transcript fractions than the other samples (Supplementary Fig. 1a). We therefore excluded nuclei with [$<$ 200] detected genes, [$<$ 200] UMIs, mitochondrial transcript fractions above [5]\%, or transcriptome-complexity scores below [0.8], and removed predicted doublets using scDblFinder. After quality filtering, we retained [xxx] nuclei expressing [xxx] genes. We integrated the retained nuclei across samples and performed unsupervised clustering. Cluster marker genes were identified using Seurat’s \texttt{FindAllMarkers()} function, and cell identities were manually assigned on the basis of canonical cortical markers (see Methods, \nameref{cell-type-annotation}). This analysis resolved [xxx] clusters, including [xxx] neuronal clusters, [xxx] oligodendrocyte precursor cell clusters, [xxx] oligodendrocyte clusters, [xxx] astrocyte clusters and [xxx] microglial clusters. Among the [xxx] neuronal clusters, [xxx] showed excitatory signatures and [xxx] showed inhibitory signatures, whereas one cluster expressed neuronal markers but lacked a clear excitatory or inhibitory profile. Clusters without a clear cell-type identity were labeled UnAss (unassigned; n = [xxx])((Fig. 1b-c)).
+
+
+
+\subsection*{Long-read de novo assembly defines an isoform-resolved transcript catalog from C9orf72 ALS/FTD frontal cortex}
+
+To construct a unified transcript catalog for subsequent isoform-level analyses, we combined long-read cDNA sequencing data from all six frontal cortex samples into a pseudobulk dataset. Pooling the samples increased overall transcript coverage and read support for transcript assembly across the study cohort. We then used IsoQuant \cite{isoquant} to perform reference-guided de novo transcript assembly on the pooled long-read cDNA dataset. This approach uses the reference genome and gene annotation to guide transcript reconstruction while allowing the identification of isoforms absent from the reference annotation (See \nameref{assembly_and_quantification}, Methods).
+
+We annotated and evaluated the assembled transcript models using SQANTI3 \cite{sqanti3} relative to the GENCODE v44/Ensembl 110 gene annotation included in the 10x Genomics GRCh38-2024-A reference. SQANTI3 characterizes splice-junction structures, transcript ends, predicted open reading frames and poly(A)-associated features. Based on splice-junction concordance, isoforms were classified as full-splice matches (FSMs), in which all splice junctions match those of a reference transcript; incomplete-splice matches (ISMs), in which a consecutive subset of reference splice junctions is retained; novel in catalog (NIC), which contain no novel splice sites but combine annotated splice sites into an unannotated junction chain; or novel not in catalog (NNC), which contain at least one unannotated splice donor or acceptor (Fig. 1d). Remaining models were assigned to other structural categories, including genic, genic-intron, fusion and antisense transcripts.
+
+Using the initial assembly as a fixed reference, we quantified direct RNA reads from the same six samples with IsoQuant, without additional transcript-model construction. This analysis provided transcript-level support independent of the reverse-transcription and PCR steps used to generate the cDNA libraries.
+
+We then integrated direct RNA support with the SQANTI3 annotations to apply structural-class-specific filtering. Because FSM and ISM isoforms contain only annotated splice junctions, filtering focused primarily on transcript-end reliability. Mono-exon ISMs were excluded, whereas models affected by potential intrapriming or intron retention were retained only when supported by direct RNA evidence. All retained FSM and ISM isoforms were also required to have at least one form of 3'-end evidence: a poly(A) motif, an annotated polyadenylation site, proximity to an annotated transcription termination site or direct RNA end support. More stringent splice-structure criteria were applied to NIC and NNC isoforms because they contain unannotated junction chains or splice sites. These models were required to lack evidence of reverse-transcription switching, contain canonical splice junctions and show no intron retention, unless the corresponding feature was independently supported by direct RNA reads. The same intrapriming and 3'-end evidence criteria were applied to these novel isoforms. Across all structural classes, isoforms distinguished only by alternative 5' ends were excluded because incomplete 5' capture could not be reliably distinguished from genuine alternative transcription start sites. Genic, genic-intron, fusion and antisense models were excluded from the final catalog.
+
+After applying these filters, the final high-confidence catalog comprised [xxx] isoforms from [xxx] genes, including [xxx] FSM, [xxx] ISM, [xxx] NIC and [xxx] NNC isoforms. Of these, [xxx] isoforms were independently detected in the direct RNA sequencing data (Fig. 1e). Among the retained FSM and ISM isoforms, [xxx] ([xxx]\%) were classified as having alternative 3' ends relative to their corresponding reference transcripts (Fig. 1f).
+
+
+
+
+
+
+
+
+
+\subsection*{Alternative polyadenylation shifts from widespread 3'-end shortening to neuron-selective lengthening across disease stages}
+
+To systematically examine alternative polyadenylation across pTDP-43-defined disease stages and major cortical cell types, we used the high-confidence transcript 3' ends identified above to define polyadenylation sites (PASs). UMI-deduplicated cDNA counts assigned to retained transcript models were aggregated by PAS for each sample and cell type. PAS usage (PAU) was then calculated as the proportion of a gene’s total cDNA UMI counts assigned to each PAS. Unless otherwise stated, TDPneg and TDPhigh samples were each compared with controls. Within each gene, PASs were ordered along the direction of transcription; a shift toward a more proximal PAS was classified as transcript 3'-end shortening, whereas a shift toward a more distal PAS was classified as transcript 3'-end lengthening (Fig. 2a).
+
+After excluding PASs with low usage, we tested differential PAU separately for each cell type and group comparison following the APALORD framework \cite{apalord}. PAS-level differential usage was assessed using DEXSeq, whereas gene-level APA was evaluated using the APALORD gene-level test (See [xxx], Methods). High-confidence differential APA genes were required to show significant gene-level APA and contain at least one PAS with a DEXSeq false-discovery rate below 0.10, an absolute PAU change of at least 10 percentage points and a directionally concordant change across donors. To independently evaluate the inferred PAS-usage changes, we quantified UMIs from the corresponding terminal regions in the 10x GEX snRNA-seq data. We then assessed whether the direction of each proximal or distal PAS shift was concordant between the long-read cDNA and 10x GEX gene-expression datasets. Of the [xxx] high-confidence differential PASs, [xxx] ([xxx]\%) showed concordant changes in terminal-region UMI usage in the independent 3' gene-expression dataset (Fig. 2b). To refine the genomic positions of these differential PASs, we independently generated a PAS catalog from Nanopore direct RNA sequencing. Direct RNA reads uniquely or ambiguously assigned to at least one retained transcript and carrying a detectable poly(A) tail were used for PAS calling, with 3'-end peaks identified following the APALORD framework. High-confidence differential PASs identified from the cDNA analysis were then matched to this direct-RNA PAS catalog, and their positions were adjusted to the corresponding native-RNA-defined PAS where supported (See [xxx], Methods)(Fig. 2c).
+
+
+Relative to controls, TDPneg samples showed [xxx] high-confidence differential APA genes across [xxx] major cortical cell types. These changes were strongly biased toward increased usage of proximal PASs, with [xxx] genes showing net transcript 3'-end shortening compared with [xxx] showing lengthening (Fig. 2d). This shortening bias was observed across multiple cell types rather than being restricted to a single cellular population. For events involving PASs within annotated 3' UTRs, increased proximal PAS usage corresponded to 3' UTR shortening. Because TDPneg donors carried the C9orf72 repeat expansion but showed little or no frontal cortical pTDP-43 pathology, these findings suggest that the shortening phenotype is not restricted to the pTDP-43-high disease stage and may represent an earlier C9orf72-associated alteration. This widespread shortening pattern is consistent with preferential proximal polyadenylation previously reported in the cerebellum of C9orf72 ALS patients\cite{c9als-cerebellum}, a region with prominent C9orf72-associated RNA foci and dipeptide-repeat pathology but comparatively limited TDP-43 pathology\cite{c9cerebellum-lowtdp43}. In contrast, APA changes in TDPhigh samples showed a marked cell-type-specific divergence relative to controls. Glial populations remained predominantly biased toward proximal PAS usage and transcript 3'-end shortening, whereas excitatory and inhibitory neurons showed increased distal PAS usage and transcript 3'-end lengthening (Fig. 2d). Thus, the TDPhigh group was characterized not simply by more extensive APA dysregulation, but by opposing shifts in PAS usage between neuronal and glial populations.
+
+We next examined whether the neuron-selective shift toward distal PAS usage was associated with altered m6A modification around competing PASs. Consistent with the global m6A hypomethylation previously reported in C9orf72 ALS/FTD, m6A levels decreased around both proximal and distal PASs in TDPhigh samples\cite{globallyreducedm6a}. However, the magnitude of this reduction differed according to the direction of APA. For genes undergoing neuronal 3'-end lengthening, proximal PASs were substantially more highly methylated than their corresponding distal PASs in controls, and this proximal m6A signal decreased disproportionately in TDPhigh samples. Consequently, the proximal–distal m6A difference was markedly reduced as PAS usage shifted toward the distal site. By contrast, genes undergoing 3'-end shortening showed higher distal than proximal m6A in controls, but m6A decreased to a similar extent at both sites in TDPhigh samples (Fig. 2e). Thus, global m6A loss accompanied both classes of APA, whereas preferential loss of proximal m6A specifically characterized genes undergoing 3'-end lengthening.
+
+Because TDP-43 regulates polyadenylation\cite{zeng2025apa} and its interaction with RNA can be influenced by m6A modification\cite{m6a-tdp43}, we next asked whether the neuron-selective lengthening program in TDPhigh samples was associated with loss of TDP-43-dependent APA regulation. Genes showing increased distal PAS usage in TDPhigh excitatory and inhibitory neurons were significantly enriched among genes undergoing distal APA shifts following TDP-43 depletion in neuronal models ([EX: OR = X, FDR = X]; [IN: OR = X, FDR = X]; Fig. 2f). Among genes altered in both datasets, [X\%] showed concordant shifts toward distal PAS usage. We next examined published TDP-43 CLIP profiles around the competing PASs. TDP-43 binding was enriched around PAS pairs undergoing lengthening compared with matched PASs without altered usage, with the strongest signal located [downstream of the proximal PAS / adjacent to the distal PAS] (Fig. 2f). This positional enrichment is consistent with direct TDP-43 regulation of PAS choice, in which loss of nuclear TDP-43 can either weaken proximal PAS usage or relieve repression of a competing distal PAS. Notably, the preferential loss of proximal m6A observed in lengthening genes was strongest at PASs associated with TDP-43 binding, linking the site-selective m6A changes to the TDP-43-regulated APA program (Fig. 2g). Together, these findings support a model in which widespread m6A hypomethylation accompanies C9orf72 disease, whereas neuron-selective 3'-end lengthening in TDPhigh cortex preferentially occurs at TDP-43-regulated transcripts and is associated with disproportionate loss of m6A around their proximal PASs.
+
+
+
+\subsection*{Neuronal 3'UTR lengthening exposes poorly edited Alu-rich sequences with dsRNA-forming potential}
+
+Because increased distal PAS usage retains additional downstream sequence within mature transcripts, we next asked whether the 3'UTR regions selectively gained in TDPhigh neurons contained features that could alter RNA structure or signaling. The regions exposed by late-stage 3'UTR lengthening were enriched for Alu elements, including pairs of Alu sequences in inverted orientations with the potential to form intramolecular double-stranded RNA (dsRNA) (Fig. 3a). This is particularly relevant in neurons, where long 3'UTRs represent an important source of endogenous immunostimulatory dsRNA \cite{3utr-dsrna}.
+
+Inverted Alu duplexes are major substrates for A-to-I RNA editing, which can reduce their structural integrity and limit recognition by cellular dsRNA sensors. We therefore examined A-to-I editing within the Alu-containing sequences exposed by distal PAS usage. These regions showed detectable editing in control neurons but significantly lower editing fractions in TDPhigh neurons (Fig. 3b). Thus, late-stage neuronal 3'UTR lengthening not only increases the inclusion of repeat-rich sequences with the potential to form dsRNA, but is accompanied by reduced editing of these sequences, potentially increasing their capacity to persist as immunostimulatory RNA structures.
+
+Given the immunostimulatory potential of endogenous dsRNA, we next asked whether this neuronal RNA-processing phenotype was accompanied by inflammatory changes in other cortical cell types. Notably, immune-response pathways were enriched in TDPhigh microglia, whereas a comparable inflammatory signature was not evident in excitatory neurons (Fig. 3c). This cell-type-separated pattern is consistent with the possibility that neuronal RNA dysregulation elicits non-cell-autonomous inflammatory responses. Supporting the plausibility of such a mechanism, neuronal dsRNA has been shown in an independent neuroinflammatory model to be released through exosomes, taken up by microglia, and sensed through the TLR3–TRIF pathway\cite{dsrna-mg}. Together, our observations suggest that late-stage neuronal 3'UTR lengthening and reduced editing of Alu-rich distal sequences may increase the potential for immunostimulatory dsRNA formation, which could contribute to microglial immune activation in the TDPhigh cortex.
+
+
+
+
+
+
+
+% directrna-based pas calling: --> generate a directrna pas catalog
+% 1. using unique/ambigous reads mapped to at least one transcript in the catalog
+% 2. require polya=true
+% 3. peak calling following APALORD
+
+% pau calculation:
+% 1. map cDNA reads to directedRNA-validated 3ends
+% 2. filter out low pau per condition
+% 3. identify significant pas sites
+% 4. identify significant genes
+% 5. terminal-region/3' GEX UMI as an independent validation
+
+
+
+% directrna pas catalog used for end adjustment.
+
+
+
+% In addition to extensive alternative splicing, we observed widespread changes in transcript 3'ends, particularly in samples with high cortical pTDP-43 levels. We therefore systematically examined alternative polyadenylation (APA) across disease stages and major cortical cell types.
+% APA types: 
+% proximal PAS → shorter 3'UTR
+% distal PAS → longer 3'UTR
+
+% 3.1 Early-stage disease shows widespread 3'UTR shortening
+
+% Comparison of TDPneg samples with controls revealed a predominant shift toward proximal polyadenylation and 3'UTR shortening. 
+% Shortening is not restricted to a single cell type. 
+% Because TDPneg samples contain the C9orf72 repeat expansion but little cortical pTDP-43 pathology, these results suggest that altered 3'end processing emerges before extensive pTDP-43 accumulation. 
+% The widespread 3'UTR shortening observed in TDPneg samples is consistent with a previous report of preferential proximal polyadenylation in the cerebellum of C9orf72 ALS patients, a brain region characterized by abundant C9orf72-associated RNA/DPR pathology but relatively little TDP-43 pathology.
+
+% 3.2 Late disease changes the direction of APA in neurons
+
+% Late-stage disease was not associated simply with an increase in APA dysregulation, but with a cell-type-specific divergence in its direction. Whereas glial cell types largely retained a bias toward 3'UTR shortening, neuronal populations showed increased distal PAS usage and 3'UTR lengthening in TDPhigh samples.
+
+% 3.3 Neuronal 3'UTR lengthening is accompanied by redistribution of m6A around competing PASs
+
+% |         | Proximal PAS | Distal PAS |
+% | ------- | ------------ | ---------- |
+% | TDPneg  | PAS usage    | PAS usage  |
+% | TDPhigh | ↓            | ↑          |
+% | m6A     | ↓            | higher / ↑ |
+
+% Among genes undergoing 3'UTR lengthening, m6A modification was redistributed between proximal and distal PASs. The proximal PASs that showed reduced usage in TDPhigh neurons exhibited a significant decrease in m6A modification, whereas distal PASs preferentially used in TDPhigh neurons showed higher m6A levels.
+
+% 3.4 Neuronal 3'UTR lengthening exposes Alu-rich distal sequences
+
+% Because distal PAS usage extends the sequence retained within mature transcripts, we next asked whether the newly included 3'UTR regions contained distinctive regulatory features. The distal regions gained through late-stage 3'UTR lengthening were enriched for Alu elements. A subset of these extended 3'UTRs contained inverted Alu elements capable of forming double-stranded RNA structures.
+
+% 3.5 A-to-I editing of APA-exposed Alu sequences is reduced in TDPhigh neurons
+
+% Inverted Alu elements are frequent substrates for A-to-I RNA editing. We therefore examined editing within the Alu-containing regions exposed by distal PAS usage.these regions show A-to-I editing. TDPhigh editing fraction lower. These observations suggest that late-stage neuronal 3'UTR lengthening not only changes transcript length but also exposes repeat-rich regulatory sequences whose RNA-processing state is altered in TDPhigh disease.
+
+% dsrna leak + immuresponse in mg
+
+
+
