@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title desc">
+<title id="title">同一条 RNA 上的顺式调控区域与加工信号</title>
+<desc id="desc">m6A 调控区域结合调控蛋白，分开的剪接或加尾信号结合加工组件，双方通过接触、招募或干扰影响加工位点的使用比例。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#476572"/></marker></defs>
+<rect width="1000" height="490" rx="20" fill="#f4f8fa"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#183849">
+<text x="500" y="44" font-size="25" font-weight="700">调控蛋白停在哪里，加工机器在哪里工作？</text>
+<text x="55" y="127" font-size="21">RNA</text><text x="945" y="127" font-size="18">3′</text><text x="92" y="127" font-size="18">5′</text>
+<path d="M115 120H915" stroke="#49697a" stroke-width="7"/>
+<rect x="175" y="99" width="250" height="42" rx="12" fill="#d5eee9" stroke="#17766c" stroke-width="2"/>
+<text x="300" y="127" font-size="21">带 m⁶A 的调控区域</text>
+<rect x="620" y="99" width="250" height="42" rx="12" fill="#ffebcf" stroke="#b97622" stroke-width="2"/>
+<text x="745" y="127" font-size="21">剪接／加尾信号</text>
+<path d="M300 145V189 M745 145V189" stroke="#476572" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="195" y="203" width="210" height="58" rx="18" fill="#17766c"/>
+<text x="300" y="240" font-size="23" fill="white">调控蛋白结合</text>
+<rect x="640" y="203" width="210" height="58" rx="18" fill="#a46b21"/>
+<text x="745" y="240" font-size="23" fill="white">加工组件结合</text>
+<path d="M408 232H635" stroke="#476572" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="522" y="208" font-size="18">接触／招募／干扰</text>
+<path d="M300 274V310H745V274 M522 310V351" fill="none" stroke="#476572" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="245" y="365" width="555" height="58" rx="14" fill="#183849"/>
+<text x="522" y="402" font-size="25" fill="white">该加工位点使用增加或减少</text>
+<text x="500" y="463" font-size="17" fill="#536e7c">教学示意：图中间距区分两处的角色，具体距离随 RNA 与蛋白复合物变化</text>
+</g></svg>

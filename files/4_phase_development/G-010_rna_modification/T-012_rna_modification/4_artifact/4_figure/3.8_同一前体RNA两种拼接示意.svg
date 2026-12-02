@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
+<title id="title">同一条前体RNA形成两种剪接版本</title><desc id="desc">教学示意：上方前体RNA含三个外显子和其间内含子，下方成熟版本分别保留或跳过中间外显子。</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;fill:#213832;font-size:17px}.small{font-size:14px;fill:#5c7367}.label{font-weight:600}.line{stroke:#78968a;stroke-width:3;fill:none}</style>
+<rect width="900" height="280" rx="12" fill="#f7faf6"/>
+<text x="24" y="45" class="label">前体 RNA</text><line x1="190" y1="56" x2="770" y2="56" class="line"/>
+<rect x="190" y="31" width="120" height="50" rx="6" fill="#c6dfd4"/><rect x="420" y="31" width="120" height="50" rx="6" fill="#efd29d"/><rect x="650" y="31" width="120" height="50" rx="6" fill="#c6dfd4"/>
+<text x="216" y="63">外显子 1</text><text x="446" y="63">外显子 2</text><text x="676" y="63">外显子 3</text>
+<text x="340" y="42" class="small">内含子</text><text x="570" y="42" class="small">内含子</text>
+<path d="M480 88 L480 119 M470 109 L480 119 L490 109" class="line"/>
+<text x="24" y="159" class="label">保留中间段</text><rect x="190" y="130" width="120" height="50" rx="6" fill="#c6dfd4"/><rect x="310" y="130" width="120" height="50" rx="6" fill="#efd29d"/><rect x="430" y="130" width="120" height="50" rx="6" fill="#c6dfd4"/>
+<text x="216" y="162">外显子 1</text><text x="336" y="162">外显子 2</text><text x="456" y="162">外显子 3</text>
+<text x="24" y="229" class="label">跳过中间段</text><rect x="190" y="200" width="120" height="50" rx="6" fill="#c6dfd4"/><rect x="310" y="200" width="120" height="50" rx="6" fill="#c6dfd4"/>
+<text x="216" y="232">外显子 1</text><text x="336" y="232">外显子 3</text><text x="590" y="231" class="small">同一基因 → 不同成熟转录本</text>
+</svg>
