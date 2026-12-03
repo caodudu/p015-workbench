@@ -1,0 +1,11 @@
+tag	comparison	n	loo_same	all_case_same
+set1_m6A_1	high	1000	999	992
+set1_m6A_1	neg	1000	991	813
+set2_m5C_2	high	1000	996	959
+set2_m5C_2	neg	1000	991	899
+set3_InoA_1	high	1000	999	990
+set3_InoA_1	neg	1000	995	892
+set3_InoA_3	high	1000	991	898
+set3_InoA_3	neg	1000	990	837
+set4_pseU_4	high	1000	993	910
+set4_pseU_4	neg	1000	993	918

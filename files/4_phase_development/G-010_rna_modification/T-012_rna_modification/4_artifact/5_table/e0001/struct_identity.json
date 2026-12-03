@@ -1,0 +1,348 @@
+{
+  "dtu_unique": 6609,
+  "combo_exact": 6609,
+  "direct_exact": 3058,
+  "same_structure_in_both": 3032,
+  "different_structure_same_ID": 26,
+  "changed_examples": [
+    {
+      "id": "transcript11.chr2.nnic",
+      "combo": {
+        "chrom": "chr2",
+        "strand": "-",
+        "gene": "ENSG00000184731",
+        "exons": [
+          [
+            38817,
+            39418
+          ],
+          [
+            39530,
+            39999
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000184731",
+          "transcript_id": "transcript11.chr2.nnic",
+          "exon_number": "1",
+          "exon_id": "7"
+        }
+      },
+      "direct": {
+        "chrom": "chr2",
+        "strand": "-",
+        "gene": "ENSG00000184731",
+        "exons": [
+          [
+            37101,
+            37649
+          ],
+          [
+            37742,
+            41309
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000184731",
+          "transcript_id": "transcript11.chr2.nnic",
+          "exon_number": "1",
+          "exon_id": "1",
+          "gene_name": "FAM110C",
+          "gene_type": "protein_coding"
+        }
+      }
+    },
+    {
+      "id": "transcript6680.chr4.nnic",
+      "combo": {
+        "chrom": "chr4",
+        "strand": "-",
+        "gene": "ENSG00000109736",
+        "exons": [
+          [
+            2930565,
+            2930707
+          ],
+          [
+            2932044,
+            2932153
+          ],
+          [
+            2932350,
+            2932512
+          ],
+          [
+            2932599,
+            2932758
+          ],
+          [
+            2933105,
+            2933209
+          ],
+          [
+            2933566,
+            2933663
+          ],
+          [
+            2933752,
+            2933944
+          ],
+          [
+            2934768,
+            2934878
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000109736",
+          "transcript_id": "transcript6680.chr4.nnic",
+          "exon_number": "1",
+          "exon_id": "chr4.1640"
+        }
+      },
+      "direct": {
+        "chrom": "chr4",
+        "strand": "+",
+        "gene": "ENSG00000109787",
+        "exons": [
+          [
+            38663912,
+            38664461
+          ],
+          [
+            38680586,
+            38680682
+          ],
+          [
+            38687962,
+            38688186
+          ],
+          [
+            38688584,
+            38689071
+          ],
+          [
+            38689728,
+            38689879
+          ],
+          [
+            38694745,
+            38694906
+          ],
+          [
+            38697081,
+            38697635
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000109787",
+          "transcript_id": "transcript6680.chr4.nnic",
+          "exon_number": "1",
+          "exon_id": "2211"
+        }
+      }
+    },
+    {
+      "id": "transcript23297.chr9.nnic",
+      "combo": {
+        "chrom": "chr9",
+        "strand": "-",
+        "gene": "ENSG00000147874",
+        "exons": [
+          [
+            19055541,
+            19055872
+          ],
+          [
+            19082997,
+            19083043
+          ],
+          [
+            19086733,
+            19086782
+          ],
+          [
+            19087090,
+            19087156
+          ],
+          [
+            19093170,
+            19093303
+          ],
+          [
+            19094316,
+            19094395
+          ],
+          [
+            19096673,
+            19096769
+          ],
+          [
+            19102523,
+            19102959
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000147874",
+          "transcript_id": "transcript23297.chr9.nnic",
+          "exon_number": "1",
+          "exon_id": "chr9.3285"
+        }
+      },
+      "direct": {
+        "chrom": "chr9",
+        "strand": "-",
+        "gene": "ENSG00000148411",
+        "exons": [
+          [
+            136011351,
+            136012024
+          ],
+          [
+            136013198,
+            136013296
+          ],
+          [
+            136013863,
+            136013969
+          ],
+          [
+            136016264,
+            136016429
+          ],
+          [
+            136049635,
+            136050580
+          ],
+          [
+            136050677,
+            136051487
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000148411",
+          "transcript_id": "transcript23297.chr9.nnic",
+          "exon_number": "1",
+          "exon_id": "8277"
+        }
+      }
+    },
+    {
+      "id": "transcript25273.chr15.nnic",
+      "combo": {
+        "chrom": "chr15",
+        "strand": "+",
+        "gene": "ENSG00000198690",
+        "exons": [
+          [
+            30903863,
+            30904011
+          ],
+          [
+            30904511,
+            30904543
+          ],
+          [
+            30942858,
+            30943106
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000198690",
+          "transcript_id": "transcript25273.chr15.nnic",
+          "exon_number": "1",
+          "exon_id": "chr15.2568"
+        }
+      },
+      "direct": {
+        "chrom": "chr15",
+        "strand": "+",
+        "gene": "ENSG00000182768",
+        "exons": [
+          [
+            90265661,
+            90266398
+          ],
+          [
+            90267051,
+            90267174
+          ],
+          [
+            90271187,
+            90272208
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000182768",
+          "transcript_id": "transcript25273.chr15.nnic",
+          "exon_number": "1",
+          "exon_id": "6338"
+        }
+      }
+    },
+    {
+      "id": "transcript9997.chr3.nic",
+      "combo": {
+        "chrom": "chr3",
+        "strand": "+",
+        "gene": "ENSG00000163719",
+        "exons": [
+          [
+            9687482,
+            9687891
+          ],
+          [
+            9688695,
+            9688754
+          ],
+          [
+            9688943,
+            9689082
+          ],
+          [
+            9701789,
+            9702392
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000163719",
+          "transcript_id": "transcript9997.chr3.nic",
+          "exon_number": "1",
+          "exon_id": "1822"
+        }
+      },
+      "direct": {
+        "chrom": "chr3",
+        "strand": "+",
+        "gene": "ENSG00000164053",
+        "exons": [
+          [
+            48461306,
+            48463881
+          ],
+          [
+            48464040,
+            48464132
+          ],
+          [
+            48464581,
+            48464662
+          ],
+          [
+            48464830,
+            48465083
+          ],
+          [
+            48465486,
+            48465647
+          ]
+        ],
+        "attrs": {
+          "gene_id": "ENSG00000164053",
+          "transcript_id": "transcript9997.chr3.nic",
+          "exon_number": "1",
+          "exon_id": "3561"
+        }
+      }
+    }
+  ]
+}

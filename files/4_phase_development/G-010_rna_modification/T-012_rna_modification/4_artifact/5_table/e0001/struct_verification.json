@@ -1,0 +1,14 @@
+{
+  "checked": {
+    "SE": 42107,
+    "A5": 20449,
+    "RI": 49367,
+    "A3": 16872,
+    "MX": 2363,
+    "interval_sets": 154614,
+    "synthetic_orientation": 3,
+    "actual_anchor_raw": 20
+  },
+  "errors": [],
+  "pass": true
+}
