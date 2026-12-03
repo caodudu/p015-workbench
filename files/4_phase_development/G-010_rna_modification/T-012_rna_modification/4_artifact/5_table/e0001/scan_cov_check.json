@@ -1,0 +1,18 @@
+{
+  "node": "node162.pi.sjtu.edu.cn",
+  "labels": 10,
+  "paired_N_total": 41896764,
+  "paired_N_min": 2163321,
+  "paired_N_max": 4859928,
+  "rho_min": 0.8150965551804799,
+  "rho_median": 0.8312306543381573,
+  "rho_max": 0.8592149833803201,
+  "drach_missing_joint_total": 60605,
+  "drach_observed_total": 41957369,
+  "old_counts_all_match": true,
+  "pairing": "same label / chr1-22,X,Y,M / BED0 position / strand / code1; both valid>0",
+  "density": "all paired observations, no sampling",
+  "statistics": "Spearman full common positions separately per label, average ranks for ties; no pooled rho inferred",
+  "conditions": "denominators within common positions; directional threshold5/10/20 conditional percentages",
+  "source": "existing20 bin caches; no raw gz rescan"
+}

@@ -1,0 +1,16 @@
+{
+  "node": "node094.pi.sjtu.edu.cn",
+  "positions": 22,
+  "raw_rows": 44,
+  "upper_positions": 14,
+  "upper_reference_non_DRACH": 14,
+  "diagonal_positions": 8,
+  "diagonal_reference_DRACH": 8,
+  "all_raw_bin_fields_equal": true,
+  "all_same_deletion_diff": true,
+  "all_same_total_categories": true,
+  "all_valid_gain_plus_fail_gain_equals_nocall_loss": true,
+  "selection": "two labels; distinct-chromosome extreme upper / low upper / moderate upper / high-coverage diagonal cases; selection is deliberate, not random",
+  "direct_cause": "on selected upper points DRACH counts most reads as nocall, joint allocates them to valid and fail; reference contexts non-DRACH",
+  "unknown": "original modBAM MM/ML, actual per-read context and pileup commands/threshold logs not delivered; exact skipped-read identities and threshold values unavailable"
+}

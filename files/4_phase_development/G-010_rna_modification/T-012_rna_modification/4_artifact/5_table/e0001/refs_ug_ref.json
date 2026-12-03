@@ -1,0 +1,46 @@
+{
+  "node": "node056.pi.sjtu.edu.cn",
+  "reference": "GENCODEv50 primary + GRCh38.primary_assembly.genome.fa.gz",
+  "selected_genes": 19750,
+  "selection_counts": {
+    "0": 19229,
+    "1": 520,
+    "2": 1
+  },
+  "window_rule": "100nt non-overlap tiles from RNA-direction region start; trailing <100nt omitted; regions <100nt excluded",
+  "overlap_rule": "exclude complete windows touching any same-strand exonic overlap of two chosen genes; opposite strands retained",
+  "composition": "CDS includes annotated stop codon; UTR3 after last CDS/stop in transcript direction; other includes 5UTR in single-exon cases",
+  "UG_definition": "count(TG)/(100-1) in mature RNA-direction DNA alphabet T=U; grouping fixed by all retained sequence windows before modification data",
+  "thresholds": [
+    {
+      "region": "utr3",
+      "window_N": 327332,
+      "threshold_UG_count": 10,
+      "threshold_UG_density": 0.10101010101010101,
+      "UG_high_N": 77793,
+      "lower_UG_N": 249539,
+      "high_actual_pct": 23.765779086676524
+    },
+    {
+      "region": "last_exon",
+      "window_N": 399155,
+      "threshold_UG_count": 10,
+      "threshold_UG_density": 0.10101010101010101,
+      "UG_high_N": 94126,
+      "lower_UG_N": 305029,
+      "high_actual_pct": 23.58131552905513
+    }
+  ],
+  "counts": {
+    "utr3_possible_windows": 331767,
+    "utr3_kept_windows": 327332,
+    "last_exon_possible_windows": 405340,
+    "last_exon_kept_windows": 399155,
+    "last_exon_overlap_excluded_windows": 6185,
+    "utr3_overlap_excluded_windows": 4435,
+    "utr3_short_genes": 1550,
+    "last_exon_short_genes": 139
+  },
+  "mapping_all_windows_reconstructed": true,
+  "regions_not_independent": "terminal exon and mature3UTR may overlap; analyzed separately, never pooled as independent observations"
+}

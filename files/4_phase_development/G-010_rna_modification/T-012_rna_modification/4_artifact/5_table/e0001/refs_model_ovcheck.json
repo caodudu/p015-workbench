@@ -1,0 +1,8 @@
+{
+  "node": "node094.pi.sjtu.edu.cn",
+  "source": "reused atlas_sets_drach.npz and atlas_sets_joint.npz positive coordinate sets; no bin/gz reads",
+  "definition": "each model: 10-label union, same-label valid>=5 and mod>=1; primary hg38 chr/pos/strand, code1 only",
+  "atlas_output_candidate_sizes_match": true,
+  "union_rule_verified": true,
+  "diagram": "schematic not area-scaled, exact counts"
+}

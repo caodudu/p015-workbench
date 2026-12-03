@@ -1,0 +1,13 @@
+{
+  "node": "node017.pi.sjtu.edu.cn",
+  "samples": 10,
+  "model": "set1_m6A only",
+  "reference_scope": "chr1-22,X,Y,M; all other original rows explicitly unclassified",
+  "reference_source": "existing scan/motif/{chr}.npz and ref.json",
+  "raw_gzip_scanned": false,
+  "fasta_scanned": false,
+  "duplicate_chr_pos_strand_per_label": false,
+  "raw_zero_cov_total": 0,
+  "support": "at least one label has mod>0 at the same chr/BED0-pos/strand; cov5 union also requires cov>=5 in that supporting label",
+  "bin_dtype_bytes": 24
+}

@@ -1,0 +1,1248 @@
+{
+  "caps": {
+    "drach": 50,
+    "ino": 2,
+    "joint": 10,
+    "m5c": 3,
+    "psi": 5
+  },
+  "NG": [
+    {
+      "gene": "C9orf72",
+      "path": "refs/als_vis_ng_C9orf72.png",
+      "old": "refs/als_ng_C9orf72.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 86,
+          "expected": 86,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 1566,
+          "expected": 1566,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 516,
+          "expected": 516,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 940,
+          "expected": 940,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 1425,
+          "expected": 1425,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "UNC13A",
+      "path": "refs/als_vis_ng_UNC13A.png",
+      "old": "refs/als_ng_UNC13A.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 115,
+          "expected": 115,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 1333,
+          "expected": 1333,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 1119,
+          "expected": 1119,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 1091,
+          "expected": 1091,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 1166,
+          "expected": 1166,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "SOD1",
+      "path": "refs/als_vis_ng_SOD1.png",
+      "old": "refs/als_ng_SOD1.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 58,
+          "expected": 58,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 801,
+          "expected": 801,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 433,
+          "expected": 433,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 669,
+          "expected": 669,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 924,
+          "expected": 924,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "SCFD1",
+      "path": "refs/als_vis_ng_SCFD1.png",
+      "old": "refs/als_ng_SCFD1.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 57,
+          "expected": 57,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 1043,
+          "expected": 1043,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 399,
+          "expected": 399,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 718,
+          "expected": 718,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 815,
+          "expected": 815,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "MOBP",
+      "path": "refs/als_vis_ng_MOBP.png",
+      "old": "refs/als_ng_MOBP.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 212,
+          "expected": 212,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 4149,
+          "expected": 4149,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 2285,
+          "expected": 2285,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 3308,
+          "expected": 3308,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 4475,
+          "expected": 4475,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "RPSA",
+      "path": "refs/als_vis_ng_RPSA.png",
+      "old": "refs/als_ng_RPSA.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 62,
+          "expected": 62,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 818,
+          "expected": 818,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 460,
+          "expected": 460,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 534,
+          "expected": 534,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 724,
+          "expected": 724,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "KIF5A",
+      "path": "refs/als_vis_ng_KIF5A.png",
+      "old": "refs/als_ng_KIF5A.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 149,
+          "expected": 149,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 2157,
+          "expected": 2157,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 1741,
+          "expected": 1741,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 1919,
+          "expected": 1919,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 1971,
+          "expected": 1971,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "CFAP410",
+      "path": "refs/als_vis_ng_CFAP410.png",
+      "old": "refs/als_ng_CFAP410.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 60,
+          "expected": 60,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 782,
+          "expected": 782,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 1138,
+          "expected": 1138,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 572,
+          "expected": 572,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 803,
+          "expected": 803,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "GPX3",
+      "path": "refs/als_vis_ng_GPX3.png",
+      "old": "refs/als_ng_GPX3.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 29,
+          "expected": 29,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 380,
+          "expected": 380,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 477,
+          "expected": 477,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 300,
+          "expected": 300,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 407,
+          "expected": 407,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "TNIP1",
+      "path": "refs/als_vis_ng_TNIP1.png",
+      "old": "refs/als_ng_TNIP1.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 55,
+          "expected": 55,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 867,
+          "expected": 867,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 888,
+          "expected": 888,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 683,
+          "expected": 683,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 678,
+          "expected": 678,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "SLC9A8",
+      "path": "refs/als_vis_ng_SLC9A8.png",
+      "old": "refs/als_ng_SLC9A8.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 52,
+          "expected": 52,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 912,
+          "expected": 912,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 800,
+          "expected": 800,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 559,
+          "expected": 559,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 921,
+          "expected": 921,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "SPATA2",
+      "path": "refs/als_vis_ng_SPATA2.png",
+      "old": "refs/als_ng_SPATA2.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 50,
+          "expected": 50,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 856,
+          "expected": 856,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 842,
+          "expected": 842,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 618,
+          "expected": 618,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 917,
+          "expected": 917,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "TBK1",
+      "path": "refs/als_vis_ng_TBK1.png",
+      "old": "refs/als_ng_TBK1.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 43,
+          "expected": 43,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 1012,
+          "expected": 1012,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 383,
+          "expected": 383,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 731,
+          "expected": 731,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 885,
+          "expected": 885,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "ERGIC1",
+      "path": "refs/als_vis_ng_ERGIC1.png",
+      "old": "refs/als_ng_ERGIC1.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 48,
+          "expected": 48,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 713,
+          "expected": 713,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 769,
+          "expected": 769,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 547,
+          "expected": 547,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 732,
+          "expected": 732,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "NEK1",
+      "path": "refs/als_vis_ng_NEK1.png",
+      "old": "refs/als_ng_NEK1.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 69,
+          "expected": 69,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 1490,
+          "expected": 1490,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 410,
+          "expected": 410,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 739,
+          "expected": 739,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 1219,
+          "expected": 1219,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "COG3",
+      "path": "refs/als_vis_ng_COG3.png",
+      "old": "refs/als_ng_COG3.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 54,
+          "expected": 54,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 1133,
+          "expected": 1133,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 492,
+          "expected": 492,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 724,
+          "expected": 724,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 1040,
+          "expected": 1040,
+          "all_y_values_unchanged": true
+        }
+      ]
+    },
+    {
+      "gene": "PTPRN2",
+      "path": "refs/als_vis_ng_PTPRN2.png",
+      "old": "refs/als_ng_PTPRN2.png",
+      "checks": [
+        {
+          "model": "m6A (DRACH)",
+          "points": 182,
+          "expected": 182,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m6A (joint)",
+          "points": 1651,
+          "expected": 1651,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "m5C",
+          "points": 1330,
+          "expected": 1330,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Inosine",
+          "points": 991,
+          "expected": 991,
+          "all_y_values_unchanged": true
+        },
+        {
+          "model": "Pseudouridine",
+          "points": 1278,
+          "expected": 1278,
+          "all_y_values_unchanged": true
+        }
+      ]
+    }
+  ],
+  "heatmaps": [
+    {
+      "set": "NG17",
+      "tag": "drach",
+      "part": "all",
+      "path": "refs/als_read_NG17_drach_all.png",
+      "old": "refs/als_heat_NG17_drach_all.png",
+      "cap": 50,
+      "missing": 62,
+      "saturated": 15,
+      "numeric_labels": 278,
+      "panorama": false
+    },
+    {
+      "set": "JAMA6",
+      "tag": "drach",
+      "part": "all",
+      "path": "refs/als_read_JAMA6_drach_all.png",
+      "old": "refs/als_heat_JAMA6_drach_all.png",
+      "cap": 50,
+      "missing": 5,
+      "saturated": 0,
+      "numeric_labels": 115,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "drach",
+      "part": "all",
+      "path": "refs/als_read_Brain260_drach_all.png",
+      "old": "refs/als_heat_Brain260_drach_all.png",
+      "cap": 50,
+      "missing": 1155,
+      "saturated": 137,
+      "numeric_labels": 0,
+      "panorama": true
+    },
+    {
+      "set": "Brain260",
+      "tag": "drach",
+      "part": "part1",
+      "path": "refs/als_read_Brain260_drach_part1.png",
+      "old": "refs/als_heat_Brain260_drach_part1.png",
+      "cap": 50,
+      "missing": 154,
+      "saturated": 24,
+      "numeric_labels": 646,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "drach",
+      "part": "part2",
+      "path": "refs/als_read_Brain260_drach_part2.png",
+      "old": "refs/als_heat_Brain260_drach_part2.png",
+      "cap": 50,
+      "missing": 217,
+      "saturated": 14,
+      "numeric_labels": 583,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "drach",
+      "part": "part3",
+      "path": "refs/als_read_Brain260_drach_part3.png",
+      "old": "refs/als_heat_Brain260_drach_part3.png",
+      "cap": 50,
+      "missing": 157,
+      "saturated": 27,
+      "numeric_labels": 643,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "drach",
+      "part": "part4",
+      "path": "refs/als_read_Brain260_drach_part4.png",
+      "old": "refs/als_heat_Brain260_drach_part4.png",
+      "cap": 50,
+      "missing": 191,
+      "saturated": 15,
+      "numeric_labels": 609,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "drach",
+      "part": "part5",
+      "path": "refs/als_read_Brain260_drach_part5.png",
+      "old": "refs/als_heat_Brain260_drach_part5.png",
+      "cap": 50,
+      "missing": 207,
+      "saturated": 20,
+      "numeric_labels": 593,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "drach",
+      "part": "part6",
+      "path": "refs/als_read_Brain260_drach_part6.png",
+      "old": "refs/als_heat_Brain260_drach_part6.png",
+      "cap": 50,
+      "missing": 166,
+      "saturated": 33,
+      "numeric_labels": 634,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "drach",
+      "part": "part7",
+      "path": "refs/als_read_Brain260_drach_part7.png",
+      "old": "refs/als_heat_Brain260_drach_part7.png",
+      "cap": 50,
+      "missing": 63,
+      "saturated": 4,
+      "numeric_labels": 337,
+      "panorama": false
+    },
+    {
+      "set": "NG17",
+      "tag": "joint",
+      "part": "all",
+      "path": "refs/als_read_NG17_joint_all.png",
+      "old": "refs/als_heat_NG17_joint_all.png",
+      "cap": 10,
+      "missing": 0,
+      "saturated": 2,
+      "numeric_labels": 340,
+      "panorama": false
+    },
+    {
+      "set": "JAMA6",
+      "tag": "joint",
+      "part": "all",
+      "path": "refs/als_read_JAMA6_joint_all.png",
+      "old": "refs/als_heat_JAMA6_joint_all.png",
+      "cap": 10,
+      "missing": 0,
+      "saturated": 0,
+      "numeric_labels": 120,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "joint",
+      "part": "all",
+      "path": "refs/als_read_Brain260_joint_all.png",
+      "old": "refs/als_heat_Brain260_joint_all.png",
+      "cap": 10,
+      "missing": 515,
+      "saturated": 99,
+      "numeric_labels": 0,
+      "panorama": true
+    },
+    {
+      "set": "Brain260",
+      "tag": "joint",
+      "part": "part1",
+      "path": "refs/als_read_Brain260_joint_part1.png",
+      "old": "refs/als_heat_Brain260_joint_part1.png",
+      "cap": 10,
+      "missing": 41,
+      "saturated": 16,
+      "numeric_labels": 759,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "joint",
+      "part": "part2",
+      "path": "refs/als_read_Brain260_joint_part2.png",
+      "old": "refs/als_heat_Brain260_joint_part2.png",
+      "cap": 10,
+      "missing": 115,
+      "saturated": 13,
+      "numeric_labels": 685,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "joint",
+      "part": "part3",
+      "path": "refs/als_read_Brain260_joint_part3.png",
+      "old": "refs/als_heat_Brain260_joint_part3.png",
+      "cap": 10,
+      "missing": 57,
+      "saturated": 18,
+      "numeric_labels": 743,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "joint",
+      "part": "part4",
+      "path": "refs/als_read_Brain260_joint_part4.png",
+      "old": "refs/als_heat_Brain260_joint_part4.png",
+      "cap": 10,
+      "missing": 67,
+      "saturated": 16,
+      "numeric_labels": 733,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "joint",
+      "part": "part5",
+      "path": "refs/als_read_Brain260_joint_part5.png",
+      "old": "refs/als_heat_Brain260_joint_part5.png",
+      "cap": 10,
+      "missing": 137,
+      "saturated": 10,
+      "numeric_labels": 663,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "joint",
+      "part": "part6",
+      "path": "refs/als_read_Brain260_joint_part6.png",
+      "old": "refs/als_heat_Brain260_joint_part6.png",
+      "cap": 10,
+      "missing": 98,
+      "saturated": 18,
+      "numeric_labels": 702,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "joint",
+      "part": "part7",
+      "path": "refs/als_read_Brain260_joint_part7.png",
+      "old": "refs/als_heat_Brain260_joint_part7.png",
+      "cap": 10,
+      "missing": 0,
+      "saturated": 8,
+      "numeric_labels": 400,
+      "panorama": false
+    },
+    {
+      "set": "NG17",
+      "tag": "m5c",
+      "part": "all",
+      "path": "refs/als_read_NG17_m5c_all.png",
+      "old": "refs/als_heat_NG17_m5c_all.png",
+      "cap": 3,
+      "missing": 2,
+      "saturated": 6,
+      "numeric_labels": 338,
+      "panorama": false
+    },
+    {
+      "set": "JAMA6",
+      "tag": "m5c",
+      "part": "all",
+      "path": "refs/als_read_JAMA6_m5c_all.png",
+      "old": "refs/als_heat_JAMA6_m5c_all.png",
+      "cap": 3,
+      "missing": 0,
+      "saturated": 1,
+      "numeric_labels": 120,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "m5c",
+      "part": "all",
+      "path": "refs/als_read_Brain260_m5c_all.png",
+      "old": "refs/als_heat_Brain260_m5c_all.png",
+      "cap": 3,
+      "missing": 523,
+      "saturated": 150,
+      "numeric_labels": 0,
+      "panorama": true
+    },
+    {
+      "set": "Brain260",
+      "tag": "m5c",
+      "part": "part1",
+      "path": "refs/als_read_Brain260_m5c_part1.png",
+      "old": "refs/als_heat_Brain260_m5c_part1.png",
+      "cap": 3,
+      "missing": 43,
+      "saturated": 27,
+      "numeric_labels": 757,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "m5c",
+      "part": "part2",
+      "path": "refs/als_read_Brain260_m5c_part2.png",
+      "old": "refs/als_heat_Brain260_m5c_part2.png",
+      "cap": 3,
+      "missing": 117,
+      "saturated": 24,
+      "numeric_labels": 683,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "m5c",
+      "part": "part3",
+      "path": "refs/als_read_Brain260_m5c_part3.png",
+      "old": "refs/als_heat_Brain260_m5c_part3.png",
+      "cap": 3,
+      "missing": 62,
+      "saturated": 24,
+      "numeric_labels": 738,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "m5c",
+      "part": "part4",
+      "path": "refs/als_read_Brain260_m5c_part4.png",
+      "old": "refs/als_heat_Brain260_m5c_part4.png",
+      "cap": 3,
+      "missing": 70,
+      "saturated": 21,
+      "numeric_labels": 730,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "m5c",
+      "part": "part5",
+      "path": "refs/als_read_Brain260_m5c_part5.png",
+      "old": "refs/als_heat_Brain260_m5c_part5.png",
+      "cap": 3,
+      "missing": 134,
+      "saturated": 21,
+      "numeric_labels": 666,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "m5c",
+      "part": "part6",
+      "path": "refs/als_read_Brain260_m5c_part6.png",
+      "old": "refs/als_heat_Brain260_m5c_part6.png",
+      "cap": 3,
+      "missing": 97,
+      "saturated": 24,
+      "numeric_labels": 703,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "m5c",
+      "part": "part7",
+      "path": "refs/als_read_Brain260_m5c_part7.png",
+      "old": "refs/als_heat_Brain260_m5c_part7.png",
+      "cap": 3,
+      "missing": 0,
+      "saturated": 9,
+      "numeric_labels": 400,
+      "panorama": false
+    },
+    {
+      "set": "NG17",
+      "tag": "ino",
+      "part": "all",
+      "path": "refs/als_read_NG17_ino_all.png",
+      "old": "refs/als_heat_NG17_ino_all.png",
+      "cap": 2,
+      "missing": 0,
+      "saturated": 7,
+      "numeric_labels": 340,
+      "panorama": false
+    },
+    {
+      "set": "JAMA6",
+      "tag": "ino",
+      "part": "all",
+      "path": "refs/als_read_JAMA6_ino_all.png",
+      "old": "refs/als_heat_JAMA6_ino_all.png",
+      "cap": 2,
+      "missing": 0,
+      "saturated": 9,
+      "numeric_labels": 120,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "ino",
+      "part": "all",
+      "path": "refs/als_read_Brain260_ino_all.png",
+      "old": "refs/als_heat_Brain260_ino_all.png",
+      "cap": 2,
+      "missing": 515,
+      "saturated": 204,
+      "numeric_labels": 0,
+      "panorama": true
+    },
+    {
+      "set": "Brain260",
+      "tag": "ino",
+      "part": "part1",
+      "path": "refs/als_read_Brain260_ino_part1.png",
+      "old": "refs/als_heat_Brain260_ino_part1.png",
+      "cap": 2,
+      "missing": 41,
+      "saturated": 30,
+      "numeric_labels": 759,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "ino",
+      "part": "part2",
+      "path": "refs/als_read_Brain260_ino_part2.png",
+      "old": "refs/als_heat_Brain260_ino_part2.png",
+      "cap": 2,
+      "missing": 115,
+      "saturated": 24,
+      "numeric_labels": 685,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "ino",
+      "part": "part3",
+      "path": "refs/als_read_Brain260_ino_part3.png",
+      "old": "refs/als_heat_Brain260_ino_part3.png",
+      "cap": 2,
+      "missing": 57,
+      "saturated": 45,
+      "numeric_labels": 743,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "ino",
+      "part": "part4",
+      "path": "refs/als_read_Brain260_ino_part4.png",
+      "old": "refs/als_heat_Brain260_ino_part4.png",
+      "cap": 2,
+      "missing": 67,
+      "saturated": 26,
+      "numeric_labels": 733,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "ino",
+      "part": "part5",
+      "path": "refs/als_read_Brain260_ino_part5.png",
+      "old": "refs/als_heat_Brain260_ino_part5.png",
+      "cap": 2,
+      "missing": 137,
+      "saturated": 32,
+      "numeric_labels": 663,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "ino",
+      "part": "part6",
+      "path": "refs/als_read_Brain260_ino_part6.png",
+      "old": "refs/als_heat_Brain260_ino_part6.png",
+      "cap": 2,
+      "missing": 98,
+      "saturated": 36,
+      "numeric_labels": 702,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "ino",
+      "part": "part7",
+      "path": "refs/als_read_Brain260_ino_part7.png",
+      "old": "refs/als_heat_Brain260_ino_part7.png",
+      "cap": 2,
+      "missing": 0,
+      "saturated": 11,
+      "numeric_labels": 400,
+      "panorama": false
+    },
+    {
+      "set": "NG17",
+      "tag": "psi",
+      "part": "all",
+      "path": "refs/als_read_NG17_psi_all.png",
+      "old": "refs/als_heat_NG17_psi_all.png",
+      "cap": 5,
+      "missing": 0,
+      "saturated": 6,
+      "numeric_labels": 340,
+      "panorama": false
+    },
+    {
+      "set": "JAMA6",
+      "tag": "psi",
+      "part": "all",
+      "path": "refs/als_read_JAMA6_psi_all.png",
+      "old": "refs/als_heat_JAMA6_psi_all.png",
+      "cap": 5,
+      "missing": 0,
+      "saturated": 5,
+      "numeric_labels": 120,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "psi",
+      "part": "all",
+      "path": "refs/als_read_Brain260_psi_all.png",
+      "old": "refs/als_heat_Brain260_psi_all.png",
+      "cap": 5,
+      "missing": 518,
+      "saturated": 127,
+      "numeric_labels": 0,
+      "panorama": true
+    },
+    {
+      "set": "Brain260",
+      "tag": "psi",
+      "part": "part1",
+      "path": "refs/als_read_Brain260_psi_part1.png",
+      "old": "refs/als_heat_Brain260_psi_part1.png",
+      "cap": 5,
+      "missing": 43,
+      "saturated": 27,
+      "numeric_labels": 757,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "psi",
+      "part": "part2",
+      "path": "refs/als_read_Brain260_psi_part2.png",
+      "old": "refs/als_heat_Brain260_psi_part2.png",
+      "cap": 5,
+      "missing": 112,
+      "saturated": 6,
+      "numeric_labels": 688,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "psi",
+      "part": "part3",
+      "path": "refs/als_read_Brain260_psi_part3.png",
+      "old": "refs/als_heat_Brain260_psi_part3.png",
+      "cap": 5,
+      "missing": 59,
+      "saturated": 17,
+      "numeric_labels": 741,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "psi",
+      "part": "part4",
+      "path": "refs/als_read_Brain260_psi_part4.png",
+      "old": "refs/als_heat_Brain260_psi_part4.png",
+      "cap": 5,
+      "missing": 72,
+      "saturated": 35,
+      "numeric_labels": 728,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "psi",
+      "part": "part5",
+      "path": "refs/als_read_Brain260_psi_part5.png",
+      "old": "refs/als_heat_Brain260_psi_part5.png",
+      "cap": 5,
+      "missing": 135,
+      "saturated": 12,
+      "numeric_labels": 665,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "psi",
+      "part": "part6",
+      "path": "refs/als_read_Brain260_psi_part6.png",
+      "old": "refs/als_heat_Brain260_psi_part6.png",
+      "cap": 5,
+      "missing": 97,
+      "saturated": 21,
+      "numeric_labels": 703,
+      "panorama": false
+    },
+    {
+      "set": "Brain260",
+      "tag": "psi",
+      "part": "part7",
+      "path": "refs/als_read_Brain260_psi_part7.png",
+      "old": "refs/als_heat_Brain260_psi_part7.png",
+      "cap": 5,
+      "missing": 0,
+      "saturated": 9,
+      "numeric_labels": 400,
+      "panorama": false
+    }
+  ],
+  "values_unchanged": true,
+  "all_original_figures_retained": true,
+  "cap_scope": "per model across all genes/sets, never per gene",
+  "NG_y_range": "0-100 actual values, no y truncation",
+  "zero_missing": "0 measured; gray x no data; positive <0.1 explicit",
+  "annotation": "all NG17/JAMA6 cells and Brain batches; panorama avoids forced numbers"
+}

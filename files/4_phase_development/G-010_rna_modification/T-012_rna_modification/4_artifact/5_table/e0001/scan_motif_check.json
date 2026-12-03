@@ -1,0 +1,26 @@
+{
+  "node": "node015.pi.sjtu.edu.cn",
+  "reference_cache": "scan/motif/{chr_id}.npz plus/minus sorted BED0 positions, from hg38 primary FASTA",
+  "definition": "RNA-direction 5mer DRACH; negative strand reverse complemented",
+  "scope": "same-label code1 primary chr1-22/X/Y/M, same position/strand, both valid>=1",
+  "hist_split_sum_equals_original_all_bins": true,
+  "paired_N_equals_original": true,
+  "global_reference_flags_match_selected22": true,
+  "drach_zero_valid_rows_by_label": {
+    "CTL1": 0,
+    "CTL2": 0,
+    "CTL3": 0,
+    "CTL4": 0,
+    "TDPhigh1": 0,
+    "TDPhigh2": 0,
+    "TDPhigh3": 0,
+    "TDPneg1": 0,
+    "TDPneg2": 0,
+    "TDPneg3": 0
+  },
+  "all_drach_raw_zero_valid_rows_zero": true,
+  "population_scope": "joint valid>=1/5/10/20 label-position observations, not whole genome",
+  "graph_unique_scope": "unique chr/position/strand across labels within common positive-record set; does not include absent/zero-DRACH records",
+  "reduction_interpretation": "valid count reduction relative to joint, not physical read deletion or genome coverage",
+  "samples": 10
+}

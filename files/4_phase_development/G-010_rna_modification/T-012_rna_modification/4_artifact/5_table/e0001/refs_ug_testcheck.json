@@ -1,0 +1,27 @@
+{
+  "node": "node033.pi.sjtu.edu.cn",
+  "scipy": "1.12.0",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "test": "two-sided Wilcoxon signed-rank on existing paired differences",
+  "unit": "one gene; no windows or reads treated as independent replicates",
+  "zero_method": "wilcox, exact stored differences ==0 excluded from ranks; gene_N includes zero, n_nonzero reported",
+  "ties": "Scipy average ranks and asymptotic tie adjustment; no rounding of existing differences",
+  "options": {
+    "method": "approx",
+    "correction": false,
+    "alternative": "two-sided"
+  },
+  "hypothesis": "gene difference distribution symmetric around0 under null; independent gene comparison units assumed",
+  "families": {
+    "overall_4": 4,
+    "bins_40": 40,
+    "endpoints_4": 4
+  },
+  "BH": "three separate families; log-space BH, planned family sizes fixed",
+  "p_underflow": "two-sided asymptotic P computed stably as log(2)+log_ndtr(-abs(z)); scientific string plus log10 retained, never rendered0",
+  "endpoints": "same genes with both bin1 andbin10 matched UGhigh-background contrasts; test (high-bg)_bin1-(high-bg)_bin10",
+  "unchanged": "UG classes, windows, gene selection, valid>=5, zero-mod observations and existing equal-gene weights unchanged",
+  "no_rankable": "no finite differences or all zero => NA, no invented p",
+  "tested_rows": 48
+}

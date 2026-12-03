@@ -1,0 +1,1405 @@
+pos0	pos1	transcript	transcript_type	region	exon_number_RNA	exon_start0	exon_end0	relation_to_MANE_terminal	tags
+11025700	11025701	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11026095	11026096	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11026242	11026243	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11026556	11026557	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11027566	11027567	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11027879	11027880	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11028168	11028169	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11028276	11028277	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11028420	11028421	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11028981	11028982	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11029128	11029129	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11029561	11029562	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11029587	11029588	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11029862	11029863	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11029977	11029978	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11029997	11029998	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030030	11030031	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030051	11030052	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030186	11030187	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030281	11030282	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030354	11030355	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030373	11030374	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030437	11030438	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030453	11030454	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030499	11030500	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11030513	11030514	ENST00000240185.8	protein_coding	outside transcript					CCDS,Ensembl_canonical,GENCODE_Primary,MANE_Select,appris_principal_3,basic
+11025700	11025701	ENST00000913574.2	protein_coding	3UTR	5	11022123	11026416	extended MANE terminal exon	CCDS,TAGENE,appris_principal_3,basic
+11026095	11026096	ENST00000913574.2	protein_coding	3UTR	5	11022123	11026416	extended MANE terminal exon	CCDS,TAGENE,appris_principal_3,basic
+11026242	11026243	ENST00000913574.2	protein_coding	3UTR	5	11022123	11026416	extended MANE terminal exon	CCDS,TAGENE,appris_principal_3,basic
+11026556	11026557	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027566	11027567	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027879	11027880	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028168	11028169	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028276	11028277	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028420	11028421	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028981	11028982	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029128	11029129	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029561	11029562	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029587	11029588	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029862	11029863	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029977	11029978	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029997	11029998	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030030	11030031	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030051	11030052	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030186	11030187	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030281	11030282	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030354	11030355	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030373	11030374	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030437	11030438	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030453	11030454	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030499	11030500	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030513	11030514	ENST00000913574.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11025700	11025701	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11026095	11026096	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11026242	11026243	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11026556	11026557	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11027566	11027567	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11027879	11027880	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11028168	11028169	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11028276	11028277	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11028420	11028421	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11028981	11028982	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11029128	11029129	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11029561	11029562	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11029587	11029588	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11029862	11029863	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11029977	11029978	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11029997	11029998	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030030	11030031	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030051	11030052	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030186	11030187	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030281	11030282	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030354	11030355	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030373	11030374	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030437	11030438	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030453	11030454	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030499	11030500	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11030513	11030514	ENST00001145869.1	protein_coding	outside transcript					CCDS,Ensembl_canonical_extended,appris_principal_3,basic
+11025700	11025701	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026095	11026096	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026242	11026243	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026556	11026557	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027566	11027567	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027879	11027880	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028168	11028169	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028276	11028277	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028420	11028421	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028981	11028982	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029128	11029129	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029561	11029562	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029587	11029588	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029862	11029863	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029977	11029978	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029997	11029998	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030030	11030031	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030051	11030052	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030186	11030187	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030281	11030282	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030354	11030355	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030373	11030374	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030437	11030438	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030453	11030454	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030499	11030500	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030513	11030514	ENST00000958690.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11025700	11025701	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026095	11026096	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026242	11026243	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026556	11026557	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027566	11027567	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027879	11027880	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028168	11028169	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028276	11028277	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028420	11028421	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028981	11028982	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029128	11029129	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029561	11029562	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029587	11029588	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029862	11029863	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029977	11029978	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029997	11029998	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030030	11030031	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030051	11030052	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030186	11030187	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030281	11030282	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030354	11030355	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030373	11030374	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030437	11030438	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030453	11030454	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030499	11030500	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030513	11030514	ENST00000913577.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11025700	11025701	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026095	11026096	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026242	11026243	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026556	11026557	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027566	11027567	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027879	11027880	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028168	11028169	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028276	11028277	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028420	11028421	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028981	11028982	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029128	11029129	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029561	11029562	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029587	11029588	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029862	11029863	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029977	11029978	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029997	11029998	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030030	11030031	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030051	11030052	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030186	11030187	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030281	11030282	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030354	11030355	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030373	11030374	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030437	11030438	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030453	11030454	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030499	11030500	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030513	11030514	ENST00000913575.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11025700	11025701	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026095	11026096	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026242	11026243	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026556	11026557	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027566	11027567	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027879	11027880	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028168	11028169	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028276	11028277	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028420	11028421	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028981	11028982	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029128	11029129	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029561	11029562	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029587	11029588	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029862	11029863	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029977	11029978	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029997	11029998	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030030	11030031	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030051	11030052	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030186	11030187	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030281	11030282	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030354	11030355	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030373	11030374	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030437	11030438	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030453	11030454	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030499	11030500	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030513	11030514	ENST00000958691.1	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11025700	11025701	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026095	11026096	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026242	11026243	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11026556	11026557	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027566	11027567	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11027879	11027880	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028168	11028169	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028276	11028277	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028420	11028421	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11028981	11028982	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029128	11029129	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029561	11029562	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029587	11029588	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029862	11029863	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029977	11029978	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11029997	11029998	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030030	11030031	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030051	11030052	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030186	11030187	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030281	11030282	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030354	11030355	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030373	11030374	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030437	11030438	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030453	11030454	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030499	11030500	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11030513	11030514	ENST00000881691.2	protein_coding	outside transcript					CCDS,TAGENE,appris_principal_3,basic
+11025700	11025701	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11026095	11026096	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11026242	11026243	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11026556	11026557	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11027566	11027567	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11027879	11027880	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11028168	11028169	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11028276	11028277	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11028420	11028421	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11028981	11028982	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11029128	11029129	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11029561	11029562	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11029587	11029588	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11029862	11029863	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11029977	11029978	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11029997	11029998	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030030	11030031	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030051	11030052	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030186	11030187	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030281	11030282	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030354	11030355	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030373	11030374	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030437	11030438	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030453	11030454	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030499	11030500	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11030513	11030514	ENST00000639083.1	protein_coding	outside transcript					CCDS,RNA_Seq_supported_only,alternative_5_UTR,appris_principal_3,basic
+11025700	11025701	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11026095	11026096	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11026242	11026243	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11026556	11026557	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11027566	11027567	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11027879	11027880	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11028168	11028169	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11028276	11028277	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11028420	11028421	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11028981	11028982	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029128	11029129	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029561	11029562	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029587	11029588	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029862	11029863	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029977	11029978	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029997	11029998	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030030	11030031	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030051	11030052	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030186	11030187	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030281	11030282	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030354	11030355	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030373	11030374	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030437	11030438	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030453	11030454	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030499	11030500	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030513	11030514	ENST00001082792.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11025700	11025701	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11026095	11026096	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11026242	11026243	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11026556	11026557	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11027566	11027567	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11027879	11027880	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11028168	11028169	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11028276	11028277	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11028420	11028421	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11028981	11028982	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029128	11029129	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029561	11029562	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029587	11029588	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029862	11029863	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029977	11029978	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11029997	11029998	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030030	11030031	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030051	11030052	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030186	11030187	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030281	11030282	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030354	11030355	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030373	11030374	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030437	11030438	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030453	11030454	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030499	11030500	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11030513	11030514	ENST00001082793.1	protein_coding	outside transcript					TAGENE,appris_alternative_1,basic
+11025700	11025701	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11026095	11026096	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11026242	11026243	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11026556	11026557	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11027566	11027567	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11027879	11027880	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11028168	11028169	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11028276	11028277	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11028420	11028421	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11028981	11028982	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11029128	11029129	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11029561	11029562	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11029587	11029588	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11029862	11029863	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11029977	11029978	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11029997	11029998	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030030	11030031	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030051	11030052	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030186	11030187	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030281	11030282	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030354	11030355	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030373	11030374	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030437	11030438	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030453	11030454	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030499	11030500	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11030513	11030514	ENST00000913576.1	protein_coding	outside transcript					GENCODE_Primary,TAGENE,basic
+11025700	11025701	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11026095	11026096	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11026242	11026243	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11026556	11026557	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11027566	11027567	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11027879	11027880	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11028168	11028169	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11028276	11028277	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11028420	11028421	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11028981	11028982	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11029128	11029129	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11029561	11029562	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11029587	11029588	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11029862	11029863	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11029977	11029978	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11029997	11029998	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030030	11030031	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030051	11030052	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030186	11030187	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030281	11030282	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030354	11030355	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030373	11030374	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030437	11030438	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030453	11030454	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030499	11030500	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11030513	11030514	ENST00000621790.4	protein_coding	outside transcript					basic,not_organism_supported
+11025700	11025701	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11026095	11026096	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11026242	11026243	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11026556	11026557	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11027566	11027567	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11027879	11027880	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11028168	11028169	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11028276	11028277	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11028420	11028421	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11028981	11028982	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11029128	11029129	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11029561	11029562	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11029587	11029588	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11029862	11029863	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11029977	11029978	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11029997	11029998	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030030	11030031	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030051	11030052	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030186	11030187	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030281	11030282	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030354	11030355	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030373	11030374	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030437	11030438	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030453	11030454	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030499	11030500	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11030513	11030514	ENST00000616545.4	protein_coding	outside transcript					basic,not_organism_supported
+11025700	11025701	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11026095	11026096	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11026242	11026243	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11026556	11026557	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11027566	11027567	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11027879	11027880	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11028168	11028169	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11028276	11028277	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11028420	11028421	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11028981	11028982	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11029128	11029129	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11029561	11029562	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11029587	11029588	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11029862	11029863	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11029977	11029978	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11029997	11029998	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030030	11030031	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030051	11030052	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030186	11030187	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030281	11030282	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030354	11030355	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030373	11030374	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030437	11030438	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030453	11030454	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030499	11030500	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11030513	11030514	ENST00000473869.5	nonsense_mediated_decay	outside transcript					not_organism_supported
+11025700	11025701	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11026095	11026096	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11026242	11026243	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11026556	11026557	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11027566	11027567	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11027879	11027880	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11028168	11028169	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11028276	11028277	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11028420	11028421	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11028981	11028982	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11029128	11029129	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11029561	11029562	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11029587	11029588	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11029862	11029863	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11029977	11029978	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11029997	11029998	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11030030	11030031	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11030051	11030052	ENST00000614757.4	nonsense_mediated_decay	intron					not_organism_supported
+11030186	11030187	ENST00000614757.4	nonsense_mediated_decay	3UTR	10	11030178	11030528	separate downstream exon	not_organism_supported
+11030281	11030282	ENST00000614757.4	nonsense_mediated_decay	3UTR	10	11030178	11030528	separate downstream exon	not_organism_supported
+11030354	11030355	ENST00000614757.4	nonsense_mediated_decay	3UTR	10	11030178	11030528	separate downstream exon	not_organism_supported
+11030373	11030374	ENST00000614757.4	nonsense_mediated_decay	3UTR	10	11030178	11030528	separate downstream exon	not_organism_supported
+11030437	11030438	ENST00000614757.4	nonsense_mediated_decay	3UTR	10	11030178	11030528	separate downstream exon	not_organism_supported
+11030453	11030454	ENST00000614757.4	nonsense_mediated_decay	3UTR	10	11030178	11030528	separate downstream exon	not_organism_supported
+11030499	11030500	ENST00000614757.4	nonsense_mediated_decay	3UTR	10	11030178	11030528	separate downstream exon	not_organism_supported
+11030513	11030514	ENST00000614757.4	nonsense_mediated_decay	3UTR	10	11030178	11030528	separate downstream exon	not_organism_supported
+11025700	11025701	ENST00000629725.2	protein_coding	outside transcript					basic
+11026095	11026096	ENST00000629725.2	protein_coding	outside transcript					basic
+11026242	11026243	ENST00000629725.2	protein_coding	outside transcript					basic
+11026556	11026557	ENST00000629725.2	protein_coding	outside transcript					basic
+11027566	11027567	ENST00000629725.2	protein_coding	outside transcript					basic
+11027879	11027880	ENST00000629725.2	protein_coding	outside transcript					basic
+11028168	11028169	ENST00000629725.2	protein_coding	outside transcript					basic
+11028276	11028277	ENST00000629725.2	protein_coding	outside transcript					basic
+11028420	11028421	ENST00000629725.2	protein_coding	outside transcript					basic
+11028981	11028982	ENST00000629725.2	protein_coding	outside transcript					basic
+11029128	11029129	ENST00000629725.2	protein_coding	outside transcript					basic
+11029561	11029562	ENST00000629725.2	protein_coding	outside transcript					basic
+11029587	11029588	ENST00000629725.2	protein_coding	outside transcript					basic
+11029862	11029863	ENST00000629725.2	protein_coding	outside transcript					basic
+11029977	11029978	ENST00000629725.2	protein_coding	outside transcript					basic
+11029997	11029998	ENST00000629725.2	protein_coding	outside transcript					basic
+11030030	11030031	ENST00000629725.2	protein_coding	outside transcript					basic
+11030051	11030052	ENST00000629725.2	protein_coding	outside transcript					basic
+11030186	11030187	ENST00000629725.2	protein_coding	outside transcript					basic
+11030281	11030282	ENST00000629725.2	protein_coding	outside transcript					basic
+11030354	11030355	ENST00000629725.2	protein_coding	outside transcript					basic
+11030373	11030374	ENST00000629725.2	protein_coding	outside transcript					basic
+11030437	11030438	ENST00000629725.2	protein_coding	outside transcript					basic
+11030453	11030454	ENST00000629725.2	protein_coding	outside transcript					basic
+11030499	11030500	ENST00000629725.2	protein_coding	outside transcript					basic
+11030513	11030514	ENST00000629725.2	protein_coding	outside transcript					basic
+11025700	11025701	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11026095	11026096	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11026242	11026243	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11026556	11026557	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11027566	11027567	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11027879	11027880	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11028168	11028169	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11028276	11028277	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11028420	11028421	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11028981	11028982	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11029128	11029129	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11029561	11029562	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11029587	11029588	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11029862	11029863	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11029977	11029978	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11029997	11029998	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030030	11030031	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030051	11030052	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030186	11030187	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030281	11030282	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030354	11030355	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030373	11030374	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030437	11030438	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030453	11030454	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030499	11030500	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11030513	11030514	ENST00000315091.8	protein_coding	outside transcript					basic,not_organism_supported
+11025700	11025701	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11026095	11026096	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11026242	11026243	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11026556	11026557	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11027566	11027567	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11027879	11027880	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11028168	11028169	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11028276	11028277	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11028420	11028421	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11028981	11028982	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11029128	11029129	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11029561	11029562	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11029587	11029588	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11029862	11029863	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11029977	11029978	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11029997	11029998	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030030	11030031	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030051	11030052	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030186	11030187	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030281	11030282	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030354	11030355	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030373	11030374	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030437	11030438	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030453	11030454	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030499	11030500	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11030513	11030514	ENST00000639599.1	nonsense_mediated_decay	outside transcript					RNA_Seq_supported_only
+11025700	11025701	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11026095	11026096	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11026242	11026243	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11026556	11026557	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11027566	11027567	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11027879	11027880	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11028168	11028169	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11028276	11028277	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11028420	11028421	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11028981	11028982	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11029128	11029129	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11029561	11029562	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11029587	11029588	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11029862	11029863	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11029977	11029978	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11029997	11029998	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030030	11030031	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030051	11030052	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030186	11030187	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030281	11030282	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030354	11030355	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030373	11030374	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030437	11030438	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030453	11030454	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030499	11030500	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11030513	11030514	ENST00001094808.1	protein_coding	outside transcript					TAGENE,basic
+11025700	11025701	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11026095	11026096	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11026242	11026243	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11026556	11026557	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11027566	11027567	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11027879	11027880	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11028168	11028169	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11028276	11028277	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11028420	11028421	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11028981	11028982	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029128	11029129	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029561	11029562	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029587	11029588	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029862	11029863	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029977	11029978	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029997	11029998	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030030	11030031	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030051	11030052	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030186	11030187	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030281	11030282	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030354	11030355	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030373	11030374	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030437	11030438	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030453	11030454	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030499	11030500	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030513	11030514	ENST00000476201.5	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11025700	11025701	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11026095	11026096	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11026242	11026243	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11026556	11026557	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11027566	11027567	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11027879	11027880	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11028168	11028169	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11028276	11028277	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11028420	11028421	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11028981	11028982	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11029128	11029129	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11029561	11029562	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11029587	11029588	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11029862	11029863	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11029977	11029978	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11029997	11029998	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030030	11030031	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030051	11030052	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030186	11030187	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030281	11030282	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030354	11030355	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030373	11030374	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030437	11030438	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030453	11030454	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030499	11030500	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11030513	11030514	ENST00000649624.1	protein_coding	outside transcript					NMD_likely_if_extended,RNA_Seq_supported_partial,basic,non_canonical_other
+11025700	11025701	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11026095	11026096	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11026242	11026243	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11026556	11026557	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11027566	11027567	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11027879	11027880	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11028168	11028169	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11028276	11028277	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11028420	11028421	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11028981	11028982	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11029128	11029129	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11029561	11029562	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11029587	11029588	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11029862	11029863	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11029977	11029978	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11029997	11029998	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030030	11030031	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030051	11030052	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030186	11030187	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030281	11030282	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030354	11030355	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030373	11030374	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030437	11030438	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030453	11030454	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030499	11030500	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11030513	11030514	ENST00001127094.1	protein_coding	outside transcript					TAGENE,basic
+11025700	11025701	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11026095	11026096	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11026242	11026243	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11026556	11026557	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11027566	11027567	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11027879	11027880	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11028168	11028169	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11028276	11028277	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11028420	11028421	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11028981	11028982	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11029128	11029129	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11029561	11029562	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11029587	11029588	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11029862	11029863	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11029977	11029978	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11029997	11029998	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030030	11030031	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030051	11030052	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030186	11030187	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030281	11030282	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030354	11030355	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030373	11030374	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030437	11030438	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030453	11030454	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030499	11030500	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11030513	11030514	ENST00001127093.1	protein_coding	intron					TAGENE,basic
+11025700	11025701	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11026095	11026096	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11026242	11026243	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11026556	11026557	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11027566	11027567	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11027879	11027880	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11028168	11028169	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11028276	11028277	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11028420	11028421	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11028981	11028982	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11029128	11029129	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11029561	11029562	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11029587	11029588	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11029862	11029863	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11029977	11029978	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11029997	11029998	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030030	11030031	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030051	11030052	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030186	11030187	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030281	11030282	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030354	11030355	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030373	11030374	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030437	11030438	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030453	11030454	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030499	11030500	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11030513	11030514	ENST00001119702.1	protein_coding	outside transcript					TAGENE,basic
+11025700	11025701	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11026095	11026096	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11026242	11026243	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11026556	11026557	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11027566	11027567	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11027879	11027880	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11028168	11028169	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11028276	11028277	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11028420	11028421	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11028981	11028982	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029128	11029129	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029561	11029562	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029587	11029588	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029862	11029863	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029977	11029978	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11029997	11029998	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030030	11030031	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030051	11030052	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030186	11030187	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030281	11030282	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030354	11030355	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030373	11030374	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030437	11030438	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030453	11030454	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030499	11030500	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11030513	11030514	ENST00000621715.4	protein_coding	outside transcript					cds_end_NF,mRNA_end_NF
+11025700	11025701	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000617172.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11026095	11026096	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11026242	11026243	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11026556	11026557	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11027566	11027567	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11027879	11027880	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11028168	11028169	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11028276	11028277	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11028420	11028421	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11028981	11028982	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11029128	11029129	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11029561	11029562	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11029587	11029588	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11029862	11029863	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11029977	11029978	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11029997	11029998	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030030	11030031	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030051	11030052	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030186	11030187	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030281	11030282	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030354	11030355	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030373	11030374	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030437	11030438	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030453	11030454	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030499	11030500	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11030513	11030514	ENST00000473118.5	protein_coding	outside transcript					alternative_5_UTR,cds_end_NF,mRNA_end_NF
+11025700	11025701	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000622057.4	protein_coding	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11026095	11026096	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11026242	11026243	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11026556	11026557	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11027566	11027567	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11027879	11027880	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11028168	11028169	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11028276	11028277	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11028420	11028421	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11028981	11028982	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029128	11029129	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029561	11029562	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029587	11029588	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029862	11029863	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029977	11029978	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029997	11029998	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030030	11030031	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030051	11030052	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030186	11030187	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030281	11030282	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030354	11030355	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030373	11030374	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030437	11030438	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030453	11030454	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030499	11030500	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030513	11030514	ENST00001094807.1	nonsense_mediated_decay	outside transcript					TAGENE
+11025700	11025701	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11026095	11026096	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11026242	11026243	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11026556	11026557	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11027566	11027567	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11027879	11027880	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11028168	11028169	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11028276	11028277	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11028420	11028421	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11028981	11028982	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029128	11029129	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029561	11029562	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029587	11029588	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029862	11029863	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029977	11029978	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029997	11029998	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030030	11030031	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030051	11030052	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030186	11030187	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030281	11030282	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030354	11030355	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030373	11030374	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030437	11030438	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030453	11030454	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030499	11030500	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030513	11030514	ENST00000611963.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11025700	11025701	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11026095	11026096	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11026242	11026243	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11026556	11026557	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11027566	11027567	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11027879	11027880	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11028168	11028169	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11028276	11028277	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11028420	11028421	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11028981	11028982	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029128	11029129	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029561	11029562	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029587	11029588	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029862	11029863	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029977	11029978	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029997	11029998	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030030	11030031	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030051	11030052	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030186	11030187	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030281	11030282	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030354	11030355	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030373	11030374	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030437	11030438	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030453	11030454	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030499	11030500	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030513	11030514	ENST00000620632.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11025700	11025701	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000619555.4	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000610369.4	protein_coding	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000620505.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000611136.4	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000611136.4	nonsense_mediated_decay	3UTR	5	11030178	11030430	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000611136.4	nonsense_mediated_decay	3UTR	5	11030178	11030430	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000611136.4	nonsense_mediated_decay	3UTR	5	11030178	11030430	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000611136.4	nonsense_mediated_decay	3UTR	5	11030178	11030430	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000611136.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000611136.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000611136.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000611136.4	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11026095	11026096	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11026242	11026243	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11026556	11026557	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11027566	11027567	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11027879	11027880	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11028168	11028169	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11028276	11028277	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11028420	11028421	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11028981	11028982	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11029128	11029129	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11029561	11029562	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11029587	11029588	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11029862	11029863	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11029977	11029978	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11029997	11029998	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030030	11030031	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030051	11030052	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030186	11030187	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030281	11030282	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030354	11030355	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030373	11030374	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030437	11030438	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030453	11030454	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030499	11030500	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11030513	11030514	ENST00000439080.6	nonsense_mediated_decay	outside transcript					
+11025700	11025701	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11026095	11026096	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11026242	11026243	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11026556	11026557	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11027566	11027567	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11027879	11027880	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11028168	11028169	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11028276	11028277	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11028420	11028421	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11028981	11028982	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11029128	11029129	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11029561	11029562	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11029587	11029588	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11029862	11029863	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11029977	11029978	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11029997	11029998	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030030	11030031	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030051	11030052	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030186	11030187	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030281	11030282	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030354	11030355	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030373	11030374	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030437	11030438	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030453	11030454	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030499	11030500	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11030513	11030514	ENST00000472476.5	nonsense_mediated_decay	outside transcript					
+11025700	11025701	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000614494.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11026095	11026096	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11026242	11026243	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11026556	11026557	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11027566	11027567	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11027879	11027880	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11028168	11028169	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11028276	11028277	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11028420	11028421	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11028981	11028982	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029128	11029129	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029561	11029562	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029587	11029588	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029862	11029863	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029977	11029978	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11029997	11029998	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030030	11030031	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030051	11030052	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030186	11030187	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030281	11030282	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030354	11030355	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030373	11030374	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030437	11030438	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030453	11030454	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030499	11030500	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11030513	11030514	ENST00001094809.1	nonsense_mediated_decay	outside transcript					TAGENE
+11025700	11025701	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11026095	11026096	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11026242	11026243	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11026556	11026557	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11027566	11027567	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11027879	11027880	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11028168	11028169	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11028276	11028277	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11028420	11028421	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11028981	11028982	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11029128	11029129	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11029561	11029562	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11029587	11029588	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11029862	11029863	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11029977	11029978	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11029997	11029998	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030030	11030031	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030051	11030052	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030186	11030187	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030281	11030282	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030354	11030355	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030373	11030374	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030437	11030438	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030453	11030454	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030499	11030500	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11030513	11030514	ENST00000477447.6	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,dotter_confirmed,mRNA_start_NF
+11025700	11025701	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000612542.1	protein_coding	intron					cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000612542.1	protein_coding	3UTR	3	11030178	11030526	separate downstream exon	cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000612542.1	protein_coding	3UTR	3	11030178	11030526	separate downstream exon	cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000612542.1	protein_coding	3UTR	3	11030178	11030526	separate downstream exon	cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000612542.1	protein_coding	3UTR	3	11030178	11030526	separate downstream exon	cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000612542.1	protein_coding	3UTR	3	11030178	11030526	separate downstream exon	cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000612542.1	protein_coding	3UTR	3	11030178	11030526	separate downstream exon	cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000612542.1	protein_coding	3UTR	3	11030178	11030526	separate downstream exon	cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000612542.1	protein_coding	3UTR	3	11030178	11030526	separate downstream exon	cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11026095	11026096	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11026242	11026243	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11026556	11026557	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11027566	11027567	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11027879	11027880	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11028168	11028169	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11028276	11028277	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11028420	11028421	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11028981	11028982	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029128	11029129	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029561	11029562	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029587	11029588	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029862	11029863	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029977	11029978	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11029997	11029998	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030030	11030031	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030051	11030052	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030186	11030187	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030281	11030282	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030354	11030355	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030373	11030374	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030437	11030438	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030453	11030454	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030499	11030500	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11030513	11030514	ENST00000621573.1	nonsense_mediated_decay	outside transcript					cds_start_NF,mRNA_start_NF
+11025700	11025701	ENST00000496840.1	nonsense_mediated_decay	3UTR	4	11025550	11025739	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11026095	11026096	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11026242	11026243	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11026556	11026557	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11027566	11027567	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11027879	11027880	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11028168	11028169	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11028276	11028277	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11028420	11028421	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11028981	11028982	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029128	11029129	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029561	11029562	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029587	11029588	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029862	11029863	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029977	11029978	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11029997	11029998	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030030	11030031	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030051	11030052	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030186	11030187	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030281	11030282	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030354	11030355	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030373	11030374	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030437	11030438	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030453	11030454	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030499	11030500	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11030513	11030514	ENST00000496840.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF
+11025700	11025701	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026095	11026096	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026242	11026243	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11026556	11026557	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11027566	11027567	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11027879	11027880	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028168	11028169	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028276	11028277	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028420	11028421	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11028981	11028982	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029128	11029129	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029561	11029562	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029587	11029588	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029862	11029863	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029977	11029978	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11029997	11029998	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030030	11030031	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030051	11030052	ENST00000622108.1	nonsense_mediated_decay	intron					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030186	11030187	ENST00000622108.1	nonsense_mediated_decay	3UTR	4	11030178	11030497	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030281	11030282	ENST00000622108.1	nonsense_mediated_decay	3UTR	4	11030178	11030497	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030354	11030355	ENST00000622108.1	nonsense_mediated_decay	3UTR	4	11030178	11030497	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030373	11030374	ENST00000622108.1	nonsense_mediated_decay	3UTR	4	11030178	11030497	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030437	11030438	ENST00000622108.1	nonsense_mediated_decay	3UTR	4	11030178	11030497	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030453	11030454	ENST00000622108.1	nonsense_mediated_decay	3UTR	4	11030178	11030497	separate downstream exon	alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030499	11030500	ENST00000622108.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11030513	11030514	ENST00000622108.1	nonsense_mediated_decay	outside transcript					alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported
+11025700	11025701	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11026095	11026096	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11026242	11026243	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11026556	11026557	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11027566	11027567	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11027879	11027880	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11028168	11028169	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11028276	11028277	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11028420	11028421	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11028981	11028982	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029128	11029129	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029561	11029562	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029587	11029588	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029862	11029863	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029977	11029978	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029997	11029998	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030030	11030031	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030051	11030052	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030186	11030187	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030281	11030282	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030354	11030355	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030373	11030374	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030437	11030438	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030453	11030454	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030499	11030500	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030513	11030514	ENST00000611008.4	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11025700	11025701	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11026095	11026096	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11026242	11026243	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11026556	11026557	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11027566	11027567	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11027879	11027880	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11028168	11028169	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11028276	11028277	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11028420	11028421	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11028981	11028982	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11029128	11029129	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11029561	11029562	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11029587	11029588	ENST00000607145.1	protein_coding_CDS_not_defined	outside transcript					CAGE_supported_TSS
+11029862	11029863	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11029977	11029978	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11029997	11029998	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030030	11030031	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030051	11030052	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030186	11030187	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030281	11030282	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030354	11030355	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030373	11030374	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030437	11030438	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030453	11030454	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030499	11030500	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11030513	11030514	ENST00000607145.1	protein_coding_CDS_not_defined	other/noncoding exon	1	11029658	11030528	separate downstream exon	CAGE_supported_TSS
+11025700	11025701	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11026095	11026096	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11026242	11026243	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11026556	11026557	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11027566	11027567	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11027879	11027880	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11028168	11028169	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11028276	11028277	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11028420	11028421	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11028981	11028982	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11029128	11029129	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11029561	11029562	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11029587	11029588	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11029862	11029863	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11029977	11029978	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11029997	11029998	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030030	11030031	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030051	11030052	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030186	11030187	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030281	11030282	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030354	11030355	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030373	11030374	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030437	11030438	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030453	11030454	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030499	11030500	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11030513	11030514	ENST00000480464.2	protein_coding_CDS_not_defined	outside transcript					
+11025700	11025701	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11026095	11026096	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11026242	11026243	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11026556	11026557	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11027566	11027567	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11027879	11027880	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11028168	11028169	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11028276	11028277	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11028420	11028421	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11028981	11028982	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11029128	11029129	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11029561	11029562	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11029587	11029588	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11029862	11029863	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11029977	11029978	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11029997	11029998	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11030030	11030031	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11030051	11030052	ENST00000620028.1	protein_coding_CDS_not_defined	intron					not_organism_supported
+11030186	11030187	ENST00000620028.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11030178	11030525	separate downstream exon	not_organism_supported
+11030281	11030282	ENST00000620028.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11030178	11030525	separate downstream exon	not_organism_supported
+11030354	11030355	ENST00000620028.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11030178	11030525	separate downstream exon	not_organism_supported
+11030373	11030374	ENST00000620028.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11030178	11030525	separate downstream exon	not_organism_supported
+11030437	11030438	ENST00000620028.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11030178	11030525	separate downstream exon	not_organism_supported
+11030453	11030454	ENST00000620028.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11030178	11030525	separate downstream exon	not_organism_supported
+11030499	11030500	ENST00000620028.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11030178	11030525	separate downstream exon	not_organism_supported
+11030513	11030514	ENST00000620028.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11030178	11030525	separate downstream exon	not_organism_supported
+11025700	11025701	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11026095	11026096	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11026242	11026243	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11026556	11026557	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11027566	11027567	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11027879	11027880	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11028168	11028169	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11028276	11028277	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11028420	11028421	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11028981	11028982	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11029128	11029129	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11029561	11029562	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11029587	11029588	ENST00000612387.1	protein_coding_CDS_not_defined	outside transcript					
+11029862	11029863	ENST00000612387.1	protein_coding_CDS_not_defined	intron					
+11029977	11029978	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11029997	11029998	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030030	11030031	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030051	11030052	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030186	11030187	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030281	11030282	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030354	11030355	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030373	11030374	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030437	11030438	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030453	11030454	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030499	11030500	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11030513	11030514	ENST00000612387.1	protein_coding_CDS_not_defined	other/noncoding exon	2	11029901	11030528	separate downstream exon	
+11025700	11025701	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11026095	11026096	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11026242	11026243	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11026556	11026557	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11027566	11027567	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11027879	11027880	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11028168	11028169	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11028276	11028277	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11028420	11028421	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11028981	11028982	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11029128	11029129	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11029561	11029562	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11029587	11029588	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11029862	11029863	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11029977	11029978	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11029997	11029998	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030030	11030031	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030051	11030052	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030186	11030187	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030281	11030282	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030354	11030355	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030373	11030374	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030437	11030438	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030453	11030454	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030499	11030500	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11030513	11030514	ENST00000613864.4	protein_coding_CDS_not_defined	outside transcript					
+11025700	11025701	ENST00000618606.1	retained_intron	outside transcript					
+11026095	11026096	ENST00000618606.1	retained_intron	outside transcript					
+11026242	11026243	ENST00000618606.1	retained_intron	outside transcript					
+11026556	11026557	ENST00000618606.1	retained_intron	outside transcript					
+11027566	11027567	ENST00000618606.1	retained_intron	outside transcript					
+11027879	11027880	ENST00000618606.1	retained_intron	outside transcript					
+11028168	11028169	ENST00000618606.1	retained_intron	outside transcript					
+11028276	11028277	ENST00000618606.1	retained_intron	outside transcript					
+11028420	11028421	ENST00000618606.1	retained_intron	outside transcript					
+11028981	11028982	ENST00000618606.1	retained_intron	outside transcript					
+11029128	11029129	ENST00000618606.1	retained_intron	outside transcript					
+11029561	11029562	ENST00000618606.1	retained_intron	outside transcript					
+11029587	11029588	ENST00000618606.1	retained_intron	outside transcript					
+11029862	11029863	ENST00000618606.1	retained_intron	outside transcript					
+11029977	11029978	ENST00000618606.1	retained_intron	outside transcript					
+11029997	11029998	ENST00000618606.1	retained_intron	outside transcript					
+11030030	11030031	ENST00000618606.1	retained_intron	outside transcript					
+11030051	11030052	ENST00000618606.1	retained_intron	outside transcript					
+11030186	11030187	ENST00000618606.1	retained_intron	outside transcript					
+11030281	11030282	ENST00000618606.1	retained_intron	outside transcript					
+11030354	11030355	ENST00000618606.1	retained_intron	outside transcript					
+11030373	11030374	ENST00000618606.1	retained_intron	outside transcript					
+11030437	11030438	ENST00000618606.1	retained_intron	outside transcript					
+11030453	11030454	ENST00000618606.1	retained_intron	outside transcript					
+11030499	11030500	ENST00000618606.1	retained_intron	outside transcript					
+11030513	11030514	ENST00000618606.1	retained_intron	outside transcript					
+11025700	11025701	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11026095	11026096	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11026242	11026243	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11026556	11026557	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11027566	11027567	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11027879	11027880	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11028168	11028169	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11028276	11028277	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11028420	11028421	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11028981	11028982	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11029128	11029129	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11029561	11029562	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11029587	11029588	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11029862	11029863	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11029977	11029978	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11029997	11029998	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030030	11030031	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030051	11030052	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030186	11030187	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030281	11030282	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030354	11030355	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030373	11030374	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030437	11030438	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030453	11030454	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030499	11030500	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11030513	11030514	ENST00000617757.1	protein_coding_CDS_not_defined	outside transcript					
+11025700	11025701	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11026095	11026096	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11026242	11026243	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11026556	11026557	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11027566	11027567	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11027879	11027880	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11028168	11028169	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11028276	11028277	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11028420	11028421	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11028981	11028982	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029128	11029129	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029561	11029562	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029587	11029588	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029862	11029863	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029977	11029978	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11029997	11029998	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030030	11030031	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030051	11030052	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030186	11030187	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030281	11030282	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030354	11030355	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030373	11030374	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030437	11030438	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030453	11030454	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030499	11030500	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported
+11030513	11030514	ENST00000613177.1	protein_coding_CDS_not_defined	outside transcript					not_organism_supported

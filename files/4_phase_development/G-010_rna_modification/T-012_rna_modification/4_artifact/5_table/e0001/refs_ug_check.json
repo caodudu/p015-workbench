@@ -1,0 +1,11 @@
+{
+  "node": "node021.pi.sjtu.edu.cn",
+  "window_N": 726487,
+  "main_statistic": "window pooled mod/valid across callable reference A and10labels; window means within gene/bin/class; matched high/rest gene-bin pairs; each gene equal overall and each bin",
+  "matching": "same gene_id, region and relative position bin; both UG classes have measured windows",
+  "zero_vs_missing": "mod0 with valid>0 retained as0; no callable windows missing, never filled0",
+  "grouping": "sequence-only 80th percentile threshold, inclusive ties, defined before modification data",
+  "graphs": "2 overall +4 relative profiles; terminal profiles include paired-group coding/UTR sequence composition",
+  "regions": "mature3UTR vs terminal exon have separate origins and overlapping sequence, not independent evidence",
+  "input": "20 existing bin caches; code1 valid>=5 at each label-position, no original gzip scan"
+}

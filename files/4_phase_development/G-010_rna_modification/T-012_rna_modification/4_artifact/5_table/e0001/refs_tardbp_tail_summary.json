@@ -1,0 +1,129 @@
+{
+  "node": "node024.pi.sjtu.edu.cn",
+  "rightmost_high_site": {
+    "pos0": 11030354,
+    "pos1": 11030355,
+    "pooled_mod": 390,
+    "pooled_valid": 1122,
+    "pooled_pct": 34.75935828877005,
+    "representative_window": {
+      "model": "drach",
+      "window_bp": "50",
+      "step_bp": "10",
+      "start0": "11030313",
+      "end0": "11030363",
+      "center1": "11030338.5",
+      "pooled_mod": "390",
+      "pooled_valid": "1122",
+      "callable_unique_N": "1",
+      "supported_unique_N": "1",
+      "pooled_pct": "34.75935828877005"
+    }
+  },
+  "rightmost_site_details": {
+    "pos0": 11030354,
+    "pos1": 11030355,
+    "chr": "chr1",
+    "strand": "+",
+    "pooled_mod": 390,
+    "pooled_valid": 1122,
+    "pooled_pct": 34.75935828877005,
+    "reference_DRACH": true,
+    "labels_cov5": 10,
+    "labels_mod_support": 10
+  },
+  "compatible_TARDBP_exonic_models": [
+    {
+      "pos0": "11030354",
+      "pos1": "11030355",
+      "transcript": "ENST00000614757.4",
+      "transcript_type": "nonsense_mediated_decay",
+      "region": "3UTR",
+      "exon_number_RNA": "10",
+      "exon_start0": "11030178",
+      "exon_end0": "11030528",
+      "relation_to_MANE_terminal": "separate downstream exon",
+      "tags": "not_organism_supported"
+    },
+    {
+      "pos0": "11030354",
+      "pos1": "11030355",
+      "transcript": "ENST00000611136.4",
+      "transcript_type": "nonsense_mediated_decay",
+      "region": "3UTR",
+      "exon_number_RNA": "5",
+      "exon_start0": "11030178",
+      "exon_end0": "11030430",
+      "relation_to_MANE_terminal": "separate downstream exon",
+      "tags": "alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported"
+    },
+    {
+      "pos0": "11030354",
+      "pos1": "11030355",
+      "transcript": "ENST00000612542.1",
+      "transcript_type": "protein_coding",
+      "region": "3UTR",
+      "exon_number_RNA": "3",
+      "exon_start0": "11030178",
+      "exon_end0": "11030526",
+      "relation_to_MANE_terminal": "separate downstream exon",
+      "tags": "cds_start_NF,mRNA_start_NF,not_organism_supported"
+    },
+    {
+      "pos0": "11030354",
+      "pos1": "11030355",
+      "transcript": "ENST00000622108.1",
+      "transcript_type": "nonsense_mediated_decay",
+      "region": "3UTR",
+      "exon_number_RNA": "4",
+      "exon_start0": "11030178",
+      "exon_end0": "11030497",
+      "relation_to_MANE_terminal": "separate downstream exon",
+      "tags": "alternative_3_UTR,cds_start_NF,mRNA_start_NF,not_organism_supported"
+    },
+    {
+      "pos0": "11030354",
+      "pos1": "11030355",
+      "transcript": "ENST00000607145.1",
+      "transcript_type": "protein_coding_CDS_not_defined",
+      "region": "other/noncoding exon",
+      "exon_number_RNA": "1",
+      "exon_start0": "11029658",
+      "exon_end0": "11030528",
+      "relation_to_MANE_terminal": "separate downstream exon",
+      "tags": "CAGE_supported_TSS"
+    },
+    {
+      "pos0": "11030354",
+      "pos1": "11030355",
+      "transcript": "ENST00000620028.1",
+      "transcript_type": "protein_coding_CDS_not_defined",
+      "region": "other/noncoding exon",
+      "exon_number_RNA": "2",
+      "exon_start0": "11030178",
+      "exon_end0": "11030525",
+      "relation_to_MANE_terminal": "separate downstream exon",
+      "tags": "not_organism_supported"
+    },
+    {
+      "pos0": "11030354",
+      "pos1": "11030355",
+      "transcript": "ENST00000612387.1",
+      "transcript_type": "protein_coding_CDS_not_defined",
+      "region": "other/noncoding exon",
+      "exon_number_RNA": "2",
+      "exon_start0": "11029901",
+      "exon_end0": "11030528",
+      "relation_to_MANE_terminal": "separate downstream exon",
+      "tags": ""
+    }
+  ],
+  "same_strand_other_genes": [],
+  "plotted_genomic_zoom": [
+    11029500,
+    11030750
+  ],
+  "MANE_changed": false,
+  "peak_removed": false,
+  "annotation_only": "Models describe reference structural compatibility; no read-to-isoform assignment in pileup."
+}

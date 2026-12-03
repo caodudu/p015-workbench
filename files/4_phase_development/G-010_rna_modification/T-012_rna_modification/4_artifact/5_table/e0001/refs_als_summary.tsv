@@ -1,0 +1,31 @@
+set	model	region	listed_genes	callable_genes	genes_with_mod_support	genes_no_effective_coverage	total_bins	callable_bins
+NG17	m6A (DRACH)	terminal_exon	17	17	17	0	170	143
+NG17	m6A (DRACH)	mature_3UTR	17	17	17	0	170	135
+NG17	m6A (joint)	terminal_exon	17	17	17	0	170	170
+NG17	m6A (joint)	mature_3UTR	17	17	17	0	170	170
+NG17	m5C	terminal_exon	17	17	17	0	170	169
+NG17	m5C	mature_3UTR	17	17	17	0	170	169
+NG17	Inosine	terminal_exon	17	17	17	0	170	170
+NG17	Inosine	mature_3UTR	17	17	17	0	170	170
+NG17	Pseudouridine	terminal_exon	17	17	17	0	170	170
+NG17	Pseudouridine	mature_3UTR	17	17	17	0	170	170
+Brain260	m6A (DRACH)	terminal_exon	260	246	241	14	2600	2081
+Brain260	m6A (DRACH)	mature_3UTR	260	243	238	17	2600	1964
+Brain260	m6A (joint)	terminal_exon	260	246	246	14	2600	2341
+Brain260	m6A (joint)	mature_3UTR	260	246	245	14	2600	2344
+Brain260	m5C	terminal_exon	260	246	246	14	2600	2340
+Brain260	m5C	mature_3UTR	260	246	244	14	2600	2337
+Brain260	Inosine	terminal_exon	260	246	245	14	2600	2341
+Brain260	Inosine	mature_3UTR	260	246	245	14	2600	2344
+Brain260	Pseudouridine	terminal_exon	260	246	245	14	2600	2340
+Brain260	Pseudouridine	mature_3UTR	260	246	245	14	2600	2342
+JAMA6	m6A (DRACH)	terminal_exon	6	6	6	0	60	58
+JAMA6	m6A (DRACH)	mature_3UTR	6	6	6	0	60	57
+JAMA6	m6A (joint)	terminal_exon	6	6	6	0	60	60
+JAMA6	m6A (joint)	mature_3UTR	6	6	6	0	60	60
+JAMA6	m5C	terminal_exon	6	6	6	0	60	60
+JAMA6	m5C	mature_3UTR	6	6	6	0	60	60
+JAMA6	Inosine	terminal_exon	6	6	6	0	60	60
+JAMA6	Inosine	mature_3UTR	6	6	6	0	60	60
+JAMA6	Pseudouridine	terminal_exon	6	6	6	0	60	60
+JAMA6	Pseudouridine	mature_3UTR	6	6	6	0	60	60

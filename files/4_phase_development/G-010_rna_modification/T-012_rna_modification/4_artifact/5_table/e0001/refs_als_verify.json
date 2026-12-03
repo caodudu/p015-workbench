@@ -1,0 +1,16 @@
+{
+  "node": "node024.pi.sjtu.edu.cn",
+  "all_bin_rows": 28300,
+  "all_count_inequalities_pass": true,
+  "NG_direct_genomic_interval_checks": 1700,
+  "NG_direct_fields": [
+    "sumvalid",
+    "summod",
+    "unique callable",
+    "unique supported",
+    "label observations"
+  ],
+  "all_17_genes_5_models_20_bins_checked": true,
+  "zero_not_missing": "pooled valid>0 and mod0 remains0; valid0 is missing",
+  "no_new_scientific_scan": true
+}

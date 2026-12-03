@@ -1,0 +1,6 @@
+sample	chrom	pos0	strand	cov	mod	percent	context5	source
+CTL1	chr5	151105266	-	10	1	10.0	CGACA	existing raw diagnostic target; no FASTA reread
+CTL1	chr10	103289955	+	15	7	46.666666666666664	ACACT	existing raw diagnostic target; no FASTA reread
+TDPhigh1	chr17	44905682	-	2	2	100.0	GCACT	existing raw diagnostic target; no FASTA reread
+TDPhigh1	chr21	8393028	+	39	2	5.128205128205129	CAACT	existing raw diagnostic target; no FASTA reread
+TDPhigh1	chrM	14918	+	133	2	1.5037593984962405	AGACG	existing raw diagnostic target; no FASTA reread

@@ -1,0 +1,82 @@
+{
+  "node": "node043.pi.sjtu.edu.cn",
+  "pooled_actual_ten_label_counts_recomputed": true,
+  "candidate_actual_same_label_rule_recomputed": true,
+  "all_2_models_2_region_partitions_balance": true,
+  "window_checks_model_width_N_empty": [
+    [
+      "drach",
+      "50",
+      2560,
+      1942
+    ],
+    [
+      "drach",
+      "100",
+      2555,
+      1667
+    ],
+    [
+      "joint",
+      "50",
+      2560,
+      1465
+    ],
+    [
+      "joint",
+      "100",
+      2555,
+      1434
+    ]
+  ],
+  "window_lengths_and_steps_checked_all_rows": true,
+  "window_proportions_checked_all_rows": true,
+  "empty_windows_are_NaN": true,
+  "PNG_sizes": {
+    "tardbp_boxes.png": [
+      800,
+      680
+    ],
+    "tardbp_sites.png": [
+      800,
+      680
+    ],
+    "tardbp_tx1.png": [
+      800,
+      519
+    ],
+    "tardbp_tx2.png": [
+      800,
+      519
+    ],
+    "tardbp_tx3.png": [
+      800,
+      519
+    ],
+    "tardbp_tx4.png": [
+      800,
+      519
+    ],
+    "tardbp_tx5.png": [
+      800,
+      519
+    ],
+    "tardbp_tx6.png": [
+      800,
+      292
+    ],
+    "tardbp_win100.png": [
+      800,
+      700
+    ],
+    "tardbp_win50.png": [
+      800,
+      700
+    ],
+    "tardbp_zoom.png": [
+      800,
+      680
+    ]
+  },
+  "passed": true
+}

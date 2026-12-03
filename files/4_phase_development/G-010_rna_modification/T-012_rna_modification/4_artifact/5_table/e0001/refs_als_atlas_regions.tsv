@@ -1,0 +1,5 @@
+group	sample_N	raw_peak_rows	primary_peak_rows	merged_same_strand_regions	merged_total_stranded_nt
+MCTX_C9_ALS	3	365591	348578	194887	59110427
+MCTX_Control	3	349219	334418	189810	61451569
+iPSN_C9	4	337262	325848	157306	49512560
+iPSN_Control	4	395599	381935	165298	53499507

@@ -1,0 +1,47 @@
+{
+  "provider": "CJ自行搜寻；t005整理；T012复制入库，非沈博士新增数据",
+  "README": "# ALS 外部基因集合\n\n- 入库日期：2026-12-03。\n- 资产提供者：CJ（用户自行搜寻的外部资产）；t005 负责整理，本次 t012 复制入库。来源不是沈博士提供的数据。\n- 上游会话：codex://threads/01a0cd28-bd3d-7131-8fb7-85516121fd38 。\n- 当前用途：保存为后续可用资源；尚未用于 t012/e0001 分析，尚未替换 R04 的11基因面板。\n\n| 集合／工作表 | 规模 | 原始含义 | 本目录文件 |\n|---|---:|---|---|\n| brain_260 | 260个唯一基因 | Brain 2024 / SpatialE 作者用于空间富集分析的候选集，综合文献、GWAS及其他来源 | brain_260.txt；ALS_gene_sets.xlsx 的 brain_260 表 |\n| jama_table3_6 | 6个基因 | JAMA 2026 表3明确列出的主要致病、风险或病程修饰基因 | jama_table3_6.txt；同名工作表 |\n| ng_15 | 15个风险位点，对应17个列名基因 | Nature Genetics 表1风险位点及其基因注释；HLA位点没有指定单一基因 | ALS_gene_sets.xlsx 的 ng_15 表：A:G位点表，I列17个符号 |\n\n## 来源与处理记录\n\n- Brain：Guo等，2024，DOI https://doi.org/10.1093/brain/awae123 ；作者数据 https://github.com/TJ-zhanglab/SpatialE/blob/d50b66775cdf727761c9cfeb3aeb60f13483d33e/data/ALS_genes.rda 。t005 将 AIM1L (CRYBG2) 统一为 CRYBG2，其余保留原拼写。\n- JAMA：Ravits等，2026，DOI https://doi.org/10.1001/jama.2026.6385 。6个符号：ATXN2、C9orf72、FUS、SOD1、TARDBP、UNC13A；正文提及的60余个基因未附完整名单，本集合口径为表3的6个。\n- Nature Genetics：t005 依据 https://pmc.ncbi.nlm.nih.gov/articles/PMC8648564/ 的表1整理；保留15个位点与17个基因符号两个层级。位点注释基因的身份为原文注释，不直接等同已证实致病基因。\n- 三个集合口径分别保留；本次没有合并、筛选或进行富集分析。\n- 两份TXT及Excel均为上游原文件逐字节复制；SHA256与原路径见 manifest.json。\n",
+  "manifest": {
+    "provider": "CJ/user-discovered external assets",
+    "upstream_task": "T-005_als_archive",
+    "analysis_applied": false,
+    "files": [
+      {
+        "file": "brain_260.txt",
+        "source_local": "/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-004_als_disease_archive/T-005_als_archive/4_artifact/5_table/brain_260.txt",
+        "sha256": "dbbbeeeb6eaf8ea0d7fa0057c268cb8a03652169af5ecba188ab61fc65febff5",
+        "bytes": 1568
+      },
+      {
+        "file": "jama_table3_6.txt",
+        "source_local": "/Users/dudu/Documents/3_Project/15_ALS/3_phase_digestion/G-004_als_disease_archive/T-005_als_archive/4_artifact/5_table/jama_table3_6.txt",
+        "sha256": "6ac4960a5dfd2a912a41e797ee221e0bb3a134e2fb3f8a85673cf0d8fa363fdd",
+        "bytes": 37
+      },
+      {
+        "file": "ALS_gene_sets.xlsx",
+        "source_local": "/Users/dudu/Documents/3_Project/15_ALS/outputs/01a0cd28-bd3d-7131-8fb7-85516121fd38/ALS_gene_sets.xlsx",
+        "sha256": "d87eb78e08b4d6815412735f2f48075ffd7ec4a09920febb98e6c48f58eca4d8",
+        "bytes": 9575
+      }
+    ]
+  },
+  "aliases": [
+    [
+      "FAM19A5",
+      "TAFA5",
+      "https://www.ncbi.nlm.nih.gov/gtr/genes/25817/"
+    ],
+    [
+      "C1orf27",
+      "ODR4",
+      "https://www.genenames.org/news/newsletters/2017/12/06/HGNC-Newsletter-Autumn-Winter-2017/"
+    ],
+    [
+      "GARS",
+      "GARS1",
+      "https://www.ncbi.nlm.nih.gov/gene/2617"
+    ]
+  ],
+  "original_assets_unchanged": true
+}

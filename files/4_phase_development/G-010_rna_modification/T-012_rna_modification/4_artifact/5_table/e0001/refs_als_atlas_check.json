@@ -1,0 +1,51 @@
+{
+  "node": "node748.pi.sjtu.edu.cn",
+  "asset": "T009-A073 / GSE203580, read latest t009 thread and actual archive/metadata",
+  "human_context": "postmortem motor cortex 3C9-ALS+3controls; iPSC-derived neurons4C9+4controls; 14IP/input pairs=28libraries",
+  "assay": "MeRIP-seq, MACS2 narrowPeak region enrichment, 14 processed peak files",
+  "build": "hg38; BED0 half-open; supplied +/- strand retained; primary chr1-22/X/Y/M",
+  "main_external_set": "same-strand merged peak union from3 postmortem C9-ALS motor cortex samples",
+  "common_unit": "P=existing project m6A candidate coordinates; E=project model callable code1 coordinates falling inside external same-strand peaks; E is region-supported callable coordinates, not external single-base m6A discoveries",
+  "base": "any same label valid>=5 and mod>=1; 10-label union, project true strand; joint code1 only",
+  "aux": "existing R17 mask valid>=5,mod>=3,fraction>=5%, same-label and then union; auxiliary only",
+  "no_peak_centers": "whole start<=pos<end interval overlap, never summit point matching",
+  "opportunity": "external merged regions with callable A counted separately; M and E include eligible mod0 observations",
+  "source": "reused candidate keys/grid masks/sample-position NPZ cov matrices; no bin or raw gzip reads in overlap calculation",
+  "model_checks": [
+    {
+      "node": "node128.pi.sjtu.edu.cn",
+      "seconds": 5.5655786991119385,
+      "model": "m6A (DRACH)",
+      "callable_N": 2131846,
+      "candidate_N": 1113722,
+      "aux_candidate_N": 387883,
+      "candidate_subset_of_callable_verified": true,
+      "old_R17_base_candidate_reused": true,
+      "old_R17_grid_5pct3read_candidate_count_matches": true,
+      "cache_blocks": 30,
+      "source": "existing scan/set1_m6A_1/c*.npz coverage fields only + existing R17 candidate keys and grid masks; no bin/raw reads",
+      "coordinate": "BED0 chr/position/strand; site membership start<=position<end with supplied peak same strand",
+      "E_definition": "model callable code1 positions >=5 in at least1 label and within an external same-strand peak; E are projected callable positions, not experimentally mapped m6A nucleotide sites",
+      "M_definition": "10-label union of code1 valid>=5, includes mod0; exact same callable universe as R17 candidates",
+      "primary_external": "MCTX_C9_ALS 3-sample peak union"
+    },
+    {
+      "node": "node156.pi.sjtu.edu.cn",
+      "seconds": 67.69570803642273,
+      "model": "m6A (joint)",
+      "callable_N": 30133965,
+      "candidate_N": 16008557,
+      "aux_candidate_N": 3535277,
+      "candidate_subset_of_callable_verified": true,
+      "old_R17_base_candidate_reused": true,
+      "old_R17_grid_5pct3read_candidate_count_matches": true,
+      "cache_blocks": 398,
+      "source": "existing scan/set3_InoA_1/c*.npz coverage fields only + existing R17 candidate keys and grid masks; no bin/raw reads",
+      "coordinate": "BED0 chr/position/strand; site membership start<=position<end with supplied peak same strand",
+      "E_definition": "model callable code1 positions >=5 in at least1 label and within an external same-strand peak; E are projected callable positions, not experimentally mapped m6A nucleotide sites",
+      "M_definition": "10-label union of code1 valid>=5, includes mod0; exact same callable universe as R17 candidates",
+      "primary_external": "MCTX_C9_ALS 3-sample peak union"
+    }
+  ],
+  "tables": "16model/group/threshold rows +14file rows +4external region summaries"
+}

@@ -1,0 +1,3 @@
+model	branch	atlas_N	project_supported_N	intersection_N	project_not_atlas_N	atlas_not_project_N	pct_project_in_atlas	pct_atlas_supported	atlas_measurable_N	atlas_measured_no_mod_N	atlas_not_measurable_N	pct_atlas_measurable	pct_measurable_atlas_supported
+m6A (DRACH)	set1_m6A	427760	1113722	228566	885156	199194	20.522715722595045	53.433233588928374	267859	39293	159901	62.61899195810735	85.33071504037572
+m6A (joint)	set3_InoA	427760	16008557	307630	15700927	120130	1.921659772333009	71.91649523097064	340633	33003	87127	79.6318028801197	90.31127342330309

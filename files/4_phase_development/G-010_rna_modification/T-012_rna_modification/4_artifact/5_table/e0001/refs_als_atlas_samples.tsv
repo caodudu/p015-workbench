@@ -1,0 +1,15 @@
+sample_label	source_material	group_label	Input_GSM	MeRIP_GSM	reference	source_GEO
+iPSN-C9-1	iPSC-derived neurons	C9	GSM6176491	GSM6176499	hg38	GSE203580
+iPSN-C9-2	iPSC-derived neurons	C9	GSM6176492	GSM6176500	hg38	GSE203580
+iPSN-C9-3	iPSC-derived neurons	C9	GSM6176493	GSM6176501	hg38	GSE203580
+iPSN-C9-4	iPSC-derived neurons	C9	GSM6176494	GSM6176502	hg38	GSE203580
+iPSN-Ctrl-1	iPSC-derived neurons	Control	GSM6176495	GSM6176503	hg38	GSE203580
+iPSN-Ctrl-2	iPSC-derived neurons	Control	GSM6176496	GSM6176504	hg38	GSE203580
+iPSN-Ctrl-3	iPSC-derived neurons	Control	GSM6176497	GSM6176505	hg38	GSE203580
+iPSN-Ctrl-4	iPSC-derived neurons	Control	GSM6176498	GSM6176506	hg38	GSE203580
+MCTX-C9-ALS-1	postmortem motor cortex	C9-ALS	GSM6176507	GSM6176513	hg38	GSE203580
+MCTX-C9-ALS-2	postmortem motor cortex	C9-ALS	GSM6176508	GSM6176514	hg38	GSE203580
+MCTX-C9-ALS-3	postmortem motor cortex	C9-ALS	GSM6176509	GSM6176515	hg38	GSE203580
+MCTX-Control-1	postmortem motor cortex	Control	GSM6176510	GSM6176516	hg38	GSE203580
+MCTX-Control-2	postmortem motor cortex	Control	GSM6176511	GSM6176517	hg38	GSE203580
+MCTX-Control-3	postmortem motor cortex	Control	GSM6176512	GSM6176518	hg38	GSE203580

@@ -1,0 +1,3 @@
+group	label_position_N	unique_chr_pos_strand_N	drach_cov_median	joint_cov_median	drach_cov_p10	drach_cov_p90	joint_cov_p10	joint_cov_p90	joint_over_drach_ratio_median	joint_over_drach_ratio_p10	joint_over_drach_ratio_p90	drach_valid_sum	joint_valid_sum	sum_joint_minus_drach	valid_count_reduction_pct	spearman_label_min	spearman_label_median	spearman_label_max
+inside	37597248	12304363	2.0	2.0	1.0	46.0	1.0	49.0	1.0	1.0	1.1009615384615385	1815989232	1931490890	115501658	5.979922483610575	0.9878044755782716	0.9896462705444813	0.9916521607188917
+outside	4299516	2302387	1.0	46.0	1.0	3.0	1.0	1188.0	29.0	1.0	780.0	18221749	6510093793	6491872044	99.72010005417137	0.290955110298935	0.3102647734717594	0.3261469458156033

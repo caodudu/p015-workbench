@@ -1,0 +1,9 @@
+{
+  "node": "node043.pi.sjtu.edu.cn",
+  "window_N": 726487,
+  "window_A_edges": 19833712,
+  "unique_genomic_A_coordinates": 10926237,
+  "definition": "only reference transcript-direction A positions; all windows reconstructed from FASTA; negative strand maps A to genomic T",
+  "counts_equal_window_A_content": true,
+  "key_schema": "chr<<34 | BED0pos<<1 | strand (plus1,minus0)"
+}

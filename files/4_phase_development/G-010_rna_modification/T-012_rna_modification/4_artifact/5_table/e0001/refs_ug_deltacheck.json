@@ -1,0 +1,13 @@
+{
+  "node": "node033.pi.sjtu.edu.cn",
+  "rows": 40,
+  "source": "existing ug_pairs.tsv.gz gene-bin paired contrasts; no window/read recomputation",
+  "order": "each gene-bin UGhigh minus same-gene same-bin background, then equal-gene mean",
+  "old_data_already_paired": true,
+  "all40_mean_deltas_equal_old_curve_mean_high_minus_mean_background": true,
+  "tolerance_pp": 1e-12,
+  "new_evidence": "independent visualization of existing contrasts; not an independent biological validation",
+  "bootstrap": "pointwise mean interval, resample genes within each bin1000 times; fixed seed180000+model_index*1000+region_index*100+zero_based_bin; percentile2.5/97.5",
+  "missing": "no eligible gene pairs stays missing; no zero filling",
+  "clinical_scope": "genes are comparison units for sequence-environment association; not patient replicates"
+}

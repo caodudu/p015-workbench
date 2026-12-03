@@ -1,0 +1,63 @@
+{
+  "node": "node456.pi.sjtu.edu.cn",
+  "record_bytes": 24,
+  "ctypes_numpy_offsets_match": true,
+  "target_n": 22,
+  "targets_all_direct_tuple_unique_and_match": true,
+  "all_target_hist_cells_nonzero": true,
+  "checks": [
+    {
+      "sample": "CTL1",
+      "model": "drach",
+      "file_bytes": 99110592,
+      "records": 4129608,
+      "record_bytes": 24,
+      "mt_code_a_unique": true
+    },
+    {
+      "sample": "CTL1",
+      "model": "joint",
+      "file_bytes": 2736566688,
+      "records": 114023612,
+      "record_bytes": 24,
+      "mt_code_a_unique": true
+    },
+    {
+      "sample": "TDPhigh1",
+      "model": "drach",
+      "file_bytes": 52065672,
+      "records": 2169403,
+      "record_bytes": 24,
+      "mt_code_a_unique": true
+    },
+    {
+      "sample": "TDPhigh1",
+      "model": "joint",
+      "file_bytes": 1454252112,
+      "records": 60593838,
+      "record_bytes": 24,
+      "mt_code_a_unique": true
+    }
+  ],
+  "mt": [
+    {
+      "sample": "CTL1",
+      "dict_join_chrM_common": 8568,
+      "mt_drach_max": 624796,
+      "mt_joint_max": 673370,
+      "mt_extreme_upper_n": 1639,
+      "mt_hist_every_cell_subset_of_existing_hist": true,
+      "method": "Python dict join on actual (pos,strand), chrM fixed, no packed key/sorting/searchsorted"
+    },
+    {
+      "sample": "TDPhigh1",
+      "dict_join_chrM_common": 7138,
+      "mt_drach_max": 1535121,
+      "mt_joint_max": 1654287,
+      "mt_extreme_upper_n": 850,
+      "mt_hist_every_cell_subset_of_existing_hist": true,
+      "method": "Python dict join on actual (pos,strand), chrM fixed, no packed key/sorting/searchsorted"
+    }
+  ],
+  "limits": "No raw gzip was scanned; raw18 validation belongs to e01_covhist. Target checks cover selected extremes and controls in CTL1/TDPhigh1; full global uniqueness remains cov_pair implementation assertion."
+}

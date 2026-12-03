@@ -1,0 +1,13 @@
+{
+  "node": "node072.pi.sjtu.edu.cn",
+  "atlas_primary_unique": 427760,
+  "all_sample_counts_match_previous_reference_check": true,
+  "atlas_strand_preserved": true,
+  "build": "hg38 primary",
+  "position": "Atlas start-1 to BED0; bin position already BED0",
+  "project": "10-label union of code1 positions with valid>=5 AND mod>=1 in at least one same label",
+  "measurability": "10-label union of code1 valid>=5, including mod0",
+  "partition": "Atlas supported + Atlas measurable without mod support + Atlas not measurable = full Atlas, checked for both models",
+  "diagram": "schematic Venn, exact counts; circles not area-scaled",
+  "sources": "existing bin caches and refs/m6a.txt.gz; no raw gz rescan"
+}

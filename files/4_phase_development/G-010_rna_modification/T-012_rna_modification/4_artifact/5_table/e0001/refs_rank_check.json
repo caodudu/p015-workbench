@@ -1,0 +1,73 @@
+{
+  "node": "node077.pi.sjtu.edu.cn",
+  "sources": [
+    "refs/gene_rank.tsv.gz",
+    "refs/panel_rank.tsv"
+  ],
+  "no_new_scientific_scan": true,
+  "rank": "existing descending average rank, ties unchanged; axis linear and begins at 1",
+  "background": "all measurable genes unchanged; gray points/thin line",
+  "preselected": "the original 11 ALS/classic and mechanism-related genes; not all called ALS classic genes",
+  "checks": [
+    {
+      "model": "m6A (DRACH)",
+      "background_N": 28033,
+      "preselected_genes": 11,
+      "pooled_values_match": true,
+      "ranks_match": true,
+      "xscale": "linear",
+      "yscale": "linear",
+      "label_box_overlaps": 0,
+      "labels_within_canvas": true,
+      "path": "refs/grank_m6a_drach.png"
+    },
+    {
+      "model": "m5C",
+      "background_N": 28782,
+      "preselected_genes": 11,
+      "pooled_values_match": true,
+      "ranks_match": true,
+      "xscale": "linear",
+      "yscale": "linear",
+      "label_box_overlaps": 0,
+      "labels_within_canvas": true,
+      "path": "refs/grank_m5c.png"
+    },
+    {
+      "model": "m6A (joint)",
+      "background_N": 28793,
+      "preselected_genes": 11,
+      "pooled_values_match": true,
+      "ranks_match": true,
+      "xscale": "linear",
+      "yscale": "linear",
+      "label_box_overlaps": 0,
+      "labels_within_canvas": true,
+      "path": "refs/grank_m6a_joint.png"
+    },
+    {
+      "model": "Inosine",
+      "background_N": 28793,
+      "preselected_genes": 11,
+      "pooled_values_match": true,
+      "ranks_match": true,
+      "xscale": "linear",
+      "yscale": "linear",
+      "label_box_overlaps": 0,
+      "labels_within_canvas": true,
+      "path": "refs/grank_inosine.png"
+    },
+    {
+      "model": "Pseudouridine",
+      "background_N": 28734,
+      "preselected_genes": 11,
+      "pooled_values_match": true,
+      "ranks_match": true,
+      "xscale": "linear",
+      "yscale": "linear",
+      "label_box_overlaps": 0,
+      "labels_within_canvas": true,
+      "path": "refs/grank_pseu.png"
+    }
+  ]
+}

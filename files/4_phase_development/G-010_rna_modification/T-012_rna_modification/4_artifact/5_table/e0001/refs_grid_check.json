@@ -1,0 +1,43 @@
+{
+  "node": "node043.pi.sjtu.edu.cn",
+  "rows": 60,
+  "all_60_combinations": true,
+  "baseline_R17_match": true,
+  "monotone_N_and_hits": true,
+  "same_label_counterexample_pass": true,
+  "callable_denominator_fixed": {
+    "DRACH": 267859,
+    "joint": 340633
+  },
+  "fraction_levels": [
+    0,
+    1,
+    5,
+    10,
+    20,
+    50
+  ],
+  "modified_read_levels": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "valid_min_fixed": 5,
+  "no_statistical_tests": true,
+  "images_pixels": {
+    "grid_curves.png": [
+      600,
+      550
+    ],
+    "grid_drach.png": [
+      600,
+      480
+    ],
+    "grid_joint.png": [
+      600,
+      480
+    ]
+  }
+}
