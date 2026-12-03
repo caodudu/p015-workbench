@@ -1,0 +1,12 @@
+{
+  "node": "node018.pi.sjtu.edu.cn",
+  "source": "40 existing qc.hist; coverage 0..999 exact, >=1000 top-coded",
+  "cutoffs": "integers 1..100, all exact with top-coded tail",
+  "rows": 5000,
+  "all_denominators_match_QC": true,
+  "threshold5_10_20_match_QC": true,
+  "monotonic_all_50_curves": true,
+  "joint_m6A_inosine_identical_all_cutoffs": true,
+  "coordinate_unit": "observed chr/position/strand within each branch and label; not genomic span or genome fraction",
+  "median": "median of 10 label-specific percentages, not pooled counts"
+}

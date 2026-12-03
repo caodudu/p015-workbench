@@ -1,0 +1,361 @@
+{
+  "node": "node013.pi.sjtu.edu.cn",
+  "source": "40 existing .qc.hist files; histogram coverage >=1000 is top-coded, all requested bins and thresholds exact",
+  "model_label_records": 50,
+  "bin_records": 300,
+  "all_denominators_match_qc": true,
+  "all_thresholds_match_qc": true,
+  "all_percentages_sum_100": true,
+  "checks": [
+    {
+      "sample": "CTL1",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 99.99999999999999
+    },
+    {
+      "sample": "CTL2",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL3",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL4",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh1",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh2",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh3",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.00000000000001
+    },
+    {
+      "sample": "TDPneg1",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg2",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg3",
+      "model": "m6A (DRACH)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL1",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL2",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL3",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.00000000000001
+    },
+    {
+      "sample": "CTL4",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.00000000000001
+    },
+    {
+      "sample": "TDPhigh1",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh2",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh3",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg1",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg2",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg3",
+      "model": "m5C",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL1",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL2",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL3",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL4",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh1",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh2",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh3",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 99.99999999999999
+    },
+    {
+      "sample": "TDPneg1",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg2",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg3",
+      "model": "m6A (joint)",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 99.99999999999999
+    },
+    {
+      "sample": "CTL1",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL2",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL3",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL4",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh1",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh2",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh3",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 99.99999999999999
+    },
+    {
+      "sample": "TDPneg1",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg2",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg3",
+      "model": "Inosine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 99.99999999999999
+    },
+    {
+      "sample": "CTL1",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 99.99999999999999
+    },
+    {
+      "sample": "CTL2",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "CTL3",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 99.99999999999999
+    },
+    {
+      "sample": "CTL4",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPhigh1",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 99.99999999999999
+    },
+    {
+      "sample": "TDPhigh2",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.00000000000001
+    },
+    {
+      "sample": "TDPhigh3",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg1",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg2",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    },
+    {
+      "sample": "TDPneg3",
+      "model": "Pseudouridine",
+      "denominator_match": true,
+      "thresholds_match": true,
+      "sum_pct": 100.0
+    }
+  ]
+}

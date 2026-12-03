@@ -1,0 +1,45 @@
+{
+  "node": "node018.pi.sjtu.edu.cn",
+  "gene_region": "GENCODE v50 primary assembly gene start0:end0, same strand, all cov>=5 positions; no exon-only or window-outside restriction",
+  "background": "per branch genes with at least one measured position in any of the 10 labels; no zero-coverage gene padding",
+  "rank": "descending pooled modified/valid; ties average",
+  "percentile": "100*(background_N-rank)/(background_N-1)",
+  "support_strata": "cumulative site-label observation bins 1-9/10-99/100-999/1000+; no ranking exclusion",
+  "panel_labels": "original preselected panel; not a claim that all 11 are ALS causal genes",
+  "global": "whole observed sequence cov>=5 mod/valid pooled across labels, distinct from gene-equal distribution",
+  "original_panel_rows": 550,
+  "original_panel_counts_match": true,
+  "global_pct_matches_existing_QC": true,
+  "checks": [
+    {
+      "model": "m6A (DRACH)",
+      "panel_sample_rows": 110,
+      "original_panel_counts_match": true,
+      "measured_genes": 28033
+    },
+    {
+      "model": "m5C",
+      "panel_sample_rows": 110,
+      "original_panel_counts_match": true,
+      "measured_genes": 28782
+    },
+    {
+      "model": "m6A (joint)",
+      "panel_sample_rows": 110,
+      "original_panel_counts_match": true,
+      "measured_genes": 28793
+    },
+    {
+      "model": "Inosine",
+      "panel_sample_rows": 110,
+      "original_panel_counts_match": true,
+      "measured_genes": 28793
+    },
+    {
+      "model": "Pseudouridine",
+      "panel_sample_rows": 110,
+      "original_panel_counts_match": true,
+      "measured_genes": 28734
+    }
+  ]
+}

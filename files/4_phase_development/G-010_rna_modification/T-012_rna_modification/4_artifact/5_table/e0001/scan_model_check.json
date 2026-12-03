@@ -1,0 +1,16 @@
+{
+  "node": "node060.pi.sjtu.edu.cn",
+  "source_rows": 40,
+  "source": "scan/models.tsv; no recomputation of original pairing or correlations",
+  "metric": "existing Pearson, not Spearman",
+  "pairing": "same sample, chromosome, position, strand; both coverages >= threshold",
+  "cutoffs": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "paired_counts_monotone": true,
+  "zero_mod": "valid observed zero fractions retained",
+  "status": "complete"
+}
