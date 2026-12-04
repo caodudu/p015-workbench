@@ -1,0 +1,10 @@
+{
+  "bin_width": "bins assigned by floor(offset*10/L), therefore integer nucleotide widths use ceil((b+1)*L/10)-ceil(b*L/10); support-column correction only",
+  "rows_corrected": {
+    "bin_samples.tsv": 7200,
+    "bin_contrasts.tsv": 2160
+  },
+  "rates_effects_tests_changed": false,
+  "paired_all_samples_valid_positive": true,
+  "individual_zero_rates_retained": true
+}

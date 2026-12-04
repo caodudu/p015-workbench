@@ -180,6 +180,6 @@
 
 完整任务与失败修正见`jobs.tsv`；执行脚本inspect.R、quant_events.py、pairs.py、sensitivity.py、finish.py、context.py、relations.py、extra.py均随资产保留。
 
-## RBP分析边界
+## 首次五目标交付的RBP边界
 
-本轮未对候选执行RBP peak／motif重叠或中介检验；本项交付局部位置、事件量、真实样本关系与计数版本敏感性。
+首次五目标交付未对候选执行RBP peak／motif重叠或中介检验；当时交付局部位置、事件量、真实样本关系与计数版本敏感性。随后用户明确追加数据库范围RBP结合区与邻域的分组修饰比较，独立结果见E2-06。

@@ -1,0 +1,20 @@
+{
+  "core": "RBM15结合邻域在high组额外下降，幅度对背景匹配参数敏感；TDP43峰内额外升高、较远外圈接近背景，±100nt累计平均会稀释这一位置差别。本轮覆盖252个公开CLIP实验、168个RBP。",
+  "top": "EEF2（K562，额外-1.802pp，N=31）；BCCIP（HepG2，额外-1.734pp，N=32）；DDX47（K562，额外+1.798pp，N=24）；XRCC6（HepG2，额外+1.601pp，N=24）",
+  "tardbp": "HepG2/ENCSR187VEQ：保留2332/2821位置（82.7%），峰邻域Δ+0.055pp、背景Δ-0.041pp、额外Δ+0.096pp；K562/ENCSR720BJU：保留1125/1363位置（82.5%），峰邻域Δ+0.055pp、背景Δ+0.067pp、额外Δ-0.012pp；K562/ENCSR584TCR：保留2402/2833位置（84.8%），峰邻域Δ+0.109pp、背景Δ-0.107pp、额外Δ+0.216pp",
+  "classes": {
+    "Binding-region extra change": 31,
+    "Global/local background mirror": 44,
+    "Intermediate or small change": 166,
+    "Sparse support": 11
+  },
+  "model_stable": 23,
+  "local_measurable": 2018,
+  "local_supported": 1001,
+  "local_up": 11,
+  "local_down": 12,
+  "examples": 4,
+  "sources": 252,
+  "RBP": 168,
+  "distance_finding": "主匹配下，DRACH三个TARDBP来源峰内high−control额外变化为HepG2 +0.425pp（388位置）、K562-BJU +0.311pp（179位置）、K562-TCR +0.485pp（631位置）；joint峰内也均正向。6–50／51–100外圈多接近背景，±100nt累计平均把峰内差别稀释。1–5nt外环：HepG2 +0.576pp（74位置）、K562-TCR +0.994pp（72位置），K562-BJU −0.112pp（37位置），三个参考源分别保留。"
+}

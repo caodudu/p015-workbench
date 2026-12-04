@@ -1,0 +1,17 @@
+{
+  "node": "node012.pi.sjtu.edu.cn",
+  "coverage": 5,
+  "seconds": 67.1660385131836,
+  "m6a_sites": "same exact referenceDRACH coordinates callable at all10 labels in both m6A models; unique selected main gene; fixed sets",
+  "m5c_sites": "same all10 fixed coverage criterion, cytidine positions, unique selected main gene",
+  "geometry": "GENCODEv50 selected19750 pcg main structures; real spliced3UTR RNA offset and annotated last exon; annotation UTR end is reference endpoint, not patient-specific APA endpoint",
+  "distance_bins": [
+    0,
+    100,
+    250,
+    500,
+    1000,
+    2000
+  ],
+  "assertions": "geometry off within mature length; nonoverlapping unique-main tracks; equal m6A models position counts"
+}

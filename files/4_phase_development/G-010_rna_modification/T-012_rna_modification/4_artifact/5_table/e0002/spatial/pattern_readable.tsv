@@ -1,0 +1,13 @@
+model	region	comparison	threshold_pp	pattern	N_genes	N_zero_mod	N_total
+drach	mature_3UTR	high_control	1.0	Proximal_biased_loss	2478	0	6911
+drach	mature_3UTR	high_control	1.0	Distal_biased_loss	564	0	6911
+drach	mature_3UTR	high_control	1.0	Shared_loss	266	0	6911
+drach	mature_3UTR	high_control	1.0	Small_or_mixed	3603	0	6911
+joint	mature_3UTR	high_control	1.0	Proximal_biased_loss	2483	0	6911
+joint	mature_3UTR	high_control	1.0	Distal_biased_loss	561	0	6911
+joint	mature_3UTR	high_control	1.0	Shared_loss	252	0	6911
+joint	mature_3UTR	high_control	1.0	Small_or_mixed	3615	0	6911
+m5c	mature_3UTR	high_control	0.1	Proximal_biased_loss	1917	0	9893
+m5c	mature_3UTR	high_control	0.1	Distal_biased_loss	766	0	9893
+m5c	mature_3UTR	high_control	0.1	Shared_loss	169	0	9893
+m5c	mature_3UTR	high_control	0.1	Small_or_mixed	7041	0	9893

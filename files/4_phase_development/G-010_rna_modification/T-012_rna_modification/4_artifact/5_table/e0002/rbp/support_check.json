@@ -1,0 +1,6 @@
+{
+  "rows": 52102,
+  "datasets": 252,
+  "decomposition": "Nraw = N unique selected main + N outside selected main + N ambiguous same-strand main spans; N unique selected main = Nmatched + N no matching background",
+  "noted": "Outside selected main is a coordinate class including noncoding genes/other isoforms/unannotated regions, not a precise lncRNA-only label"
+}

@@ -1,0 +1,9 @@
+{
+  "PD_gradient_identity_max_error": 8.770761894538737e-15,
+  "all10bin_cohort_geneN_constant": true,
+  "nt_both_direction_cohort_geneN_constant": true,
+  "classification_counts_complete": true,
+  "geometry_assertions": "quant_cov5.json and quant_cov10.json; mature offset in spliced length, exact shared m6A counts",
+  "zero_mod_PD_all10_observed_genes": 0,
+  "zero_mod_PD_all10_effect_check": "No such paired-gene case observed; empty-set guard used. Individual label zero rates preserved with positive valid support, see sample_zero_counts.tsv."
+}

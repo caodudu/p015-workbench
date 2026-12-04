@@ -1,0 +1,11 @@
+{
+  "datasets": 252,
+  "RBP": 168,
+  "biosamples": {
+    "K562": 145,
+    "HepG2": 105,
+    "adrenal gland": 2
+  },
+  "remaining": 249,
+  "missing": []
+}

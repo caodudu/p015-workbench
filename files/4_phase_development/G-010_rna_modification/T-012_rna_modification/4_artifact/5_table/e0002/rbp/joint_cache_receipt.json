@@ -1,0 +1,9 @@
+{
+  "model": "joint",
+  "node": "node045.pi.sjtu.edu.cn",
+  "chunks": 398,
+  "seconds": 135.2624077796936,
+  "selection": "at least2 labels in each of control/neg/high cov>=5, mod0 retained; per-sample missing is NaN",
+  "matching": "same unique main gene + RNA region + referenceDRACH + medianvalidcoverage bucket + availabilitybitmask; one baseline-control-rate bucket sensitivity",
+  "reference": "GENCODEv50, 19750 selected protein coding main transcripts, same-strand span overlaps excluded from matching; raw peaks include all observed primary positions"
+}

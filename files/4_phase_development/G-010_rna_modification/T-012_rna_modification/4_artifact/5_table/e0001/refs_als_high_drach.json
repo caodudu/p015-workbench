@@ -1,0 +1,13 @@
+{
+  "model": "m6A (DRACH)",
+  "node": "node051.pi.sjtu.edu.cn",
+  "seconds": 5.069585084915161,
+  "cache_blocks": 30,
+  "primary": "chr1-22/X/Y/M",
+  "build": "hg38 BED0; supplied peak strand; start<=pos<end",
+  "external": "same194887mergedregions;3C9-ALSpostmortemmotorcortex",
+  "source": "existing scan NPZ per-label cov/mod; no bin/raw gzip",
+  "sample_identity": "TDPhigh labels; donor mapping unavailable",
+  "definition": "M_s=label valid>=5 incl mod0;P_s=same label valid>=5 mod>=1;E_s=M_s in same-strand peaks",
+  "checks": "I<=P<=M;I<=E<=M;support regions subset callable;cache row key uniqueness inherited from full scan"
+}

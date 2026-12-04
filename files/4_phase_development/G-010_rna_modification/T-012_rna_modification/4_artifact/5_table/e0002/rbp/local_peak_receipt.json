@@ -1,0 +1,17 @@
+{
+  "node": "node013.pi.sjtu.edu.cn",
+  "models": [
+    "drach",
+    "joint referenceDRACH",
+    "m5c"
+  ],
+  "windows": [
+    0,
+    5,
+    50,
+    100
+  ],
+  "unit": "same-strand overlapping/adjacent CLIP intervals merged, each site assigned to nearest merged interval edge; interior to its own interval; ties previous genomic interval; one site per experiment per window",
+  "background": "same matching pools as whole RBP, excluding all dataset peak expanded100nt",
+  "seconds": 17.856526136398315
+}

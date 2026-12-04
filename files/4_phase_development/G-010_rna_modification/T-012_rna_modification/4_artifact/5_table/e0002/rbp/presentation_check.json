@@ -1,0 +1,69 @@
+{
+  "sections": [
+    "E206"
+  ],
+  "articles": [
+    "E206a",
+    "E206b",
+    "E206c",
+    "E206d",
+    "E206e",
+    "E206f"
+  ],
+  "images": [
+    "fig/rbp_rank.png",
+    "fig/background_mirror.png",
+    "fig/rbp_distance_heatmap.png",
+    "fig/tardbp_distance.png",
+    "fig/tardbp_samples.png",
+    "fig/tardbp_regions.png",
+    "fig/tardbp_signed.png",
+    "fig/tardbp_local_distribution.png",
+    "fig/tardbp_local_examples.png"
+  ],
+  "links": [
+    "manifest.tsv",
+    "source_manifest.tsv",
+    "peak_inventory.tsv",
+    "samples.tsv.gz",
+    "effects.tsv.gz",
+    "main_scan.tsv",
+    "featured_stable.tsv",
+    "featured_sensitivity.tsv",
+    "support_audit.tsv.gz",
+    "tardbp_support_audit.tsv",
+    "cache_counts.tsv",
+    "support_check.json",
+    "leaders_readable.tsv",
+    "cross_model_stable.tsv",
+    "all_rbp_rings.tsv.gz",
+    "tardbp_readable.tsv",
+    "tardbp_primary.tsv",
+    "tardbp_sensitivity.tsv",
+    "tardbp_peak_samples.tsv.gz",
+    "tardbp_peak_effects.tsv.gz",
+    "tardbp_local_counts.tsv",
+    "local_examples_readable.tsv",
+    "tardbp_local_examples.tsv",
+    "tardbp_local_example_samples.tsv",
+    "summary_receipt.json",
+    "local_peak_receipt.json",
+    "jobs.json",
+    "slurm_status.txt",
+    "report.md"
+  ],
+  "missing": [],
+  "visual_checked": [
+    "fig/rbp_rank.png",
+    "fig/background_mirror.png",
+    "fig/rbp_distance_heatmap.png",
+    "fig/tardbp_distance.png",
+    "fig/tardbp_samples.png",
+    "fig/tardbp_regions.png",
+    "fig/tardbp_signed.png",
+    "fig/tardbp_local_distribution.png",
+    "fig/tardbp_local_examples.png"
+  ],
+  "final_link_count": 31,
+  "final_all_linked_files_present": true
+}

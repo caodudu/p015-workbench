@@ -1,0 +1,35 @@
+{
+  "section": "E206",
+  "sources": 252,
+  "RBP": 168,
+  "models": [
+    "m6A DRACH",
+    "m6A joint",
+    "m5C supplementary"
+  ],
+  "aggregate_sample_rows": 521020,
+  "aggregate_contrast_rows": 156306,
+  "local_sample_rows": 191970,
+  "local_contrast_rows": 57591,
+  "inputs": "T012 A-032 <- T009 A-035; items T009-A084--A335",
+  "scientific_jobs": "jobs.json and slurm_status.txt; all recorded scientific allocations COMPLETED",
+  "distance": "same-strand true intervals, inside0/outside1-5/6-50/51-100, cumulative+/-5/50/100 and RNA-direction separate",
+  "statistics": "sample-label exact permutation, actual group n, BH; residual delta identity asserted during summarize.py",
+  "support": "support_audit.tsv.gz and support_check.json; raw=unique selected main+outside selected main+ambiguous; unique main=matched+no-background",
+  "examples": "foreground local support criterion; up/down examples require same-direction foreground and extra changes >=5pp; background<20 explicitly flagged, all local rows retained",
+  "updates": [
+    "control-baseline matching shrinks/changes foreground set, both N/effects shown",
+    "background>=20 local-display trial discarded, explicit sparse-background flags retained",
+    "CSV gene_index float-like text normalized to original integer index for gene symbol lookup",
+    "scheduler rejected an already-expired completed-job dependency; verified completion via sacct and submitted render without dependency"
+  ],
+  "not_added": [
+    "no software installs",
+    "no own external download",
+    "no new SSH",
+    "no raw gz rescan",
+    "no change to combined HTML or other goals"
+  ],
+  "large_remote": "cache/ and per-position TARDBP source tables under parts/tardbp/; all linked aggregate/local-peak result tables mirrored locally",
+  "visual": "all9 figures reviewed; final local-distribution figure displays foreground and extra delta in separate rows"
+}

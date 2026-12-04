@@ -1,0 +1,190 @@
+{
+  "file_manifest.tsv": {
+    "shape": [
+      252,
+      16
+    ],
+    "columns": [
+      "target",
+      "biosample",
+      "experiment_accession",
+      "file_accession",
+      "assembly",
+      "output_type",
+      "biological_replicates",
+      "preferred_default",
+      "pipeline_step",
+      "file_format",
+      "file_format_type",
+      "filename",
+      "server_path",
+      "experiment_url",
+      "file_url",
+      "source_url"
+    ],
+    "first": [
+      {
+        "target": "TARDBP",
+        "biosample": "HepG2",
+        "experiment_accession": "ENCSR187VEQ",
+        "file_accession": "ENCFF673QBV",
+        "assembly": "GRCh38",
+        "output_type": "peaks",
+        "biological_replicates": "1,2",
+        "preferred_default": true,
+        "pipeline_step": "encode4-eclip-merge-peaks-step-v-1",
+        "file_format": "bed",
+        "file_format_type": "narrowPeak",
+        "filename": "ENCFF673QBV.bed.gz",
+        "server_path": "/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF673QBV.bed.gz",
+        "experiment_url": "https://www.encodeproject.org/experiments/ENCSR187VEQ/",
+        "file_url": "https://www.encodeproject.org/files/ENCFF673QBV/",
+        "source_url": "https://www.encodeproject.org/files/ENCFF673QBV/@@download/ENCFF673QBV.bed.gz"
+      },
+      {
+        "target": "TARDBP",
+        "biosample": "K562",
+        "experiment_accession": "ENCSR584TCR",
+        "file_accession": "ENCFF037TVC",
+        "assembly": "GRCh38",
+        "output_type": "peaks",
+        "biological_replicates": "1,2",
+        "preferred_default": false,
+        "pipeline_step": "eclip-merge-peaks-step-v-1",
+        "file_format": "bed",
+        "file_format_type": "narrowPeak",
+        "filename": "ENCFF037TVC.bed.gz",
+        "server_path": "/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF037TVC.bed.gz",
+        "experiment_url": "https://www.encodeproject.org/experiments/ENCSR584TCR/",
+        "file_url": "https://www.encodeproject.org/files/ENCFF037TVC/",
+        "source_url": "https://www.encodeproject.org/files/ENCFF037TVC/@@download/ENCFF037TVC.bed.gz"
+      },
+      {
+        "target": "TARDBP",
+        "biosample": "K562",
+        "experiment_accession": "ENCSR720BJU",
+        "file_accession": "ENCFF593RED",
+        "assembly": "GRCh38",
+        "output_type": "peaks",
+        "biological_replicates": "1,2",
+        "preferred_default": true,
+        "pipeline_step": "encode4-eclip-merge-peaks-step-v-1",
+        "file_format": "bed",
+        "file_format_type": "narrowPeak",
+        "filename": "ENCFF593RED.bed.gz",
+        "server_path": "/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF593RED.bed.gz",
+        "experiment_url": "https://www.encodeproject.org/experiments/ENCSR720BJU/",
+        "file_url": "https://www.encodeproject.org/files/ENCFF593RED/",
+        "source_url": "https://www.encodeproject.org/files/ENCFF593RED/@@download/ENCFF593RED.bed.gz"
+      }
+    ]
+  },
+  "TARDBP_manifest.tsv": {
+    "shape": [
+      3,
+      16
+    ],
+    "columns": [
+      "target",
+      "biosample",
+      "experiment_accession",
+      "file_accession",
+      "assembly",
+      "output_type",
+      "biological_replicates",
+      "preferred_default",
+      "pipeline_step",
+      "file_format",
+      "file_format_type",
+      "filename",
+      "server_path",
+      "experiment_url",
+      "file_url",
+      "source_url"
+    ],
+    "first": [
+      {
+        "target": "TARDBP",
+        "biosample": "HepG2",
+        "experiment_accession": "ENCSR187VEQ",
+        "file_accession": "ENCFF673QBV",
+        "assembly": "GRCh38",
+        "output_type": "peaks",
+        "biological_replicates": "1,2",
+        "preferred_default": true,
+        "pipeline_step": "encode4-eclip-merge-peaks-step-v-1",
+        "file_format": "bed",
+        "file_format_type": "narrowPeak",
+        "filename": "ENCFF673QBV.bed.gz",
+        "server_path": "/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF673QBV.bed.gz",
+        "experiment_url": "https://www.encodeproject.org/experiments/ENCSR187VEQ/",
+        "file_url": "https://www.encodeproject.org/files/ENCFF673QBV/",
+        "source_url": "https://www.encodeproject.org/files/ENCFF673QBV/@@download/ENCFF673QBV.bed.gz"
+      },
+      {
+        "target": "TARDBP",
+        "biosample": "K562",
+        "experiment_accession": "ENCSR584TCR",
+        "file_accession": "ENCFF037TVC",
+        "assembly": "GRCh38",
+        "output_type": "peaks",
+        "biological_replicates": "1,2",
+        "preferred_default": false,
+        "pipeline_step": "eclip-merge-peaks-step-v-1",
+        "file_format": "bed",
+        "file_format_type": "narrowPeak",
+        "filename": "ENCFF037TVC.bed.gz",
+        "server_path": "/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF037TVC.bed.gz",
+        "experiment_url": "https://www.encodeproject.org/experiments/ENCSR584TCR/",
+        "file_url": "https://www.encodeproject.org/files/ENCFF037TVC/",
+        "source_url": "https://www.encodeproject.org/files/ENCFF037TVC/@@download/ENCFF037TVC.bed.gz"
+      },
+      {
+        "target": "TARDBP",
+        "biosample": "K562",
+        "experiment_accession": "ENCSR720BJU",
+        "file_accession": "ENCFF593RED",
+        "assembly": "GRCh38",
+        "output_type": "peaks",
+        "biological_replicates": "1,2",
+        "preferred_default": true,
+        "pipeline_step": "encode4-eclip-merge-peaks-step-v-1",
+        "file_format": "bed",
+        "file_format_type": "narrowPeak",
+        "filename": "ENCFF593RED.bed.gz",
+        "server_path": "/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF593RED.bed.gz",
+        "experiment_url": "https://www.encodeproject.org/experiments/ENCSR720BJU/",
+        "file_url": "https://www.encodeproject.org/files/ENCFF593RED/",
+        "source_url": "https://www.encodeproject.org/files/ENCFF593RED/@@download/ENCFF593RED.bed.gz"
+      }
+    ]
+  },
+  "narrowPeak_schema.tsv": {
+    "shape": [
+      10,
+      3
+    ],
+    "columns": [
+      "column",
+      "name",
+      "meaning"
+    ],
+    "first": [
+      {
+        "column": 1,
+        "name": "chrom",
+        "meaning": "\u53c2\u8003\u5e8f\u5217"
+      },
+      {
+        "column": 2,
+        "name": "chromStart",
+        "meaning": "0-based\u533a\u95f4\u8d77\u70b9"
+      },
+      {
+        "column": 3,
+        "name": "chromEnd",
+        "meaning": "\u533a\u95f4\u7ec8\u70b9\uff0c\u4e0d\u5305\u542b\u8be5\u5750\u6807"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+dataset	model	variant	scope	band	region	N_raw	N_matched	N_background_pool	N_unique_main	N_outside_main	N_ambiguous	N_unique_main_no_background	rbp	biosample	experiment
+ENCFF673QBV	drach	base5	All	Cumulative_100	All_regions	2821	2332	10907	2644	134	43	312	TARDBP	HepG2	ENCSR187VEQ
+ENCFF593RED	drach	base5	All	Cumulative_100	All_regions	1363	1125	4761	1295	53	15	170	TARDBP	K562	ENCSR720BJU
+ENCFF037TVC	drach	base5	All	Cumulative_100	All_regions	2833	2402	9375	2702	84	47	300	TARDBP	K562	ENCSR584TCR

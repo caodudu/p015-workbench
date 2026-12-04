@@ -1,0 +1,13 @@
+{
+  "node": "node054.pi.sjtu.edu.cn",
+  "seconds": 23.631158590316772,
+  "measure": "all measured genome positions, no CLIP restriction; rbp/cache is technical storage only",
+  "models": "two m6A models same exact referenceDRACH positions and same coverage-defined cohorts; relative denominator cohorts use each model own Control baseline, N separately preserved; m5C separate C positions",
+  "paired": "first30pct vs last30pct, >=2 fixed positions each, all10coverage fixed; pcg main3UTR annotation positive",
+  "tenbins": "all10 bin cohort each bin>=1 fixed position; broad per-bin and paired-gene pools separately saved",
+  "length": "<500,500-1499,>=1500 mature annotated3UTRnt",
+  "nt": "0-99/100-249/250-499/500-999/1000-1999/>=2000 from first3UTRnt or annotatedlast3UTRnt; real spliced distances; balanced first2/3/4bins in short/mid/long common across both directions",
+  "relative": "pergene paired comparison both Control regions>=5pct m6A or0.5pct m5C, absolute comparison on same relative-eligible genes preserved; relative values descriptive, tests only phenotype-blind coverage cohorts",
+  "statistics": "exact sample-label permutation 4vs3=35,3vs3=20; P-D group contrast is difference of per-label proximal-distal gap; gene tests exploratory, no P filtering",
+  "fixed_thresholds": "m6A abs loss1pp and P-Ddiff1pp; m5C0.1pp; half/double counts only; relative loss10pct/diff10pct"
+}

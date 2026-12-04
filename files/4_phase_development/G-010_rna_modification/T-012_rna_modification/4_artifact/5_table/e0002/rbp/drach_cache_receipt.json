@@ -1,0 +1,9 @@
+{
+  "model": "drach",
+  "node": "node021.pi.sjtu.edu.cn",
+  "chunks": 30,
+  "seconds": 13.503438949584961,
+  "selection": "at least2 labels in each of control/neg/high cov>=5, mod0 retained; per-sample missing is NaN",
+  "matching": "same unique main gene + RNA region + referenceDRACH + medianvalidcoverage bucket + availabilitybitmask; one baseline-control-rate bucket sensitivity",
+  "reference": "GENCODEv50, 19750 selected protein coding main transcripts, same-strand span overlaps excluded from matching; raw peaks include all observed primary positions"
+}

@@ -1,0 +1,4 @@
+dataset	rbp	biosample	experiment	file_accession	path	assembly	output_type	selection
+ENCFF673QBV	TARDBP	HepG2	ENCSR187VEQ	ENCFF673QBV	/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF673QBV.bed.gz	GRCh38	peaks	preferred_ENCODE4_IDR_bio1_2
+ENCFF593RED	TARDBP	K562	ENCSR720BJU	ENCFF593RED	/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF593RED.bed.gz	GRCh38	peaks	preferred_ENCODE4_IDR_bio1_2
+ENCFF037TVC	TARDBP	K562	ENCSR584TCR	ENCFF037TVC	/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/1_asset/external/CJ_ENCODE_eCLIP_GRCh38/ENCFF037TVC.bed.gz	GRCh38	peaks	ENCODE3_IDR_bio1_2_default_single_rep_skipped

@@ -1,0 +1,77 @@
+{
+  "core": "high组m⁶A呈近端偏失：同6,911个gene，近端-1.379pp、远端-0.380pp。近端较高的起始水平放大绝对pp差；相对自身Control后，近端仍损失更多。",
+  "paired": {
+    "model": "drach",
+    "comparison": "high_control",
+    "N_genes": 6911,
+    "control_proximal_pct": 15.782540321098198,
+    "control_distal_pct": 5.980980026397167,
+    "proximal_delta_pp": -1.3793264212859206,
+    "distal_delta_pp": -0.3798930042508797,
+    "gradient_delta_pp": -0.999433417035041,
+    "P_gradient": 0.0285714285714285,
+    "q_gradient": 0.187012987012987
+  },
+  "joint": {
+    "model": "joint",
+    "comparison": "high_control",
+    "N_genes": 6911,
+    "control_proximal_pct": 15.921913047897029,
+    "control_distal_pct": 6.385877193955251,
+    "proximal_delta_pp": -1.3040475350168208,
+    "distal_delta_pp": -0.3224601915501157,
+    "gradient_delta_pp": -0.9815873434667052,
+    "P_gradient": 0.0285714285714285,
+    "q_gradient": 0.187012987012987
+  },
+  "relative": {
+    "model": "drach",
+    "comparison": "high_control",
+    "N_genes": 1793,
+    "proximal_delta_pp": -2.5947656633007448,
+    "distal_delta_pp": -1.3570320975487338,
+    "relative_proximal_change_pct": -10.208264095441235,
+    "relative_distal_change_pct": -7.4751990058337565,
+    "relative_gradient_pct": -2.73306508960748
+  },
+  "joint_relative": {
+    "model": "joint",
+    "comparison": "high_control",
+    "N_genes": 1968,
+    "proximal_delta_pp": -2.3747888428999038,
+    "distal_delta_pp": -1.136370968275175,
+    "relative_proximal_change_pct": -9.228487534581657,
+    "relative_distal_change_pct": -6.089948547098936,
+    "relative_gradient_pct": -3.138538987482718
+  },
+  "bin1": {
+    "model": "drach",
+    "cohort": "all10bins_balanced",
+    "bin": 1,
+    "N_genes": 2073,
+    "N_sites": 9925,
+    "control_pct": 20.39778759646461,
+    "delta_pp": -1.5867260904892362,
+    "P": 0.0857142857142857,
+    "q": 0.6857142857142857
+  },
+  "bin10": {
+    "model": "drach",
+    "cohort": "all10bins_balanced",
+    "bin": 10,
+    "N_genes": 2073,
+    "N_sites": 9655,
+    "control_pct": 3.99124762248518,
+    "delta_pp": -0.1304957695223647,
+    "P": 0.2,
+    "q": 0.793984962406015
+  },
+  "patterns": {
+    "Proximal_biased_loss": 2478,
+    "Distal_biased_loss": 564,
+    "Shared_loss": 266,
+    "Small_or_mixed": 3603
+  },
+  "relative_same_gene_absolute_ratio": 1.9120886440252836,
+  "relative_same_gene_normalized_ratio": 1.3656177029500558
+}

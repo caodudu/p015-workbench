@@ -1,0 +1,45 @@
+{
+  "goal": "E2-07",
+  "section": "E207",
+  "input_scope": "all callable RNA positions in selected protein-coding main structures, no RBP/CLIP restriction; rbp/cache is storage",
+  "models": [
+    "m6A DRACH",
+    "m6A joint",
+    "m5C supplementary"
+  ],
+  "m6a_primary": "exact same referenceDRACH position+strand, all10labels coverage5; coverage10 finite paired-gene intersection sensitivity",
+  "paired_genes_m6a": 6911,
+  "all10bin_genes_m6a": 2073,
+  "relative_genes_drach": 1793,
+  "relative_genes_joint": 1968,
+  "relative_control_floor_pct": {
+    "m6A": 5,
+    "m5C": 0.5
+  },
+  "geometry": "actual spliced3UTR RNA offset and terminal exon; annotated3UTR end, not per-sample APA endpoint",
+  "first30pct_last30pct": "each end>=2 fixed positions, gene-equal sample values; valid0 preserved and missing bins NaN",
+  "nt_groups": "0-99,100-249,250-499,500-999,1000-1999,>=2000; length<500/500-1499/>=1500; balance first2/3/4bins across both orientations",
+  "classification": "absolute loss1pp(m6A)/0.1pp(m5C); half/double counts retained; fourth family includes strong gains and mixed cases",
+  "outputs": "section/report +9Englishfigures + paired/bin/nt/gene-level raw counts, effects/Pq, class/threshold counts and exact support",
+  "successful_final_jobs": [
+    "66839400_5",
+    "66839400_10",
+    "66840232",
+    "66840494",
+    "66840765",
+    "66840851",
+    "66840852"
+  ],
+  "failed_and_fixed": {
+    "66840117": "BH empty P family for descriptive relative cohort; skip empty family and conditional divide",
+    "66840408": "max over empty all10zero-gene case; guard empty cases"
+  },
+  "support_correction": "reference nucleotide widths corrected to ceil boundaries consistent with floor(offset*10/L); only N_reference_nt changed, rates/effects/Pq unchanged",
+  "large_remote": "aggregate/<model>_cov5/10.npz",
+  "no_actions": [
+    "no raw40gzip rescan",
+    "no new SSH",
+    "no installs or external downloads",
+    "no modification to old outputs or global HTML"
+  ]
+}

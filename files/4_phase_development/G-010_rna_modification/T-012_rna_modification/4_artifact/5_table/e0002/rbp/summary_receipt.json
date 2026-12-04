@@ -1,0 +1,27 @@
+{
+  "node": "node032.pi.sjtu.edu.cn",
+  "preview": false,
+  "input_parts": [
+    "parts/tardbp/samples_0.tsv.gz",
+    "parts/remaining/samples_10.tsv.gz",
+    "parts/remaining/samples_0.tsv.gz",
+    "parts/remaining/samples_3.tsv.gz",
+    "parts/remaining/samples_6.tsv.gz",
+    "parts/remaining/samples_1.tsv.gz",
+    "parts/remaining/samples_11.tsv.gz",
+    "parts/remaining/samples_9.tsv.gz",
+    "parts/remaining/samples_8.tsv.gz",
+    "parts/remaining/samples_2.tsv.gz",
+    "parts/remaining/samples_4.tsv.gz",
+    "parts/remaining/samples_7.tsv.gz",
+    "parts/remaining/samples_5.tsv.gz",
+    "parts/remaining/samples_12.tsv.gz"
+  ],
+  "sample_rows": 521020,
+  "contrast_rows": 156306,
+  "datasets": 252,
+  "RBP": 168,
+  "seconds": 23.29654836654663,
+  "statistics": "sample-label exact two-sided permutation, at least2 actually available labels per compared group; 4/3 full labels35allocations,3/3full20; BH within model/variant/scope, all-RBP aggregate vs TARDBP-region families, all distances and contrasts included",
+  "contrast_identity": "residual delta = matched peak delta - matching-weighted background delta; missing labels dropped, mod0 retained"
+}
