@@ -1,0 +1,7 @@
+模型	范围	固定位置数	high−control／pp	上升≥10pp	下降≥10pp	标签置换P	BH q
+drach	All	555095	-0.596	4792	15826	0.0857	0.54
+drach	Inside_DRACH	547719	-0.602	4697	15711	0.114	0.54
+drach	Outside_DRACH	7376	-0.158	95	115	0.0857	0.54
+joint	All	7865535	0.075	38114	29335	0.514	0.743
+joint	Inside_DRACH	565428	-0.557	5094	15723	0.114	0.54
+joint	Outside_DRACH	7300107	0.124	33020	13612	0.143	0.586

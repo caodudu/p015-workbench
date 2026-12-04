@@ -1,0 +1,40 @@
+{
+  "node": "node295.pi.sjtu.edu.cn",
+  "version": "2.8.0",
+  "sequence": "GGGAAAGCGAAAGCUUUCCCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "position": 4,
+  "states": [
+    {
+      "state": "A",
+      "registered": 0,
+      "structure": "((((((((....))))))))..............................",
+      "mfe": -14.699999809265137,
+      "ensemble": -14.704218864440918
+    },
+    {
+      "state": "G",
+      "registered": 0,
+      "structure": "((((((((....))))))))..............................",
+      "mfe": -14.199999809265137,
+      "ensemble": -14.20537281036377
+    },
+    {
+      "state": "I_native",
+      "registered": 1,
+      "structure": "((((((((....))))))))..............................",
+      "mfe": -12.3100004196167,
+      "ensemble": -12.354145050048828
+    },
+    {
+      "state": "A_wrong_topology",
+      "registered": 1,
+      "structure": "((((((((....))))))))..............................",
+      "mfe": -12.3100004196167,
+      "ensemble": -12.354145050048828
+    }
+  ],
+  "CLI_sequence": "GGGIAAGCGAAAGCUUUCCCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "CLI_stdout": "GGGIAAGCGAAAGCUUUCCCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\n((((((((....)))))))).............................. (-12.31)\n",
+  "CLI_stderr": "",
+  "interpretation": "Native I uses G base topology plus inosine thermodynamic corrections; A baseline retained separately"
+}

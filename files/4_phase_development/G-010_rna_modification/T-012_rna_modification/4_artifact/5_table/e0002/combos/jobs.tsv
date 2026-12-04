@@ -1,0 +1,23 @@
+job	purpose
+66821795	RDS object inspection
+66821828	Enumerate assays and export ISOFORM pseudobulk
+66821850	Reconstruct AS inclusion share and DTU usage from ISOFORM counts
+66821907	Local combinations and sample/group effect quantification
+66821850	Cancelled own quantifier: fixed repeated dict-to-set membership conversion
+66821907	Cancelled own waiting dependent; replaced
+66821942	Optimized AS/DTU quantifier
+66821943	Local combinations after corrected quantification
+66821942	Cancelled own job to eliminate remaining repeated full feature-set construction
+66821943	Replaced waiting dependent
+66822002	Quantifier with cached feature membership throughout
+66822004	Local combinations dependent on complete quantifier
+66822062	Count-treatment sensitivity; failed reading own object-array cache with allow_pickle=False
+66822087	Repaired trusted cache loading; raw/junction sensitivity and PAU unit audit completed
+66822133	Figures, local combinations summaries, same-gene intersection sensitivity
+66822157	Independent numerator checks and actual candidate cell-type/count-treatment contexts
+66822133	Figures completed; JSON serialization of np.float32 failed at final metadata
+66822157	Cancelled own waiting dependency after metadata failure
+66822258	Repaired NumPy scalar serialization; figure/report numerical summaries completed
+66822259	Independent numerator checks, sample count treatments and cell-type contexts completed
+66822276	Actual sample relationship ranking and 10-label PAS quantity interaction tests completed
+66822318	Relation-prioritized sample example plots and candidate matrix linkage

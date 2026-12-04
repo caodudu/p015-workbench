@@ -1,0 +1,11 @@
+transition	I_cross_Alu_arm	N
+U -> C	False	3
+U -> C	True	3
+U -> U	False	3
+U -> U	True	236
+U -> unpaired	False	19
+unpaired -> C	False	4
+unpaired -> C	True	122
+unpaired -> U	False	5
+unpaired -> U	True	6
+unpaired -> unpaired	False	17

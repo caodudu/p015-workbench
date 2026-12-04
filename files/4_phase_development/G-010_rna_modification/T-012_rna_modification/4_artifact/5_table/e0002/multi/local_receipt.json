@@ -1,0 +1,9 @@
+{
+  "node": "node026.pi.sjtu.edu.cn",
+  "inputs": [
+    "e0001/struct/apa_results.tsv.gz",
+    "e0001/struct/dtu_results.tsv.gz"
+  ],
+  "basis": "PAS +/-100nt windows and transcript-defined DTU regions from original candidate tables, deduplicated physical PAS coordinates or tid-region. Means across actual sample labels, >=2 per compared group. Local region observed position opportunity differs by model; all table-values cov>=5.",
+  "new_original_data_reads": false
+}

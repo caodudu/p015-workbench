@@ -1,0 +1,21 @@
+kind	event	comparison	raw_delta	junction_delta	raw_supported	junction_supported	both_supported	raw_min	junction_min	gene_symbol	model
+AS	combo_RI_2901	high-control	-14.80836236933797	-58.33333333333334	True	False	False	21.0	2.0	PPP1R15B	set1_m6A_1
+AS	combo_RI_18677	high-control	-24.710934987551		True	False	False	283.0	0.0	MALAT1	set1_m6A_1
+AS	combo_RI_22707	neg-control	-43.19913251404104		True	False	False	49.0	0.0	ARHGAP5	set1_m6A_1
+AS	combo_RI_24069	neg-control	-51.263628056339336	0.0	True	True	True	619.0	19.0	ZNF280D	set1_m6A_1
+AS	combo_A5_7224	high-neg	-33.30382986527137	-34.90342591067712	True	True	True	20.0	15.0	NACA	set1_m6A_1
+AS	combo_A3_4434	high-neg	-41.85472401025872		True	False	False	25.0	0.0	MRPS16	set1_m6A_1
+AS	combo_RI_9502	high-neg	27.319676162372797		True	False	False	75.0	0.0	APC	set1_m6A_1
+AS	combo_RI_33084	high-neg	22.96757667802264	0.0	True	False	False	23.0	6.0	DDX17	set1_m6A_1
+AS	combo_A5_1565	high-neg	35.3915770609319	20.23809523809524	True	False	False	48.0	5.0	IWS1	set1_m6A_1
+AS	combo_RI_9812	high-neg	43.96225660191077	0.0	True	False	False	82.0	2.0	TAF7	set1_m6A_1
+DTU	ENST00000506997	high-control	-23.337342821463103		True	False	False	81.0	0.0	SRP19	set1_m6A_1
+DTU	ENST00000368888	high-control	-12.559151611157468	-4.31547619047619	True	False	False	44.0	1.0	PIP5K1A	set1_m6A_1
+DTU	ENST00000513001	high-neg	11.474673533662422	-0.0176537410579964	True	True	True	96.0	14.0	ACSL1	set1_m6A_1
+DTU	transcript66988.chr20.nnic	high-neg	17.573171713197286	0.0	True	False	False	31.0	8.0	ATP9A	set1_m6A_1
+DTU	ENST00000266037	high-neg	15.366304239730471	-15.78549201994178	True	True	True	151.0	19.0	DOCK3	set1_m6A_1
+DTU	ENST00000376862	high-neg	14.804869137023877		True	False	False	54.0	0.0	SYNDIG1	set1_m6A_1
+DTU	ENST00000389386	high-neg	15.12774417595706		True	False	False	35.0	0.0	VPS9D1	set1_m6A_1
+DTU	ENST00000587120	high-neg	26.35173321570588	0.0	True	False	False	26.0	1.0	NMT1	set1_m6A_1
+DTU	transcript137234.chr16.nnic	high-neg	26.66430056611686	0.0	True	False	False	20.0	6.0	DEF8	set1_m6A_1
+DTU	ENST00000360538	high-neg	12.853664192949909		True	False	False	22.0	0.0	TOPORS	set1_m6A_1

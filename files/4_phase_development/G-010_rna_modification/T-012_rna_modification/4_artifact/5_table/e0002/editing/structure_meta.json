@@ -1,0 +1,11 @@
+{
+  "node": "node021.pi.sjtu.edu.cn",
+  "seconds": 133.69792199134827,
+  "cases": 24,
+  "states": 165,
+  "RNA_version": "2.8.0",
+  "native_I": "G-topology encoding plus sc_mod_inosine I-specific energy corrections, verified against RNAfold I input",
+  "construction": "Observed site fractions determine binary sample patterns at>=5%,cov>=10,mod>=3; sample/group state requires>=80% of modeled sites observed; group patterns require>=2 observed labels; max20 edited sites ranked by observed maximum fraction. Constructed patterns are not same-molecule observations.",
+  "pair_metric": "expected base pairs between the two annotated Alu arms from partition function; full actual genomic interarm sequence retained",
+  "reference_non_A_excluded": true
+}

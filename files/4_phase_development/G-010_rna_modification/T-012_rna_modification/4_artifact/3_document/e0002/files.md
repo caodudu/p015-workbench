@@ -1,0 +1,197 @@
+# e0002 文件索引
+
+- E202 / report / [m6a.md](../../3_document/e0002/m6a.md): 12,026 bytes
+- E202 / table / receipt / [drach_high_control_top.tsv](../../5_table/e0002/m6a/drach_high_control_top.tsv): 24,517 bytes
+- E202 / table / receipt / [drach_high_neg_top.tsv](../../5_table/e0002/m6a/drach_high_neg_top.tsv): 23,386 bytes
+- E202 / table / receipt / [drach_neg_control_top.tsv](../../5_table/e0002/m6a/drach_neg_control_top.tsv): 24,057 bytes
+- E202 / table / receipt / [drach_pair2.tsv](../../5_table/e0002/m6a/drach_pair2.tsv): 259 bytes
+- E202 / table / receipt / [drach_receipt.json](../../5_table/e0002/m6a/drach_receipt.json): 659 bytes
+- E202 / table / receipt / [figure_notes.json](../../5_table/e0002/m6a/figure_notes.json): 5,588 bytes
+- E202 / table / receipt / [findings.json](../../5_table/e0002/m6a/findings.json): 2,321 bytes
+- E202 / table / receipt / [gene_effects.tsv.gz](../../5_table/e0002/m6a/gene_effects.tsv.gz): 20,899,639 bytes
+- E202 / table / receipt / [gene_equal_samples.tsv](../../5_table/e0002/m6a/gene_equal_samples.tsv): 5,530 bytes
+- E202 / table / receipt / [gene_equal_tests.tsv](../../5_table/e0002/m6a/gene_equal_tests.tsv): 2,329 bytes
+- E202 / table / receipt / [gene_examples.tsv](../../5_table/e0002/m6a/gene_examples.tsv): 1,483 bytes
+- E202 / table / receipt / [genes.tsv](../../5_table/e0002/m6a/genes.tsv): 11,864,236 bytes
+- E202 / table / receipt / [headline.tsv](../../5_table/e0002/m6a/headline.tsv): 411 bytes
+- E202 / table / receipt / [jobs.json](../../5_table/e0002/m6a/jobs.json): 786 bytes
+- E202 / table / receipt / [joint_high_control_top.tsv](../../5_table/e0002/m6a/joint_high_control_top.tsv): 24,270 bytes
+- E202 / table / receipt / [joint_high_neg_top.tsv](../../5_table/e0002/m6a/joint_high_neg_top.tsv): 23,219 bytes
+- E202 / table / receipt / [joint_neg_control_top.tsv](../../5_table/e0002/m6a/joint_neg_control_top.tsv): 24,265 bytes
+- E202 / table / receipt / [joint_pair2.tsv](../../5_table/e0002/m6a/joint_pair2.tsv): 270 bytes
+- E202 / table / receipt / [joint_receipt.json](../../5_table/e0002/m6a/joint_receipt.json): 661 bytes
+- E202 / table / receipt / [matched_effects.tsv](../../5_table/e0002/m6a/matched_effects.tsv): 1,274 bytes
+- E202 / table / receipt / [matched_samples.tsv](../../5_table/e0002/m6a/matched_samples.tsv): 4,017 bytes
+- E202 / table / receipt / [position_effects.tsv](../../5_table/e0002/m6a/position_effects.tsv): 16,555 bytes
+- E202 / table / receipt / [position_samples.tsv](../../5_table/e0002/m6a/position_samples.tsv): 23,480 bytes
+- E202 / table / receipt / [presentation_check.json](../../5_table/e0002/m6a/presentation_check.json): 1,179 bytes
+- E202 / table / receipt / [primary_effects.tsv](../../5_table/e0002/m6a/primary_effects.tsv): 6,139 bytes
+- E202 / table / receipt / [receipt.json](../../5_table/e0002/m6a/receipt.json): 2,131 bytes
+- E202 / table / receipt / [region_readable.tsv](../../5_table/e0002/m6a/region_readable.tsv): 741 bytes
+- E202 / table / receipt / [regional_contribution.tsv](../../5_table/e0002/m6a/regional_contribution.tsv): 3,977 bytes
+- E202 / table / receipt / [sensitivity_readable.tsv](../../5_table/e0002/m6a/sensitivity_readable.tsv): 458 bytes
+- E202 / table / receipt / [slurm_status.txt](../../5_table/e0002/m6a/slurm_status.txt): 1,462 bytes
+- E202 / table / receipt / [strata_effects.tsv](../../5_table/e0002/m6a/strata_effects.tsv): 56,138 bytes
+- E202 / table / receipt / [strata_samples.tsv](../../5_table/e0002/m6a/strata_samples.tsv): 236,248 bytes
+- E202 / table / receipt / [strata_tests.tsv](../../5_table/e0002/m6a/strata_tests.tsv): 188,661 bytes
+- E202 / table / receipt / [summary_check.json](../../5_table/e0002/m6a/summary_check.json): 2,143 bytes
+- E202 / table / receipt / [support_readable.tsv](../../5_table/e0002/m6a/support_readable.tsv): 1,309 bytes
+- E202 / table / receipt / [weighting_comparison.tsv](../../5_table/e0002/m6a/weighting_comparison.tsv): 784 bytes
+- E202 / figure / [local_candidates.png](../../4_figure/e0002/m6a/local_candidates.png): 115,596 bytes
+- E202 / figure / [position_changes.png](../../4_figure/e0002/m6a/position_changes.png): 161,599 bytes
+- E202 / figure / [region_effects.png](../../4_figure/e0002/m6a/region_effects.png): 155,983 bytes
+- E202 / figure / [scope_samples.png](../../4_figure/e0002/m6a/scope_samples.png): 113,402 bytes
+- E202 / figure / [sensitivity_evidence.png](../../4_figure/e0002/m6a/sensitivity_evidence.png): 98,661 bytes
+- E201 / report / [editing.md](../../3_document/e0002/editing.md): 14,188 bytes
+- E201 / table / receipt / [I_partner_summary.tsv](../../5_table/e0002/editing/I_partner_summary.tsv): 230 bytes
+- E201 / table / receipt / [I_partner_transitions.tsv](../../5_table/e0002/editing/I_partner_transitions.tsv): 29,324 bytes
+- E201 / table / receipt / [continuous_draws.tsv](../../5_table/e0002/editing/continuous_draws.tsv): 46,490 bytes
+- E201 / table / receipt / [continuous_eligibility.tsv](../../5_table/e0002/editing/continuous_eligibility.tsv): 1,181 bytes
+- E201 / table / receipt / [continuous_inputs.json](../../5_table/e0002/editing/continuous_inputs.json): 13,785 bytes
+- E201 / table / receipt / [continuous_meta.json](../../5_table/e0002/editing/continuous_meta.json): 559 bytes
+- E201 / table / receipt / [continuous_summary.tsv](../../5_table/e0002/editing/continuous_summary.tsv): 1,124 bytes
+- E201 / table / receipt / [editing_structure_links.tsv](../../5_table/e0002/editing/editing_structure_links.tsv): 824 bytes
+- E201 / table / receipt / [fixed_samples.tsv](../../5_table/e0002/editing/fixed_samples.tsv): 375 bytes
+- E201 / table / receipt / [fold_allI.tsv](../../5_table/e0002/editing/fold_allI.tsv): 4,360 bytes
+- E201 / table / receipt / [fold_results.tsv](../../5_table/e0002/editing/fold_results.tsv): 27,357 bytes
+- E201 / table / receipt / [jobs.tsv](../../5_table/e0002/editing/jobs.tsv): 967 bytes
+- E201 / table / receipt / [manifest.json](../../5_table/e0002/editing/manifest.json): 4,674 bytes
+- E201 / table / receipt / [modeled_sites.tsv.gz](../../5_table/e0002/editing/modeled_sites.tsv.gz): 65,812 bytes
+- E201 / table / receipt / [native_probe.json](../../5_table/e0002/editing/native_probe.json): 1,333 bytes
+- E201 / table / receipt / [pair_results.tsv.gz](../../5_table/e0002/editing/pair_results.tsv.gz): 35,348,568 bytes
+- E201 / table / receipt / [pair_summary.tsv](../../5_table/e0002/editing/pair_summary.tsv): 520 bytes
+- E201 / table / receipt / [pair_top.tsv](../../5_table/e0002/editing/pair_top.tsv): 420,038 bytes
+- E201 / table / receipt / [pairs.tsv](../../5_table/e0002/editing/pairs.tsv): 14,485,683 bytes
+- E201 / table / receipt / [probe.json](../../5_table/e0002/editing/probe.json): 11,211 bytes
+- E201 / table / receipt / [quant_meta.json](../../5_table/e0002/editing/quant_meta.json): 735 bytes
+- E201 / table / receipt / [repeat_samples.tsv](../../5_table/e0002/editing/repeat_samples.tsv): 15,910 bytes
+- E201 / table / receipt / [repeat_tests.tsv](../../5_table/e0002/editing/repeat_tests.tsv): 4,775 bytes
+- E201 / table / receipt / [selected_pairs.tsv](../../5_table/e0002/editing/selected_pairs.tsv): 11,808 bytes
+- E201 / table / receipt / [selected_sites.tsv.gz](../../5_table/e0002/editing/selected_sites.tsv.gz): 54,620 bytes
+- E201 / table / receipt / [site_summary.tsv](../../5_table/e0002/editing/site_summary.tsv): 3,999 bytes
+- E201 / table / receipt / [sites_high_ctl.tsv](../../5_table/e0002/editing/sites_high_ctl.tsv): 61,710 bytes
+- E201 / table / receipt / [sites_high_neg.tsv](../../5_table/e0002/editing/sites_high_neg.tsv): 62,221 bytes
+- E201 / table / receipt / [sites_neg_ctl.tsv](../../5_table/e0002/editing/sites_neg_ctl.tsv): 60,313 bytes
+- E201 / table / receipt / [state_support.tsv](../../5_table/e0002/editing/state_support.tsv): 16,491 bytes
+- E201 / table / receipt / [structure_inputs.json](../../5_table/e0002/editing/structure_inputs.json): 63,559 bytes
+- E201 / table / receipt / [structure_meta.json](../../5_table/e0002/editing/structure_meta.json): 750 bytes
+- E201 / table / receipt / [structures.json](../../5_table/e0002/editing/structures.json): 187,400 bytes
+- E201 / table / receipt / [summary.json](../../5_table/e0002/editing/summary.json): 22,231 bytes
+- E201 / table / receipt / [validation.json](../../5_table/e0002/editing/validation.json): 921 bytes
+- E201 / figure / [e01_burden.png](../../4_figure/e0002/editing/e01_burden.png): 141,077 bytes
+- E201 / figure / [e01_burden.svg](../../4_figure/e0002/editing/e01_burden.svg): 72,812 bytes
+- E201 / figure / [e02_positions.png](../../4_figure/e0002/editing/e02_positions.png): 63,890 bytes
+- E201 / figure / [e02_positions.svg](../../4_figure/e0002/editing/e02_positions.svg): 69,921 bytes
+- E201 / figure / [e03_IR_changes.png](../../4_figure/e0002/editing/e03_IR_changes.png): 65,354 bytes
+- E201 / figure / [e03_IR_changes.svg](../../4_figure/e0002/editing/e03_IR_changes.svg): 81,433 bytes
+- E201 / figure / [e04_native_I.png](../../4_figure/e0002/editing/e04_native_I.png): 182,971 bytes
+- E201 / figure / [e04_native_I.svg](../../4_figure/e0002/editing/e04_native_I.svg): 108,371 bytes
+- E201 / figure / [e05_examples.png](../../4_figure/e0002/editing/e05_examples.png): 326,811 bytes
+- E201 / figure / [e05_examples.svg](../../4_figure/e0002/editing/e05_examples.svg): 130,657 bytes
+- E201 / figure / [s01_edit_fold_links.png](../../4_figure/e0002/editing/s01_edit_fold_links.png): 74,222 bytes
+- E201 / figure / [s01_edit_fold_links.svg](../../4_figure/e0002/editing/s01_edit_fold_links.svg): 69,695 bytes
+- E201 / figure / [s02_structure_arcs.png](../../4_figure/e0002/editing/s02_structure_arcs.png): 1,553,161 bytes
+- E201 / figure / [s02_structure_arcs.svg](../../4_figure/e0002/editing/s02_structure_arcs.svg): 949,933 bytes
+- E201 / figure / [s03_continuous.png](../../4_figure/e0002/editing/s03_continuous.png): 108,234 bytes
+- E201 / figure / [s03_continuous.svg](../../4_figure/e0002/editing/s03_continuous.svg): 74,041 bytes
+- E203 / report / [genes.md](../../3_document/e0002/genes.md): 2,478 bytes
+- E203 / table / receipt / [background_ranks.tsv](../../5_table/e0002/genes/background_ranks.tsv): 417,512 bytes
+- E203 / table / receipt / [background_summary.tsv](../../5_table/e0002/genes/background_summary.tsv): 994 bytes
+- E203 / table / receipt / [bin_effects.tsv.gz](../../5_table/e0002/genes/bin_effects.tsv.gz): 5,087,752 bytes
+- E203 / table / receipt / [candidates.tsv](../../5_table/e0002/genes/candidates.tsv): 1,990 bytes
+- E203 / table / receipt / [check.json](../../5_table/e0002/genes/check.json): 5,739 bytes
+- E203 / table / receipt / [extra_receipt.json](../../5_table/e0002/genes/extra_receipt.json): 439 bytes
+- E203 / table / receipt / [jobs.txt](../../5_table/e0002/genes/jobs.txt): 45 bytes
+- E203 / table / receipt / [mapping.tsv](../../5_table/e0002/genes/mapping.tsv): 43,518 bytes
+- E203 / table / receipt / [receipt.json](../../5_table/e0002/genes/receipt.json): 5,971 bytes
+- E203 / table / receipt / [region_effects.tsv.gz](../../5_table/e0002/genes/region_effects.tsv.gz): 1,324,243 bytes
+- E203 / table / receipt / [sample_rates.tsv.gz](../../5_table/e0002/genes/sample_rates.tsv.gz): 1,468,337 bytes
+- E203 / table / receipt / [sensitivity.tsv](../../5_table/e0002/genes/sensitivity.tsv): 1,546 bytes
+- E203 / table / receipt / [summary.tsv](../../5_table/e0002/genes/summary.tsv): 7,791 bytes
+- E203 / table / receipt / [tardbp_positions.tsv.gz](../../5_table/e0002/genes/tardbp_positions.tsv.gz): 70,656 bytes
+- E203 / table / receipt / [tardbp_structures.tsv](../../5_table/e0002/genes/tardbp_structures.tsv): 3,531 bytes
+- E203 / figure / [background_ranks.png](../../4_figure/e0002/genes/background_ranks.png): 111,125 bytes
+- E203 / figure / [candidate_samples.png](../../4_figure/e0002/genes/candidate_samples.png): 112,852 bytes
+- E203 / figure / [ng_drach.png](../../4_figure/e0002/genes/ng_drach.png): 117,031 bytes
+- E203 / figure / [ng_ino.png](../../4_figure/e0002/genes/ng_ino.png): 97,575 bytes
+- E203 / figure / [ng_joint.png](../../4_figure/e0002/genes/ng_joint.png): 110,117 bytes
+- E203 / figure / [ng_m5c.png](../../4_figure/e0002/genes/ng_m5c.png): 100,031 bytes
+- E203 / figure / [ng_psi.png](../../4_figure/e0002/genes/ng_psi.png): 100,835 bytes
+- E203 / figure / [profile_C9orf72.png](../../4_figure/e0002/genes/profile_C9orf72.png): 537,176 bytes
+- E203 / figure / [profile_FUS.png](../../4_figure/e0002/genes/profile_FUS.png): 484,537 bytes
+- E203 / figure / [profile_TARDBP.png](../../4_figure/e0002/genes/profile_TARDBP.png): 531,234 bytes
+- E203 / figure / [profile_UNC13A.png](../../4_figure/e0002/genes/profile_UNC13A.png): 493,142 bytes
+- E203 / figure / [region_changes.png](../../4_figure/e0002/genes/region_changes.png): 99,682 bytes
+- E203 / figure / [tardbp_positions.png](../../4_figure/e0002/genes/tardbp_positions.png): 179,134 bytes
+- E204 / report / [combos.md](../../3_document/e0002/combos.md): 14,424 bytes
+- E204 / table / receipt / [candidate_celltype.tsv](../../5_table/e0002/combos/candidate_celltype.tsv): 8,023 bytes
+- E204 / table / receipt / [candidate_centered.tsv](../../5_table/e0002/combos/candidate_centered.tsv): 1,811 bytes
+- E204 / table / receipt / [candidate_matrix_values.tsv](../../5_table/e0002/combos/candidate_matrix_values.tsv): 3,284 bytes
+- E204 / table / receipt / [candidate_states.tsv](../../5_table/e0002/combos/candidate_states.tsv): 5,397 bytes
+- E204 / table / receipt / [candidates.tsv](../../5_table/e0002/combos/candidates.tsv): 2,678 bytes
+- E204 / table / receipt / [event_quant.json](../../5_table/e0002/combos/event_quant.json): 1,322 bytes
+- E204 / table / receipt / [feasibility.tsv](../../5_table/e0002/combos/feasibility.tsv): 5,034 bytes
+- E204 / table / receipt / [findings.json](../../5_table/e0002/combos/findings.json): 7,464 bytes
+- E204 / table / receipt / [jobs.tsv](../../5_table/e0002/combos/jobs.tsv): 1,606 bytes
+- E204 / table / receipt / [longread.rds.as_definition.tsv.gz](../../5_table/e0002/combos/longread.rds.as_definition.tsv.gz): 2,395,731 bytes
+- E204 / table / receipt / [longread.rds.dtu_definition.tsv.gz](../../5_table/e0002/combos/longread.rds.dtu_definition.tsv.gz): 60,430 bytes
+- E204 / table / receipt / [longread_count_adjusted.rds.as_definition.tsv.gz](../../5_table/e0002/combos/longread_count_adjusted.rds.as_definition.tsv.gz): 2,380,074 bytes
+- E204 / table / receipt / [longread_count_adjusted.rds.dtu_definition.tsv.gz](../../5_table/e0002/combos/longread_count_adjusted.rds.dtu_definition.tsv.gz): 60,799 bytes
+- E204 / table / receipt / [matrix_sensitivity.tsv.gz](../../5_table/e0002/combos/matrix_sensitivity.tsv.gz): 3,291,176 bytes
+- E204 / table / receipt / [matrix_summary.tsv](../../5_table/e0002/combos/matrix_summary.tsv): 777 bytes
+- E204 / table / receipt / [methods.md](../../5_table/e0002/combos/methods.md): 4,603 bytes
+- E204 / table / receipt / [numerator_checks.tsv](../../5_table/e0002/combos/numerator_checks.tsv): 167 bytes
+- E204 / table / receipt / [pair_definitions.tsv.gz](../../5_table/e0002/combos/pair_definitions.tsv.gz): 5,089,057 bytes
+- E204 / table / receipt / [pairs.tsv.gz](../../5_table/e0002/combos/pairs.tsv.gz): 24,840,393 bytes
+- E204 / table / receipt / [pairs_check.json](../../5_table/e0002/combos/pairs_check.json): 676 bytes
+- E204 / table / receipt / [pas_quantity_interaction_top.tsv](../../5_table/e0002/combos/pas_quantity_interaction_top.tsv): 3,989 bytes
+- E204 / table / receipt / [pas_quantity_interactions.tsv.gz](../../5_table/e0002/combos/pas_quantity_interactions.tsv.gz): 140,041 bytes
+- E204 / table / receipt / [pau_audit.json](../../5_table/e0002/combos/pau_audit.json): 5,390 bytes
+- E204 / table / receipt / [quadrants.tsv](../../5_table/e0002/combos/quadrants.tsv): 24,261 bytes
+- E204 / table / receipt / [radius_sensitivity.tsv.gz](../../5_table/e0002/combos/radius_sensitivity.tsv.gz): 23,551,555 bytes
+- E204 / table / receipt / [radius_summary.tsv](../../5_table/e0002/combos/radius_summary.tsv): 154 bytes
+- E204 / table / receipt / [relation_candidates.tsv](../../5_table/e0002/combos/relation_candidates.tsv): 11,403 bytes
+- E204 / table / receipt / [relation_matrix.tsv](../../5_table/e0002/combos/relation_matrix.tsv): 2,119 bytes
+- E204 / table / receipt / [relation_states.tsv](../../5_table/e0002/combos/relation_states.tsv): 22,735 bytes
+- E204 / table / receipt / [relations.json](../../5_table/e0002/combos/relations.json): 221 bytes
+- E204 / table / receipt / [samegene_sensitivity.tsv.gz](../../5_table/e0002/combos/samegene_sensitivity.tsv.gz): 2,837,782 bytes
+- E204 / table / receipt / [samegene_summary.tsv](../../5_table/e0002/combos/samegene_summary.tsv): 125 bytes
+- E204 / table / receipt / [sample_coherent.tsv](../../5_table/e0002/combos/sample_coherent.tsv): 11,408 bytes
+- E204 / table / receipt / [states.tsv.gz](../../5_table/e0002/combos/states.tsv.gz): 40,961,293 bytes
+- E204 / figure / [c01_support.png](../../4_figure/e0002/combos/c01_support.png): 28,546 bytes
+- E204 / figure / [c02_quadrants.png](../../4_figure/e0002/combos/c02_quadrants.png): 317,089 bytes
+- E204 / figure / [c03_sample_pairs.png](../../4_figure/e0002/combos/c03_sample_pairs.png): 134,353 bytes
+- E204 / figure / [c04_count_sensitivity.png](../../4_figure/e0002/combos/c04_count_sensitivity.png): 277,860 bytes
+- E204 / figure / [c05_radius.png](../../4_figure/e0002/combos/c05_radius.png): 86,197 bytes
+- E204 / figure / [c06_structures.png](../../4_figure/e0002/combos/c06_structures.png): 67,888 bytes
+- E204 / figure / [c07_celltypes.png](../../4_figure/e0002/combos/c07_celltypes.png): 48,589 bytes
+- E204 / figure / [c08_modification_branches.png](../../4_figure/e0002/combos/c08_modification_branches.png): 63,030 bytes
+- E204 / figure / [c09_relation_examples.png](../../4_figure/e0002/combos/c09_relation_examples.png): 131,650 bytes
+- E205 / report / [multi.md](../../3_document/e0002/multi.md): 2,400 bytes
+- E205 / table / receipt / [als_region_combinations.tsv](../../5_table/e0002/multi/als_region_combinations.tsv): 202,198 bytes
+- E205 / table / receipt / [candidates.tsv](../../5_table/e0002/multi/candidates.tsv): 368 bytes
+- E205 / table / receipt / [combinations.tsv](../../5_table/e0002/multi/combinations.tsv): 6,162 bytes
+- E205 / table / receipt / [gene_effects.tsv.gz](../../5_table/e0002/multi/gene_effects.tsv.gz): 9,796,266 bytes
+- E205 / table / receipt / [jobs.txt](../../5_table/e0002/multi/jobs.txt): 18 bytes
+- E205 / table / receipt / [joint_composition.tsv.gz](../../5_table/e0002/multi/joint_composition.tsv.gz): 7,000,080 bytes
+- E205 / table / receipt / [local_candidates.tsv](../../5_table/e0002/multi/local_candidates.tsv): 2,306 bytes
+- E205 / table / receipt / [local_combinations.tsv](../../5_table/e0002/multi/local_combinations.tsv): 10,827 bytes
+- E205 / table / receipt / [local_effects.tsv.gz](../../5_table/e0002/multi/local_effects.tsv.gz): 5,730,870 bytes
+- E205 / table / receipt / [local_receipt.json](../../5_table/e0002/multi/local_receipt.json): 470 bytes
+- E205 / table / receipt / [local_sample_rates.tsv](../../5_table/e0002/multi/local_sample_rates.tsv): 6,826 bytes
+- E205 / table / receipt / [local_sample_support.tsv](../../5_table/e0002/multi/local_sample_support.tsv): 1,046 bytes
+- E205 / table / receipt / [receipt.json](../../5_table/e0002/multi/receipt.json): 689 bytes
+- E205 / table / receipt / [samples_receipt.json](../../5_table/e0002/multi/samples_receipt.json): 348 bytes
+- E205 / table / receipt / [summary.tsv](../../5_table/e0002/multi/summary.tsv): 1,086 bytes
+- E205 / figure / [candidate_samples.png](../../4_figure/e0002/multi/candidate_samples.png): 58,897 bytes
+- E205 / figure / [directions.png](../../4_figure/e0002/multi/directions.png): 69,072 bytes
+- E205 / figure / [local_DTUregion_high-Control.png](../../4_figure/e0002/multi/local_DTUregion_high-Control.png): 106,467 bytes
+- E205 / figure / [local_DTUregion_high-neg.png](../../4_figure/e0002/multi/local_DTUregion_high-neg.png): 110,670 bytes
+- E205 / figure / [local_DTUregion_neg-Control.png](../../4_figure/e0002/multi/local_DTUregion_neg-Control.png): 96,173 bytes
+- E205 / figure / [local_PAS100_high-Control.png](../../4_figure/e0002/multi/local_PAS100_high-Control.png): 132,645 bytes
+- E205 / figure / [local_PAS100_high-neg.png](../../4_figure/e0002/multi/local_PAS100_high-neg.png): 116,610 bytes
+- E205 / figure / [local_PAS100_neg-Control.png](../../4_figure/e0002/multi/local_PAS100_neg-Control.png): 108,256 bytes
+- E205 / figure / [local_candidate_samples.png](../../4_figure/e0002/multi/local_candidate_samples.png): 126,068 bytes
+- E205 / figure / [scatter_high-Control.png](../../4_figure/e0002/multi/scatter_high-Control.png): 241,435 bytes
+- E205 / figure / [scatter_high-neg.png](../../4_figure/e0002/multi/scatter_high-neg.png): 218,746 bytes
+- E205 / figure / [scatter_neg-Control.png](../../4_figure/e0002/multi/scatter_neg-Control.png): 209,389 bytes

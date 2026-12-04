@@ -1,0 +1,27 @@
+{
+  "node": "node124.pi.sjtu.edu.cn",
+  "seconds": 917.8687860965729,
+  "RMSK_rows": 5317291,
+  "Alu_rows": 1181072,
+  "nonoverlap_100_400_Alu": 1133553,
+  "IR_gene_strand_pairs": 135578,
+  "thresholds": [
+    5,
+    10,
+    20
+  ],
+  "pair_min_valid": 50,
+  "pair_min_callable_sites": 3,
+  "pair_definition": "adjacent nonoverlapping opposite repeat-strand Alu copies, arms100-400nt,gap<=500nt,span<=1200nt, both contained in a gene; counted only Alu arms in gene RNA strand",
+  "reference_primary_only": true,
+  "category_priority": [
+    "Alu",
+    "other_SINE",
+    "LINE",
+    "other_repeat",
+    "nonrepeat"
+  ],
+  "fixed_site_N": 3758375,
+  "files_scanned": 398,
+  "source": "existing inosine union NPZ, no original gzip scan"
+}

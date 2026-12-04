@@ -1,0 +1,49 @@
+{
+  "goal": "E2-02",
+  "outputs": "report.md + section.html(E202, five article blocks) + five English figures + complete sample/effect/test/candidate tables",
+  "scientific_jobs": {
+    "annotation": "66821889",
+    "quant": [
+      "66821890_0",
+      "66821890_1"
+    ],
+    "summaries": "66821978",
+    "same_coordinate_and_candidate_test": "66822048",
+    "schema_fixed": "66822243"
+  },
+  "status": "all listed scientific jobs COMPLETED; output render66822255 COMPLETED",
+  "failed_jobs": {
+    "66821793": "schema written then own inspect.py shadowed stdlib inspect",
+    "66821839": "same own filename issue before annotation"
+  },
+  "cancelled_own_pending": "66821883",
+  "scientific_input_scope": "e0001 union NPZ caches, no raw gzip rescan; 30 DRACH chunks, 398 joint chunks; primary chr1-22 X Y M",
+  "comparisons": [
+    "high_control",
+    "neg_control",
+    "high_neg"
+  ],
+  "analysis_units": [
+    "fixed coordinates all10 cov>=5",
+    "cov10/20 finite sensitivity",
+    "candidate support1 and support3+fraction5pct sensitivity",
+    "site-equal, read-position-pooled, gene-equal",
+    "main transcript regions and ten-bin positions",
+    "reference DRACH in/out",
+    "Atlas exact and ALS same-strand peak evidence",
+    "same positions in both models",
+    "candidate actual n and label permutation P"
+  ],
+  "not_done": "RNA half-life, causal mechanism and donor-level inference are not outputs of these materials; donor/technical replicate source table absent",
+  "large_remote_files": [
+    "drach_genes.npz",
+    "joint_genes.npz",
+    "drach_bins.npz",
+    "joint_bins.npz",
+    "annotation/*.npz"
+  ],
+  "jobs_and_repairs": "jobs.json, slurm_status.txt, report.md",
+  "visual_and_link_check": "presentation_check.json",
+  "expression_revision": "Five articles each directly contain axes, point/cell units, colors, actual findings and follow-up stars; figure_notes.json and render.py preserve same content.",
+  "layout_revision": "Existing primary_effects.tsv only, no scientific quantities recalculated; region heatmap independently placed colorbar, short row labels, explicit NA; 66822333 and 66822347."
+}

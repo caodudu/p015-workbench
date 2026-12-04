@@ -1,0 +1,78 @@
+{
+  "headline": [
+    {
+      "模型": "drach",
+      "范围": "All",
+      "固定位置数": 555095,
+      "high−control／pp": "-0.596",
+      "上升≥10pp": 4792,
+      "下降≥10pp": 15826,
+      "标签置换P": "0.0857",
+      "BH q": "0.54"
+    },
+    {
+      "模型": "drach",
+      "范围": "Inside_DRACH",
+      "固定位置数": 547719,
+      "high−control／pp": "-0.602",
+      "上升≥10pp": 4697,
+      "下降≥10pp": 15711,
+      "标签置换P": "0.114",
+      "BH q": "0.54"
+    },
+    {
+      "模型": "drach",
+      "范围": "Outside_DRACH",
+      "固定位置数": 7376,
+      "high−control／pp": "-0.158",
+      "上升≥10pp": 95,
+      "下降≥10pp": 115,
+      "标签置换P": "0.0857",
+      "BH q": "0.54"
+    },
+    {
+      "模型": "joint",
+      "范围": "All",
+      "固定位置数": 7865535,
+      "high−control／pp": "0.075",
+      "上升≥10pp": 38114,
+      "下降≥10pp": 29335,
+      "标签置换P": "0.514",
+      "BH q": "0.743"
+    },
+    {
+      "模型": "joint",
+      "范围": "Inside_DRACH",
+      "固定位置数": 565428,
+      "high−control／pp": "-0.557",
+      "上升≥10pp": 5094,
+      "下降≥10pp": 15723,
+      "标签置换P": "0.114",
+      "BH q": "0.54"
+    },
+    {
+      "模型": "joint",
+      "范围": "Outside_DRACH",
+      "固定位置数": 7300107,
+      "high−control／pp": "0.124",
+      "上升≥10pp": 33020,
+      "下降≥10pp": 13612,
+      "标签置换P": "0.143",
+      "BH q": "0.586"
+    }
+  ],
+  "largest_decline_region": "DRACH下降的最大负向贡献来自CDS＋stop：该区177,694个固定位置，区内平均差-0.8064pp，对全位置均差贡献-0.2582pp。",
+  "position": [
+    "drach／mature_3UTR：bin1均差-1.782pp（8,032基因），bin10均差-0.289pp（9,587基因）。",
+    "drach／terminal_exon：bin1均差-1.219pp（7,901基因），bin10均差-0.397pp（10,469基因）。",
+    "joint／mature_3UTR：bin1均差-0.018pp（10,548基因），bin10均差+0.184pp（12,099基因）。",
+    "joint／terminal_exon：bin1均差+0.020pp（9,692基因），bin10均差+0.163pp（12,349基因）。"
+  ],
+  "figures": [
+    "scope_samples.png",
+    "region_effects.png",
+    "position_changes.png",
+    "sensitivity_evidence.png",
+    "local_candidates.png"
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "quant": {
+    "node": "node124.pi.sjtu.edu.cn",
+    "seconds": 917.8687860965729,
+    "RMSK_rows": 5317291,
+    "Alu_rows": 1181072,
+    "nonoverlap_100_400_Alu": 1133553,
+    "IR_gene_strand_pairs": 135578,
+    "thresholds": [
+      5,
+      10,
+      20
+    ],
+    "pair_min_valid": 50,
+    "pair_min_callable_sites": 3,
+    "pair_definition": "adjacent nonoverlapping opposite repeat-strand Alu copies, arms100-400nt,gap<=500nt,span<=1200nt, both contained in a gene; counted only Alu arms in gene RNA strand",
+    "reference_primary_only": true,
+    "category_priority": [
+      "Alu",
+      "other_SINE",
+      "LINE",
+      "other_repeat",
+      "nonrepeat"
+    ],
+    "fixed_site_N": 3758375,
+    "files_scanned": 398,
+    "source": "existing inosine union NPZ, no original gzip scan"
+  },
+  "pair_summary": [
+    {
+      "threshold": 5,
+      "comparison": "high_ctl",
+      "eligible_N": 1420,
+      "up5": 8,
+      "down5": 23,
+      "up10": 0,
+      "down10": 0,
+      "p05": 62,
+      "q05": 0,
+      "median_delta_pp": -0.27245129092689635
+    },
+    {
+      "threshold": 5,
+      "comparison": "high_neg",
+      "eligible_N": 1318,
+      "up5": 2,
+      "down5": 35,
+      "up10": 0,
+      "down10": 0,
+      "p05": 64,
+      "q05": 0,
+      "median_delta_pp": -0.794490896769664
+    },
+    {
+      "threshold": 5,
+      "comparison": "neg_ctl",
+      "eligible_N": 1754,
+      "up5": 39,
+      "down5": 10,
+      "up10": 0,
+      "down10": 0,
+      "p05": 59,
+      "q05": 0,
+      "median_delta_pp": 0.6162772093504826
+    },
+    {
+      "threshold": 10,
+      "comparison": "high_ctl",
+      "eligible_N": 866,
+      "up5": 2,
+      "down5": 7,
+      "up10": 1,
+      "down10": 2,
+      "p05": 40,
+      "q05": 0,
+      "median_delta_pp": -0.2768077763604264
+    },
+    {
+      "threshold": 10,
+      "comparison": "high_neg",
+      "eligible_N": 812,
+      "up5": 6,
+      "down5": 10,
+      "up10": 0,
+      "down10": 0,
+      "p05": 51,
+      "q05": 0,
+      "median_delta_pp": -0.8086087198830247
+    },
+    {
+      "threshold": 10,
+      "comparison": "neg_ctl",
+      "eligible_N": 1057,
+      "up5": 16,
+      "down5": 5,
+      "up10": 0,
+      "down10": 0,
+      "p05": 32,
+      "q05": 0,
+      "median_delta_pp": 0.5873042167523135
+    },
+    {
+      "threshold": 20,
+      "comparison": "high_ctl",
+      "eligible_N": 483,
+      "up5": 6,
+      "down5": 4,
+      "up10": 1,
+      "down10": 0,
+      "p05": 16,
+      "q05": 0,
+      "median_delta_pp": -0.2235194417837025
+    },
+    {
+      "threshold": 20,
+      "comparison": "high_neg",
+      "eligible_N": 468,
+      "up5": 2,
+      "down5": 6,
+      "up10": 1,
+      "down10": 0,
+      "p05": 21,
+      "q05": 0,
+      "median_delta_pp": -0.7903371200308604
+    },
+    {
+      "threshold": 20,
+      "comparison": "neg_ctl",
+      "eligible_N": 599,
+      "up5": 4,
+      "down5": 4,
+      "up10": 1,
+      "down10": 0,
+      "p05": 21,
+      "q05": 0,
+      "median_delta_pp": 0.5498114524927189
+    }
+  ],
+  "fixed": [
+    {
+      "sample": "CTL1",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.7139323601787401
+    },
+    {
+      "sample": "CTL2",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.8219119796284962
+    },
+    {
+      "sample": "CTL3",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.8348903688916967
+    },
+    {
+      "sample": "CTL4",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.9693159125900472
+    },
+    {
+      "sample": "TDPhigh1",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.773064828103409
+    },
+    {
+      "sample": "TDPhigh2",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.8727815064311547
+    },
+    {
+      "sample": "TDPhigh3",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.7655491744196079
+    },
+    {
+      "sample": "TDPneg1",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.8181248533731005
+    },
+    {
+      "sample": "TDPneg2",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.78681293822284
+    },
+    {
+      "sample": "TDPneg3",
+      "fixed_site_N": 3758375,
+      "mean_editing_pct": 0.9169665515292332
+    }
+  ],
+  "repeat_tests": [
+    {
+      "threshold": 10,
+      "category": "Alu",
+      "comparison": "high_ctl",
+      "target_mean": 2.6562320755920994,
+      "baseline_mean": 2.8768529868816652,
+      "delta_pp": -0.22062091128956585,
+      "p": 0.17142857142857143,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "Alu",
+      "comparison": "neg_ctl",
+      "target_mean": 3.1752543134307953,
+      "baseline_mean": 2.8768529868816652,
+      "delta_pp": 0.2984013265491301,
+      "p": 0.17142857142857143,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "Alu",
+      "comparison": "high_neg",
+      "target_mean": 2.6562320755920994,
+      "baseline_mean": 3.1752543134307953,
+      "delta_pp": -0.5190222378386959,
+      "p": 0.2,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "LINE",
+      "comparison": "high_ctl",
+      "target_mean": 0.7652224677703251,
+      "baseline_mean": 0.8026579688981643,
+      "delta_pp": -0.03743550112783922,
+      "p": 0.8,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "LINE",
+      "comparison": "neg_ctl",
+      "target_mean": 0.7914024225272372,
+      "baseline_mean": 0.8026579688981643,
+      "delta_pp": -0.011255546370927072,
+      "p": 0.9142857142857143,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "LINE",
+      "comparison": "high_neg",
+      "target_mean": 0.7652224677703251,
+      "baseline_mean": 0.7914024225272372,
+      "delta_pp": -0.02617995475691215,
+      "p": 0.6,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "nonrepeat",
+      "comparison": "high_ctl",
+      "target_mean": 0.7803722739078953,
+      "baseline_mean": 0.8368373639228237,
+      "delta_pp": -0.05646509001492839,
+      "p": 0.5714285714285714,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "nonrepeat",
+      "comparison": "neg_ctl",
+      "target_mean": 0.8187743337560235,
+      "baseline_mean": 0.8368373639228237,
+      "delta_pp": -0.01806303016680022,
+      "p": 0.8571428571428571,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "nonrepeat",
+      "comparison": "high_neg",
+      "target_mean": 0.7803722739078953,
+      "baseline_mean": 0.8187743337560235,
+      "delta_pp": -0.03840205984812817,
+      "p": 0.5,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "other_SINE",
+      "comparison": "high_ctl",
+      "target_mean": 0.7716855583715861,
+      "baseline_mean": 0.8460289792664917,
+      "delta_pp": -0.07434342089490553,
+      "p": 0.5714285714285714,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "other_SINE",
+      "comparison": "neg_ctl",
+      "target_mean": 0.8011318596692073,
+      "baseline_mean": 0.8460289792664917,
+      "delta_pp": -0.044897119597284374,
+      "p": 0.8,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "other_SINE",
+      "comparison": "high_neg",
+      "target_mean": 0.7716855583715861,
+      "baseline_mean": 0.8011318596692073,
+      "delta_pp": -0.029446301297621158,
+      "p": 0.5,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "other_repeat",
+      "comparison": "high_ctl",
+      "target_mean": 1.272128273527732,
+      "baseline_mean": 1.2928916739296368,
+      "delta_pp": -0.02076340040190483,
+      "p": 0.8571428571428571,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "other_repeat",
+      "comparison": "neg_ctl",
+      "target_mean": 1.2732256876027546,
+      "baseline_mean": 1.2928916739296368,
+      "delta_pp": -0.019665986326882212,
+      "p": 0.8571428571428571,
+      "q": 0.9795918367346939
+    },
+    {
+      "threshold": 10,
+      "category": "other_repeat",
+      "comparison": "high_neg",
+      "target_mean": 1.272128273527732,
+      "baseline_mean": 1.2732256876027546,
+      "delta_pp": -0.001097414075022618,
+      "p": 1.0,
+      "q": 1.0
+    }
+  ],
+  "structure": {
+    "node": "node021.pi.sjtu.edu.cn",
+    "seconds": 133.69792199134827,
+    "cases": 24,
+    "states": 165,
+    "RNA_version": "2.8.0",
+    "native_I": "G-topology encoding plus sc_mod_inosine I-specific energy corrections, verified against RNAfold I input",
+    "construction": "Observed site fractions determine binary sample patterns at>=5%,cov>=10,mod>=3; sample/group state requires>=80% of modeled sites observed; group patterns require>=2 observed labels; max20 edited sites ranked by observed maximum fraction. Constructed patterns are not same-molecule observations.",
+    "pair_metric": "expected base pairs between the two annotated Alu arms from partition function; full actual genomic interarm sequence retained",
+    "reference_non_A_excluded": true
+  },
+  "all_I": [
+    {
+      "case_id": "IR01",
+      "genes": "MRE11",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 248.8285155392582,
+      "delta_cross_pairs": 2.8194095464029374,
+      "delta_MFE": -1.0700073242186932
+    },
+    {
+      "case_id": "IR02",
+      "genes": "ENSG00000297440",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 229.3065187369524,
+      "delta_cross_pairs": 5.691825383245316,
+      "delta_MFE": -10.179992675781193
+    },
+    {
+      "case_id": "IR03",
+      "genes": "FOXRED2",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 248.96113029993796,
+      "delta_cross_pairs": 2.5238846759148714,
+      "delta_MFE": -4.480010986328125
+    },
+    {
+      "case_id": "IR04",
+      "genes": "ENSG00000299322",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 184.09108458522005,
+      "delta_cross_pairs": 5.583141719403727,
+      "delta_MFE": -1.029998779296875
+    },
+    {
+      "case_id": "IR05",
+      "genes": "ENSG00000283183",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 259.936590504968,
+      "delta_cross_pairs": 2.4835580095876253,
+      "delta_MFE": 5.309967041015625
+    },
+    {
+      "case_id": "IR06",
+      "genes": "ENSG00000290832",
+      "I_N": 12,
+      "cross_arm_expected_pairs": 261.97236924575407,
+      "delta_cross_pairs": -0.46567044255101564,
+      "delta_MFE": 12.010009765625
+    },
+    {
+      "case_id": "IR07",
+      "genes": "PXMP4",
+      "I_N": 6,
+      "cross_arm_expected_pairs": 103.74427971987836,
+      "delta_cross_pairs": 1.1005635368548639,
+      "delta_MFE": -0.930023193359375
+    },
+    {
+      "case_id": "IR08",
+      "genes": "ECHS1",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 261.80420196191204,
+      "delta_cross_pairs": 8.189883240088193,
+      "delta_MFE": -18.800018310546875
+    },
+    {
+      "case_id": "IR09",
+      "genes": "ZNF721;ABCA11P",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 249.39294299796185,
+      "delta_cross_pairs": 2.78079318943216,
+      "delta_MFE": 3.459991455078125
+    },
+    {
+      "case_id": "IR10",
+      "genes": "FRRS1L",
+      "I_N": 19,
+      "cross_arm_expected_pairs": 250.20455064282783,
+      "delta_cross_pairs": -1.0548844920758995,
+      "delta_MFE": 7.339996337890625
+    },
+    {
+      "case_id": "IR11",
+      "genes": "CCDC32",
+      "I_N": 19,
+      "cross_arm_expected_pairs": 249.3332650627821,
+      "delta_cross_pairs": 1.5216875128476772,
+      "delta_MFE": 5.78997802734375
+    },
+    {
+      "case_id": "IR12",
+      "genes": "CCDC66",
+      "I_N": 6,
+      "cross_arm_expected_pairs": 245.77676502234533,
+      "delta_cross_pairs": 0.40034241490340605,
+      "delta_MFE": 2.429992675781193
+    },
+    {
+      "case_id": "IR13",
+      "genes": "LINC00665",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 265.759972180172,
+      "delta_cross_pairs": 1.0049126414468788,
+      "delta_MFE": -0.4000244140625
+    },
+    {
+      "case_id": "IR14",
+      "genes": "TXNDC15",
+      "I_N": 12,
+      "cross_arm_expected_pairs": 109.19845822216918,
+      "delta_cross_pairs": -1.0287264847197832,
+      "delta_MFE": -3.67999267578125
+    },
+    {
+      "case_id": "IR15",
+      "genes": "SARS1",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 252.19345732097128,
+      "delta_cross_pairs": 6.826366218354309,
+      "delta_MFE": -14.34002685546875
+    },
+    {
+      "case_id": "IR16",
+      "genes": "DEAF1",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 204.6039892441621,
+      "delta_cross_pairs": 6.00790111385794,
+      "delta_MFE": -5.0
+    },
+    {
+      "case_id": "IR17",
+      "genes": "LYRM7",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 254.69281918480647,
+      "delta_cross_pairs": 12.493692199360368,
+      "delta_MFE": -37.05001831054682
+    },
+    {
+      "case_id": "IR18",
+      "genes": "GNL3L",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 125.51016367209246,
+      "delta_cross_pairs": 7.273420222109422,
+      "delta_MFE": -15.740020751953125
+    },
+    {
+      "case_id": "IR19",
+      "genes": "CSAD;ENSG00000296428",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 233.30130420532493,
+      "delta_cross_pairs": 27.36432505751108,
+      "delta_MFE": -4.199981689453182
+    },
+    {
+      "case_id": "IR20",
+      "genes": "NAXE",
+      "I_N": 15,
+      "cross_arm_expected_pairs": 121.5796917872812,
+      "delta_cross_pairs": 1.2195279330144473,
+      "delta_MFE": -10.290008544921847
+    },
+    {
+      "case_id": "IR21",
+      "genes": "MFSD11",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 221.7628636366944,
+      "delta_cross_pairs": 0.24616328885696248,
+      "delta_MFE": 8.910003662109375
+    },
+    {
+      "case_id": "IR22",
+      "genes": "CA5B",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 285.2058802560251,
+      "delta_cross_pairs": 5.339254866268504,
+      "delta_MFE": -12.799987792968693
+    },
+    {
+      "case_id": "IR23",
+      "genes": "SNRPD3;ENSG00000286070",
+      "I_N": 20,
+      "cross_arm_expected_pairs": 285.7321822839411,
+      "delta_cross_pairs": -1.5443073331297228,
+      "delta_MFE": 15.91998291015625
+    },
+    {
+      "case_id": "IR24",
+      "genes": "ENSG00000290924",
+      "I_N": 9,
+      "cross_arm_expected_pairs": 253.4000428233836,
+      "delta_cross_pairs": 4.716521503209236,
+      "delta_MFE": -11.889984130859318
+    }
+  ],
+  "all_I_decrease_N": 4,
+  "all_I_increase_N": 20,
+  "all_I_small_N": 0,
+  "group_pattern_matrix": [
+    {
+      "case_id": "IR01",
+      "control_pattern5": 2.8194095464029374,
+      "neg_pattern5": 1.5215686085038556,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR02",
+      "control_pattern5": 5.691825383245316,
+      "neg_pattern5": 5.691825383245316,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR03",
+      "control_pattern5": 2.5238846759148714,
+      "neg_pattern5": 2.5238846759148714,
+      "high_pattern5": 2.5238846759148714
+    },
+    {
+      "case_id": "IR04",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR05",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR06",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR07",
+      "control_pattern5": 1.1005635368548639,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR08",
+      "control_pattern5": 6.898202234198209,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR09",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR10",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR11",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR12",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR13",
+      "control_pattern5": -0.4607022755731691,
+      "neg_pattern5": 1.0049126414468788,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR14",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR15",
+      "control_pattern5": 7.4582019528654655,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR16",
+      "control_pattern5": NaN,
+      "neg_pattern5": 6.00790111385794,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR17",
+      "control_pattern5": 12.493692199360368,
+      "neg_pattern5": 8.63698697220849,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR18",
+      "control_pattern5": 6.224587398804317,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR19",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR20",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR21",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    },
+    {
+      "case_id": "IR22",
+      "control_pattern5": 5.339254866268504,
+      "neg_pattern5": 5.339254866268504,
+      "high_pattern5": 5.339254866268504
+    },
+    {
+      "case_id": "IR23",
+      "control_pattern5": -1.5443073331297228,
+      "neg_pattern5": -1.5443073331297228,
+      "high_pattern5": -1.5443073331297228
+    },
+    {
+      "case_id": "IR24",
+      "control_pattern5": NaN,
+      "neg_pattern5": NaN,
+      "high_pattern5": NaN
+    }
+  ],
+  "examples": [
+    "IR23",
+    "IR19",
+    "IR17"
+  ],
+  "editing_structure_links": [
+    {
+      "case_id": "IR03",
+      "genes": "FOXRED2",
+      "comparison": "high_ctl",
+      "editing_delta_pp": 4.836558618111839,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR22",
+      "genes": "CA5B",
+      "comparison": "high_ctl",
+      "editing_delta_pp": 4.182977027294097,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR23",
+      "genes": "SNRPD3;ENSG00000286070",
+      "comparison": "high_ctl",
+      "editing_delta_pp": 1.966676883552978,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR01",
+      "genes": "MRE11",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": 2.3543472980347517,
+      "cross_pair_delta": -1.2978409378990818,
+      "target_I_N": 18,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR02",
+      "genes": "ENSG00000297440",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": 1.6943558097783704,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR03",
+      "genes": "FOXRED2",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": 1.2362971229975148,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR13",
+      "genes": "LINC00665",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": -2.660837613731532,
+      "cross_pair_delta": 1.4656149170200479,
+      "target_I_N": 20,
+      "baseline_I_N": 17
+    },
+    {
+      "case_id": "IR17",
+      "genes": "LYRM7",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": 5.9293909921576144,
+      "cross_pair_delta": -3.8567052271518776,
+      "target_I_N": 16,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR22",
+      "genes": "CA5B",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": 4.438754413052219,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR23",
+      "genes": "SNRPD3;ENSG00000286070",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": 1.952353193519837,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR03",
+      "genes": "FOXRED2",
+      "comparison": "high_neg",
+      "editing_delta_pp": 3.6002614951143244,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR22",
+      "genes": "CA5B",
+      "comparison": "high_neg",
+      "editing_delta_pp": -0.2557773857581225,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    },
+    {
+      "case_id": "IR23",
+      "genes": "SNRPD3;ENSG00000286070",
+      "comparison": "high_neg",
+      "editing_delta_pp": 0.0143236900331409,
+      "cross_pair_delta": 0.0,
+      "target_I_N": 20,
+      "baseline_I_N": 20
+    }
+  ],
+  "selected_reference_base_counts": {
+    "A": 3180,
+    "G": 554,
+    "U": 181,
+    "C": 145
+  },
+  "model_support": [
+    {
+      "state": "control_pattern10",
+      "sum": 11,
+      "count": 24
+    },
+    {
+      "state": "control_pattern5",
+      "sum": 11,
+      "count": 24
+    },
+    {
+      "state": "high_pattern10",
+      "sum": 3,
+      "count": 24
+    },
+    {
+      "state": "high_pattern5",
+      "sum": 3,
+      "count": 24
+    },
+    {
+      "state": "neg_pattern10",
+      "sum": 8,
+      "count": 24
+    },
+    {
+      "state": "neg_pattern5",
+      "sum": 8,
+      "count": 24
+    },
+    {
+      "state": "sample_CTL1",
+      "sum": 8,
+      "count": 24
+    },
+    {
+      "state": "sample_CTL2",
+      "sum": 9,
+      "count": 24
+    },
+    {
+      "state": "sample_CTL3",
+      "sum": 9,
+      "count": 24
+    },
+    {
+      "state": "sample_CTL4",
+      "sum": 9,
+      "count": 24
+    },
+    {
+      "state": "sample_TDPhigh1",
+      "sum": 1,
+      "count": 24
+    },
+    {
+      "state": "sample_TDPhigh2",
+      "sum": 5,
+      "count": 24
+    },
+    {
+      "state": "sample_TDPhigh3",
+      "sum": 6,
+      "count": 24
+    },
+    {
+      "state": "sample_TDPneg1",
+      "sum": 10,
+      "count": 24
+    },
+    {
+      "state": "sample_TDPneg2",
+      "sum": 12,
+      "count": 24
+    },
+    {
+      "state": "sample_TDPneg3",
+      "sum": 4,
+      "count": 24
+    }
+  ]
+}

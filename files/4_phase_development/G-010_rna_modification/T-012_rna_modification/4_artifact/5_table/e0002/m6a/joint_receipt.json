@@ -1,0 +1,12 @@
+{
+  "node": "node915.pi.sjtu.edu.cn",
+  "tag": "set3_InoA_1",
+  "seconds": 311.4482307434082,
+  "all10_primary": "all 10 labels valid>=threshold at same site; no mod positivity needed for gate=all",
+  "gate_mod1": "any same label cov>=5, mod>=1",
+  "gate_mod3_frac5": "any same label cov>=5, mod>=3, fraction>=5%",
+  "gene_statistics": "same-strand main transcript unique gene span only; ambiguous excluded; fixed all10 cov5 positions",
+  "bins": "all10 cov5, region membership independent of gene assignment; physical sites in shared gene intervals can contribute to each gene; count once within each gene region",
+  "files": 398,
+  "raw_gzip_scanned": false
+}

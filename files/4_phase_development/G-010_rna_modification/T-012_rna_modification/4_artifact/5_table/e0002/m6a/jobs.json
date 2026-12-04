@@ -1,0 +1,20 @@
+{
+  "input_schema": "66821793",
+  "failed_prep": "66821839",
+  "cancelled_dependency": "66821883",
+  "prep": "66821889",
+  "quant": "66821890",
+  "failure": "schema emitted inspect.json then failed, and first prep failed: own inspect.py shadowed Python stdlib inspect; renamed input_schema.py; own pending dependent array cancelled, scientific pipeline restarted successfully.",
+  "summary": "66821978",
+  "render_initial": "66822023",
+  "matched_and_candidate_tests": "66822048",
+  "render_final": "66822158",
+  "render_publish": "66822211",
+  "render_weighting": "66822233",
+  "failed_schema": "66821793",
+  "schema_fixed": "66822243",
+  "render_accounted": "66822244",
+  "render_section": "66822255",
+  "replot_region_layout": "66822333",
+  "replot_region_layout_final": "66822347"
+}

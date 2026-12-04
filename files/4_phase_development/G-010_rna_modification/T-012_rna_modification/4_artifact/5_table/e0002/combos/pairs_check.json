@@ -1,0 +1,23 @@
+{
+  "items": 94304,
+  "AS_candidate_events": 80028,
+  "APA_per_sample_merge_conflicts": 0,
+  "main_rows": 302550,
+  "state_rows": 2086782,
+  "label_direct_mapping": {
+    "Control_1": "CTL1",
+    "Control_2": "CTL2",
+    "TDPhigh_1": "TDPhigh1",
+    "TDPhigh_2": "TDPhigh2",
+    "TDPneg_1": "TDPneg1",
+    "TDPneg_2": "TDPneg2"
+  },
+  "comparison_classification": {
+    "M_threshold_pp": 5,
+    "U_threshold_pp": 10,
+    "PAS_raw": "quantity; not PAU; separate units"
+  },
+  "genes_measured": 8231,
+  "within_group_interaction": "Six labels = two/group; full group-specific slopes have zero residual df, so not fitted for AS/DTU/cDNA PAU",
+  "node": "node178.pi.sjtu.edu.cn"
+}

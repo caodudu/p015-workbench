@@ -1,0 +1,12 @@
+{
+  "node": "node021.pi.sjtu.edu.cn",
+  "source": "existing per-label percentages from e0001 struct APA/DTU results",
+  "selection": [
+    "OLFM3",
+    "MTG2",
+    "EMILIN1",
+    "SURF1"
+  ],
+  "support": "number of observed high labels below control mean for drach, above for psi",
+  "counts": "PAS summary lacks Nmod/Nvalid; no values invented"
+}

@@ -1,0 +1,14 @@
+{
+  "node": "node080.pi.sjtu.edu.cn",
+  "basis": "GENCODE v50 same-strand full gene spans, protein-coding, >=20 pooled valid per measured sample, >=2 samples per compared group, >=100 site-label observations per model; threshold>=5 at site. Whole gene boundaries include introns.",
+  "tests": "Spearman across genes; Fisher marginal co-occurrence; discovery effect thresholds0.5/2/5 pp, not p filtering. Genes overlap in annotation and are not donor replicates.",
+  "joint_shared_denominator_equal": true,
+  "combinations": 54,
+  "figures": [
+    "candidate_samples.png",
+    "scatter_neg-Control.png",
+    "directions.png",
+    "scatter_high-Control.png",
+    "scatter_high-neg.png"
+  ]
+}

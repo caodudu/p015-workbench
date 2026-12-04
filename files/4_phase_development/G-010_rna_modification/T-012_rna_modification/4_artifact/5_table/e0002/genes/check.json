@@ -1,0 +1,294 @@
+{
+  "node": "node021.pi.sjtu.edu.cn",
+  "method": "Independent direct boolean interval selection, no query-mask or cumulative prefix logic",
+  "checks": [
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 0,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 4,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 9,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 10,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 14,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 19,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 5220,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 5224,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 5229,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 5230,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 5234,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 5,
+      "rid": 5239,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 0,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 4,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 9,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 10,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 14,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 19,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 5220,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 5224,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 5229,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 5230,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 5234,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "drach",
+      "coverage": 20,
+      "rid": 5239,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 0,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 4,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 9,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 10,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 14,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 19,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 5220,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 5224,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 5229,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 5230,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 5234,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 5,
+      "rid": 5239,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 0,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 4,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 9,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 10,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 14,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 19,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 5220,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 5224,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 5229,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 5230,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 5234,
+      "all_30_count_fields_equal": true
+    },
+    {
+      "model": "joint",
+      "coverage": 20,
+      "rid": 5239,
+      "all_30_count_fields_equal": true
+    }
+  ]
+}

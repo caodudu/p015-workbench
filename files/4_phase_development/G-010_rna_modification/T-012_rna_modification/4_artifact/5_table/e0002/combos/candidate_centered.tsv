@@ -1,0 +1,18 @@
+pair	model	N	group_centered_r	group_centered_P	full_group_slope_residual_df
+DTU|ENST00000512792|unique	set3_InoA_1	6	-0.7849513013216923	not tested: three paired residual contrasts	0
+DTU|ENST00000512792|unique	set3_InoA_3	6	0.9763275913291021	not tested: three paired residual contrasts	0
+DTU|ENST00000587120|unique	set1_m6A_1	6	0.7964662850367892	not tested: three paired residual contrasts	0
+DTU|ENST00000587120|unique	set2_m5C_2	6	0.6564746727310382	not tested: three paired residual contrasts	0
+DTU|ENST00000587120|unique	set3_InoA_1	6	0.25805368250204885	not tested: three paired residual contrasts	0
+DTU|ENST00000587120|unique	set3_InoA_3	6	0.8383118902882961	not tested: three paired residual contrasts	0
+DTU|ENST00000587120|unique	set4_pseU_4	6	0.4241158808440205	not tested: three paired residual contrasts	0
+combo_A5_6806|81188	set1_m6A_1	6	-0.9842338180598715	not tested: three paired residual contrasts	0
+combo_A5_6806|81188	set2_m5C_2	6	0.9595016660643703	not tested: three paired residual contrasts	0
+combo_A5_6806|81188	set3_InoA_1	6	-0.8935735357107961	not tested: three paired residual contrasts	0
+combo_A5_6806|81188	set3_InoA_3	6	0.6036611369578206	not tested: three paired residual contrasts	0
+combo_A5_6806|81188	set4_pseU_4	6	-0.3659453544324536	not tested: three paired residual contrasts	0
+combo_RI_9812|42051	set1_m6A_1	6	0.14537716091234318	not tested: three paired residual contrasts	0
+combo_RI_9812|42051	set2_m5C_2	6	-0.1691851862896226	not tested: three paired residual contrasts	0
+combo_RI_9812|42051	set3_InoA_1	6	0.23647618717377497	not tested: three paired residual contrasts	0
+combo_RI_9812|42051	set3_InoA_3	6	0.07805166079799532	not tested: three paired residual contrasts	0
+combo_RI_9812|42051	set4_pseU_4	6	0.6569750994201701	not tested: three paired residual contrasts	0

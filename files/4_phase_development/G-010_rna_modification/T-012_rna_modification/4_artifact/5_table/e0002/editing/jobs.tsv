@@ -1,0 +1,16 @@
+job	purpose
+66821790	input/software metadata
+66821830	native I topology and CLI comparison
+66821892	inosine repeat/IR-Alu quantification
+66821892	cancelled own first prep before scientific output: corrected chromosome-boundary shift
+66821905	corrected IR-Alu/background quantification
+66822013	selected IR-Alu native inosine structures; depends on quant
+66822092	figures and sample-unit statistics
+66822210	exact selected region count and native CLI validation
+66822092	summary JSON numpy int serialization failed after all figures/tables written; scientific outputs retained
+66822210	cancelled blocked dependent validation
+66822308	summary serialization fix
+66822309	exact count/CLI validation retry
+66822416	continuous fraction aligned-site finite Bernoulli construction after binary-state saturation observed
+66822446	actual MFE partner transitions at constructed I sites
+66822644	IR effect histogram readability: full observed range and0.5pp bins; unchanged data

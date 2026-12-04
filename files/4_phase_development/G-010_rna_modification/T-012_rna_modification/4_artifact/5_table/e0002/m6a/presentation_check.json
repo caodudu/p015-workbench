@@ -1,0 +1,52 @@
+{
+  "section": [
+    "E202"
+  ],
+  "articles": [
+    "E202a",
+    "E202b",
+    "E202c",
+    "E202d",
+    "E202e"
+  ],
+  "images": [
+    "fig/scope_samples.png",
+    "fig/region_effects.png",
+    "fig/position_changes.png",
+    "fig/sensitivity_evidence.png",
+    "fig/local_candidates.png"
+  ],
+  "links": [
+    "headline.tsv",
+    "strata_samples.tsv",
+    "strata_effects.tsv",
+    "strata_tests.tsv",
+    "regional_contribution.tsv",
+    "gene_effects.tsv.gz",
+    "gene_equal_tests.tsv",
+    "position_effects.tsv",
+    "position_samples.tsv",
+    "gene_examples.tsv",
+    "summary_check.json",
+    "sensitivity_readable.tsv",
+    "support_readable.tsv",
+    "weighting_comparison.tsv",
+    "matched_samples.tsv",
+    "matched_effects.tsv",
+    "drach_high_control_top.tsv",
+    "joint_high_control_top.tsv",
+    "report.md",
+    "jobs.json"
+  ],
+  "missing_files": [],
+  "visual_checked": [
+    "scope_samples.png",
+    "region_effects.png",
+    "position_changes.png",
+    "sensitivity_evidence.png",
+    "local_candidates.png"
+  ],
+  "figure_guides": 5,
+  "guide_items": 25,
+  "revised_plot": "region_effects.png, no overlap of colorbar/data, all values and NA explicit"
+}

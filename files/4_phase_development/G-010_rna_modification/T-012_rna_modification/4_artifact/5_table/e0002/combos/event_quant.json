@@ -1,0 +1,53 @@
+{
+  "node": "node054.pi.sjtu.edu.cn",
+  "job": "66822002",
+  "catalog_N": 332308,
+  "objects": {
+    "longread.rds": {
+      "features": 332308,
+      "exact_catalog_match": 332308,
+      "features_not_in_catalog": 0,
+      "catalog_not_in_features": 0,
+      "total_counts": 37757023.0,
+      "matched_counts": 37757023.0,
+      "AS_complete_feature_events": 80028,
+      "AS_excluded": {},
+      "AS_type": {
+        "SE": 22729,
+        "A5": 11681,
+        "RI": 34791,
+        "A3": 9386,
+        "MX": 1441
+      },
+      "AS_den10_all6": 6543,
+      "AS_den10_any": 71381,
+      "DTU_ids": 6609,
+      "DTU_complete_gene_ids": 6609,
+      "DTU_total10_all6": 2549
+    },
+    "longread_count_adjusted.rds": {
+      "features": 331691,
+      "exact_catalog_match": 331691,
+      "features_not_in_catalog": 0,
+      "catalog_not_in_features": 617,
+      "total_counts": 6543438.0,
+      "matched_counts": 6543438.0,
+      "AS_complete_feature_events": 79502,
+      "AS_excluded": {
+        "incomplete_feature_set": 526
+      },
+      "AS_type": {
+        "SE": 22652,
+        "A5": 11594,
+        "RI": 34486,
+        "A3": 9330,
+        "MX": 1440
+      },
+      "AS_den10_all6": 1463,
+      "AS_den10_any": 51658,
+      "DTU_ids": 6596,
+      "DTU_complete_gene_ids": 6402,
+      "DTU_total10_all6": 429
+    }
+  }
+}

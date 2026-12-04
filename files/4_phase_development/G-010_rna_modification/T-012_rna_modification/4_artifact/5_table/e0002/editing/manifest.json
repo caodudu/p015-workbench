@@ -1,0 +1,160 @@
+{
+  "goal": "E2-01",
+  "core": "10个标签共同覆盖的3,758,375个位置，平均inosine比例为0.714–0.969%；局部IR-Alu编辑有升有降。24个实际序列构造I状态后，跨Alu臂的预期配对数下降4区、上升20区、变化≤0.1对0区。 连续比例模型的6项组对比（3个区域）平均只改变−0.303至+0.340个跨臂配对，整段双链潜能的组差在这个面板里较小。",
+  "mainfigs": [
+    "fig/e01_burden.png",
+    "fig/e02_positions.png",
+    "fig/e03_IR_changes.png",
+    "fig/e04_native_I.png",
+    "fig/e05_examples.png"
+  ],
+  "section": "section.html",
+  "report": "report.md",
+  "continuous_result": [
+    {
+      "case_id": "IR02",
+      "genes": "ENSG00000297440",
+      "comparison": "high_ctl",
+      "editing_delta_pp": "4.545918179964438",
+      "modeled_site_N": "20",
+      "mean_delta_cross_pairs": "-0.06576303380155579",
+      "SD_delta": "0.843930777078276",
+      "min_delta": "-1.9564203519430805",
+      "max_delta": "2.180975869100223",
+      "target_mean_I": "7.21875",
+      "baseline_mean_I": "6.03125",
+      "draws": "32",
+      "MC_SE": "0.14918729383102036"
+    },
+    {
+      "case_id": "IR02",
+      "genes": "ENSG00000297440",
+      "comparison": "high_neg",
+      "editing_delta_pp": "-6.192624752086253",
+      "modeled_site_N": "20",
+      "mean_delta_cross_pairs": "-0.23705115027935086",
+      "SD_delta": "0.925917729303311",
+      "min_delta": "-2.6794185103462667",
+      "max_delta": "1.676167904612413",
+      "target_mean_I": "6.15625",
+      "baseline_mean_I": "7.5625",
+      "draws": "32",
+      "MC_SE": "0.1636806763028053"
+    },
+    {
+      "case_id": "IR02",
+      "genes": "ENSG00000297440",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": "9.393843345380436",
+      "modeled_site_N": "20",
+      "mean_delta_cross_pairs": "0.23871303269464317",
+      "SD_delta": "0.9502316261727328",
+      "min_delta": "-1.7884207530938738",
+      "max_delta": "2.0340931965176594",
+      "target_mean_I": "9.65625",
+      "baseline_mean_I": "7.78125",
+      "draws": "32",
+      "MC_SE": "0.16797880664116493"
+    },
+    {
+      "case_id": "IR03",
+      "genes": "FOXRED2",
+      "comparison": "high_neg",
+      "editing_delta_pp": "-3.810215253276579",
+      "modeled_site_N": "20",
+      "mean_delta_cross_pairs": "0.07769960553089472",
+      "SD_delta": "0.8293898144751158",
+      "min_delta": "-1.815451901792386",
+      "max_delta": "1.3837660959983396",
+      "target_mean_I": "9.53125",
+      "baseline_mean_I": "10.21875",
+      "draws": "32",
+      "MC_SE": "0.14661679051560172"
+    },
+    {
+      "case_id": "IR22",
+      "genes": "CA5B",
+      "comparison": "high_ctl",
+      "editing_delta_pp": "12.680864939967092",
+      "modeled_site_N": "20",
+      "mean_delta_cross_pairs": "-0.30251570598874444",
+      "SD_delta": "0.945694252244862",
+      "min_delta": "-1.869320081548949",
+      "max_delta": "2.195053762289888",
+      "target_mean_I": "14.59375",
+      "baseline_mean_I": "12.34375",
+      "draws": "32",
+      "MC_SE": "0.16717670467287082"
+    },
+    {
+      "case_id": "IR22",
+      "genes": "CA5B",
+      "comparison": "neg_ctl",
+      "editing_delta_pp": "10.624657468302718",
+      "modeled_site_N": "20",
+      "mean_delta_cross_pairs": "0.33968497253997576",
+      "SD_delta": "1.5876124787501764",
+      "min_delta": "-2.6424625945211346",
+      "max_delta": "5.2040937039238315",
+      "target_mean_I": "15.46875",
+      "baseline_mean_I": "13.0",
+      "draws": "32",
+      "MC_SE": "0.2806528874051583"
+    }
+  ],
+  "continuous_figure": "fig/s03_continuous.png",
+  "validation": {
+    "node": "node275.pi.sjtu.edu.cn",
+    "regional_count_cases_checked": [
+      "IR01",
+      "IR02",
+      "IR03",
+      "IR04",
+      "IR05",
+      "IR06",
+      "IR07",
+      "IR08",
+      "IR09",
+      "IR10",
+      "IR11",
+      "IR12",
+      "IR13",
+      "IR14",
+      "IR15",
+      "IR16",
+      "IR17",
+      "IR18",
+      "IR19",
+      "IR20",
+      "IR21",
+      "IR22",
+      "IR23",
+      "IR24"
+    ],
+    "count_checks": 2160,
+    "regional_count_exact_match": true,
+    "real_sequence_CLI_comparisons": [
+      {
+        "case_id": "IR01",
+        "native_MFE": -445.8699951171875,
+        "CLI_MFE": -445.87,
+        "match": true
+      },
+      {
+        "case_id": "IR02",
+        "native_MFE": -400.3800048828125,
+        "CLI_MFE": -400.38,
+        "match": true
+      },
+      {
+        "case_id": "IR03",
+        "native_MFE": -438.4800109863281,
+        "CLI_MFE": -438.48,
+        "match": true
+      }
+    ],
+    "finite_native_energies": true,
+    "nonnegative_bounded_expected_pairs": true
+  },
+  "all_files_mirrored": true
+}

@@ -1,0 +1,53 @@
+{
+  "node": "node275.pi.sjtu.edu.cn",
+  "regional_count_cases_checked": [
+    "IR01",
+    "IR02",
+    "IR03",
+    "IR04",
+    "IR05",
+    "IR06",
+    "IR07",
+    "IR08",
+    "IR09",
+    "IR10",
+    "IR11",
+    "IR12",
+    "IR13",
+    "IR14",
+    "IR15",
+    "IR16",
+    "IR17",
+    "IR18",
+    "IR19",
+    "IR20",
+    "IR21",
+    "IR22",
+    "IR23",
+    "IR24"
+  ],
+  "count_checks": 2160,
+  "regional_count_exact_match": true,
+  "real_sequence_CLI_comparisons": [
+    {
+      "case_id": "IR01",
+      "native_MFE": -445.8699951171875,
+      "CLI_MFE": -445.87,
+      "match": true
+    },
+    {
+      "case_id": "IR02",
+      "native_MFE": -400.3800048828125,
+      "CLI_MFE": -400.38,
+      "match": true
+    },
+    {
+      "case_id": "IR03",
+      "native_MFE": -438.4800109863281,
+      "CLI_MFE": -438.48,
+      "match": true
+    }
+  ],
+  "finite_native_energies": true,
+  "nonnegative_bounded_expected_pairs": true
+}

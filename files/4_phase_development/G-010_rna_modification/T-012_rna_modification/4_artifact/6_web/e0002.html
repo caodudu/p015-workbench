@@ -1,0 +1,942 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>e0002 · RNA修饰与加工组合探索</title><style>figure{overflow:auto;max-width:100%}figure img{cursor:zoom-in}figure.wide img{width:auto;max-width:none;cursor:zoom-out}*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#203641;font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}header{background:#163b4c;color:#fff;padding:34px max(24px,calc((100vw - 1180px)/2))}h1{font-size:34px;line-height:1.3;margin:12px 0}h2{font-size:27px;line-height:1.45}h3{font-size:21px}nav{position:sticky;top:0;background:white;border-bottom:1px solid #ccdbe3;z-index:10;display:flex;gap:20px;padding:12px 24px;flex-wrap:wrap}nav a{font-weight:600;text-decoration:none}a{color:#246e91}main{max-width:1240px;margin:auto;padding:22px}section{background:white;border:1px solid #dce4e8;border-radius:8px;padding:28px;margin:18px 0;scroll-margin-top:100px}article{scroll-margin-top:100px;border-top:1px solid #dbe5ea;padding-top:20px;margin-top:28px}.finding{background:#eaf3f6;border-left:5px solid #3286a1;padding:14px 18px;font-size:19px;font-weight:600}.stars{color:#8a591b;background:#fff6df;padding:9px 13px;border-radius:4px}.note,figcaption{font-size:14px;color:#586e7b}figure{margin:20px 0}img{max-width:100%;height:auto;display:block;margin:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #dbe4e9;vertical-align:top}th{background:#ecf2f5;white-space:nowrap}.scroll{overflow:auto;max-height:650px}details{background:#f5f8fa;border:1px solid #dce6ec;border-radius:4px;padding:10px 14px;margin:14px 0}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 ui-monospace,monospace}code{overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.metric{padding:15px;background:#edf4f7;border-radius:5px}.metric b{display:block;font-size:28px}.pill{display:inline-block;font-size:13px;background:#e7f0f4;border-radius:3px;padding:2px 8px;color:#34596b}.route{padding:16px;background:#f0f4f6;font-family:ui-monospace,monospace;white-space:pre-wrap}footer{padding:30px;color:#657b86}@media(max-width:720px){main{padding:8px}section{padding:16px}.grid{grid-template-columns:1fr}h1{font-size:27px}h2{font-size:23px}nav{gap:10px;font-size:14px}}[hidden] { display: none !important; }
+body > header { padding-top: 18px; padding-bottom: 18px; }
+body > header p { margin: 4px 0; }
+body > header h1 { font-size: 28px; margin: 6px 0; }
+body > nav { display: block; padding: 10px max(16px, calc((100vw - 1180px)/2)); }
+.chapter-tabs, .result-tabs, .inner-tabs { display: flex; flex-wrap: wrap; gap: 7px; }
+.tab-button { font: inherit; font-size: 14px; line-height: 1.45; border: 1px solid #cad9df; border-radius: 5px; background: #f4f8fa; color: #25495b; padding: 8px 12px; cursor: pointer; text-align: left; }
+.tab-button:hover { background: #e3eef3; }
+.tab-button:focus-visible { outline: 3px solid #e5a943; outline-offset: 2px; }
+.tab-button[aria-selected="true"] { background: #1d566f; color: white; border-color: #1d566f; font-weight: 600; }
+.result-tabs { position: sticky; top: var(--chapter-height, 70px); z-index: 8; background: white; border-bottom: 1px solid #dbe5ea; padding: 10px 0 14px; }
+.result-tabs .tab-button { font-size: 13px; }
+.inner-tabs { background: #eef4f6; padding: 10px; border-radius: 6px; margin: 14px 0; }
+main > section { margin-top: 4px; }
+main > section > h2 { margin: 0 0 8px; }
+.result-panels > article { margin-top: 12px; padding-top: 6px; border-top: 0; }
+section, article, [role="tabpanel"], .legacy-anchor { scroll-margin-top: calc(var(--chapter-height, 70px) + 140px); }
+footer { text-align: center; }
+@media (max-width: 720px) {
+  body > header h1 { font-size: 23px; }
+  .tab-button { font-size: 13px; padding: 7px 9px; }
+  .result-tabs { position: static; }
+}
+figure img{max-width:min(900px,100%)!important;max-height:850px;width:auto;height:auto;object-fit:contain}figure.wide img{max-height:none!important;max-width:none!important;width:auto!important}article ul{padding-left:24px}li{margin:7px 0}table{margin:16px 0;display:block;max-width:100%;overflow:auto}header p{max-width:1100px}[hidden]{display:none!important}</style></head><body><header><p>P015 / T012 / e0002 / 2026-12-04</p><h1>RNA修饰变化与局部加工组合</h1><p>五个问题，实际样本与坐标；按按钮切换阅读。</p></header><nav><a href="#overview">本轮结果</a><a href="#E202">m⁶A下降定位</a><a href="#E201">A2I与双链潜能</a><a href="#E203">ALS基因局部变化</a><a href="#E204">AS／APA／DTU组合</a><a href="#E205">多修饰局部共变</a><a href="#files">文件索引</a></nav><main><section id="overview"><h2>e0002 · 五个问题的实际结果</h2>
+<p class="finding">本轮把“修饰变化在哪里”和“哪些局部加工组合改变”推进到实际坐标、样本值与候选对象。</p>
+<ul><li><b>比较身份：</b>Control、neg、high 是横断面 pTDP-43 病理负荷分组</li><li><b>修饰观测：</b>10个directRNA标签，4／3／3；40份bedMethyl衍生五条读数分支</li><li><b>事件观测：</b>6个cDNA样本，各组2个；修饰通过会议确认的样本表连接</li><li><b>单位：</b>mod／valid为修饰率；使用比例另按具体事件定义。20%→15%的变化为−5个百分点（pp）</li><li><b>读法：</b>先看本页结论，再点上方板块。各板块内再点结果按钮；每次显示当前结果</li></ul>
+<article id="key-results"><h3>01 · 已得到的主要结果</h3>
+<ul><li><b>★★★★★ m⁶A下降有明确范围：</b>双模型同一554,871位置，high−Control为−0.596／−0.556 pp；Atlas与ALS峰双支持层下降约−3.03／−2.34 pp</li>
+<li><b>★★★★ 加工组合出现明确方向：</b>DRACH high−Control，3,891条AS组合中，56条修饰降／使用降、11条修饰降／使用升（门槛5／10 pp）；APA、DTU另分别接成3,347／729条组合</li>
+<li><b>★★★★ ALS基因的局部候选：</b>FOXF2 3′UTR −11.40 pp、TIAM2最后外显子−12.06 pp；TARDBP主区域high−Control变化较小</li>
+<li><b>★★★★ A2I结构方向取决于位置：</b>24个真实序列的all-I构造中20区跨臂配对增加、4区减少；按实测比例构造的6项组比较，配对数平均变化−0.303～+0.340对</li>
+<li><b>★★★★ 多修饰共变落到局部：</b>7,514个可比PAS窗口中，m⁶A降／Ψ升、两端均≥2 pp有34个；0.5 pp门槛为664个</li></ul>
+<p><b>星级含义：</b>后续追线的认识价值，依据效应、可解释性、位置与样本支撑；P／q分别报告。</p>
+</article>
+<article id="materials"><h3>02 · 用了哪些实际材料，矩阵怎样连接？</h3>
+<div class="scroll"><table><thead><tr><th>对象</th><th>obs</th><th>var</th><th>数值</th><th>连接键</th></tr></thead><tbody>
+<tr><td>修饰</td><td>10 directRNA标签</td><td>hg38位置／局部区域</td><td>Nmod、Nvalid、mod/valid</td><td>chr＋BED0位置＋链；样本映射</td></tr>
+<tr><td>AS重建</td><td>6 cDNA样本，由细胞计数聚合</td><td>具体include／exclude转录本定义事件</td><td>include计数／(include+exclude计数)，本轮称inclusion share</td><td>兼容GTF的transcript ID、事件坐标与链</td></tr>
+<tr><td>APA-cDNA</td><td>细胞类型×6样本，按实际可测行</td><td>明确PAS</td><td>现有PAU 0–100；原PAS／gene计数分开保存</td><td>PAS坐标、链、gene、样本映射</td></tr>
+<tr><td>DTU重建</td><td>6 cDNA样本</td><td>指定转录本及特异片段</td><td>转录本计数／gene内计数总和</td><td>tid、gene ID、特异区段</td></tr>
+<tr><td>A2I结构</td><td>样本与构造编辑状态</td><td>同RNA链上的反向Alu区段</td><td>编辑计数与比例；真实I参数配对／能量指标</td><td>hg38真实序列、编辑位置、双臂及间隔</td></tr></tbody></table></div>
+<ul><li><b>原始资产：</b>T009-A075 raw IsoQuant对象、A076至少一junction支持对象、A005转录本结构、既有APA表与ALS名单、Atlas及GSE203580峰</li><li><b>新增资产：</b>T009-A083 UCSC hg38 rmsk，快照2022-10-19、本次取得2026-12-04；官方schema逐列使用</li><li><b>环境：</b>T011共享环境与hg38参考；使用已有ViennaRNA真实inosine参数接口</li><li><b>明确缺口：</b>逐位点bed汇总缺少同分子共现；精确供体／技术重复表未定位。统计单位保留文件标签；两个m⁶A模型是同材料调用对照</li></ul>
+</article>
+<article id="execution"><h3>03 · 执行与文件</h3>
+<ul><li>科学读取、计算与英文绘图全部由Slurm计算作业完成；复用既有SSH ControlMaster</li><li>复用e0001整数计数与union NPZ、参考缓存，原始40份bedMethyl只读；本轮没有重扫这40份gzip</li><li>m⁶A入口脚本命名遮蔽、ALS名单字段合并、编辑结构边界与JSON序列化修复均记录在分项执行报告</li><li>新增下载由t009执行并建档；共享软件由t011提供。纪律已写入T012/AGENTS.md</li><li>完整执行报告、所有已产生图表和原值均由“文件索引”提供；可点击下载</li></ul>
+<p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/report.md?v=ae917e42ac9f9103">完整执行报告</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/files.md?v=ae917e42ac9f9103">文件索引</a> · <a href="../2_persist/e0002/code.zip">本轮脚本包</a></p>
+</article></section><section id="E202"><h2>E2-02 · m⁶A下降发生在哪里？</h2><p><b>核心判定：high组的下降集中在经典m⁶A位置；把joint识别的全部A混在一起，反而会看到总体上升。</b></p><p>读图基准：同一组固定坐标，在每个文件内先算mod/valid，再比较4个control、3个neg、3个high。pp是百分点，例如20%到19%为−1pp。</p><div class="finding">drach：固定全部10标签coverage≥5的555,095个位置，high−control均差-0.5957pp；参考DRACH内为-0.6016pp，外为-0.1577pp。 joint：固定全部10标签coverage≥5的7,865,535个位置，high−control均差+0.0754pp；参考DRACH内为-0.5572pp，外为+0.1244pp。</div><p><b>最大下降贡献：</b>DRACH下降的最大负向贡献来自CDS＋stop：该区177,694个固定位置，区内平均差-0.8064pp，对全位置均差贡献-0.2582pp。</p><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>模型</th>
+      <th>范围</th>
+      <th>固定位置数</th>
+      <th>high−control／pp</th>
+      <th>上升≥10pp</th>
+      <th>下降≥10pp</th>
+      <th>标签置换P</th>
+      <th>BH q</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>drach</td>
+      <td>All</td>
+      <td>555095</td>
+      <td>-0.596</td>
+      <td>4792</td>
+      <td>15826</td>
+      <td>0.0857</td>
+      <td>0.54</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>Inside_DRACH</td>
+      <td>547719</td>
+      <td>-0.602</td>
+      <td>4697</td>
+      <td>15711</td>
+      <td>0.114</td>
+      <td>0.54</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>Outside_DRACH</td>
+      <td>7376</td>
+      <td>-0.158</td>
+      <td>95</td>
+      <td>115</td>
+      <td>0.0857</td>
+      <td>0.54</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>All</td>
+      <td>7865535</td>
+      <td>0.075</td>
+      <td>38114</td>
+      <td>29335</td>
+      <td>0.514</td>
+      <td>0.743</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>Inside_DRACH</td>
+      <td>565428</td>
+      <td>-0.557</td>
+      <td>5094</td>
+      <td>15723</td>
+      <td>0.114</td>
+      <td>0.54</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>Outside_DRACH</td>
+      <td>7300107</td>
+      <td>0.124</td>
+      <td>33020</td>
+      <td>13612</td>
+      <td>0.143</td>
+      <td>0.586</td>
+    </tr>
+  </tbody>
+</table><h4>本项实际抓住的六个结果</h4><ul><li><b>★★★★★ 下降主线集中于参考DRACH，joint全A分母改变结论</b>：同为cov≥5，DRACH模型全位置−0.596pp；joint参考DRACH内−0.557pp，参考外+0.124pp；joint全位置+0.075pp。主图1三列把这三个对象直接拆开。</li><li><b>★★★★★ 历史图谱支持层的下降明显集中</b>：DRACH中Atlas＋ALS峰同时支持的65,784位置为−3.029pp；无两种支持的327,174位置为−0.026pp。joint同类双支持87,420位置为−2.342pp。峰支持单独一层的候选数和分母差别见表。</li><li><b>★★★★ 下降同时落在CDS和3′UTR，两个区域贡献最大</b>：CDS对全局均差贡献−0.2582pp，3′UTR贡献−0.2100pp。按每个基因等权后，3′UTR的11,851基因均差-1.123pp，P=0.0286、q=0.343。</li><li><b>★★★★ 3′UTR靠近起点的bin下降更大</b>：DRACH成熟3′UTR bin1为−1.782pp，bin10为−0.289pp；各bin基因集合和N逐项保存。末外显子bin曲线也保留，观察CDS末端到3′端的位置差。</li><li><b>★★★★ 局部上升和下降并存</b>：固定全部10标签cov≥10，STARD13 / TPST1 / KMT5B大下降位置与MAP2K6 / GIN1 / RAPGEF3大上升位置共同展示；这6个位点按真实效应排序产生。</li><li><b>★★★ 覆盖门槛变化保留下降方向，候选资格改变效应幅度</b>：DRACH在cov5／10／20的全位置均差持续为负；候选资格要求任一标签同位点≥3修饰reads且比例≥5%，均差幅度增大。所有control的mod0保持原值。</li></ul><h4>双模型精确共同坐标</h4><p>两模型都在全部10标签cov≥5的同一坐标上比较，位置集合完全相同。</p><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>scope</th>
+      <th>model</th>
+      <th>N</th>
+      <th>comparison</th>
+      <th>delta_pp</th>
+      <th>P</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>All</td>
+      <td>drach</td>
+      <td>554871</td>
+      <td>high_control</td>
+      <td>-0.596</td>
+      <td>0.086</td>
+    </tr>
+    <tr>
+      <td>All</td>
+      <td>joint</td>
+      <td>554871</td>
+      <td>high_control</td>
+      <td>-0.556</td>
+      <td>0.114</td>
+    </tr>
+    <tr>
+      <td>Inside_DRACH</td>
+      <td>drach</td>
+      <td>547499</td>
+      <td>high_control</td>
+      <td>-0.602</td>
+      <td>0.114</td>
+    </tr>
+    <tr>
+      <td>Inside_DRACH</td>
+      <td>joint</td>
+      <td>547499</td>
+      <td>high_control</td>
+      <td>-0.563</td>
+      <td>0.114</td>
+    </tr>
+    <tr>
+      <td>Outside_DRACH</td>
+      <td>drach</td>
+      <td>7372</td>
+      <td>high_control</td>
+      <td>-0.158</td>
+      <td>0.086</td>
+    </tr>
+    <tr>
+      <td>Outside_DRACH</td>
+      <td>joint</td>
+      <td>7372</td>
+      <td>high_control</td>
+      <td>-0.068</td>
+      <td>0.657</td>
+    </tr>
+  </tbody>
+</table><article id="E202a"><h3>1 · 固定位置上，哪些样本和范围发生下降？</h3><ul class="figure-guide"><li><b>面板：</b>上排DRACH模型，下排joint模型；左列是各模型全部共同可测位置，中列是参考DRACH内，右列是参考DRACH外。每个面板独立使用纵轴范围。</li><li><b>横轴／纵轴：</b>横轴10个文件标签；纵轴是该文件在固定位置集合内的平均m⁶A比例（%）。先逐位置算mod/valid，再让每个位置等权。</li><li><b>点与颜色：</b>每点＝一个文件标签；灰色4个control、红色3个high、蓝色3个neg；同色横线＝该组均值。</li><li><b>实际发现：</b>DRACH全555,095位置的high−control为−0.596pp；joint全7,865,535位置为+0.075pp。只看参考DRACH内，两个模型分别为−0.602／−0.557pp。相同554,871坐标上的两模型差值为−0.596／−0.556pp，说明joint的全A范围改变了总体结果。</li><li><b>追线价值：★★★★★：</b>固定可测坐标与候选范围是核心可调条件。</li></ul><figure><img style="max-width:100%;height:auto" src="/p015-workbench/media/6a54052b49cf52a0c3b7f7ca71e1b413d20202004c72058ff72e640d93ab9f4f.png?v=ae917e42ac9f9103" width="1500" height="855"><figcaption>同一位置集合的10标签读数；灰control、红high、蓝neg。每个点是一个文件标签。</figcaption></figure></article><article id="E202b"><h3>2 · 下降落在哪些RNA区域？</h3><ul class="figure-guide"><li><b>横轴／纵轴：</b>横轴三种比较：high−control、neg−control、high−neg；纵轴是5′UTR、CDS＋stop、3′UTR、其他外显子、内含子、所选主转录本范围外、同链主转录本范围重叠。</li><li><b>格子与颜色：</b>每格＝对应区域全部固定位置的平均组间差（pp）；红色上升，蓝色下降，浅色接近0；灰色NA＝该类没有固定位置。数字就是该格差值。</li><li><b>比较单位：</b>先对每个文件汇总，再比较组均值。左右模型分别用自身全部共同可测位置；joint中含大量参考DRACH外位置。</li><li><b>实际发现：</b>DRACH的high−control在CDS为−0.806pp、3′UTR为−0.408pp。结合位置数量，CDS贡献全局差值−0.2582pp，3′UTR贡献−0.2100pp，二者是下降贡献最大的区域。3′UTR基因等权后为−1.123pp（11,851基因；P=0.0286、q=0.343）。</li><li><b>追线价值：★★★★：</b>CDS和3′UTR值得分开追踪；下面的等权／加权表帮助观察深覆盖位置和大基因的影响。</li></ul><figure><img style="max-width:100%;height:auto" src="/p015-workbench/media/19cd851b232eb7085639ab3666e9bda634e36e45b914a22f71058be5ce9ba766.png?v=ae917e42ac9f9103" width="1888" height="768"><figcaption>每格是相同位置集合的组均差；正值上升、负值下降。</figcaption></figure><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>模型</th>
+      <th>区域</th>
+      <th>固定位置N</th>
+      <th>high−control／pp</th>
+      <th>对全位置均差贡献／pp</th>
+      <th>升≥10pp</th>
+      <th>降≥10pp</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>drach</td>
+      <td>CDS＋stop</td>
+      <td>177694</td>
+      <td>-0.806</td>
+      <td>-0.2582</td>
+      <td>599</td>
+      <td>5441</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>3′UTR</td>
+      <td>286017</td>
+      <td>-0.408</td>
+      <td>-0.2100</td>
+      <td>3125</td>
+      <td>6808</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>所选主转录本范围外</td>
+      <td>50950</td>
+      <td>-0.902</td>
+      <td>-0.0828</td>
+      <td>581</td>
+      <td>2273</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>同链主基因范围重叠</td>
+      <td>13979</td>
+      <td>-0.900</td>
+      <td>-0.0227</td>
+      <td>106</td>
+      <td>552</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>5′UTR</td>
+      <td>7320</td>
+      <td>-0.880</td>
+      <td>-0.0116</td>
+      <td>35</td>
+      <td>244</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>主转录本内含子</td>
+      <td>19135</td>
+      <td>-0.301</td>
+      <td>-0.0104</td>
+      <td>346</td>
+      <td>508</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>5′UTR</td>
+      <td>94432</td>
+      <td>0.017</td>
+      <td>0.0002</td>
+      <td>767</td>
+      <td>578</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>同链主基因范围重叠</td>
+      <td>193977</td>
+      <td>0.060</td>
+      <td>0.0015</td>
+      <td>922</td>
+      <td>891</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>CDS＋stop</td>
+      <td>2296368</td>
+      <td>0.007</td>
+      <td>0.0021</td>
+      <td>10450</td>
+      <td>10037</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>主转录本内含子</td>
+      <td>291248</td>
+      <td>0.119</td>
+      <td>0.0044</td>
+      <td>2528</td>
+      <td>1429</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>所选主转录本范围外</td>
+      <td>777633</td>
+      <td>0.088</td>
+      <td>0.0087</td>
+      <td>6275</td>
+      <td>4842</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>3′UTR</td>
+      <td>4211877</td>
+      <td>0.109</td>
+      <td>0.0585</td>
+      <td>17172</td>
+      <td>11558</td>
+    </tr>
+  </tbody>
+</table><h4>位点等权、覆盖加权、基因等权</h4><p>site_mean_pct：每个位置一票；pooled_pct：每次有效read-position判定一票；gene等权：每个基因先算区域比例，再给每个基因一票。</p><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>axis</th>
+      <th>stratum</th>
+      <th>metric</th>
+      <th>N_sites</th>
+      <th>mean_delta_pp</th>
+      <th>p</th>
+      <th>q</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>drach</td>
+      <td>all</td>
+      <td>All</td>
+      <td>site_mean_pct</td>
+      <td>555095</td>
+      <td>-0.596</td>
+      <td>0.086</td>
+      <td>0.540</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>all</td>
+      <td>All</td>
+      <td>pooled_pct</td>
+      <td>555095</td>
+      <td>-0.762</td>
+      <td>0.114</td>
+      <td>0.540</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>region</td>
+      <td>UTR3</td>
+      <td>site_mean_pct</td>
+      <td>286017</td>
+      <td>-0.408</td>
+      <td>0.171</td>
+      <td>0.637</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>region</td>
+      <td>UTR3</td>
+      <td>pooled_pct</td>
+      <td>286017</td>
+      <td>-0.469</td>
+      <td>0.086</td>
+      <td>0.540</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>all</td>
+      <td>All</td>
+      <td>site_mean_pct</td>
+      <td>7865535</td>
+      <td>0.075</td>
+      <td>0.514</td>
+      <td>0.743</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>all</td>
+      <td>All</td>
+      <td>pooled_pct</td>
+      <td>7865535</td>
+      <td>0.093</td>
+      <td>0.343</td>
+      <td>0.695</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>region</td>
+      <td>UTR3</td>
+      <td>site_mean_pct</td>
+      <td>4211877</td>
+      <td>0.109</td>
+      <td>0.200</td>
+      <td>0.637</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>region</td>
+      <td>UTR3</td>
+      <td>pooled_pct</td>
+      <td>4211877</td>
+      <td>0.134</td>
+      <td>0.143</td>
+      <td>0.586</td>
+    </tr>
+  </tbody>
+</table><p>DRACH的3′UTR基因等权均差−1.1227pp（11,851基因），P=0.0286、q=0.343。大基因与深覆盖位置的权重改变，会改变总体效应幅度。</p></article><article id="E202c"><h3>3 · 沿3′UTR和末外显子，变化位置如何分布？</h3><ul class="figure-guide"><li><b>面板：</b>上排成熟3′UTR，下排末端外显子；左列DRACH模型，右列joint模型。</li><li><b>横轴／纵轴：</b>横轴把每条RNA区域按自身长度分成10等份，沿RNA的5′→3′排列；3′UTR的bin1靠近终止密码子一端，bin10靠近3′末端。纵轴是基因等权的组间变化（pp）。</li><li><b>每点与颜色：</b>先在每个基因的bin内汇总mod/valid，再让各基因等权，最后比较文件组均值；一颗点是该bin的组间差。红色high−control，蓝色neg−control，金色high−neg。同一bin内10标签使用固定位置；每bin的基因集合与N见position_effects.tsv。</li><li><b>实际发现：</b>DRACH的3′UTR bin1为−1.782pp，bin10为−0.289pp，下降更集中于3′UTR起始侧；neg−control曲线更靠近0。末外显子前部也呈较大的high组下降。joint全A曲线呈另一方向，延续了图1中候选范围差异。</li><li><b>追线价值：★★★★：</b>位置变化适合与局部调控区域一起观察；不同bin的基因组成和支持量可直接从结果表读取。</li></ul><p>drach／mature_3UTR：bin1均差-1.782pp（8,032基因），bin10均差-0.289pp（9,587基因）。</p><p>drach／terminal_exon：bin1均差-1.219pp（7,901基因），bin10均差-0.397pp（10,469基因）。</p><p>joint／mature_3UTR：bin1均差-0.018pp（10,548基因），bin10均差+0.184pp（12,099基因）。</p><p>joint／terminal_exon：bin1均差+0.020pp（9,692基因），bin10均差+0.163pp（12,349基因）。</p><figure><img style="max-width:100%;height:auto" src="/p015-workbench/media/4e54db2ac6ef1a0252ad885be2b48881578e63c91ecbb2883ab7389e3ecc1f97.png?v=ae917e42ac9f9103" width="1350" height="900"><figcaption>每个bin内先计算每基因的区域比例，再对基因等权汇总；所有样本使用同一固定位置集合。</figcaption></figure></article><article id="E202d"><h3>4 · 门槛与历史支持如何改变观察？</h3><ul class="figure-guide"><li><b>上排横轴／纵轴：</b>横轴要求全部10标签coverage≥5、10、20；纵轴high−control均差（pp）。每点＝该门槛与候选资格下的一次全位置汇总。</li><li><b>上排颜色：</b>灰all＝全部共同可测位置；蓝mod1＝任一同标签至少1条修饰read；橙mod3_frac5＝任一同标签同时有≥3条修饰reads且比例≥5%。候选资格对10标签对称应用，control中的0修饰值保留。</li><li><b>下排横轴／纵轴：</b>横轴四种互斥证据层：Neither＝两类都未命中；Atlas site＝仅命中通用Atlas精确位点；ALS peak＝仅落在ALS同链富集峰；Both＝两者同时满足。纵轴仍是high−control均差；每根柱＝整个证据层的汇总，柱色仅区分类别。</li><li><b>实际发现：</b>DRACH在三个覆盖门槛下都下降，候选资格提高后下降幅度更大。双支持层DRACH从control 31.633%到high 28.604%（−3.029pp，相对下降9.58%）；joint从25.896%到23.554%（−2.342pp，相对下降9.04%）。DRACH无两类支持层仅−0.026pp。</li><li><b>追线价值：★★★★★：</b>历史证据支持的m⁶A位置是下降主线；资格门槛敏感性保留为关键可调参数，完整N和三组原值在就地表中。</li></ul><p>all：全部共同可测位置；mod1：任一同标签支持≥1修饰read；mod3_frac5：任一同标签同时支持≥3修饰reads且修饰比例≥5%。候选资格对10标签对称应用，control中的零值保留。Atlas site列是仅Atlas支持；ALS peak列是仅ALS峰支持；Both是同时支持；Neither是两种均未支持。</p><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>coverage</th>
+      <th>candidate_gate</th>
+      <th>N</th>
+      <th>high_control_pp</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>drach</td>
+      <td>5</td>
+      <td>all</td>
+      <td>555095</td>
+      <td>-0.596</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>10</td>
+      <td>all</td>
+      <td>393671</td>
+      <td>-0.544</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>20</td>
+      <td>all</td>
+      <td>263084</td>
+      <td>-0.493</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>5</td>
+      <td>mod1</td>
+      <td>485009</td>
+      <td>-0.682</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>5</td>
+      <td>mod3_frac5</td>
+      <td>164962</td>
+      <td>-1.898</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>5</td>
+      <td>all</td>
+      <td>7865535</td>
+      <td>0.075</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>10</td>
+      <td>all</td>
+      <td>5600196</td>
+      <td>0.083</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>20</td>
+      <td>all</td>
+      <td>3758375</td>
+      <td>0.093</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>5</td>
+      <td>mod1</td>
+      <td>7256017</td>
+      <td>0.082</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>5</td>
+      <td>mod3_frac5</td>
+      <td>2072532</td>
+      <td>0.181</td>
+    </tr>
+  </tbody>
+</table><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>support</th>
+      <th>N</th>
+      <th>control_pct</th>
+      <th>high_pct</th>
+      <th>neg_pct</th>
+      <th>high_control_pp</th>
+      <th>relative_change_pct</th>
+      <th>P</th>
+      <th>q</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>drach</td>
+      <td>Neither</td>
+      <td>327174</td>
+      <td>2.308</td>
+      <td>2.281</td>
+      <td>2.306</td>
+      <td>-0.026</td>
+      <td>-1.147</td>
+      <td>0.657</td>
+      <td>0.840</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>Atlas_only</td>
+      <td>87620</td>
+      <td>5.769</td>
+      <td>5.621</td>
+      <td>5.836</td>
+      <td>-0.147</td>
+      <td>-2.555</td>
+      <td>0.486</td>
+      <td>0.729</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>ALS_peak_only</td>
+      <td>74517</td>
+      <td>11.993</td>
+      <td>10.520</td>
+      <td>11.743</td>
+      <td>-1.473</td>
+      <td>-12.286</td>
+      <td>0.057</td>
+      <td>0.540</td>
+    </tr>
+    <tr>
+      <td>drach</td>
+      <td>Both</td>
+      <td>65784</td>
+      <td>31.633</td>
+      <td>28.604</td>
+      <td>31.333</td>
+      <td>-3.029</td>
+      <td>-9.576</td>
+      <td>0.086</td>
+      <td>0.540</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>Neither</td>
+      <td>6099460</td>
+      <td>2.276</td>
+      <td>2.399</td>
+      <td>2.210</td>
+      <td>0.123</td>
+      <td>5.422</td>
+      <td>0.114</td>
+      <td>0.540</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>Atlas_only</td>
+      <td>115972</td>
+      <td>5.609</td>
+      <td>5.527</td>
+      <td>5.602</td>
+      <td>-0.082</td>
+      <td>-1.470</td>
+      <td>0.571</td>
+      <td>0.782</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>ALS_peak_only</td>
+      <td>1562683</td>
+      <td>3.436</td>
+      <td>3.471</td>
+      <td>3.369</td>
+      <td>0.035</td>
+      <td>1.021</td>
+      <td>0.771</td>
+      <td>0.926</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>Both</td>
+      <td>87420</td>
+      <td>25.896</td>
+      <td>23.554</td>
+      <td>25.644</td>
+      <td>-2.342</td>
+      <td>-9.045</td>
+      <td>0.086</td>
+      <td>0.540</td>
+    </tr>
+  </tbody>
+</table><figure><img style="max-width:100%;height:auto" src="/p015-workbench/media/6385a9a40cce6b263cf4b9ac8d78f4b9f63ee455dd55e6b2f3a42c33eb301a5d.png?v=ae917e42ac9f9103" width="1350" height="900"><figcaption>上：coverage和候选资格敏感性。下：两个不同技术精度的历史证据层。</figcaption></figure></article><article id="E202e"><h3>5 · 哪些真实位置出现大幅上升或下降？</h3><ul class="figure-guide"><li><b>横轴／纵轴：</b>横轴10个文件标签，纵轴该基因组单个位点的m⁶A比例（%）；标题列出基因、chr:1-based坐标与链、区域，以及high−control差值。</li><li><b>点与颜色：</b>每点＝一个标签在同一位点的mod/valid；灰control、红high、蓝neg。所有展示位点在全部10标签coverage≥10。</li><li><b>选择方式：</b>从实际位点效应排序中分别取3个最大下降和3个最大上升，展示两个方向；下面表格则是≥3固定位置的gene-region对象，两者分析单位不同。</li><li><b>实际发现：</b>STARD13、TPST1、KMT5B展示位点的high−control分别约−37.7、−37.5、−37.1pp；MAP2K6、GIN1、RAPGEF3分别约+31.4、+30.9、+29.0pp。全局下降同时伴随局部强上升。</li><li><b>追线价值：★★★★：</b>候选表提供全部10标签的mod、coverage、比例与探索性标签置换P，便于逐位点继续讨论。</li></ul><figure><img style="max-width:100%;height:auto" src="/p015-workbench/media/f4d62589629df5efc03741f8c9519899447247df954537b779795e7213ec2816.png?v=ae917e42ac9f9103" width="1500" height="900"><figcaption>各模型候选表保留坐标、区域、参考motif、外部支持以及10标签mod/cov；图中位置来自DRACH大效应两方向。</figcaption></figure><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>gene_name</th>
+      <th>region</th>
+      <th>N_fixed_sites</th>
+      <th>ctl_pct</th>
+      <th>high_pct</th>
+      <th>neg_pct</th>
+      <th>delta_pp</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TMEM129</td>
+      <td>UTR5</td>
+      <td>4</td>
+      <td>52.259</td>
+      <td>30.799</td>
+      <td>47.071</td>
+      <td>-21.460</td>
+    </tr>
+    <tr>
+      <td>SLC10A3</td>
+      <td>CDS_stop</td>
+      <td>3</td>
+      <td>46.049</td>
+      <td>25.881</td>
+      <td>40.945</td>
+      <td>-20.168</td>
+    </tr>
+    <tr>
+      <td>TMEM165</td>
+      <td>UTR5</td>
+      <td>3</td>
+      <td>39.106</td>
+      <td>19.099</td>
+      <td>28.309</td>
+      <td>-20.006</td>
+    </tr>
+    <tr>
+      <td>CD83</td>
+      <td>CDS_stop</td>
+      <td>3</td>
+      <td>67.439</td>
+      <td>49.104</td>
+      <td>64.425</td>
+      <td>-18.335</td>
+    </tr>
+    <tr>
+      <td>GNA14</td>
+      <td>CDS_stop</td>
+      <td>3</td>
+      <td>39.327</td>
+      <td>22.064</td>
+      <td>38.540</td>
+      <td>-17.263</td>
+    </tr>
+    <tr>
+      <td>OXLD1</td>
+      <td>UTR3</td>
+      <td>3</td>
+      <td>74.077</td>
+      <td>56.873</td>
+      <td>68.054</td>
+      <td>-17.204</td>
+    </tr>
+    <tr>
+      <td>TAFA5</td>
+      <td>Intron</td>
+      <td>11</td>
+      <td>39.051</td>
+      <td>22.077</td>
+      <td>35.716</td>
+      <td>-16.974</td>
+    </tr>
+    <tr>
+      <td>UBE2D3</td>
+      <td>Intron</td>
+      <td>4</td>
+      <td>25.550</td>
+      <td>8.719</td>
+      <td>24.413</td>
+      <td>-16.830</td>
+    </tr>
+    <tr>
+      <td>PIKFYVE</td>
+      <td>CDS_stop</td>
+      <td>4</td>
+      <td>19.651</td>
+      <td>27.799</td>
+      <td>30.265</td>
+      <td>8.148</td>
+    </tr>
+    <tr>
+      <td>PRRX2</td>
+      <td>UTR3</td>
+      <td>3</td>
+      <td>47.661</td>
+      <td>56.829</td>
+      <td>59.813</td>
+      <td>9.168</td>
+    </tr>
+    <tr>
+      <td>MS4A6A</td>
+      <td>UTR3</td>
+      <td>6</td>
+      <td>39.212</td>
+      <td>48.650</td>
+      <td>45.942</td>
+      <td>9.438</td>
+    </tr>
+    <tr>
+      <td>NINL</td>
+      <td>UTR3</td>
+      <td>4</td>
+      <td>47.933</td>
+      <td>57.636</td>
+      <td>53.626</td>
+      <td>9.703</td>
+    </tr>
+    <tr>
+      <td>ANO1</td>
+      <td>UTR3</td>
+      <td>4</td>
+      <td>5.856</td>
+      <td>16.039</td>
+      <td>6.476</td>
+      <td>10.183</td>
+    </tr>
+    <tr>
+      <td>SGK1</td>
+      <td>Intron</td>
+      <td>7</td>
+      <td>13.368</td>
+      <td>24.064</td>
+      <td>14.597</td>
+      <td>10.696</td>
+    </tr>
+    <tr>
+      <td>CCDC97</td>
+      <td>CDS_stop</td>
+      <td>3</td>
+      <td>37.566</td>
+      <td>49.043</td>
+      <td>44.744</td>
+      <td>11.477</td>
+    </tr>
+    <tr>
+      <td>CA5A</td>
+      <td>UTR3</td>
+      <td>4</td>
+      <td>27.247</td>
+      <td>39.359</td>
+      <td>31.888</td>
+      <td>12.112</td>
+    </tr>
+  </tbody>
+</table></article><details><summary>方法、统计与完整结果表</summary><p>主分析固定同一坐标在全部10标签达到coverage门槛，主门槛5，另列10／20。mod=0保留，缺测位置不填零。主结果gate=all包含全部共同可测位置；mod≥1与同标签mod≥3且比例≥5%是候选资格敏感性对照。两个模型分别采用自身的固定集合；同参考DRACH范围对照另表保存。区域使用GENCODEv50、复用e0001选出的19,750条蛋白编码主转录本（MANE优先），按同链主基因范围唯一归属，CDS含stop；重叠基因范围为Ambiguous。区域互斥，贡献=N区域×区域平均差／全位置N，精确相加为全位置均差。Outside_selected_main包括其他转录本／其他基因类型等当前主结构之外坐标。逐gene区域分析要求至少3个固定位置；位置bin分析要求至少1个固定位置并按基因等权，10bin覆盖完整区域长度。</p><p>P值以样本标签为置换单位，双侧统计量为组均值差绝对值；4vs3穷举35种，3vs3穷举20种标签分配。主门槛／全部位置的分层检验与其他门槛敏感性各为独立BH族，gene等权和位置bin各为独立族。报告标签层推断，供体／技术重复的确切对应仍缺来源表。位点数、基因数和reads数是支持量，未代替样本数。两模型来自同批材料，视为调用一致性。</p><p>RNA寿命和加工变化是后续解释方向；本项计算的是m⁶A分类比例及其区域／分组差。数据没有RNA半衰期测量。图谱支持分别为m6AAtlas精确位点与GSE203580同链运动皮层C9-ALS富集区域，ALS峰内A是区域证据支持位置。</p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/headline.tsv?v=ae917e42ac9f9103">headline.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/strata_samples.tsv?v=ae917e42ac9f9103">strata_samples.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/strata_effects.tsv?v=ae917e42ac9f9103">strata_effects.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/strata_tests.tsv?v=ae917e42ac9f9103">strata_tests.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/regional_contribution.tsv?v=ae917e42ac9f9103">regional_contribution.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/gene_effects.tsv.gz?v=ae917e42ac9f9103">gene_effects.tsv.gz</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/gene_equal_tests.tsv?v=ae917e42ac9f9103">gene_equal_tests.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/position_effects.tsv?v=ae917e42ac9f9103">position_effects.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/position_samples.tsv?v=ae917e42ac9f9103">position_samples.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/gene_examples.tsv?v=ae917e42ac9f9103">gene_examples.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/summary_check.json?v=ae917e42ac9f9103">summary_check.json</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/sensitivity_readable.tsv?v=ae917e42ac9f9103">sensitivity_readable.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/support_readable.tsv?v=ae917e42ac9f9103">support_readable.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/weighting_comparison.tsv?v=ae917e42ac9f9103">weighting_comparison.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/matched_samples.tsv?v=ae917e42ac9f9103">matched_samples.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/matched_effects.tsv?v=ae917e42ac9f9103">matched_effects.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/drach_high_control_top.tsv?v=ae917e42ac9f9103">drach_high_control_top.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/joint_high_control_top.tsv?v=ae917e42ac9f9103">joint_high_control_top.tsv</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/m6a.md?v=ae917e42ac9f9103">report.md</a></p><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/jobs.json?v=ae917e42ac9f9103">jobs.json</a></p><h4>实际执行与修正</h4><p>输入检查66821793写出schema后最终失败；首轮prep66821839也因自有inspect.py遮蔽标准库失败，改名后66821889完成；自己的未运行依赖66821883已取消。全量量化66821890数组、汇总绘图66821978、首版报告66822023、共同坐标与候选统计66822048。科学任务均在Slurm计算节点完成，原件只读，未重扫原始gz。最终报告更新作业见jobs.json。</p></details><p class="stars">追线价值：★★★★ · 精确定位下降的区域和样本来源，保留上升线索与候选资格敏感性。</p></section><section id="E201"><h2>E2-01｜A2I编辑与双链潜能</h2><p class="core"><strong>10个标签共同覆盖的3,758,375个位置，平均inosine比例为0.714–0.969%；局部IR-Alu编辑有升有降。24个实际序列构造I状态后，跨Alu臂的预期配对数下降4区、上升20区、变化≤0.1对0区。 连续比例模型的6项组对比（3个区域）平均只改变−0.303至+0.340个跨臂配对，整段双链潜能的组差在这个面板里较小。</strong></p>
+<ul><li><strong>读数对象：</strong>joint模型的inosine分支；mod/valid是一个位置被判为inosine的比例。测量范围是已有bed/union缓存中可判读的A候选位置，背景包含mod=0。</li><li><strong>比较单位：</strong>10个原始标签：Control4、High3、Neg3；high/neg对应横断面pTDP-43病理负荷。供体/技术重复关系缺少完整映射，本报告采用标签重复。</li><li><strong>结构对象：</strong>同一gene跨度内相邻、反向、互不重叠的两段Alu及真实中间序列；对应潜在pre-RNA/基因组连续片段。成熟转录本是否同时保留两臂，需要转录本/逐分子支持。</li><li><strong>状态身份：</strong>真实观测：每个位点在每个标签的mod、valid和比例。计算构造：把满足比例门槛的若干A同时设为I；bed逐位点汇总缺少这些I是否同分子共现的信息。</li></ul>
+<article id="E201-1"><h3>先看全局：同一批位置上的编辑比例接近</h3><p><strong>怎么读：</strong>左图：横轴是10个标签，纵轴是固定共同位置的平均编辑比例；所有标签用完全相同的位置，每标签cov≥20。右图：横轴是5种重复背景，纵轴为cov10位置平均编辑比例；每个位置等权、每个标签先独立计算，线为组均值，误差条为标签SD。</p><img src="/p015-workbench/media/f5be639dd0c377e314114220757d793ef604920fd71f3248b82bf2308f8c1a92.png?v=ae917e42ac9f9103" alt="先看全局：同一批位置上的编辑比例接近" style="max-width:100%;max-height:760px;object-fit:contain" width="1728" height="755"><p><strong>结果：</strong>预期：真有强烈全局位移时，一组标签应整体离开其他组。实际：共同位置各标签在0.714–0.969%，三组区间重叠；Alu及局部区域适合继续定位差异。</p><p><strong>追线价值：</strong>★★★☆☆：提供全局参照，后续主线聚焦具体区域。</p>
+</article>
+<article id="E201-2"><h3>位置变化：把升高、降低分开看</h3><p><strong>怎么读：</strong>每幅是一项组比较。纵轴5种重复背景；横轴为位置数量，红色向右=目标组上升≥5pp，蓝色向左=下降≥5pp。计数背景是本项目每组≥2标签cov10的位置；类别机会数见site_summary.tsv。</p><img src="/p015-workbench/media/8edc6111a5ce7aa75595ae451b15416f08632414305ac677dee50582338dda26.png?v=ae917e42ac9f9103" alt="位置变化：把升高、降低分开看" style="max-width:100%;max-height:760px;object-fit:contain" width="2191" height="673"><p><strong>结果：</strong>cov10同位点比较的Alu：High−Control平均+0.015pp（上升≥5pp 10,140位／下降8,144位）；Neg−Control +0.315pp（18,076／8,466）；High−Neg −0.299pp（6,961／12,416）。图1右使用每标签自身可测集合；本图在同一位置比较两组。</p><p><strong>追线价值：</strong>★★★★☆：把编辑变化定位到具体序列背景，保留双方向候选。</p>
+</article>
+<article id="E201-3"><h3>局部双链来源：IR-Alu的编辑变化</h3><p><strong>怎么读：</strong>横轴是区域比例的组间差（pp）；纵轴是相应IR-Alu区域数，使用symlog显示稀少大效应和中心大量小效应。每个标签先将两臂mod/valid汇总，再计算组差；0为两组平均相同。</p><img src="/p015-workbench/media/d48dca8a15255703d3dfd7ea88d5c8dc66405d691d740be5ee8168dac144f165.png?v=ae917e42ac9f9103" alt="局部双链来源：IR-Alu的编辑变化" style="max-width:100%;max-height:760px;object-fit:contain" width="2190" height="673"><p><strong>结果：</strong>预期：找到全局均值掩盖的区域改变。下表给所有可比区域、5pp/10pp双向数量及P/q；候选按效应入场。</p><p><strong>追线价值：</strong>★★★★☆：候选与位置、链、Alu两臂和每标签支持量已经连接。</p>
+<table><thead><tr><th>比较</th><th>可比IR-Alu区</th><th>上升≥5pp</th><th>下降≥5pp</th><th>上升≥10pp</th><th>下降≥10pp</th><th>P&lt;0.05</th><th>q&lt;0.05</th><th>中位差pp</th></tr></thead><tbody><tr><td>high_ctl</td><td>866</td><td>2</td><td>7</td><td>1</td><td>2</td><td>40</td><td>0</td><td>-0.277</td></tr><tr><td>high_neg</td><td>812</td><td>6</td><td>10</td><td>0</td><td>0</td><td>51</td><td>0</td><td>-0.809</td></tr><tr><td>neg_ctl</td><td>1057</td><td>16</td><td>5</td><td>0</td><td>0</td><td>32</td><td>0</td><td>0.587</td></tr></tbody></table>
+</article>
+<article id="E201-4"><h3>把真实A改成真实I：结构方向由位置决定</h3><p><strong>怎么读：</strong>左图：24个实际序列的all-supported-I状态相对全A参考，横轴为预期跨Alu臂配对数变化；负值=两臂连接减弱，正值=增强。右图：三组的5%构造pattern相对参考；白格=模型位置/两臂覆盖不足。</p><img src="/p015-workbench/media/d2a7f890221a8a52de4e1a387ca3810b716c4623f080f0dacea8d398944ed6fd.png?v=ae917e42ac9f9103" alt="把真实A改成真实I：结构方向由位置决定" style="max-width:100%;max-height:760px;object-fit:contain" width="2186" height="835"><p><strong>结果：</strong>实际：10个标签共同覆盖的3,758,375个位置，平均inosine比例为0.714–0.969%；局部IR-Alu编辑有升有降。24个实际序列构造I状态后，跨Alu臂的预期配对数下降4区、上升20区、变化≤0.1对0区。 该计数描述选定面板及构造状态，未把24区外推成全转录组比例。</p><p><strong>追线价值：</strong>★★★★☆：真实I热力学计算已跑通，全部方向均保留可检索原值。</p>
+</article>
+<article id="E201-5"><h3>具体区域：先看编辑原值，再看配对数</h3><p><strong>怎么读：</strong>每行一个区域。左图：横轴沿RNA方向的nt坐标，纵轴为模型位置的组平均编辑比例；阴影是两段Alu臂。右图：同一个实际序列在参考、all-I、各组5%pattern下的预期跨臂配对数。缺失的组柱对应支持不足。</p><img src="/p015-workbench/media/deb59c22a7365e160dc10d93655ca7bb16fbed3f19d5cb256fa4fd6900c2a3b4.png?v=ae917e42ac9f9103" alt="具体区域：先看编辑原值，再看配对数" style="max-width:100%;max-height:760px;object-fit:contain" width="2191" height="1615"><p><strong>结果：</strong>实例按结构减弱最大、增强最大、组pattern跨度最大选择；选择规则和区域坐标保存在selected_pairs.tsv。补充弧线图直接展示参考/I状态的MFE配对。</p><p><strong>追线价值：</strong>★★★★☆：将读数变化和具体结构改造放在同一RNA对象上。</p>
+</article>
+<article id="E201-6"><h3>连续编辑比例：保留差异，避免5%二值饱和</h3><p>5%二值pattern出现饱和：多组都把前20个高编辑位置设成I，编辑比例差被压成相同结构输入。因此补做连续比例构造：在每项比较的共同可测A位置上，按实际组均值作为独立Bernoulli概率，每组32次，同一随机数配对两组；每项比较取2个共同位点差最大的候选，共6项对比、3个实际区域。</p><img src="/p015-workbench/media/d5ef5c28ccc18cb661846ff49708b9b9f372f8af117d8c190394723da919ae06.png?v=ae917e42ac9f9103" alt="Continuous editing fraction and cross-arm pairing" style="max-width:100%;max-height:700px;object-fit:contain" width="2024" height="665"><p><strong>怎么读：</strong>左：前20个共同模型位置的组平均编辑比例差；右：相同对象32次构造的平均跨臂配对数差，误差条为构造状态SD。</p><p><strong>结果：</strong>实际结果：共同位点平均编辑差为−6.193至+12.681pp，平均跨臂配对数差为−0.303至+0.340对；构造状态SD为0.829–1.588对。此面板的组间编辑比例变化，对整段Alu双臂预期配对总数的改变量较小。SD描述构造状态分散；MC积分SE描述32次模拟的计算精度。分子内编辑位点按独立方式组合是本次模型假设。</p><p><strong>追线价值：</strong>★★★☆☆：编辑比例改变与整段双链配对总数改变分别量化。</p><table><thead><tr><th>区域</th><th>gene</th><th>比较</th><th>共同位点编辑差pp</th><th>平均配对数差</th><th>构造状态SD</th><th>MC积分SE</th></tr></thead><tbody><tr><td>IR02</td><td>ENSG00000297440</td><td>high_ctl</td><td>4.546</td><td>-0.066</td><td>0.844</td><td>0.149</td></tr><tr><td>IR02</td><td>ENSG00000297440</td><td>high_neg</td><td>-6.193</td><td>-0.237</td><td>0.926</td><td>0.164</td></tr><tr><td>IR02</td><td>ENSG00000297440</td><td>neg_ctl</td><td>9.394</td><td>0.239</td><td>0.950</td><td>0.168</td></tr><tr><td>IR03</td><td>FOXRED2</td><td>high_neg</td><td>-3.810</td><td>0.078</td><td>0.829</td><td>0.147</td></tr><tr><td>IR22</td><td>CA5B</td><td>high_ctl</td><td>12.681</td><td>-0.303</td><td>0.946</td><td>0.167</td></tr><tr><td>IR22</td><td>CA5B</td><td>neg_ctl</td><td>10.625</td><td>0.340</td><td>1.588</td><td>0.281</td></tr></tbody></table><p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/continuous_draws.tsv?v=ae917e42ac9f9103">每次构造原值及I位置</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/continuous_inputs.json?v=ae917e42ac9f9103">真实序列、组概率与选择依据</a></p></article><details><summary>编辑差—结构差直接连接</summary><img src="/p015-workbench/media/59e0388599d72bfd8be691f5ba4a4eeecfd7d9514a50530e44112f775bca50fe.png?v=ae917e42ac9f9103" style="max-width:100%" width="2189" height="663"><p>横轴：实际区域组间编辑差；纵轴：同区域两组5%构造pattern的跨臂配对数差。点为有限区域面板的一项组比较。</p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/editing_structure_links.tsv?v=ae917e42ac9f9103">全部原值</a></details>
+<details><summary>参考／I状态配对弧线</summary><img src="/p015-workbench/media/f82b4c8ee17153afbfbcfc153dede97fdc782f782bdf9f7fa6aff518da742983.png?v=ae917e42ac9f9103" style="max-width:100%" width="2192" height="1256"><p>蓝弧跨Alu臂；红点为构造I位置。左右为参考／all-supported-I。</p></details>
+<details><summary>方法、输入与统计单位</summary><ul><li><strong>参考与新增资产：</strong>hg38 primary FASTA、GENCODE v50；UCSC hg38 rmsk T009-A083（2022-10-19快照，2026-12-04获取）。主染色体RepeatMasker记录5,317,291条，其中Alu 1,181,072条。</li><li><strong>可测位置与效应：</strong>单标签cov≥5/10/20；组比较至少2标签/组可测；mod=0保留。位置效应=目标组位置比例均值−对照组均值。5pp/10pp用来计数方向与规模，P值未用于候选入场。</li><li><strong>IR-Alu候选：</strong>Alu臂100–400nt，间隔≤500nt，总跨度≤1200nt，方向相反，位于同一gene跨度。得到135,578个gene-strand区域。区间统计仅计两臂，间隔不计；一个Alu可与左右邻居分别成对。</li><li><strong>区域读数：</strong>每个标签的区域比例=sum(mod)/sum(valid)；单标签至少3个可测位置、sum(valid)≥50；每组至少2标签可比。所有135,578候选按3覆盖门槛、3比较保留完整结果。</li><li><strong>检验：</strong>重复背景：标签均值差，穷举标签置换，双侧P；每覆盖门槛15个背景/比较一起BH。区域：标签为单位Welch t检验；各覆盖门槛/比较内全部eligible且P有效区域一起BH。表内同时给效应、P/q及每标签覆盖。</li><li><strong>结构面板：</strong>cov10区域按三比较各取上升3/下降3，再加高编辑区域，避免相同gene重复，限序列≤1000nt，得到24区。单位置需≥2标签cov10且至少1标签mod≥3；仅参考RNA为A的位置进入模型；按最高观察比例取前20位。</li><li><strong>编辑状态：</strong>all_supported_I：前20位全部同时设I，作为编辑能力诊断。标签pattern：比例≥5%、mod≥3。组pattern：≥2标签的等权平均比例≥5%/10%。标签/组至少观测80%模型位置且两臂均有cov10位置，才计算相应状态。</li><li><strong>结构支持覆盖：</strong>24区的5%组pattern具备足够位置和双臂支持：Control11区、Neg8区、High3区。前20个高编辑位置在多组均超过5%时，二值pattern完全相同；另做连续比例构造检验这种饱和。</li><li><strong>参考碱基核对：</strong>24区提取的4060个位点记录中，参考RNA为A3180个、G554个、U181个、C145个；建模仅使用参考A。非A读数与参考/读段序列差异保留在原表。</li><li><strong>真实I参数：</strong>ViennaRNA2.8.0，37°C默认RNA模型、无假结；A作为参考，G拓扑编码叠加sc_mod_inosine的I-C/I-U最近邻参数校正。RNAfold的I字符串输入对照一致。I在A-U背景可削弱配对，在A-C错配背景可增强配对；方向交给实际序列计算。</li><li><strong>配对增加的直接来源：</strong>在all-supported-I的MFE构造中，122个编辑位置从参考未配对变为跨臂I-C，236个位置维持跨臂I-U；另有19个原A-U位置变为未配对。这些是具体序列折叠的伙伴变化计数，详见I_partner_transitions.tsv。</li><li><strong>输出指标：</strong>主指标=两段Alu臂之间所有配对概率之和，即预期跨臂配对数；补充给MFE、全RNA预期配对数、MFE最长连续跨臂配对长度、编辑位点平均配对概率。MFE单位kcal/mol。</li></ul></details>
+<details><summary>执行记录与数据身份</summary><ul><li>复用398个inosine union NPZ；全景定量扫描一次，24区提取再扫相同缓存的位置/计数字段；未重扫原40gz。</li><li>先做软件/字段探查；合成序列A、G、真实I对照；真实序列另以RNAfold I输入核对3例。</li><li>首个定量作业66821892在准备阶段取消：修正分染色体previous-end shift；修正作业66821905产出科学结果。</li><li>汇总66822092在全部图/表产出后遇到numpy int64序列化错误；66822308修复重跑，66822309完成2160项精确计数与3例真实序列I-CLI核对；原失败日志保留。</li><li>66822446提取构造I位点的MFE配对伙伴变化；66822416为有限6组case×contrast的连续比例构造，32次/组。</li><li>T009按已授权协作下载/建档rmsk；T012读取与统计全部在计算节点。ViennaRNA由现有p015-als环境提供；本目标无自行安装软件。</li><li>结构66822013、汇总66822092、核验66822210；完整作业编号见jobs.tsv。所有科学读取、计数、检验、折叠和绘图在自有Slurm作业中运行。</li></ul><p>分子共现、供体/技术重复映射、成熟转录本两臂共存、实验dsRNA丰度为各自独立输入；本次保存的实际证据是位点计数和序列结构计算。</p></details>
+<p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/editing.md?v=ae917e42ac9f9103">完整执行报告</a> · <a href="../5_table/e0002/editing/pair_results.tsv.gz">全部IR-Alu结果</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/repeat_tests.tsv?v=ae917e42ac9f9103">重复背景检验</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/fold_results.tsv?v=ae917e42ac9f9103">结构原值</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/validation.json?v=ae917e42ac9f9103">核验记录</a></p><details><summary>结构伙伴变化与实际核验</summary><p>all-I构造MFE：122个位置从参考未配对转为跨臂I-C，236个位置维持跨臂I-U；19个原A-U位置变为未配对。</p><p>2160项区域计数与逐位置原值完全一致；3个实际序列的I-CLI能量核对一致。</p><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/I_partner_transitions.tsv?v=ae917e42ac9f9103">每个I位置的配对伙伴</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/validation.json?v=ae917e42ac9f9103">完整核验</a></details></section><section id="E203"><h2>E2-03 · ALS 基因的局部变化</h2><p><b>本组问题：</b>ALS 风险基因里，哪些末端区域在 high／neg 出现局部修饰变化？TARDBP 的高基础修饰率是否对应较大的组间差异？</p>
+<ul><li>对象：Brain260、JAMA6、NG17 三套基因名单；重叠基因保留各自名单身份</li><li>观测：10 个 directRNA 标签；Control 4、high 3、neg 3</li><li>区域：固定主转录本的最后外显子、成熟 3′UTR，各分 10 个转录方向等比例 bin</li><li>数值：每标签区域内 Σ修饰支持／Σ有效覆盖 ×100%；组间变化单位为百分点（pp）</li><li>固定位置：主门槛 cov≥5，同一个位置在三组内各至少有两个标签可测；另跑 cov≥10、20</li><li>零与缺测：有覆盖且修饰支持为零计入；无有效覆盖保留缺测</li></ul><article id="E203-a"><h3>01 · ALS 基因末端区域怎样变化？</h3><p class="finding">high 的 DRACH m⁶A 下降覆盖多个 ALS 名单基因，较大的下降集中在一部分基因末端区域。</p><figure><img src="/p015-workbench/media/dfa138bd7ab212c0f4f4b876a13d4a7abb3e9793c13247da5932d04d1e228730.png?v=ae917e42ac9f9103" alt="上排最后外显子、下排3′UTR，三列为三个组间比较；每面板横轴是五种修饰读数，纵轴是基因区域的修饰率变化pp。每个箱线概括名单内各基因区域的变化分布；零线表示无变化，箱外极端值未单独画出。" width="1800" height="900"><figcaption>上排最后外显子、下排3′UTR，三列为三个组间比较；每面板横轴是五种修饰读数，纵轴是基因区域的修饰率变化pp。每个箱线概括名单内各基因区域的变化分布；零线表示无变化，箱外极端值未单独画出。</figcaption></figure><ul><li><b>看到了什么：</b>Brain260 的 high−Control，DRACH 最后外显子平均 −1.44 pp，228 个可比较基因中 21 个下降≥5 pp、0 个上升≥5 pp；3′UTR 平均 −1.32 pp，224 个基因中17个下降≥5 pp、0个上升≥5 pp</li><li><b>比较：</b>joint 在同批基因宽区域的均值约为 +0.03／+0.06 pp；两模型测量位置范围不同，精确同坐标结果见 E2-02</li><li><b>统计：</b>上述 DRACH 区域 q&lt;0.05 的数量为0；本页按效应与样本图展示候选，不用 q 截断探索</li></ul><p class="stars">追线价值：★★★★☆　可把总体下降定位到具体基因区域；名单内差异可直接追踪</p></article><article id="E203-b"><h3>02 · NG 风险位点对应基因是否同向？</h3><p class="finding">风险位点对应基因的局部变化有升有降；名单整体平均值会掩盖这种分化。</p><figure><img src="/p015-workbench/media/4bec6857964a6b700557d814d9af296f17ed4bc047c73c7483d7ed5fafdb9570.png?v=ae917e42ac9f9103" alt="三面板依次 high−Control、neg−Control、high−neg；行是 NG 名单17基因，列是最后外显子／3′UTR；蓝色下降、红色上升，数字单位 pp。白色接近零，缺测为灰色。" width="1800" height="900"><figcaption>三面板依次 high−Control、neg−Control、high−neg；行是 NG 名单17基因，列是最后外显子／3′UTR；蓝色下降、红色上升，数字单位 pp。白色接近零，缺测为灰色。</figcaption></figure><ul><li><b>认识：</b>NG 17基因出现多个方向；high−Control 的 SPATA2 3′UTR −4.4 pp、PTPRN2 −4.3 pp、TNIP1 −3.6 pp；CFAP410 +2.5 pp</li><li><b>名单身份：</b>NG 为15风险位点对应17个映射基因，列表记录的是风险位点映射关系</li></ul><details><summary>另四模型：同一17基因完整展示</summary><figure><img src="/p015-workbench/media/239b958459b3fd8e75943f933804e2050b729c63117e1edeb5652cf67e38ed59.png?v=ae917e42ac9f9103" alt="同一基因、区域与比较；按图中色标读取该模型变化幅度。" width="1800" height="900"><figcaption>同一基因、区域与比较；按图中色标读取该模型变化幅度。</figcaption></figure><figure><img src="/p015-workbench/media/dc030129add799ad4dad5ef7b66edb39a3eb370a358843d979df5665cbe77552.png?v=ae917e42ac9f9103" alt="同一基因、区域与比较；按图中色标读取该模型变化幅度。" width="1800" height="900"><figcaption>同一基因、区域与比较；按图中色标读取该模型变化幅度。</figcaption></figure><figure><img src="/p015-workbench/media/3759599396da7b4901f91781a4e76b8b061354f3540d0242a62f1d170dea51a4.png?v=ae917e42ac9f9103" alt="同一基因、区域与比较；按图中色标读取该模型变化幅度。" width="1800" height="900"><figcaption>同一基因、区域与比较；按图中色标读取该模型变化幅度。</figcaption></figure><figure><img src="/p015-workbench/media/61744885b10369d73142519bce48eceae3201bd0f8baf646f917bdbd296d2b9e.png?v=ae917e42ac9f9103" alt="同一基因、区域与比较；按图中色标读取该模型变化幅度。" width="1800" height="900"><figcaption>同一基因、区域与比较；按图中色标读取该模型变化幅度。</figcaption></figure></details><p class="stars">追线价值：★★★☆☆　先保留具体区域和方向，便于与加工事件逐一连接</p></article><article id="E203-c"><h3>03 · TARDBP 高基础修饰是否对应大幅组间变化？</h3><p class="finding">TARDBP 的高基础修饰与 high 中的局部下降是两个问题；本轮主末端区域呈小幅上升。</p><figure><img src="/p015-workbench/media/44b091704e80dcfd1cdb80d34be7778f02787e063caf90f8e4951ee27b6b7e21.png?v=ae917e42ac9f9103" alt="上、下两类区域分别为最后外显子和成熟3′UTR；横轴为转录方向等比例bin，纵轴为修饰率%；细线为样本、粗线为组均值。各模型独立纵轴。" width="2250" height="900"><figcaption>上、下两类区域分别为最后外显子和成熟3′UTR；横轴为转录方向等比例bin，纵轴为修饰率%；细线为样本、粗线为组均值。各模型独立纵轴。</figcaption></figure><ul><li><b>结果：</b>TARDBP DRACH 最后外显子 high−Control +0.99 pp、neg−Control +1.67 pp；3′UTR 分别 +0.20、+1.42 pp</li><li><b>核心区别：</b>基础修饰率排名回答“本来高不高”；组间差异回答“high／neg 是否改变”。本轮 TARDBP 主区域的变化幅度小于 TIAM2／FOXF2 等局部候选</li></ul><details><summary>FUS／C9orf72／UNC13A 的对应曲线</summary><figure><img src="/p015-workbench/media/8b3d99ff859f0b760748d1c76019e56c54a6591b0c311c2eac36f634d6b0c65f.png?v=ae917e42ac9f9103" alt="同一分bin计算；先读各样本分散程度，再读组均值。" width="2250" height="900"><figcaption>同一分bin计算；先读各样本分散程度，再读组均值。</figcaption></figure><figure><img src="/p015-workbench/media/889410f9c6ca4d3f89395e95c4d9cf7106457981fbe828802bfc702d40eb5d2a.png?v=ae917e42ac9f9103" alt="同一分bin计算；先读各样本分散程度，再读组均值。" width="2250" height="900"><figcaption>同一分bin计算；先读各样本分散程度，再读组均值。</figcaption></figure><figure><img src="/p015-workbench/media/8563b6ff22a4b6ae88e2cd334ca3d924a524bda1cfa9ad757b5601ad0f56696d.png?v=ae917e42ac9f9103" alt="同一分bin计算；先读各样本分散程度，再读组均值。" width="2250" height="900"><figcaption>同一分bin计算；先读各样本分散程度，再读组均值。</figcaption></figure></details><p class="stars">追线价值：★★★☆☆　保留TARDBP为生物学重点，同时避免用基础排名代替组间效应</p></article><article id="E203-e"><h3>04 · 回到真实位置与全基因背景</h3><p class="finding">真实坐标分轨与背景名次把“哪个片段在变”和“变化相对有多突出”分别展示。</p><figure><img src="/p015-workbench/media/2552bd91d526aa85711281a16f82f3d70212433517b00dc3181e8a757aa6fef4.png?v=ae917e42ac9f9103" alt="横轴为chr1真实基因组位置；前六轨分别为两个模型的Control／high／neg位置修饰率，点是同一固定集合的位置、纵轴为样本等权平均率%。倒数第二轨分别画主转录本及三个不同的最长跨度注释结构；深蓝CDS、浅蓝外显子、金色UTR，细线为内含子。底轨为同一位置high−Control变化pp。" width="1430" height="1560"><figcaption>横轴为chr1真实基因组位置；前六轨分别为两个模型的Control／high／neg位置修饰率，点是同一固定集合的位置、纵轴为样本等权平均率%。倒数第二轨分别画主转录本及三个不同的最长跨度注释结构；深蓝CDS、浅蓝外显子、金色UTR，细线为内含子。底轨为同一位置high−Control变化pp。</figcaption></figure><ul><li><b>为什么补这张：</b>等比例bin便于比较区域，真实坐标便于确认一个峰落在哪个转录本片段</li><li><b>坐标身份：</b>同一基因坐标可以落在主转录本之外、另一注释转录本之内；结构分轨保留这种区别</li><li><b>位置规则：</b>三组各至少两个标签cov≥5；每组按实际标签比例等权，0保留，低覆盖缺测</li></ul><figure><img src="/p015-workbench/media/2740283ada124b1d11b81a25dccb68e13233283aaa4b3a16dce15070fad7cc50.png?v=ae917e42ac9f9103" alt="横轴是该基因在全部可测基因中按绝对组差的名次，越左变化越大；纵轴保留组差正负，点为ALS名单成员，红色标出重点基因。背景名次由所有可测基因计算；图上展示名单成员。" width="1800" height="645"><figcaption>横轴是该基因在全部可测基因中按绝对组差的名次，越左变化越大；纵轴保留组差正负，点为ALS名单成员，红色标出重点基因。背景名次由所有可测基因计算；图上展示名单成员。</figcaption></figure><p><b>口径：</b>背景排名使用整个gene span；前面的末外显子／3′UTR按各自片段汇总。区间长度与可测位置范围不同，两个读数回答的对象分别保留。</p><p>原值下载：<a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/tardbp_positions.tsv.gz?v=ae917e42ac9f9103">tardbp_positions.tsv.gz</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/tardbp_structures.tsv?v=ae917e42ac9f9103">tardbp_structures.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/background_ranks.tsv?v=ae917e42ac9f9103">background_ranks.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/background_summary.tsv?v=ae917e42ac9f9103">background_summary.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/extra_receipt.json?v=ae917e42ac9f9103">extra_receipt.json</a></p><p class="stars">追线价值：★★★☆☆　位置与参考结构可回溯，排名分母明确</p></article><article id="E203-d"><h3>05 · 哪些局部差异值得回看原位点？</h3><p class="finding">FOXF2／TIAM2／TUBA4A 等局部候选有较大的下降，样本图和留一分析提供了直接的追踪依据。</p><figure><img src="/p015-workbench/media/4c41d2230e995e10e7ec2e91604b356a61af2fa2024368992c7234fda97763cf.png?v=ae917e42ac9f9103" alt="每个点是一个真实样本标签，横轴为三组，纵轴为区域修饰率%；横线是组均值。候选按 high−Control 绝对变化排序，未按P筛选。" width="1950" height="900"><figcaption>每个点是一个真实样本标签，横轴为三组，纵轴为区域修饰率%；横线是组均值。候选按 high−Control 绝对变化排序，未按P筛选。</figcaption></figure><div class="scroll"><table><thead><tr><th>基因</th><th>区域</th><th>high−Control pp</th><th>固定位置数</th><th>P</th><th>q</th><th>留一最小Δ</th><th>留一最大Δ</th></tr></thead><tbody><tr><td>TIAM2</td><td>terminal_exon</td><td>-12.06</td><td>22</td><td>0.1648</td><td>0.3477</td><td>-15.43</td><td>-6.437</td></tr><tr><td>FOXF2</td><td>mature_3UTR</td><td>-11.4</td><td>11</td><td>0.008432</td><td>0.2042</td><td>-13.53</td><td>-10.28</td></tr><tr><td>ASIC2</td><td>mature_3UTR</td><td>-11.05</td><td>20</td><td>0.315</td><td>0.5269</td><td>-15.29</td><td>-2.727</td></tr><tr><td>FOXF2</td><td>terminal_exon</td><td>-10.22</td><td>13</td><td>0.008478</td><td>0.195</td><td>-12.15</td><td>-9.389</td></tr><tr><td>ALK</td><td>terminal_exon</td><td>-9.25</td><td>9</td><td>0.09497</td><td>0.2734</td><td>-12.11</td><td>-6.138</td></tr><tr><td>ASIC2</td><td>terminal_exon</td><td>-9.225</td><td>25</td><td>0.3361</td><td>0.5077</td><td>-12.97</td><td>-1.871</td></tr><tr><td>TUBA4A</td><td>mature_3UTR</td><td>-8.477</td><td>10</td><td>0.06655</td><td>0.2524</td><td>-10.72</td><td>-5.973</td></tr><tr><td>ZNF778</td><td>terminal_exon</td><td>-8.397</td><td>56</td><td>0.1133</td><td>0.2967</td><td>-11.17</td><td>-5.405</td></tr></tbody></table></div><ul><li><b>样本支撑：</b>表中8个基因区域的3个high样本均低于Control均值；逐个移除比较中的一个标签，8个区域均保持下降方向</li><li><b>具体例子：</b>FOXF2 3′UTR 为 −11.40 pp，留一结果 −13.53～−10.28 pp；TIAM2 为 −12.06 pp，留一结果 −15.43～−6.44 pp</li><li><b>阈值敏感性：</b>cov从5升到10后，448个配对区域中，原先绝对变化≥5 pp的38个区域有37个保持方向；绝对变化差值中位数0.021 pp</li><li><b>P／q：</b>Welch t 检验按样本标签比例计算；BH 在名单×模型×coverage×比较×区域类型内进行。小样本离散度直接显示在点图中</li><li><b>计算核查：</b>48个区域／模型／门槛组合用独立布尔区间选择复算，30项样本计数字段逐项完全一致</li></ul><p>原值下载：<a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/candidates.tsv?v=ae917e42ac9f9103">candidates.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/sensitivity.tsv?v=ae917e42ac9f9103">sensitivity.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/region_effects.tsv.gz?v=ae917e42ac9f9103">region_effects.tsv.gz</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/bin_effects.tsv.gz?v=ae917e42ac9f9103">bin_effects.tsv.gz</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/sample_rates.tsv.gz?v=ae917e42ac9f9103">sample_rates.tsv.gz</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/mapping.tsv?v=ae917e42ac9f9103">mapping.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/check.json?v=ae917e42ac9f9103">check.json</a></p><p class="stars">追线价值：★★★★☆　较大效应、区域位置和样本支撑均已保留；可直接定位原始位置</p></article></section><section id="E204"><h2>E2-04｜局部修饰—加工事件组合</h2><p><strong>已经跑通AS、APA、DTU的逐样本局部组合；三元关系已经变成可逐行检查的两端数值。</strong>302,550条对比、2,086,782条样本状态；全部连续值与支持数保留。</p>
+<article id="E204a"><h3>1｜真正有多少组合可以看？ ⭐⭐⭐⭐⭐</h3><p><strong>AS已重建80,028事件、DTU已重建6,609 target；局部M覆盖和真实样本支持决定进入比较的范围。</strong>至少一分支可比较：AS20,520事件、cDNA APA4,918PAS、DTU2,193 target。AS：6样本×事件的inclusion count share；APA：原表PAU%；DTU：6样本×target的gene内usage。</p><p>下表固定m6A DRACH、high-control、100bp。AS多anchor、APA多cell-context分别记组合，事件数另列。</p><table><thead><tr><th>对象</th><th>局部组合</th><th>事件/PAS/target</th><th>gene</th><th>全六标签中有效配对样本中位数</th></tr></thead><tbody><tr><td>APA</td><td>3347</td><td>2770</td><td>1823</td><td>2.0</td></tr><tr><td>AS</td><td>3891</td><td>2323</td><td>993</td><td>6.0</td></tr><tr><td>DTU</td><td>729</td><td>729</td><td>700</td><td>6.0</td></tr><tr><td>PAS-raw</td><td>1294</td><td>1294</td><td>995</td><td>7.0</td></tr></tbody></table><figure><img src="/p015-workbench/media/6d1fe5eadbb1651e5a5ac41dfa4b6ffdb3ed7a0ecfd7a95d324f81f10f004aeb.png?v=ae917e42ac9f9103" alt="c01_support" style="max-width:100%;max-height:680px;object-fit:contain" width="1200" height="600"><figcaption>raw/junction计数层对应事件规模。纵轴为对数；每根柱子的单位是事件或target数。</figcaption></figure></article>
+<article id="E204b"><h3>2｜跨组组合出现哪些方向？ ⭐⭐⭐⭐</h3><p><strong>AS四方向都出现，high-control的m6A下降/U下降最多（56组合）；DTU双端变化主要落在m6A下降一侧（10降降、1降升）；APA四方向更分散。</strong>分类阈值|ΔM|≥5pp、|ΔU|≥10pp，连续值全部保留。</p><table><thead><tr><th>对象</th><th>分类</th><th>组合数</th><th>涉及事件数</th></tr></thead><tbody><tr><td>APA</td><td>M_down_U_down</td><td>53</td><td>47</td></tr><tr><td>APA</td><td>M_down_U_up</td><td>67</td><td>60</td></tr><tr><td>APA</td><td>M_up_U_down</td><td>36</td><td>32</td></tr><tr><td>APA</td><td>M_up_U_up</td><td>34</td><td>33</td></tr><tr><td>APA</td><td>both_small</td><td>1203</td><td>1084</td></tr><tr><td>APA</td><td>event_only</td><td>1883</td><td>1602</td></tr><tr><td>APA</td><td>mod_only</td><td>71</td><td>71</td></tr><tr><td>AS</td><td>M_down_U_down</td><td>56</td><td>50</td></tr><tr><td>AS</td><td>M_down_U_up</td><td>11</td><td>10</td></tr><tr><td>AS</td><td>M_up_U_down</td><td>5</td><td>5</td></tr><tr><td>AS</td><td>M_up_U_up</td><td>9</td><td>6</td></tr><tr><td>AS</td><td>both_small</td><td>2620</td><td>1608</td></tr><tr><td>AS</td><td>event_only</td><td>1023</td><td>627</td></tr><tr><td>AS</td><td>mod_only</td><td>167</td><td>139</td></tr><tr><td>DTU</td><td>M_down_U_down</td><td>10</td><td>10</td></tr><tr><td>DTU</td><td>M_down_U_up</td><td>1</td><td>1</td></tr><tr><td>DTU</td><td>both_small</td><td>488</td><td>488</td></tr><tr><td>DTU</td><td>event_only</td><td>197</td><td>197</td></tr><tr><td>DTU</td><td>mod_only</td><td>33</td><td>33</td></tr><tr><td>PAS-raw</td><td>M_down_U_down</td><td>24</td><td>24</td></tr><tr><td>PAS-raw</td><td>M_down_U_up</td><td>45</td><td>45</td></tr><tr><td>PAS-raw</td><td>M_up_U_down</td><td>11</td><td>11</td></tr><tr><td>PAS-raw</td><td>M_up_U_up</td><td>15</td><td>15</td></tr><tr><td>PAS-raw</td><td>both_small</td><td>1</td><td>1</td></tr><tr><td>PAS-raw</td><td>event_only</td><td>1198</td><td>1198</td></tr></tbody></table><p><strong>样本分母：</strong>AS/DTU两组各2个有效样本；APA用原表可用样本，每项n_base/n_target另列。APA这批high-control组合六标签有效配对数中位数2；其图中点数体现这一实际条件。</p><figure><img src="/p015-workbench/media/5a3c53a101042c9cfdff5c5492419eaf95cbdfdf4d9f16e8c7ffa2a7782a880d.png?v=ae917e42ac9f9103" alt="c02_quadrants" style="max-width:100%;max-height:680px;object-fit:contain" width="1800" height="1500"><figcaption>横轴局部修饰变化，纵轴明确事件使用变化；每点一组合，行AS/APA/DTU，列high-control/neg-control/high-neg。</figcaption></figure><figure><img src="/p015-workbench/media/5756400a7a6948e38e2d57fab1841ac71087c84f185ef4e1f2c644261d534a5a.png?v=ae917e42ac9f9103" alt="c08_modification_branches" style="max-width:100%;max-height:680px;object-fit:contain" width="1950" height="600"><figcaption>五修饰分支各自有效组合为100%，看四方向、单端变化与两端较小的比例。</figcaption></figure></article>
+<article id="E204c"><h3>3｜有组差异，就有逐样本关系吗？ ⭐⭐⭐⭐⭐</h3><p><strong>组差异与逐样本关系给出不同信息。</strong>NMT1 high-neg：M46.81→36.66%、U2.37→28.73%，六点rho0.029。ZNF280D RI neg-control：M46.08→53.48%、U54.24→2.98%，六点rho−0.886；最小事件分母27、mod valid28。PPP1R15B high-control：ΔM−7.03pp、ΔU−14.81pp，rho0.845。</p><table><thead><tr><th>对象</th><th>gene</th><th>对比</th><th>M基线%</th><th>M目标%</th><th>U基线%</th><th>U目标%</th><th>六样本rho</th><th>最小事件分母</th><th>最小修饰valid</th></tr></thead><tbody><tr><td>AS</td><td>ZNF280D</td><td>neg-control</td><td>46.08</td><td>53.48</td><td>54.24</td><td>2.98</td><td>-0.89</td><td>27.0</td><td>28.0</td></tr><tr><td>AS</td><td>APC</td><td>high-neg</td><td>17.86</td><td>8.14</td><td>26.18</td><td>53.50</td><td>-0.71</td><td>75.0</td><td>47.0</td></tr><tr><td>APA</td><td>PPP4R2</td><td>neg-control</td><td>28.05</td><td>37.16</td><td>49.39</td><td>100.00</td><td>0.58</td><td>25.0</td><td>115.0</td></tr><tr><td>AS</td><td>PPP1R15B</td><td>high-control</td><td>16.03</td><td>9.00</td><td>100.00</td><td>85.19</td><td>0.85</td><td>21.0</td><td>25.0</td></tr><tr><td>DTU</td><td>SRP19</td><td>high-control</td><td>15.58</td><td>10.02</td><td>38.33</td><td>14.99</td><td>0.66</td><td>81.0</td><td>342.0</td></tr><tr><td>DTU</td><td>TOPORS</td><td>high-neg</td><td>26.16</td><td>17.44</td><td>15.62</td><td>28.48</td><td>-0.66</td><td>22.0</td><td>843.0</td></tr></tbody></table><p>candidates按两端效应选六示例；relation_candidates按支持、效应和关系排序展示25项（AS10/APA5/DTU10）。每点一真实样本；灰CTL、红TDPhigh、蓝TDPneg。样本M/U及分子计数另表提供。</p><figure><img src="/p015-workbench/media/78546f6bbe750b928faffb3434b89ffa1606553f96e1bebbb4e7d02c93edef69.png?v=ae917e42ac9f9103" alt="c03_sample_pairs" style="max-width:100%;max-height:680px;object-fit:contain" width="1800" height="1050"><figcaption>大效应示例：直接看组内散布和两端关系，不把一张四象限图当逐样本关系。</figcaption></figure><figure><img src="/p015-workbench/media/a77c7346d3b7e1a5e3b686e371f0baee58dc822e49109278c7fe32d2e79c21cc.png?v=ae917e42ac9f9103" alt="c09_relation_examples" style="max-width:100%;max-height:680px;object-fit:contain" width="1800" height="1050"><figcaption>关系优先排序后的真实六标签示例；图题保留N及rho。</figcaption></figure><figure><img src="/p015-workbench/media/f5a4fcdd13045554bfd2a6104c32144893e3db85584b82d6b5032e7c6928c191.png?v=ae917e42ac9f9103" alt="c06_structures" style="max-width:100%;max-height:680px;object-fit:contain" width="1650" height="900"><figcaption>真实catalog的include/exclude版本。红阴影是取局部M的窗口，蓝/棕版本决定U的正方向。</figcaption></figure></article>
+<article id="E204d"><h3>4｜计数版本改变了多少结果？ ⭐⭐⭐⭐⭐</h3><p><strong>AS的raw/junction变化比DTU稳定。</strong>AS共同支持事件ΔU rho0.624–0.696；DTU0.0008–0.317。raw大效应方向一致率AS78.6–85.1%，DTU62.1–65.9%。raw总计数37,757,023，junction6,543,438；两者六样本分母≥10的AS6,543/1,463、DTU2,549/429。</p><table><thead><tr><th>对象</th><th>对比</th><th>两矩阵共同支持</th><th>ΔU Spearman</th><th>raw大效应方向一致比例</th></tr></thead><tbody><tr><td>AS</td><td>high-control</td><td>1474</td><td>0.696</td><td>0.851</td></tr><tr><td>AS</td><td>high-neg</td><td>1515</td><td>0.624</td><td>0.807</td></tr><tr><td>AS</td><td>neg-control</td><td>7607</td><td>0.648</td><td>0.786</td></tr><tr><td>DTU</td><td>high-control</td><td>432</td><td>0.317</td><td>0.659</td></tr><tr><td>DTU</td><td>high-neg</td><td>429</td><td>0.001</td><td>0.621</td></tr><tr><td>DTU</td><td>neg-control</td><td>1947</td><td>0.060</td><td>0.656</td></tr></tbody></table><p><strong>候选层实际结果：</strong>ZNF280D RI raw ΔU−51.26pp、junction 0，两层事件分母均≥10；NACA A5 raw−33.30pp/junction−34.90pp，最小事件分母20/15，M16.45→23.63%、U72.16→38.86%；DOCK3 DTU raw+15.37pp/junction−15.79pp。逐项版本对照见relation_matrix.tsv。</p><p>直接从真实tid count独立求和的5个事件，inc/ex误差均0。AS的U命名为catalog-derived inclusion count share，与既有原始PSI分开保存。</p><figure><img src="/p015-workbench/media/1ad5058b9386c007785caa85f08564e2d89e5aa9a1a8da48fbd435ebaced9e38.png?v=ae917e42ac9f9103" alt="c04_count_sensitivity" style="max-width:100%;max-height:680px;object-fit:contain" width="1800" height="1050"><figcaption>同event key：横轴raw ΔU、纵轴junction ΔU，虚线为相等。</figcaption></figure></article>
+<article id="E204e"><h3>5｜局部尺度和cell type如何改变阅读？ ⭐⭐⭐⭐</h3><p><strong>窗口尺度是实际敏感参数。</strong>50/250bp ΔM rho为DRACH0.585/joint0.628；主窗口|ΔM|≥5pp时方向一致率86.7%/88.9%。同gene交集与原窗口ΔM rho0.99998/0.99997，中位valid保留100%。</p><p><strong>结构端cell type构成差异很大：</strong>high1 EX20核，对照1,597/2,141核；high1 ODC758，对照425/136。已按cell type重算示例AS。当前M仍是对应样本bulk，特定cell type的M由原材料缺项。</p><figure><img src="/p015-workbench/media/00fa6110b622245e487acaa789d5957284daa1d31562d0eacc186e072940268b.png?v=ae917e42ac9f9103" alt="c05_radius" style="max-width:100%;max-height:680px;object-fit:contain" width="1500" height="600"><figcaption>横轴50bp半径ΔM、纵轴250bp半径ΔM；同一组合、同一比较。</figcaption></figure><figure><img src="/p015-workbench/media/52d25824d883d097541bb3e0659311ad4891455c5c4ba60ff0bbfb11e1b8a7a9.png?v=ae917e42ac9f9103" alt="c07_celltypes" style="max-width:100%;max-height:680px;object-fit:contain" width="1500" height="600"><figcaption>同AS在EX/ODC/ASC/MG的使用；一点一个样本，仅画事件分母≥10。</figcaption></figure></article>
+<article id="E204f"><h3>6｜斜率差异试算与完整资产 ⭐⭐</h3><p><b>RBP分析边界：</b>本轮未对候选执行RBP peak／motif重叠或中介检验；本页交付局部位置、事件量和实际样本关系。</p><p><strong>六cDNA样本的三组独立截距/斜率有零残差自由度；十bulk标签可试算。</strong>已对2,500个N≥8、fullrank6、residual df≥2的PAS quantity组合完成交互F检验；nominal P&lt;0.05有238，BH q&lt;0.05为0。U的原单位quantity单独归档。</p><p>所有样本映射、连接键、U正方向、M汇总算式、阈值、失败修正和job记录见完整报告；当前输出是实际配对观测，因果实验输入未提供。</p><ul><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/combos.md?v=ae917e42ac9f9103">report.md</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/methods.md?v=ae917e42ac9f9103">methods.md</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/feasibility.tsv?v=ae917e42ac9f9103">feasibility.tsv</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/quadrants.tsv?v=ae917e42ac9f9103">quadrants.tsv</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pairs.tsv.gz?v=ae917e42ac9f9103">pairs.tsv.gz</a></li><li><a href="../5_table/e0002/combos/states.tsv.gz">states.tsv.gz</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pair_definitions.tsv.gz?v=ae917e42ac9f9103">pair_definitions.tsv.gz</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/relation_candidates.tsv?v=ae917e42ac9f9103">relation_candidates.tsv</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/relation_states.tsv?v=ae917e42ac9f9103">relation_states.tsv</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/relation_matrix.tsv?v=ae917e42ac9f9103">relation_matrix.tsv</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/candidate_states.tsv?v=ae917e42ac9f9103">candidate_states.tsv</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/candidate_celltype.tsv?v=ae917e42ac9f9103">candidate_celltype.tsv</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/matrix_sensitivity.tsv.gz?v=ae917e42ac9f9103">matrix_sensitivity.tsv.gz</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/radius_sensitivity.tsv.gz?v=ae917e42ac9f9103">radius_sensitivity.tsv.gz</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/samegene_sensitivity.tsv.gz?v=ae917e42ac9f9103">samegene_sensitivity.tsv.gz</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pas_quantity_interactions.tsv.gz?v=ae917e42ac9f9103">pas_quantity_interactions.tsv.gz</a></li><li><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/jobs.tsv?v=ae917e42ac9f9103">jobs.tsv</a></li></ul></article>
+</section><section id="E205"><h2>E2-05 · 其他修饰与局部共变</h2><p><b>本组问题：</b>m⁶A 改变的位置附近，Ψ、m⁵C、A2I 是否一起改变？先看基因整体，再看 PAS 邻域和 DTU 区域。</p>
+<ul><li>观测：10个directRNA标签；按三组比较均值，至少每组2标签有值</li><li>连接：同一基因区间／同一PAS坐标±100nt／同一转录本定义DTU区域；不同修饰各自测量其可判定碱基</li><li>方向：两种修饰各自的Δ率组成四象限；两端门槛并行查看0.5／2／5 pp，并保留单端变化</li><li>解释范围：同一区域的多修饰共变；没有单分子上两修饰共存的读段连接</li></ul><article id="E205-a"><h3>01 · 其他修饰是否与 m⁶A 一起整体变化？</h3><p class="finding">基因整体的主要变化是 DRACH m⁶A 下降；其他修饰的均值变化较小，多修饰大幅共变集中于少数对象。</p><figure><img src="/p015-workbench/media/5bf78c29063b3bdbbf75d7ae95a3c7a0a441edc3ee978c7d58898f70d26d077e.png?v=ae917e42ac9f9103" alt="每个点是一个蛋白编码基因；横轴 DRACH m⁶A 的 high−Control变化，纵轴分别Ψ／m⁵C／A2I变化，单位pp。四象限分别表示两种修饰升降组合。" width="1800" height="1050"><figcaption>每个点是一个蛋白编码基因；横轴 DRACH m⁶A 的 high−Control变化，纵轴分别Ψ／m⁵C／A2I变化，单位pp。四象限分别表示两种修饰升降组合。</figcaption></figure><ul><li><b>总体：</b>DRACH 蛋白编码基因均值 −0.822 pp、joint +0.078 pp；m⁵C +0.015 pp、A2I −0.043 pp、Ψ +0.091 pp</li><li><b>变化规模：</b>DRACH 14,884基因中3244个下降≥2 pp、940个上升≥2 pp；Ψ 15,634基因中17个上升≥2 pp、11个下降≥2 pp</li><li><b>直接结果：</b>m⁶A下降远大于其他修饰的基因平均变化；整基因同时跨越2 pp门槛的多修饰组合较少</li><li><b>跨基因关系：</b>DRACH与Ψ的Δ相关ρ=0.100，DRACH与m⁵C ρ=0.330，与A2I ρ=0.0052（P=0.526）。每个点是基因，ρ描述基因间共变</li></ul><details><summary>neg−Control、high−neg及四方向计数</summary><figure><img src="/p015-workbench/media/a06e1c7acd9cc9500169e7c748bb3de3c3594b1ae41121986f78d59a67df2234.png?v=ae917e42ac9f9103" alt="与上图相同坐标和单位，比较改为neg−Control。" width="1800" height="1050"><figcaption>与上图相同坐标和单位，比较改为neg−Control。</figcaption></figure><figure><img src="/p015-workbench/media/fa362e944a30608dc9b00c95762be86dfcfed45fce1352e150a49759b06bca12.png?v=ae917e42ac9f9103" alt="与上图相同坐标和单位，比较改为high−neg。" width="1800" height="1050"><figcaption>与上图相同坐标和单位，比较改为high−neg。</figcaption></figure><figure><img src="/p015-workbench/media/ee70dc1dd0ea6416d7071a1ef1cf49066552f74916f57f5dc565e3879ac97142.png?v=ae917e42ac9f9103" alt="横轴为修饰配对，颜色区分四方向、单端明显变化及两端小变化；各效应门槛均有全表。" width="1950" height="600"><figcaption>横轴为修饰配对，颜色区分四方向、单端明显变化及两端小变化；各效应门槛均有全表。</figcaption></figure></details><p class="stars">追线价值：★★★☆☆　提供全局参照，明确大幅共同变化的实际数量</p></article><article id="E205-b"><h3>02 · 变到局部窗口后，是否看得到共同变化？</h3><p class="finding">局部PAS窗口能找到“m⁶A降、Ψ升”的组合；整基因均值会稀释这些局部差异。</p><figure><img src="/p015-workbench/media/a0c5e717ce33543023293c5968e87584104af6afe16d64afbcd08270cdd7844e.png?v=ae917e42ac9f9103" alt="每点为一个实际候选PAS的±100nt窗口；横轴m⁶A变化，纵轴其他修饰变化。左上象限就是m⁶A降、其他修饰升。窗口去除重复context记录，同一物理PAS保留一次。" width="1650" height="555"><figcaption>每点为一个实际候选PAS的±100nt窗口；横轴m⁶A变化，纵轴其他修饰变化。左上象限就是m⁶A降、其他修饰升。窗口去除重复context记录，同一物理PAS保留一次。</figcaption></figure><div class="scroll"><table><thead><tr><th>局部对象</th><th>可比区间</th><th>跨区间ρ</th><th>升／升≥2pp</th><th>升／降</th><th>降／升</th><th>降／降</th><th>仅一端达标</th></tr></thead><tbody><tr><td>PAS100</td><td>7514</td><td>0.03028</td><td>18</td><td>16</td><td>34</td><td>20</td><td>1825</td></tr><tr><td>DTUregion</td><td>8960</td><td>0.05213</td><td>2</td><td>1</td><td>12</td><td>8</td><td>1855</td></tr></tbody></table></div><ul><li><b>看到了什么：</b>7514个可比PAS窗口中，m⁶A下降且Ψ上升、两端均≥2 pp的有34个；两端均≥0.5 pp的有664个；两端均≥5 pp的有1个</li><li><b>认识：</b>门槛对候选数量影响很大，已同时保留连续效应值和三档方向分类</li><li><b>范围：</b>本页是已有候选PAS／DTU区间内的多修饰关系；输入集合来自e0001处理表</li></ul><details><summary>局部DTU区间与另两组比较</summary><figure><img src="/p015-workbench/media/5a9c0d110fadf2898d166e1db23d965d2375c07844a881459118ed4526d34444.png?v=ae917e42ac9f9103" alt="同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。" width="1650" height="555"><figcaption>同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。</figcaption></figure><figure><img src="/p015-workbench/media/a7004d0186d28e901be160a7bcf60fcb1f1609ba071444dd4cc80c7c0d72c22c.png?v=ae917e42ac9f9103" alt="同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。" width="1650" height="555"><figcaption>同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。</figcaption></figure><figure><img src="/p015-workbench/media/b006341651546518d001a7ee5843b2439862aa71e42e4e08b12cc597e306eb70.png?v=ae917e42ac9f9103" alt="同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。" width="1650" height="555"><figcaption>同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。</figcaption></figure><figure><img src="/p015-workbench/media/9ed9b0eba7b704494870606dd6121695693d6d36bdfbd08cea7e8bd306ae3a19.png?v=ae917e42ac9f9103" alt="同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。" width="1650" height="555"><figcaption>同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。</figcaption></figure><figure><img src="/p015-workbench/media/7765d33abf3542f23ff32085670991f7e497576bf9a81328f61f07adf090fb3d.png?v=ae917e42ac9f9103" alt="同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。" width="1650" height="555"><figcaption>同一窗口定义和变化单位；点代表区间，按面板读取修饰配对。</figcaption></figure></details><p class="stars">追线价值：★★★★☆　局部物理坐标已固定，可与PAS使用、RBP证据逐一核对</p></article><article id="E205-c"><h3>03 · 哪些坐标已值得保留？</h3><p class="finding">OLFM3／MTG2 的PAS窗口和 EMILIN1／SURF1 的DTU区间提供了可定位的多修饰候选。</p><figure><img src="/p015-workbench/media/707e33da1b483ad0fe3bb097b36fec60d68dd0d20c6e9b5ba6bd422c44dc2f3b.png?v=ae917e42ac9f9103" alt="每行一个具体局部区间，左m⁶A、右Ψ；横轴三组，纵轴修饰率%，每点一个标签，横线为组均值。灰Control、红high、蓝neg；两模型各自有效样本数保留。" width="1200" height="1620"><figcaption>每行一个具体局部区间，左m⁶A、右Ψ；横轴三组，纵轴修饰率%，每点一个标签，横线为组均值。灰Control、红high、蓝neg；两模型各自有效样本数保留。</figcaption></figure><ul><li><b>例子：</b>OLFM3 的 bulk PAS窗口（chr1负链101845591）：m⁶A −13.70 pp、Ψ +2.94 pp；MTG2窗口 −7.21、+5.14 pp</li><li><b>DTU例子：</b>EMILIN1 的ENST00000380320特异区间：m⁶A −11.87 pp、Ψ +2.20 pp；SURF1 的ENST00000371974：−15.12、+2.05 pp</li><li><b>样本支撑：</b>EMILIN1 的3个high标签都呈m⁶A低于Control均值、Ψ高于Control均值；OLFM3有效的2个high标签也都保持两端方向。SURF1 的m⁶A下降由1/3个high标签贡献，样本支撑明显较弱</li><li><b>选择规则：</b>候选表专列m⁶A≤−2 pp且Ψ≥+0.5 pp；排序分值=min(−Δm⁶A,4×ΔΨ)，用于优先展示两端都有变化的对象</li><li><b>支持记录：</b>local_sample_rates.tsv保留这四区间的各标签原值；local_sample_support.tsv记录实际n与方向支持。局部摘要继承cov≥5门槛，每模型可判定位点集合不同</li><li><b>缺口：</b>当前PAS摘要不含窗口内逐模型的Nmod／Nvalid；本分支交付实际样本比例与坐标。E2-04事件组合另有完整支持量</li><li><b>joint解释：</b>m⁶A与I的whole-gene有效覆盖完全相同，canonical比例=100−m⁶A−I；这是联合分类的数值组成关系</li></ul><p>原值下载：<a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/summary.tsv?v=ae917e42ac9f9103">summary.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/combinations.tsv?v=ae917e42ac9f9103">combinations.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/gene_effects.tsv.gz?v=ae917e42ac9f9103">gene_effects.tsv.gz</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/joint_composition.tsv.gz?v=ae917e42ac9f9103">joint_composition.tsv.gz</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_combinations.tsv?v=ae917e42ac9f9103">local_combinations.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_candidates.tsv?v=ae917e42ac9f9103">local_candidates.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_effects.tsv.gz?v=ae917e42ac9f9103">local_effects.tsv.gz</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_sample_rates.tsv?v=ae917e42ac9f9103">local_sample_rates.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_sample_support.tsv?v=ae917e42ac9f9103">local_sample_support.tsv</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_receipt.json?v=ae917e42ac9f9103">local_receipt.json</a> · <a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/samples_receipt.json?v=ae917e42ac9f9103">samples_receipt.json</a></p><p class="stars">追线价值：★★★☆☆　可与加工使用共同查看；这里量化的是区域共变</p></article></section><section id="files"><h2>文件索引</h2><p>本轮实际产出的图、表、输入记录与检查凭据；图表主文按问题组织，完整文件均在此保留。</p><div class="scroll"><table><thead><tr><th>问题</th><th>类型</th><th>文件</th><th>字节数</th></tr></thead><tbody><tr><td>E202</td><td>report</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/m6a.md?v=ae917e42ac9f9103">m6a.md</a></td><td>12026</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/drach_high_control_top.tsv?v=ae917e42ac9f9103">drach_high_control_top.tsv</a></td><td>24517</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/drach_high_neg_top.tsv?v=ae917e42ac9f9103">drach_high_neg_top.tsv</a></td><td>23386</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/drach_neg_control_top.tsv?v=ae917e42ac9f9103">drach_neg_control_top.tsv</a></td><td>24057</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/drach_pair2.tsv?v=ae917e42ac9f9103">drach_pair2.tsv</a></td><td>259</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/drach_receipt.json?v=ae917e42ac9f9103">drach_receipt.json</a></td><td>659</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/figure_notes.json?v=ae917e42ac9f9103">figure_notes.json</a></td><td>5588</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/findings.json?v=ae917e42ac9f9103">findings.json</a></td><td>2321</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/gene_effects.tsv.gz?v=ae917e42ac9f9103">gene_effects.tsv.gz</a></td><td>20899639</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/gene_equal_samples.tsv?v=ae917e42ac9f9103">gene_equal_samples.tsv</a></td><td>5530</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/gene_equal_tests.tsv?v=ae917e42ac9f9103">gene_equal_tests.tsv</a></td><td>2329</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/gene_examples.tsv?v=ae917e42ac9f9103">gene_examples.tsv</a></td><td>1483</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/genes.tsv?v=ae917e42ac9f9103">genes.tsv</a></td><td>11864236</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/headline.tsv?v=ae917e42ac9f9103">headline.tsv</a></td><td>411</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/jobs.json?v=ae917e42ac9f9103">jobs.json</a></td><td>786</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/joint_high_control_top.tsv?v=ae917e42ac9f9103">joint_high_control_top.tsv</a></td><td>24270</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/joint_high_neg_top.tsv?v=ae917e42ac9f9103">joint_high_neg_top.tsv</a></td><td>23219</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/joint_neg_control_top.tsv?v=ae917e42ac9f9103">joint_neg_control_top.tsv</a></td><td>24265</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/joint_pair2.tsv?v=ae917e42ac9f9103">joint_pair2.tsv</a></td><td>270</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/joint_receipt.json?v=ae917e42ac9f9103">joint_receipt.json</a></td><td>661</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/matched_effects.tsv?v=ae917e42ac9f9103">matched_effects.tsv</a></td><td>1274</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/matched_samples.tsv?v=ae917e42ac9f9103">matched_samples.tsv</a></td><td>4017</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/position_effects.tsv?v=ae917e42ac9f9103">position_effects.tsv</a></td><td>16555</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/position_samples.tsv?v=ae917e42ac9f9103">position_samples.tsv</a></td><td>23480</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/presentation_check.json?v=ae917e42ac9f9103">presentation_check.json</a></td><td>1179</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/primary_effects.tsv?v=ae917e42ac9f9103">primary_effects.tsv</a></td><td>6139</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/receipt.json?v=ae917e42ac9f9103">receipt.json</a></td><td>2131</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/region_readable.tsv?v=ae917e42ac9f9103">region_readable.tsv</a></td><td>741</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/regional_contribution.tsv?v=ae917e42ac9f9103">regional_contribution.tsv</a></td><td>3977</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/sensitivity_readable.tsv?v=ae917e42ac9f9103">sensitivity_readable.tsv</a></td><td>458</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/slurm_status.txt?v=ae917e42ac9f9103">slurm_status.txt</a></td><td>1462</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/strata_effects.tsv?v=ae917e42ac9f9103">strata_effects.tsv</a></td><td>56138</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/strata_samples.tsv?v=ae917e42ac9f9103">strata_samples.tsv</a></td><td>236248</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/strata_tests.tsv?v=ae917e42ac9f9103">strata_tests.tsv</a></td><td>188661</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/summary_check.json?v=ae917e42ac9f9103">summary_check.json</a></td><td>2143</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/support_readable.tsv?v=ae917e42ac9f9103">support_readable.tsv</a></td><td>1309</td></tr><tr><td>E202</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/m6a/weighting_comparison.tsv?v=ae917e42ac9f9103">weighting_comparison.tsv</a></td><td>784</td></tr><tr><td>E202</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/m6a/local_candidates.png?v=ae917e42ac9f9103">local_candidates.png</a></td><td>115596</td></tr><tr><td>E202</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/m6a/position_changes.png?v=ae917e42ac9f9103">position_changes.png</a></td><td>161599</td></tr><tr><td>E202</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/m6a/region_effects.png?v=ae917e42ac9f9103">region_effects.png</a></td><td>155983</td></tr><tr><td>E202</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/m6a/scope_samples.png?v=ae917e42ac9f9103">scope_samples.png</a></td><td>113402</td></tr><tr><td>E202</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/m6a/sensitivity_evidence.png?v=ae917e42ac9f9103">sensitivity_evidence.png</a></td><td>98661</td></tr><tr><td>E201</td><td>report</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/editing.md?v=ae917e42ac9f9103">editing.md</a></td><td>14188</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/I_partner_summary.tsv?v=ae917e42ac9f9103">I_partner_summary.tsv</a></td><td>230</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/I_partner_transitions.tsv?v=ae917e42ac9f9103">I_partner_transitions.tsv</a></td><td>29324</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/continuous_draws.tsv?v=ae917e42ac9f9103">continuous_draws.tsv</a></td><td>46490</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/continuous_eligibility.tsv?v=ae917e42ac9f9103">continuous_eligibility.tsv</a></td><td>1181</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/continuous_inputs.json?v=ae917e42ac9f9103">continuous_inputs.json</a></td><td>13785</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/continuous_meta.json?v=ae917e42ac9f9103">continuous_meta.json</a></td><td>559</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/continuous_summary.tsv?v=ae917e42ac9f9103">continuous_summary.tsv</a></td><td>1124</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/editing_structure_links.tsv?v=ae917e42ac9f9103">editing_structure_links.tsv</a></td><td>824</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/fixed_samples.tsv?v=ae917e42ac9f9103">fixed_samples.tsv</a></td><td>375</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/fold_allI.tsv?v=ae917e42ac9f9103">fold_allI.tsv</a></td><td>4360</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/fold_results.tsv?v=ae917e42ac9f9103">fold_results.tsv</a></td><td>27357</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/jobs.tsv?v=ae917e42ac9f9103">jobs.tsv</a></td><td>967</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/manifest.json?v=ae917e42ac9f9103">manifest.json</a></td><td>4674</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/modeled_sites.tsv.gz?v=ae917e42ac9f9103">modeled_sites.tsv.gz</a></td><td>65812</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/native_probe.json?v=ae917e42ac9f9103">native_probe.json</a></td><td>1333</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="../5_table/e0002/editing/pair_results.tsv.gz">pair_results.tsv.gz</a></td><td>35348568</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/pair_summary.tsv?v=ae917e42ac9f9103">pair_summary.tsv</a></td><td>520</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/pair_top.tsv?v=ae917e42ac9f9103">pair_top.tsv</a></td><td>420038</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/pairs.tsv?v=ae917e42ac9f9103">pairs.tsv</a></td><td>14485683</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/probe.json?v=ae917e42ac9f9103">probe.json</a></td><td>11211</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/quant_meta.json?v=ae917e42ac9f9103">quant_meta.json</a></td><td>735</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/repeat_samples.tsv?v=ae917e42ac9f9103">repeat_samples.tsv</a></td><td>15910</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/repeat_tests.tsv?v=ae917e42ac9f9103">repeat_tests.tsv</a></td><td>4775</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/selected_pairs.tsv?v=ae917e42ac9f9103">selected_pairs.tsv</a></td><td>11808</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/selected_sites.tsv.gz?v=ae917e42ac9f9103">selected_sites.tsv.gz</a></td><td>54620</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/site_summary.tsv?v=ae917e42ac9f9103">site_summary.tsv</a></td><td>3999</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/sites_high_ctl.tsv?v=ae917e42ac9f9103">sites_high_ctl.tsv</a></td><td>61710</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/sites_high_neg.tsv?v=ae917e42ac9f9103">sites_high_neg.tsv</a></td><td>62221</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/sites_neg_ctl.tsv?v=ae917e42ac9f9103">sites_neg_ctl.tsv</a></td><td>60313</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/state_support.tsv?v=ae917e42ac9f9103">state_support.tsv</a></td><td>16491</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/structure_inputs.json?v=ae917e42ac9f9103">structure_inputs.json</a></td><td>63559</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/structure_meta.json?v=ae917e42ac9f9103">structure_meta.json</a></td><td>750</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/structures.json?v=ae917e42ac9f9103">structures.json</a></td><td>187400</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/summary.json?v=ae917e42ac9f9103">summary.json</a></td><td>22231</td></tr><tr><td>E201</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/editing/validation.json?v=ae917e42ac9f9103">validation.json</a></td><td>921</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e01_burden.png?v=ae917e42ac9f9103">e01_burden.png</a></td><td>141077</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e01_burden.svg?v=ae917e42ac9f9103">e01_burden.svg</a></td><td>72812</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e02_positions.png?v=ae917e42ac9f9103">e02_positions.png</a></td><td>63890</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e02_positions.svg?v=ae917e42ac9f9103">e02_positions.svg</a></td><td>69921</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e03_IR_changes.png?v=ae917e42ac9f9103">e03_IR_changes.png</a></td><td>65354</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e03_IR_changes.svg?v=ae917e42ac9f9103">e03_IR_changes.svg</a></td><td>81433</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e04_native_I.png?v=ae917e42ac9f9103">e04_native_I.png</a></td><td>182971</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e04_native_I.svg?v=ae917e42ac9f9103">e04_native_I.svg</a></td><td>108371</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e05_examples.png?v=ae917e42ac9f9103">e05_examples.png</a></td><td>326811</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/e05_examples.svg?v=ae917e42ac9f9103">e05_examples.svg</a></td><td>130657</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/s01_edit_fold_links.png?v=ae917e42ac9f9103">s01_edit_fold_links.png</a></td><td>74222</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/s01_edit_fold_links.svg?v=ae917e42ac9f9103">s01_edit_fold_links.svg</a></td><td>69695</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/s02_structure_arcs.png?v=ae917e42ac9f9103">s02_structure_arcs.png</a></td><td>1553161</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/s02_structure_arcs.svg?v=ae917e42ac9f9103">s02_structure_arcs.svg</a></td><td>949933</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/s03_continuous.png?v=ae917e42ac9f9103">s03_continuous.png</a></td><td>108234</td></tr><tr><td>E201</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/editing/s03_continuous.svg?v=ae917e42ac9f9103">s03_continuous.svg</a></td><td>74041</td></tr><tr><td>E203</td><td>report</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/genes.md?v=ae917e42ac9f9103">genes.md</a></td><td>2478</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/background_ranks.tsv?v=ae917e42ac9f9103">background_ranks.tsv</a></td><td>417512</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/background_summary.tsv?v=ae917e42ac9f9103">background_summary.tsv</a></td><td>994</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/bin_effects.tsv.gz?v=ae917e42ac9f9103">bin_effects.tsv.gz</a></td><td>5087752</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/candidates.tsv?v=ae917e42ac9f9103">candidates.tsv</a></td><td>1990</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/check.json?v=ae917e42ac9f9103">check.json</a></td><td>5739</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/extra_receipt.json?v=ae917e42ac9f9103">extra_receipt.json</a></td><td>439</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/jobs.txt?v=ae917e42ac9f9103">jobs.txt</a></td><td>45</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/mapping.tsv?v=ae917e42ac9f9103">mapping.tsv</a></td><td>43518</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/receipt.json?v=ae917e42ac9f9103">receipt.json</a></td><td>5971</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/region_effects.tsv.gz?v=ae917e42ac9f9103">region_effects.tsv.gz</a></td><td>1324243</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/sample_rates.tsv.gz?v=ae917e42ac9f9103">sample_rates.tsv.gz</a></td><td>1468337</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/sensitivity.tsv?v=ae917e42ac9f9103">sensitivity.tsv</a></td><td>1546</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/summary.tsv?v=ae917e42ac9f9103">summary.tsv</a></td><td>7791</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/tardbp_positions.tsv.gz?v=ae917e42ac9f9103">tardbp_positions.tsv.gz</a></td><td>70656</td></tr><tr><td>E203</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/genes/tardbp_structures.tsv?v=ae917e42ac9f9103">tardbp_structures.tsv</a></td><td>3531</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/background_ranks.png?v=ae917e42ac9f9103">background_ranks.png</a></td><td>111125</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/candidate_samples.png?v=ae917e42ac9f9103">candidate_samples.png</a></td><td>112852</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/ng_drach.png?v=ae917e42ac9f9103">ng_drach.png</a></td><td>117031</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/ng_ino.png?v=ae917e42ac9f9103">ng_ino.png</a></td><td>97575</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/ng_joint.png?v=ae917e42ac9f9103">ng_joint.png</a></td><td>110117</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/ng_m5c.png?v=ae917e42ac9f9103">ng_m5c.png</a></td><td>100031</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/ng_psi.png?v=ae917e42ac9f9103">ng_psi.png</a></td><td>100835</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/profile_C9orf72.png?v=ae917e42ac9f9103">profile_C9orf72.png</a></td><td>537176</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/profile_FUS.png?v=ae917e42ac9f9103">profile_FUS.png</a></td><td>484537</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/profile_TARDBP.png?v=ae917e42ac9f9103">profile_TARDBP.png</a></td><td>531234</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/profile_UNC13A.png?v=ae917e42ac9f9103">profile_UNC13A.png</a></td><td>493142</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/region_changes.png?v=ae917e42ac9f9103">region_changes.png</a></td><td>99682</td></tr><tr><td>E203</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/genes/tardbp_positions.png?v=ae917e42ac9f9103">tardbp_positions.png</a></td><td>179134</td></tr><tr><td>E204</td><td>report</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/combos.md?v=ae917e42ac9f9103">combos.md</a></td><td>14424</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/candidate_celltype.tsv?v=ae917e42ac9f9103">candidate_celltype.tsv</a></td><td>8023</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/candidate_centered.tsv?v=ae917e42ac9f9103">candidate_centered.tsv</a></td><td>1811</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/candidate_matrix_values.tsv?v=ae917e42ac9f9103">candidate_matrix_values.tsv</a></td><td>3284</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/candidate_states.tsv?v=ae917e42ac9f9103">candidate_states.tsv</a></td><td>5397</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/candidates.tsv?v=ae917e42ac9f9103">candidates.tsv</a></td><td>2678</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/event_quant.json?v=ae917e42ac9f9103">event_quant.json</a></td><td>1322</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/feasibility.tsv?v=ae917e42ac9f9103">feasibility.tsv</a></td><td>5034</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/findings.json?v=ae917e42ac9f9103">findings.json</a></td><td>7464</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/jobs.tsv?v=ae917e42ac9f9103">jobs.tsv</a></td><td>1606</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/longread.rds.as_definition.tsv.gz?v=ae917e42ac9f9103">longread.rds.as_definition.tsv.gz</a></td><td>2395731</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/longread.rds.dtu_definition.tsv.gz?v=ae917e42ac9f9103">longread.rds.dtu_definition.tsv.gz</a></td><td>60430</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/longread_count_adjusted.rds.as_definition.tsv.gz?v=ae917e42ac9f9103">longread_count_adjusted.rds.as_definition.tsv.gz</a></td><td>2380074</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/longread_count_adjusted.rds.dtu_definition.tsv.gz?v=ae917e42ac9f9103">longread_count_adjusted.rds.dtu_definition.tsv.gz</a></td><td>60799</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/matrix_sensitivity.tsv.gz?v=ae917e42ac9f9103">matrix_sensitivity.tsv.gz</a></td><td>3291176</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/matrix_summary.tsv?v=ae917e42ac9f9103">matrix_summary.tsv</a></td><td>777</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/methods.md?v=ae917e42ac9f9103">methods.md</a></td><td>4603</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/numerator_checks.tsv?v=ae917e42ac9f9103">numerator_checks.tsv</a></td><td>167</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pair_definitions.tsv.gz?v=ae917e42ac9f9103">pair_definitions.tsv.gz</a></td><td>5089057</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pairs.tsv.gz?v=ae917e42ac9f9103">pairs.tsv.gz</a></td><td>24840393</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pairs_check.json?v=ae917e42ac9f9103">pairs_check.json</a></td><td>676</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pas_quantity_interaction_top.tsv?v=ae917e42ac9f9103">pas_quantity_interaction_top.tsv</a></td><td>3989</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pas_quantity_interactions.tsv.gz?v=ae917e42ac9f9103">pas_quantity_interactions.tsv.gz</a></td><td>140041</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/pau_audit.json?v=ae917e42ac9f9103">pau_audit.json</a></td><td>5390</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/quadrants.tsv?v=ae917e42ac9f9103">quadrants.tsv</a></td><td>24261</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/radius_sensitivity.tsv.gz?v=ae917e42ac9f9103">radius_sensitivity.tsv.gz</a></td><td>23551555</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/radius_summary.tsv?v=ae917e42ac9f9103">radius_summary.tsv</a></td><td>154</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/relation_candidates.tsv?v=ae917e42ac9f9103">relation_candidates.tsv</a></td><td>11403</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/relation_matrix.tsv?v=ae917e42ac9f9103">relation_matrix.tsv</a></td><td>2119</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/relation_states.tsv?v=ae917e42ac9f9103">relation_states.tsv</a></td><td>22735</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/relations.json?v=ae917e42ac9f9103">relations.json</a></td><td>221</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/samegene_sensitivity.tsv.gz?v=ae917e42ac9f9103">samegene_sensitivity.tsv.gz</a></td><td>2837782</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/samegene_summary.tsv?v=ae917e42ac9f9103">samegene_summary.tsv</a></td><td>125</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/combos/sample_coherent.tsv?v=ae917e42ac9f9103">sample_coherent.tsv</a></td><td>11408</td></tr><tr><td>E204</td><td>table / receipt</td><td><a href="../5_table/e0002/combos/states.tsv.gz">states.tsv.gz</a></td><td>40961293</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c01_support.png?v=ae917e42ac9f9103">c01_support.png</a></td><td>28546</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c02_quadrants.png?v=ae917e42ac9f9103">c02_quadrants.png</a></td><td>317089</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c03_sample_pairs.png?v=ae917e42ac9f9103">c03_sample_pairs.png</a></td><td>134353</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c04_count_sensitivity.png?v=ae917e42ac9f9103">c04_count_sensitivity.png</a></td><td>277860</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c05_radius.png?v=ae917e42ac9f9103">c05_radius.png</a></td><td>86197</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c06_structures.png?v=ae917e42ac9f9103">c06_structures.png</a></td><td>67888</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c07_celltypes.png?v=ae917e42ac9f9103">c07_celltypes.png</a></td><td>48589</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c08_modification_branches.png?v=ae917e42ac9f9103">c08_modification_branches.png</a></td><td>63030</td></tr><tr><td>E204</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/combos/c09_relation_examples.png?v=ae917e42ac9f9103">c09_relation_examples.png</a></td><td>131650</td></tr><tr><td>E205</td><td>report</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/e0002/multi.md?v=ae917e42ac9f9103">multi.md</a></td><td>2400</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/als_region_combinations.tsv?v=ae917e42ac9f9103">als_region_combinations.tsv</a></td><td>202198</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/candidates.tsv?v=ae917e42ac9f9103">candidates.tsv</a></td><td>368</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/combinations.tsv?v=ae917e42ac9f9103">combinations.tsv</a></td><td>6162</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/gene_effects.tsv.gz?v=ae917e42ac9f9103">gene_effects.tsv.gz</a></td><td>9796266</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/jobs.txt?v=ae917e42ac9f9103">jobs.txt</a></td><td>18</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/joint_composition.tsv.gz?v=ae917e42ac9f9103">joint_composition.tsv.gz</a></td><td>7000080</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_candidates.tsv?v=ae917e42ac9f9103">local_candidates.tsv</a></td><td>2306</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_combinations.tsv?v=ae917e42ac9f9103">local_combinations.tsv</a></td><td>10827</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_effects.tsv.gz?v=ae917e42ac9f9103">local_effects.tsv.gz</a></td><td>5730870</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_receipt.json?v=ae917e42ac9f9103">local_receipt.json</a></td><td>470</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_sample_rates.tsv?v=ae917e42ac9f9103">local_sample_rates.tsv</a></td><td>6826</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/local_sample_support.tsv?v=ae917e42ac9f9103">local_sample_support.tsv</a></td><td>1046</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/receipt.json?v=ae917e42ac9f9103">receipt.json</a></td><td>689</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/samples_receipt.json?v=ae917e42ac9f9103">samples_receipt.json</a></td><td>348</td></tr><tr><td>E205</td><td>table / receipt</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/5_table/e0002/multi/summary.tsv?v=ae917e42ac9f9103">summary.tsv</a></td><td>1086</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/candidate_samples.png?v=ae917e42ac9f9103">candidate_samples.png</a></td><td>58897</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/directions.png?v=ae917e42ac9f9103">directions.png</a></td><td>69072</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/local_DTUregion_high-Control.png?v=ae917e42ac9f9103">local_DTUregion_high-Control.png</a></td><td>106467</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/local_DTUregion_high-neg.png?v=ae917e42ac9f9103">local_DTUregion_high-neg.png</a></td><td>110670</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/local_DTUregion_neg-Control.png?v=ae917e42ac9f9103">local_DTUregion_neg-Control.png</a></td><td>96173</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/local_PAS100_high-Control.png?v=ae917e42ac9f9103">local_PAS100_high-Control.png</a></td><td>132645</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/local_PAS100_high-neg.png?v=ae917e42ac9f9103">local_PAS100_high-neg.png</a></td><td>116610</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/local_PAS100_neg-Control.png?v=ae917e42ac9f9103">local_PAS100_neg-Control.png</a></td><td>108256</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/local_candidate_samples.png?v=ae917e42ac9f9103">local_candidate_samples.png</a></td><td>126068</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/scatter_high-Control.png?v=ae917e42ac9f9103">scatter_high-Control.png</a></td><td>241435</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/scatter_high-neg.png?v=ae917e42ac9f9103">scatter_high-neg.png</a></td><td>218746</td></tr><tr><td>E205</td><td>figure</td><td><a href="/p015-workbench/files/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/4_figure/e0002/multi/scatter_neg-Control.png?v=ae917e42ac9f9103">scatter_neg-Control.png</a></td><td>209389</td></tr></tbody></table></div></section></main><script>(() => {
+  const main = document.querySelector('main');
+  const nav = document.querySelector('body > nav');
+  const sections = [...main.children].filter(el => el.tagName === 'SECTION');
+  const titles = new Map([...nav.querySelectorAll('a')].map(a => [a.hash.slice(1), a.textContent]));
+  const groups = new Map();
+  const selected = new Map();
+  const q = (tag, cls) => Object.assign(document.createElement(tag), {className: cls});
+
+  function switchGroup(group, panel) {
+    group.items.forEach(item => {
+      const active = item.panel === panel;
+      item.panel.hidden = !active;
+      item.button.setAttribute('aria-selected', String(active));
+      item.button.tabIndex = active ? 0 : -1;
+    });
+    group.active = panel;
+  }
+
+  function makeGroup(items, label, className, onChange) {
+    const bar = q('div', className);
+    bar.setAttribute('role', 'tablist');
+    bar.setAttribute('aria-label', label);
+    const group = {bar, items: [], active: null};
+    items.forEach(({panel, title}, i) => {
+      const button = q('button', 'tab-button');
+      button.type = 'button';
+      button.textContent = title;
+      button.id = 'tab-' + panel.id;
+      button.setAttribute('role', 'tab');
+      button.setAttribute('aria-controls', panel.id);
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', button.id);
+      button.addEventListener('click', () => onChange(panel));
+      button.addEventListener('keydown', ev => {
+        let next;
+        if (ev.key === 'ArrowRight') next = (i + 1) % items.length;
+        if (ev.key === 'ArrowLeft') next = (i - 1 + items.length) % items.length;
+        if (ev.key === 'Home') next = 0;
+        if (ev.key === 'End') next = items.length - 1;
+        if (next !== undefined) {
+          ev.preventDefault();
+          group.items[next].button.focus();
+          onChange(group.items[next].panel);
+        }
+      });
+      bar.append(button);
+      group.items.push({panel, button});
+    });
+    switchGroup(group, items[0].panel);
+    return group;
+  }
+
+  // Each scientific result remains intact; only its visibility changes.
+  sections.forEach(section => {
+    const articles = [...section.querySelectorAll('article')];
+    if (!articles.length) return;
+    const heading = section.querySelector(':scope > h2');
+    const overview = q('div', 'section-overview');
+    overview.id = section.id + '-overview';
+    [...section.childNodes].forEach(node => {
+      if (node !== heading) overview.append(node);
+    });
+    const panels = q('div', 'result-panels');
+    const items = articles.map(article => {
+      panels.append(article);
+      return {panel: article, title: article.querySelector('h3').textContent};
+    });
+    if (overview.textContent.trim() || overview.querySelector('img,table')) {
+      items.unshift({panel: overview, title: '概览与汇总'});
+      panels.prepend(overview);
+    } else {
+      // Preserve legacy anchors such as #R02 without an empty overview tab.
+      [...overview.querySelectorAll('[id]')].forEach(el => {
+        const anchor = q('span', 'legacy-anchor');
+        anchor.id = el.id;
+        items[0].panel.prepend(anchor);
+      });
+    }
+    const group = makeGroup(items, heading.textContent + '：选择结果', 'result-tabs', panel => {
+      switchGroup(group, panel);
+      selected.set(section.id, panel);
+      history.replaceState(null, '', '#' + panel.id);
+      window.scrollTo(0, 0);
+    });
+    groups.set(section, group);
+    selected.set(section.id, items[0].panel);
+    section.append(group.bar, panels);
+  });
+
+  // Longer result articles can expose their existing named blocks separately.
+  const innerGroups = [];
+  main.querySelectorAll('article').forEach(article => {
+    const blocks = [...article.children].filter(el => el.tagName === 'DIV' && el.id && el.querySelector('h4'));
+    if (!blocks.length) return;
+    const heading = article.querySelector(':scope > h3');
+    const stars = article.querySelector(':scope > .stars');
+    const general = q('div', 'result-general');
+    general.id = article.id + '-general';
+    [...article.childNodes].forEach(node => {
+      if (node !== heading && node !== stars && !blocks.includes(node)) general.append(node);
+    });
+    const panels = q('div', 'inner-panels');
+    panels.append(general, ...blocks);
+    const items = [{panel: general, title: '总体结果'}, ...blocks.map(panel => ({panel, title: panel.querySelector('h4').textContent}))];
+    const group = makeGroup(items, heading.textContent + '：选择内容', 'inner-tabs', panel => {
+      switchGroup(group, panel);
+      history.replaceState(null, '', '#' + panel.id);
+      window.scrollTo(0, 0);
+    });
+    innerGroups.push(group);
+    article.append(group.bar, panels);
+    if (stars) article.append(stars);
+  });
+
+  nav.replaceChildren();
+  let chapterGroup;
+  function showSection(section) {
+    switchGroup(chapterGroup, section);
+    const group = groups.get(section);
+    if (group) switchGroup(group, selected.get(section.id));
+  }
+  chapterGroup = makeGroup(sections.map(panel => ({panel, title: titles.get(panel.id) || panel.querySelector('h2').textContent.replace(/^\d+\s*·\s*/, '')})), '选择大板块', 'chapter-tabs', section => {
+    showSection(section);
+    const panel = selected.get(section.id);
+    history.replaceState(null, '', '#' + (panel ? panel.id : section.id));
+    window.scrollTo(0, 0);
+  });
+  nav.append(chapterGroup.bar);
+
+  function followHash() {
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const target = document.getElementById(id);
+    if (!target || !main.contains(target)) return;
+    const section = target.closest('section');
+    showSection(section);
+    const article = target.closest('article');
+    if (article) {
+      const group = groups.get(section);
+      selected.set(section.id, article);
+      switchGroup(group, article);
+    }
+    innerGroups.forEach(group => {
+      const item = group.items.find(item => item.panel === target || item.panel.contains(target));
+      if (item) switchGroup(group, item.panel);
+    });
+    for (let el = target.parentElement; el; el = el.parentElement) {
+      if (el.tagName === 'DETAILS') el.open = true;
+    }
+    requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
+  }
+  window.addEventListener('hashchange', followHash);
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest('a[href^="#"]');
+    if (a && a.hash === location.hash) { ev.preventDefault(); followHash(); }
+  });
+  new ResizeObserver(() => document.documentElement.style.setProperty('--chapter-height', nav.offsetHeight + 'px')).observe(nav);
+  if (location.hash) followHash();
+  else showSection(sections[0]);
+  document.querySelectorAll('figure img').forEach(im => im.addEventListener('click', () => im.closest('figure').classList.toggle('wide')));
+  document.documentElement.dataset.tabsReady = 'true';
+})();
+</script><footer>全部图内文字为英文；点击图片切换放大。探索门槛、支持量、效应与检验身份在各板块分别说明。</footer></body></html>

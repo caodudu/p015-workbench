@@ -1,0 +1,65 @@
+{
+  "node": "node054.pi.sjtu.edu.cn",
+  "region_partition": [
+    {
+      "model": "drach",
+      "comparison": "high_control",
+      "sum_region_N": 555095,
+      "all_N": 555095,
+      "sum_contribution": -0.5956618350975392,
+      "global_delta": -0.5956618350975308,
+      "error": 8.43769498715119e-15
+    },
+    {
+      "model": "drach",
+      "comparison": "high_neg",
+      "sum_region_N": 555095,
+      "all_N": 555095,
+      "sum_contribution": -0.5361239104447884,
+      "global_delta": -0.5361239104447817,
+      "error": 6.661338147750939e-15
+    },
+    {
+      "model": "drach",
+      "comparison": "neg_control",
+      "sum_region_N": 555095,
+      "all_N": 555095,
+      "sum_contribution": -0.05953792465275099,
+      "global_delta": -0.0595379246527491,
+      "error": 1.8943180357666733e-15
+    },
+    {
+      "model": "joint",
+      "comparison": "high_control",
+      "sum_region_N": 7865535,
+      "all_N": 7865535,
+      "sum_contribution": 0.0754223006312511,
+      "global_delta": 0.0754223006312524,
+      "error": 1.2906342661267445e-15
+    },
+    {
+      "model": "joint",
+      "comparison": "high_neg",
+      "sum_region_N": 7865535,
+      "all_N": 7865535,
+      "sum_contribution": 0.1428506757450995,
+      "global_delta": 0.142850675745101,
+      "error": 1.4988010832439613e-15
+    },
+    {
+      "model": "joint",
+      "comparison": "neg_control",
+      "sum_region_N": 7865535,
+      "all_N": 7865535,
+      "sum_contribution": -0.06742837511384837,
+      "global_delta": -0.0674283751138486,
+      "error": 2.220446049250313e-16
+    }
+  ],
+  "permutation_unit": "sample labels; exact all allocations; two-sided absolute mean difference",
+  "p_zero": false,
+  "BH": "primary and sensitivity strata families separately; gene-equal tests separate; position profiles separate",
+  "site_mean_and_pooled": "site-equal vs read-position depth-weighted; all10 fixed sets at each threshold",
+  "gene_equal": "unique main gene spans only, >=3 fixed positions per gene-region; position curves >=1 fixed site per gene-bin",
+  "source_scope": "label-level exploratory; directRNA independent-donor mapping unresolved"
+}

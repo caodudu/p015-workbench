@@ -1,0 +1,12 @@
+{
+  "sample_coherent_candidates": 25,
+  "coherent_by_kind": {
+    "APA": 5,
+    "AS": 10,
+    "DTU": 10
+  },
+  "PAS_quantity_interactions": 2500,
+  "PAS_nominal_p005": 238,
+  "PAS_q005": 0,
+  "unit": "quantity, not PAU"
+}

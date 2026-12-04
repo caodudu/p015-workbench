@@ -1,0 +1,9 @@
+{
+  "node": "node043.pi.sjtu.edu.cn",
+  "seconds": 251.36358284950256,
+  "experiments": 6,
+  "draws": 192,
+  "selection": "top two absolute shared-site effects per contrast within actual 24-region panel; max20 common A sites,>=2 labels/group,>=3 sites,both Alu arms",
+  "construction": "independent Bernoulli at observed group mean fractions; paired same uniforms across groups; seed17000+case*10+contrast; 32 draws",
+  "uncertainty": "SD is variation among constructed patterns; MC_SE is simulation integration precision, neither is biological uncertainty"
+}

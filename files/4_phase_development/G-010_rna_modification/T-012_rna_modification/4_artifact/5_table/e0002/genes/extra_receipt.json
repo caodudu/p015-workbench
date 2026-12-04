@@ -1,0 +1,12 @@
+{
+  "node": "node051.pi.sjtu.edu.cn",
+  "source": "e0001 cached TARDBP per-position cov/mod and complete transcript metadata; no raw rescans",
+  "transcripts": [
+    "ENST00000240185.8",
+    "ENST00001127093.1",
+    "ENST00000614757.4",
+    "ENST00000913574.2"
+  ],
+  "position_rule": ">=2 cov5 labels in every group; equal label mean; includes mod0",
+  "background": "actual all-gene absolute-effect rank from prior gene-span summaries"
+}
