@@ -1,0 +1,4 @@
+comparison	N_original	N_current_assayed	direction_agreement	original_median_pp	recomputed_median_pp
+TDPhighvCTL	1085	507	1.0	-23.950182	-23.161603875219498
+TDPhighvTDPneg	1291	617	1.0	-24.181035	-21.137415653408162
+TDPnegvCTL	567	119	0.9915966386554622	20.65854	13.564266429092008

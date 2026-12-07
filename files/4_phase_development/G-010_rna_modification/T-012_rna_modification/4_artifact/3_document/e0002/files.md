@@ -42,7 +42,42 @@
 - E202 / figure / [region_effects.png](../../4_figure/e0002/m6a/region_effects.png): 155,983 bytes
 - E202 / figure / [scope_samples.png](../../4_figure/e0002/m6a/scope_samples.png): 113,402 bytes
 - E202 / figure / [sensitivity_evidence.png](../../4_figure/e0002/m6a/sensitivity_evidence.png): 98,661 bytes
-- E207 / report / [spatial.md](../../3_document/e0002/spatial.md): 20,683 bytes
+- E208 / report / [differential.md](../../3_document/e0002/differential.md): 62,242 bytes
+- E208 / table / receipt / [baseline_counts.tsv](../../5_table/e0002/differential/baseline_counts.tsv): 4,346 bytes
+- E208 / table / receipt / [check_job.txt](../../5_table/e0002/differential/check_job.txt): 8 bytes
+- E208 / table / receipt / [checks.json](../../5_table/e0002/differential/checks.json): 446 bytes
+- E208 / table / receipt / [cross_model.tsv](../../5_table/e0002/differential/cross_model.tsv): 3,223 bytes
+- E208 / table / receipt / [enrichment_all.tsv.gz](../../5_table/e0002/differential/enrichment_all.tsv.gz): 1,164,274 bytes
+- E208 / table / receipt / [enrichment_selected.tsv](../../5_table/e0002/differential/enrichment_selected.tsv): 13,830 bytes
+- E208 / table / receipt / [gene_counts.tsv](../../5_table/e0002/differential/gene_counts.tsv): 822 bytes
+- E208 / table / receipt / [gene_leaders.tsv](../../5_table/e0002/differential/gene_leaders.tsv): 48,113 bytes
+- E208 / table / receipt / [gene_patterns.tsv](../../5_table/e0002/differential/gene_patterns.tsv): 159 bytes
+- E208 / table / receipt / [gene_regions.tsv.gz](../../5_table/e0002/differential/gene_regions.tsv.gz): 2,843,799 bytes
+- E208 / table / receipt / [genes_all.tsv.gz](../../5_table/e0002/differential/genes_all.tsv.gz): 1,867,613 bytes
+- E208 / table / receipt / [group_patterns.tsv](../../5_table/e0002/differential/group_patterns.tsv): 512 bytes
+- E208 / table / receipt / [job.txt](../../5_table/e0002/differential/job.txt): 8 bytes
+- E208 / table / receipt / [jobs.json](../../5_table/e0002/differential/jobs.json): 179 bytes
+- E208 / table / receipt / [original_agreement.tsv](../../5_table/e0002/differential/original_agreement.tsv): 281 bytes
+- E208 / table / receipt / [original_full.tsv.gz](../../5_table/e0002/differential/original_full.tsv.gz): 180,880 bytes
+- E208 / table / receipt / [original_gene_membership.tsv.gz](../../5_table/e0002/differential/original_gene_membership.tsv.gz): 33,550 bytes
+- E208 / table / receipt / [original_recomputed.tsv.gz](../../5_table/e0002/differential/original_recomputed.tsv.gz): 224,662 bytes
+- E208 / table / receipt / [original_regions.tsv](../../5_table/e0002/differential/original_regions.tsv): 585 bytes
+- E208 / table / receipt / [original_summary.tsv](../../5_table/e0002/differential/original_summary.tsv): 454 bytes
+- E208 / table / receipt / [receipt.json](../../5_table/e0002/differential/receipt.json): 1,025 bytes
+- E208 / table / receipt / [region_counts.tsv](../../5_table/e0002/differential/region_counts.tsv): 9,310 bytes
+- E208 / table / receipt / [render_job.txt](../../5_table/e0002/differential/render_job.txt): 8 bytes
+- E208 / table / receipt / [request.md](../../5_table/e0002/differential/request.md): 938 bytes
+- E208 / table / receipt / [site_counts.tsv](../../5_table/e0002/differential/site_counts.tsv): 4,098 bytes
+- E208 / table / receipt / [sites_all.tsv.gz](../../5_table/e0002/differential/sites_all.tsv.gz): 75,961,535 bytes
+- E208 / table / receipt / [slurm_status.txt](../../5_table/e0002/differential/slurm_status.txt): 612 bytes
+- E208 / figure / [cross_model.png](../../4_figure/e0002/differential/cross_model.png): 55,253 bytes
+- E208 / figure / [direction_counts.png](../../4_figure/e0002/differential/direction_counts.png): 63,758 bytes
+- E208 / figure / [effect_distributions.png](../../4_figure/e0002/differential/effect_distributions.png): 58,140 bytes
+- E208 / figure / [functional_themes.png](../../4_figure/e0002/differential/functional_themes.png): 102,386 bytes
+- E208 / figure / [group_patterns.png](../../4_figure/e0002/differential/group_patterns.png): 100,864 bytes
+- E208 / figure / [original_counts.png](../../4_figure/e0002/differential/original_counts.png): 66,557 bytes
+- E208 / figure / [regional_direction.png](../../4_figure/e0002/differential/regional_direction.png): 147,012 bytes
+- E207 / report / [spatial.md](../../3_document/e0002/spatial.md): 21,577 bytes
 - E207 / table / receipt / [bin_contrasts.tsv](../../5_table/e0002/spatial/bin_contrasts.tsv): 365,000 bytes
 - E207 / table / receipt / [bin_endpoints.tsv](../../5_table/e0002/spatial/bin_endpoints.tsv): 3,126 bytes
 - E207 / table / receipt / [bin_samples.tsv](../../5_table/e0002/spatial/bin_samples.tsv): 774,367 bytes
@@ -69,6 +104,8 @@
 - E207 / table / receipt / [quant_cov10.json](../../5_table/e0002/spatial/quant_cov10.json): 721 bytes
 - E207 / table / receipt / [quant_cov5.json](../../5_table/e0002/spatial/quant_cov5.json): 719 bytes
 - E207 / table / receipt / [receipt.json](../../5_table/e0002/spatial/receipt.json): 1,991 bytes
+- E207 / table / receipt / [relative_curve_job.txt](../../5_table/e0002/spatial/relative_curve_job.txt): 8 bytes
+- E207 / table / receipt / [relative_curves.tsv](../../5_table/e0002/spatial/relative_curves.tsv): 11,545 bytes
 - E207 / table / receipt / [relative_readable.tsv](../../5_table/e0002/spatial/relative_readable.tsv): 2,303 bytes
 - E207 / table / receipt / [sample_zero_counts.tsv](../../5_table/e0002/spatial/sample_zero_counts.tsv): 2,356 bytes
 - E207 / table / receipt / [slurm_status.txt](../../5_table/e0002/spatial/slurm_status.txt): 1,122 bytes
@@ -84,6 +121,7 @@
 - E207 / figure / [nt_loss_joint.png](../../4_figure/e0002/spatial/nt_loss_joint.png): 213,124 bytes
 - E207 / figure / [nt_loss_m5c.png](../../4_figure/e0002/spatial/nt_loss_m5c.png): 173,459 bytes
 - E207 / figure / [paired_samples.png](../../4_figure/e0002/spatial/paired_samples.png): 153,600 bytes
+- E207 / figure / [relative_curves.png](../../4_figure/e0002/spatial/relative_curves.png): 245,693 bytes
 - E206 / report / [rbp.md](../../3_document/e0002/rbp.md): 26,224 bytes
 - E206 / table / receipt / [all_rbp_rings.tsv.gz](../../5_table/e0002/rbp/all_rbp_rings.tsv.gz): 33,401 bytes
 - E206 / table / receipt / [asset_ready.json](../../5_table/e0002/rbp/asset_ready.json): 153 bytes

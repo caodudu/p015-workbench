@@ -1,0 +1,16 @@
+{
+  "node": "node051.pi.sjtu.edu.cn",
+  "passed": true,
+  "checks": {
+    "all10_cov5": true,
+    "unique_coordinates": true,
+    "counts_partition": true,
+    "region_count_sums": true,
+    "gene_means_match": true,
+    "all_gene_support_ge3": true,
+    "original_all2943_retained": true,
+    "original_delta_identity": 1.4210854715202004e-14,
+    "three_contrast_identity": 1.4210854715202004e-14,
+    "NFkB_47_real_declining_genes": true
+  }
+}

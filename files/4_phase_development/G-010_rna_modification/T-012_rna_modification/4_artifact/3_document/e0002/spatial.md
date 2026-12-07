@@ -166,3 +166,11 @@ high组m⁶A呈近端偏失：同6,911个gene，近端-1.379pp、远端-0.380pp�
 
 ## 覆盖核对的直接结果
 同一批5,340个gene，DRACH的high−control近远端空间差在cov5为−0.982pp、cov10为−0.944pp；joint为−0.952／−0.915pp。覆盖收紧后近端偏失方向保留。
+
+
+## 逐bin Control标化曲线
+
+用户要求将端点柱图改为与原图相同的10bin曲线。新增[曲线](../../4_figure/e0002/spatial/relative_curves.png)及[全部数值](../../5_table/e0002/spatial/relative_curves.tsv)。固定all10bins_balanced集合，按gene等权得到各标签修饰率，再按组求均值；各比较统一除以同bin Control均值。该图使用组平均的比值；原端点图使用逐gene相对值的平均。二者汇总单位分别标明。所有分析与绘图在计算节点作业66842590执行。
+
+
+逐bin标化曲线已新增：固定2073基因成熟3UTR，DRACH high-Control首bin −7.779%、末bin −3.270%；joint −7.431%/−2.939%。末外显子固定2285基因。曲线计算为组平均差除以同bin Control组平均，与原端点逐gene比值平均分别标注。Slurm66842590 COMPLETED；新增曲线与原值表，原柱图保留。

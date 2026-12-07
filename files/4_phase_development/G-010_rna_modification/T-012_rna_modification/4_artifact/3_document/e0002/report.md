@@ -124,6 +124,290 @@ RNA寿命和加工变化是后续解释方向；本项计算的是m⁶A分类比
 | Outside_DRACH | drach   |   7372 | high_control | -0.157996  | 0.0857143 |
 | Outside_DRACH | joint   |   7372 | high_control | -0.0684733 | 0.657143  |
 
+## E208 完整m⁶A差异
+
+# E2-08 完整m6A差异分析
+
+在547,719个固定可测DRACH位点中，high−Control下降≥10pp有15,711个（2.87%），上升≥10pp有4,698个（0.86%）；neg−Control分别3,530／3,498个。
+
+## 已完成范围
+- A007全2943行；当前参考DRACH固定全10标签coverage5位点及逐标签mod/cov/rate；三比较全量位置和gene。
+- 效应5/10/20pp，coverage5/10；全量label置换P及全family BH；不按P/q截断候选。
+- 区域内可测背景、Control基础率分层、跨组9模式、同坐标跨模型方向、gene>=3位点均差及gene内混合升降。
+- GO BP2025与Hallmark2020，gene变化2/5pp，实际可测gene背景，上下分别Fisher/BH；全表与有限非冗余展示均保留。
+
+## 计量与边界
+- gene mean使用site等权；与其他板块mod/valid合并读段区域均值分别保留。
+- gene背景为当前可测且>=3位点的gene，基因名重复者先取平均，用唯一符号作为富集单位。
+- 功能富集表示被修饰改变涉及的RNA功能归属，未测定通路活性。
+- 参考CLIP与事件不在本追加任务中重新分析。
+
+## 功能核心
+high-Control下调gene中，TNFalpha/NFkB集合47/165（28.5%），背景1908/12891（14.8%），fold1.9245，P4.101e-6，q0.000205。升高gene148个；上下分别分析，全部GO/Hallmark结果保存。
+
+## 绘图修正
+首轮render作业66842802因Axes.set不接收linthresh参数退出；改用set_yscale；功能图改用方向颜色和命中gene数直标，空可测区域标记N=0。未更改任何科学效应或富集值。
+
+## 原表
+| comparison     | direction   |   N_rows |   N_coordinates |   median_delta_pp |   min_delta_pp |   max_delta_pp |
+|:---------------|:------------|---------:|----------------:|------------------:|---------------:|---------------:|
+| TDPhighvCTL    | Down        |      885 |             885 |          -25.4808 |       -67.8571 |       -20      |
+| TDPhighvCTL    | Up          |      200 |             200 |           24.6938 |        20.0234 |        73.148  |
+| TDPhighvTDPneg | Down        |     1126 |            1126 |          -25.1796 |       -50.1749 |       -20      |
+| TDPhighvTDPneg | Up          |      165 |             165 |           24.2574 |        20      |        42.7258 |
+| TDPnegvCTL     | Down        |      268 |             268 |          -25.5243 |       -48.7208 |       -20      |
+| TDPnegvCTL     | Up          |      299 |             299 |           25.1938 |        20      |        41.6422 |
+| comparison     |   N_original |   N_current_assayed |   direction_agreement |   original_median_pp |   recomputed_median_pp |
+|:---------------|-------------:|--------------------:|----------------------:|---------------------:|-----------------------:|
+| TDPhighvCTL    |         1085 |                 507 |              1        |             -23.9502 |               -23.1616 |
+| TDPhighvTDPneg |         1291 |                 617 |              1        |             -24.181  |               -21.1374 |
+| TDPnegvCTL     |          567 |                 119 |              0.991597 |              20.6585 |                13.5643 |
+
+## 位点全量计数
+| comparison   |   cov_min |   threshold_pp | direction   |      N |   N_background |         pct |   median_delta_pp |   N_P05 |   N_q05 |
+|:-------------|----------:|---------------:|:------------|-------:|---------------:|------------:|------------------:|--------:|--------:|
+| high_control |         5 |              5 | Down        |  38586 |         547719 |  7.04485    |      -8.83172     |    5533 |       0 |
+| high_control |         5 |              5 | Up          |  17076 |         547719 |  3.11766    |       7.49677     |    2168 |       0 |
+| high_control |         5 |              5 | Small       | 492057 |         547719 | 89.8375     |       0           |    7049 |       0 |
+| high_control |         5 |             10 | Down        |  15711 |         547719 |  2.86844    |     -13.8         |    3436 |       0 |
+| high_control |         5 |             10 | Up          |   4698 |         547719 |  0.857739   |      13.0315      |     999 |       0 |
+| high_control |         5 |             10 | Small       | 527310 |         547719 | 96.2738     |       0           |   10315 |       0 |
+| high_control |         5 |             20 | Down        |   2344 |         547719 |  0.427957   |     -23.5729      |     869 |       0 |
+| high_control |         5 |             20 | Up          |    475 |         547719 |  0.0867233  |      23.1699      |     179 |       0 |
+| high_control |         5 |             20 | Small       | 544900 |         547719 | 99.4853     |      -0.0174307   |   13702 |       0 |
+| high_control |        10 |              5 | Down        |  23676 |         389838 |  6.07329    |      -8.55323     |    4005 |       0 |
+| high_control |        10 |              5 | Up          |   8537 |         389838 |  2.18988    |       7.38098     |    1414 |       0 |
+| high_control |        10 |              5 | Small       | 357625 |         389838 | 91.7368     |      -0.0315357   |    6630 |       0 |
+| high_control |        10 |             10 | Down        |   8873 |         389838 |  2.27607    |     -13.2716      |    2295 |       0 |
+| high_control |        10 |             10 | Up          |   2120 |         389838 |  0.543816   |      12.6893      |     559 |       0 |
+| high_control |        10 |             10 | Small       | 378845 |         389838 | 97.1801     |      -0.0503018   |    9195 |       0 |
+| high_control |        10 |             20 | Down        |    866 |         389838 |  0.222144   |     -22.6045      |     392 |       0 |
+| high_control |        10 |             20 | Up          |    146 |         389838 |  0.0374515  |      22.2193      |      70 |       0 |
+| high_control |        10 |             20 | Small       | 388826 |         389838 | 99.7404     |      -0.0636194   |   11587 |       0 |
+| neg_control  |         5 |              5 | Down        |  15903 |         547719 |  2.9035     |      -7.22152     |     678 |       0 |
+| neg_control  |         5 |              5 | Up          |  15568 |         547719 |  2.84233    |       7.24796     |    1267 |       0 |
+| neg_control  |         5 |              5 | Small       | 516248 |         547719 | 94.2542     |       0           |    5341 |       0 |
+| neg_control  |         5 |             10 | Down        |   3530 |         547719 |  0.644491   |     -12.4465      |     285 |       0 |
+| neg_control  |         5 |             10 | Up          |   3498 |         547719 |  0.638649   |      12.5138      |     480 |       0 |
+| neg_control  |         5 |             10 | Small       | 540691 |         547719 | 98.7169     |       0           |    6521 |       0 |
+| neg_control  |         5 |             20 | Down        |    220 |         547719 |  0.0401666  |     -22.4625      |      49 |       0 |
+| neg_control  |         5 |             20 | Up          |    253 |         547719 |  0.0461916  |      22.4788      |      66 |       0 |
+| neg_control  |         5 |             20 | Small       | 547246 |         547719 | 99.9136     |       0           |    7171 |       0 |
+| neg_control  |        10 |              5 | Down        |   7723 |         389838 |  1.98108    |      -6.83976     |     355 |       0 |
+| neg_control  |        10 |              5 | Up          |   7718 |         389838 |  1.9798     |       6.94634     |     685 |       0 |
+| neg_control  |        10 |              5 | Small       | 374397 |         389838 | 96.0391     |      -0.00022178  |    4727 |       0 |
+| neg_control  |        10 |             10 | Down        |   1216 |         389838 |  0.311924   |     -11.8792      |      98 |       0 |
+| neg_control  |        10 |             10 | Up          |   1288 |         389838 |  0.330394   |      11.9541      |     199 |       0 |
+| neg_control  |        10 |             10 | Small       | 387334 |         389838 | 99.3577     |      -0.000423446 |    5470 |       0 |
+| neg_control  |        10 |             20 | Down        |     26 |         389838 |  0.00666944 |     -21.452       |       6 |       0 |
+| neg_control  |        10 |             20 | Up          |     42 |         389838 |  0.0107737  |      22.1575      |      12 |       0 |
+| neg_control  |        10 |             20 | Small       | 389770 |         389838 | 99.9826     |      -0.000286605 |    5749 |       0 |
+| high_neg     |         5 |              5 | Down        |  37119 |         547719 |  6.77702    |      -8.43656     |       0 |       0 |
+| high_neg     |         5 |              5 | Up          |  15202 |         547719 |  2.77551    |       7.20646     |       0 |       0 |
+| high_neg     |         5 |              5 | Small       | 495398 |         547719 | 90.4475     |       0           |       0 |       0 |
+| high_neg     |         5 |             10 | Down        |  13596 |         547719 |  2.48229    |     -13.5416      |       0 |       0 |
+| high_neg     |         5 |             10 | Up          |   3579 |         547719 |  0.653437   |      12.8234      |       0 |       0 |
+| high_neg     |         5 |             10 | Small       | 530544 |         547719 | 96.8643     |       0           |       0 |       0 |
+| high_neg     |         5 |             20 | Down        |   1873 |         547719 |  0.341964   |     -23.0519      |       0 |       0 |
+| high_neg     |         5 |             20 | Up          |    351 |         547719 |  0.064084   |      23.1913      |       0 |       0 |
+| high_neg     |         5 |             20 | Small       | 545495 |         547719 | 99.594      |       0           |       0 |       0 |
+| high_neg     |        10 |              5 | Down        |  22269 |         389838 |  5.71237    |      -8.08109     |       0 |       0 |
+| high_neg     |        10 |              5 | Up          |   6675 |         389838 |  1.71225    |       6.93895     |       0 |       0 |
+| high_neg     |        10 |              5 | Small       | 360894 |         389838 | 92.5754     |       0           |       0 |       0 |
+| high_neg     |        10 |             10 | Down        |   7061 |         389838 |  1.81127    |     -12.8625      |       0 |       0 |
+| high_neg     |        10 |             10 | Up          |   1240 |         389838 |  0.318081   |      12.2512      |       0 |       0 |
+| high_neg     |        10 |             10 | Small       | 381537 |         389838 | 97.8707     |       0           |       0 |       0 |
+| high_neg     |        10 |             20 | Down        |    563 |         389838 |  0.144419   |     -22.2891      |       0 |       0 |
+| high_neg     |        10 |             20 | Up          |     63 |         389838 |  0.0161606  |      22.3062      |       0 |       0 |
+| high_neg     |        10 |             20 | Small       | 389212 |         389838 | 99.8394     |       0           |       0 |       0 |
+
+## 跨模型
+| comparison   |   cov_min |   threshold_pp | direction   |   N_drach |   N_joint_same_sign |   N_joint_same_threshold |   same_sign_pct |   same_threshold_pct |   joint_median_pp |
+|:-------------|----------:|---------------:|:------------|----------:|--------------------:|-------------------------:|----------------:|---------------------:|------------------:|
+| high_control |         5 |              5 | Down        |     38576 |               38480 |                    34746 |         99.7511 |              90.0715 |          -8.56165 |
+| high_control |         5 |              5 | Up          |     17065 |               17021 |                    14698 |         99.7422 |              86.1295 |           7.42473 |
+| high_control |         5 |             10 | Down        |     15708 |               15706 |                    13776 |         99.9873 |              87.7005 |         -13.3465  |
+| high_control |         5 |             10 | Up          |      4696 |                4694 |                     3996 |         99.9574 |              85.0937 |          12.7407  |
+| high_control |         5 |             20 | Down        |      2342 |                2342 |                     1901 |        100      |              81.1699 |         -22.7208  |
+| high_control |         5 |             20 | Up          |       475 |                 475 |                      385 |        100      |              81.0526 |          22.5264  |
+| high_control |        10 |              5 | Down        |     23676 |               23661 |                    21471 |         99.9366 |              90.6868 |          -8.27393 |
+| high_control |        10 |              5 | Up          |      8537 |                8523 |                     7530 |         99.836  |              88.2043 |           7.30819 |
+| high_control |        10 |             10 | Down        |      8873 |                8873 |                     7782 |        100      |              87.7043 |         -12.8744  |
+| high_control |        10 |             10 | Up          |      2120 |                2120 |                     1849 |        100      |              87.217  |          12.424   |
+| high_control |        10 |             20 | Down        |       866 |                 866 |                      684 |        100      |              78.9838 |         -21.9531  |
+| high_control |        10 |             20 | Up          |       146 |                 146 |                      114 |        100      |              78.0822 |          22.0217  |
+| neg_control  |         5 |              5 | Down        |     15895 |               15838 |                    13265 |         99.6414 |              83.4539 |          -6.99192 |
+| neg_control  |         5 |              5 | Up          |     15561 |               15505 |                    13178 |         99.6401 |              84.6861 |           7.06123 |
+| neg_control  |         5 |             10 | Down        |      3529 |                3526 |                     2810 |         99.915  |              79.626  |         -12.008   |
+| neg_control  |         5 |             10 | Up          |      3494 |                3490 |                     2797 |         99.8855 |              80.0515 |          12.0797  |
+| neg_control  |         5 |             20 | Down        |       220 |                 220 |                      158 |        100      |              71.8182 |         -21.831   |
+| neg_control  |         5 |             20 | Up          |       251 |                 250 |                      188 |         99.6016 |              74.9004 |          22.0881  |
+| neg_control  |        10 |              5 | Down        |      7723 |                7712 |                     6396 |         99.8576 |              82.8176 |          -6.60471 |
+| neg_control  |        10 |              5 | Up          |      7718 |                7706 |                     6564 |         99.8445 |              85.0479 |           6.76276 |
+| neg_control  |        10 |             10 | Down        |      1216 |                1214 |                      922 |         99.8355 |              75.8224 |         -11.3744  |
+| neg_control  |        10 |             10 | Up          |      1288 |                1288 |                      994 |        100      |              77.1739 |          11.5725  |
+| neg_control  |        10 |             20 | Down        |        26 |                  26 |                       20 |        100      |              76.9231 |         -21.2301  |
+| neg_control  |        10 |             20 | Up          |        42 |                  42 |                       31 |        100      |              73.8095 |          21.5433  |
+| high_neg     |         5 |              5 | Down        |     37106 |               36980 |                    33071 |         99.6604 |              89.1257 |          -8.18258 |
+| high_neg     |         5 |              5 | Up          |     15192 |               15112 |                    12741 |         99.4734 |              83.8665 |           7.09752 |
+| high_neg     |         5 |             10 | Down        |     13588 |               13581 |                    11667 |         99.9485 |              85.8625 |         -13.098   |
+| high_neg     |         5 |             10 | Up          |      3578 |                3571 |                     2947 |         99.8044 |              82.3644 |          12.5979  |
+| high_neg     |         5 |             20 | Down        |      1871 |                1870 |                     1477 |         99.9466 |              78.9417 |         -22.5191  |
+| high_neg     |         5 |             20 | Up          |       351 |                 351 |                      261 |        100      |              74.359  |          22.3214  |
+| high_neg     |        10 |              5 | Down        |     22269 |               22243 |                    19915 |         99.8832 |              89.4293 |          -7.81676 |
+| high_neg     |        10 |              5 | Up          |      6675 |                6660 |                     5664 |         99.7753 |              84.8539 |           6.87928 |
+| high_neg     |        10 |             10 | Down        |      7061 |                7058 |                     6016 |         99.9575 |              85.2004 |         -12.4245  |
+| high_neg     |        10 |             10 | Up          |      1240 |                1239 |                     1016 |         99.9194 |              81.9355 |          11.9831  |
+| high_neg     |        10 |             20 | Down        |       563 |                 563 |                      446 |        100      |              79.2185 |         -21.7824  |
+| high_neg     |        10 |             20 | Up          |        63 |                  63 |                       46 |        100      |              73.0159 |          21.4583  |
+
+## 组间模式
+| neg_control_class5   | high_control_class5   |      N |   median_neg_pp |   median_high_pp |
+|:---------------------|:----------------------|-------:|----------------:|-----------------:|
+| Down                 | Down                  |  10876 |        -7.61078 |       -11.2258   |
+| Down                 | Small                 |   4438 |        -6.48607 |        -2.15681  |
+| Down                 | Up                    |    589 |        -7.16617 |         8.13758  |
+| Small                | Down                  |  25336 |        -1.3376  |        -8.11367  |
+| Small                | Small                 | 479408 |         0       |         0        |
+| Small                | Up                    |  11504 |         1.12049 |         6.9382   |
+| Up                   | Down                  |   2374 |         7.2833  |        -8.7107   |
+| Up                   | Small                 |   8211 |         6.86641 |         0.315657 |
+| Up                   | Up                    |   4983 |         8.08908 |         9.39103  |
+
+## 功能探索
+| comparison   |   threshold_pp | direction   | library       | term                                                                                   |   overlap |   N_hits |   N_term |   N_background |     fold |           P | genes                                                                                                                                                                                                                                                                                           |   mean_delta_pp |           q |
+|:-------------|---------------:|:------------|:--------------|:---------------------------------------------------------------------------------------|----------:|---------:|---------:|---------------:|---------:|------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------:|------------:|
+| high_control |              2 | Down        | GO_BP_2025    | Neural Crest Cell Migration (GO:0001755)                                               |        11 |     1908 |       28 |          12891 |  2.65426 | 0.00136191  | FOLR2;SEMA4A;SEMA4B;SEMA4C;SEMA4D;SEMA4F;SEMA5B;SEMA6B;SEMA6C;SEMA7A;SOX8                                                                                                                                                                                                                       |     -1.24662    | 1           |
+| high_control |              2 | Down        | GO_BP_2025    | Sensory Organ Development (GO:0007423)                                                 |        13 |     1908 |       42 |          12891 |  2.09123 | 0.00602642  | ASCL1;BLOC1S3;CPAMD8;MEIS1;MEIS2;MSX1;NEUROD2;SALL2;SCO2;SH3PXD2B;SIPA1L3;SOX2;TGFB2                                                                                                                                                                                                            |     -1.17538    | 1           |
+| high_control |              2 | Down        | GO_BP_2025    | Respiratory Chain Complex IV Assembly (GO:0008535)                                     |         9 |     1908 |       25 |          12891 |  2.43226 | 0.00724394  | CEP89;COA3;COA6;COA7;COX14;COX19;SCO2;SMIM20;TMEM223                                                                                                                                                                                                                                            |     -1.31546    | 1           |
+| high_control |              2 | Down        | GO_BP_2025    | Proteoglycan Biosynthetic Process (GO:0030166)                                         |        13 |     1908 |       44 |          12891 |  1.99618 | 0.00922463  | B3GALT6;B4GAT1;CHST1;CHST10;CHST2;CHST5;CHST8;CSGALNACT1;EXT1;EXTL1;GAL3ST3;GAL3ST4;XYLT2                                                                                                                                                                                                       |     -1.25364    | 1           |
+| high_control |              2 | Down        | GO_BP_2025    | Embryonic Heart Tube Development (GO:0035050)                                          |         5 |     1908 |       10 |          12891 |  3.37814 | 0.0092944   | CITED2;GATD3;MESP1;SOX17;SOX18                                                                                                                                                                                                                                                                  |     -1.7521     | 1           |
+| high_control |              2 | Down        | GO_BP_2025    | Positive Regulation of Positive Chemotaxis (GO:0050927)                                |         5 |     1908 |       10 |          12891 |  3.37814 | 0.0092944   | KDR;NTRK3;PGF;SCG2;VEGFC                                                                                                                                                                                                                                                                        |     -1.56673    | 1           |
+| high_control |              2 | Down        | Hallmark_2020 | TNF-alpha Signaling via NF-kB                                                          |        47 |     1908 |      165 |          12891 |  1.92452 | 4.10147e-06 | ACKR3;ATF3;BCL2A1;BHLHE40;BIRC2;CD83;CEBPB;CEBPD;CSF1;DNAJB4;DUSP5;FJX1;FOS;G0S2;GADD45A;GADD45B;GFPT2;HBEGF;ICOSLG;IER3;IER5;IFIT2;IFNGR2;JUN;JUNB;KLF2;LAMB3;MAP2K3;NFE2L2;NFIL3;NFKBIE;NINJ1;PANX1;PER1;PLAUR;PLK2;PNRC1;PPP1R15A;RHOB;RNF19B;SLC2A6;SPHK1;TGIF1;TNFSF9;TRAF1;TSC22D1;TUBB2A |     -1.23519    | 0.000205073 |
+| high_control |              2 | Down        | Hallmark_2020 | p53 Pathway                                                                            |        36 |     1908 |      179 |          12891 |  1.35881 | 0.0318206   | ALOX15B;ATF3;BLCAP;CDK5R1;CDKN2AIP;COQ8A;DDIT3;DNTTIP2;FOS;GADD45A;H2AJ;HBEGF;IER3;IER5;IRAG2;JAG2;JUN;NINJ1;OSGIN1;PLK2;PPP1R15A;RAD9A;RALGDS;RGS16;RNF19B;RRAD;SEC61A1;SERTAD3;SPHK1;TNFSF9;TOB1;TRAF4;TRIAP1;TRIB3;TSC22D1;XPC                                                               |     -0.915372   | 0.795515    |
+| high_control |              2 | Down        | Hallmark_2020 | Wnt-beta Catenin Signaling                                                             |         9 |     1908 |       38 |          12891 |  1.60017 | 0.098809    | AXIN1;CSNK1E;DLL1;FRAT1;JAG2;KAT2A;NOTCH4;TCF7;WNT5B                                                                                                                                                                                                                                            |     -1.09158    | 1           |
+| high_control |              2 | Down        | Hallmark_2020 | Inflammatory Response                                                                  |        22 |     1908 |      128 |          12891 |  1.16124 | 0.255911    | ADORA2B;APLNR;C3AR1;CD14;CHST2;CSF1;FPR1;HBEGF;ICOSLG;IFNGR2;ITGA5;NDP;PLAUR;PVR;RGS16;RHOG;RTP4;SEMA4D;SLC31A2;SPHK1;TNFSF9;TPBG                                                                                                                                                               |     -0.700279   | 1           |
+| high_control |              2 | Down        | Hallmark_2020 | TGF-beta Signaling                                                                     |         9 |     1908 |       51 |          12891 |  1.19229 | 0.339033    | APC;CDK9;ENG;IFNGR2;JUNB;NOG;PPP1R15A;SMURF1;TGIF1                                                                                                                                                                                                                                              |     -0.828177   | 1           |
+| high_control |              2 | Down        | Hallmark_2020 | Unfolded Protein Response                                                              |        18 |     1908 |      109 |          12891 |  1.11572 | 0.345693    | ARFGAP1;ATF3;CEBPB;CHAC1;DDX10;DNAJB9;EIF4EBP1;EXOSC2;GEMIN4;H2AX;IFIT1;IMP3;POP4;PREB;SLC7A5;TATDN2;TUBB2A;WFS1                                                                                                                                                                                |     -0.811072   | 1           |
+| high_control |              2 | Up          | GO_BP_2025    | Positive Regulation of Reproductive Process (GO:2000243)                               |         4 |      148 |       15 |          12891 | 23.227   | 2.06376e-05 | AGO2;CACNA1H;INHBB;LHFPL2                                                                                                                                                                                                                                                                       |      0.448239   | 0.0607158   |
+| high_control |              2 | Up          | GO_BP_2025    | Phospholipase C-activating G Protein-Coupled Receptor Signaling Pathway (GO:0007200)   |         5 |      148 |       57 |          12891 |  7.64047 | 0.000482829 | ANO1;CMKLR1;DGKQ;EDNRA;GRM1                                                                                                                                                                                                                                                                     |     -0.697897   | 0.710241    |
+| high_control |              2 | Up          | GO_BP_2025    | Intracellular Signaling Cassette (GO:0141124)                                          |        10 |      148 |      273 |          12891 |  3.19053 | 0.00120615  | ARHGAP1;ARHGAP27;BTK;CCR1;EDNRA;MAF;MAP2K6;PABPN1;PDE8B;TAB1                                                                                                                                                                                                                                    |     -0.53665    | 1           |
+| high_control |              2 | Up          | GO_BP_2025    | Myeloid Cell Differentiation (GO:0030099)                                              |         4 |      148 |       44 |          12891 |  7.9183  | 0.00158524  | IKZF1;MAF;PRKX;RUNX1                                                                                                                                                                                                                                                                            |     -0.683598   | 1           |
+| high_control |              2 | Up          | GO_BP_2025    | Regulatory ncRNA Processing (GO:0070918)                                               |         3 |      148 |       22 |          12891 | 11.8775  | 0.00194578  | AGO2;AGO3;TEX15                                                                                                                                                                                                                                                                                 |      0.146621   | 1           |
+| high_control |              2 | Up          | GO_BP_2025    | Regulation of B Cell Proliferation (GO:0030888)                                        |         3 |      148 |       29 |          12891 |  9.01048 | 0.00435388  | CD22;GPR183;NFATC2                                                                                                                                                                                                                                                                              |     -0.631184   | 1           |
+| high_control |              2 | Up          | Hallmark_2020 | Inflammatory Response                                                                  |         5 |      148 |      128 |          12891 |  3.4024  | 0.0159826   | CMKLR1;EBI3;GPR183;KCNMB2;RGS1                                                                                                                                                                                                                                                                  |     -0.700279   | 0.486257    |
+| high_control |              2 | Up          | Hallmark_2020 | KRAS Signaling Up                                                                      |         5 |      148 |      150 |          12891 |  2.90338 | 0.0293262   | ANO1;CMKLR1;F13A1;IKZF1;PRDM1                                                                                                                                                                                                                                                                   |     -0.606487   | 0.486257    |
+| high_control |              2 | Up          | Hallmark_2020 | IL-6/JAK/STAT3 Signaling                                                               |         3 |      148 |       59 |          12891 |  4.42888 | 0.0302059   | CCR1;EBI3;SOCS3                                                                                                                                                                                                                                                                                 |     -0.497621   | 0.486257    |
+| high_control |              2 | Up          | Hallmark_2020 | Interferon Gamma Response                                                              |         5 |      148 |      162 |          12891 |  2.68831 | 0.0389005   | CMKLR1;ITGB7;SOCS3;TNFAIP2;TRIM14                                                                                                                                                                                                                                                               |     -0.575978   | 0.486257    |
+| high_control |              2 | Up          | Hallmark_2020 | TNF-alpha Signaling via NF-kB                                                          |         4 |      148 |      165 |          12891 |  2.11155 | 0.12201     | GPR183;SOCS3;TNFAIP2;TNFAIP8                                                                                                                                                                                                                                                                    |     -1.23519    | 1           |
+| high_control |              2 | Up          | Hallmark_2020 | Allograft Rejection                                                                    |         3 |      148 |      119 |          12891 |  2.19583 | 0.156806    | CCR1;INHBB;NCF4                                                                                                                                                                                                                                                                                 |     -0.374606   | 1           |
+| high_neg     |              2 | Down        | GO_BP_2025    | Mitochondrial DNA Metabolic Process (GO:0032042)                                       |         6 |     1418 |       12 |          12891 |  4.54549 | 0.000900195 | ENDOG;LRIG3;MGME1;PRIMPOL;TEFM;TWNK                                                                                                                                                                                                                                                             |     -1.60481    | 1           |
+| high_neg     |              2 | Down        | GO_BP_2025    | Glycerophospholipid Catabolic Process (GO:0046475)                                     |         7 |     1418 |       18 |          12891 |  3.53538 | 0.00204101  | ABHD12B;ENPP6;GDPD3;INPP5F;PLA2G15;PLA2G5;SMPD4                                                                                                                                                                                                                                                 |     -1.42969    | 1           |
+| high_neg     |              2 | Down        | GO_BP_2025    | Mitochondrial Transcription (GO:0006390)                                               |         5 |     1418 |       11 |          12891 |  4.13226 | 0.00417878  | MTERF2;MTERF4;TEFM;TFB2M;TWNK                                                                                                                                                                                                                                                                   |     -1.48121    | 1           |
+| high_neg     |              2 | Down        | GO_BP_2025    | Semaphorin-Plexin Signaling Pathway (GO:0071526)                                       |        10 |     1418 |       36 |          12891 |  2.52527 | 0.0043664   | PLXNA2;PLXND1;RNASE1;SEMA3F;SEMA4B;SEMA4C;SEMA4F;SEMA5B;SEMA6B;SEMA6C                                                                                                                                                                                                                           |     -1.15565    | 1           |
+| high_neg     |              2 | Down        | GO_BP_2025    | DNA-templated DNA Replication Maintenance of Fidelity (GO:0045005)                     |         9 |     1418 |       31 |          12891 |  2.63931 | 0.00489544  | CDK9;DDX11;DONSON;EME2;ETAA1;FAM111A;POLK;PRIMPOL;SETMAR                                                                                                                                                                                                                                        |     -1.09255    | 1           |
+| high_neg     |              2 | Down        | GO_BP_2025    | Cardiac Atrium Morphogenesis (GO:0003209)                                              |         5 |     1418 |       12 |          12891 |  3.78791 | 0.00652062  | DLL4;MESP1;NOG;TGFB2;ZFPM1                                                                                                                                                                                                                                                                      |     -1.80719    | 1           |
+| high_neg     |              2 | Down        | Hallmark_2020 | TNF-alpha Signaling via NF-kB                                                          |        38 |     1418 |      165 |          12891 |  2.09368 | 6.79369e-06 | ATF3;BCL2A1;BHLHE40;BIRC2;CD83;CEBPB;CEBPD;CSF1;CXCL2;DRAM1;DUSP2;DUSP5;FJX1;G0S2;GADD45B;HBEGF;IER2;IER3;IER5;IFIT2;JUNB;KLF2;LAMB3;LDLR;MAP2K3;MYC;NFE2L2;NFIL3;PANX1;PFKFB3;PLAUR;PNRC1;PPP1R15A;RHOB;RNF19B;SPHK1;SPSB1;TNFSF9                                                              |     -1.05647    | 0.000339684 |
+| high_neg     |              2 | Down        | Hallmark_2020 | Inflammatory Response                                                                  |        20 |     1418 |      128 |          12891 |  1.42046 | 0.0669649   | ADORA2B;APLNR;C3AR1;CHST2;CSF1;FPR1;HBEGF;IRAK2;ITGA5;LDLR;MYC;NDP;PDPN;PLAUR;RGS16;RHOG;SLC31A2;SPHK1;TNFSF9;TPBG                                                                                                                                                                              |     -0.690208   | 1           |
+| high_neg     |              2 | Down        | Hallmark_2020 | Wnt-beta Catenin Signaling                                                             |         6 |     1418 |       38 |          12891 |  1.43542 | 0.235159    | DLL1;FRAT1;JAG2;MYC;NOTCH4;WNT5B                                                                                                                                                                                                                                                                |     -0.81526    | 1           |
+| high_neg     |              2 | Down        | Hallmark_2020 | p53 Pathway                                                                            |        23 |     1418 |      179 |          12891 |  1.16811 | 0.244287    | ATF3;BLCAP;CDK5R1;CDKN2AIP;DDIT3;DRAM1;H2AJ;HBEGF;IER3;IER5;JAG2;PPP1R15A;RAB40C;RALGDS;RGS16;RNF19B;SERTAD3;SPHK1;ST14;TNFSF9;TOB1;TRIAP1;ZFP36L1                                                                                                                                              |     -0.690233   | 1           |
+| high_neg     |              2 | Down        | Hallmark_2020 | KRAS Signaling Dn                                                                      |        13 |     1418 |       97 |          12891 |  1.21838 | 0.266655    | C5;CELSR2;CHST2;FGF22;GPR19;GPRC5C;KLK7;PLAG1;PRODH;SLC29A3;SPHK2;TCF7L1;TGFB2                                                                                                                                                                                                                  |     -0.548618   | 1           |
+| high_neg     |              2 | Down        | Hallmark_2020 | Hypoxia                                                                                |        21 |     1418 |      168 |          12891 |  1.13637 | 0.29988     | ADORA2B;ATF3;B3GALT6;BHLHE40;CHST2;CHST3;CXCR4;DDIT3;GCK;IER3;NFIL3;PFKFB3;PGAM2;PGF;PIM1;PLAUR;PNRC1;PPP1R15A;TMEM45A;TPBG;ZNF292                                                                                                                                                              |     -0.627487   | 1           |
+| high_neg     |              2 | Up          | GO_BP_2025    | Regulation of Neuron Apoptotic Process (GO:0043523)                                    |         4 |      127 |       99 |          12891 |  4.10117 | 0.0164867   | CASP10;FGF20;SYNGAP1;TOX3                                                                                                                                                                                                                                                                       |     -0.308537   | 1           |
+| high_neg     |              2 | Up          | GO_BP_2025    | Adenylate Cyclase-Modulating G Protein-Coupled Receptor Signaling Pathway (GO:0007188) |         4 |      127 |      102 |          12891 |  3.98055 | 0.0182002   | ADGRG6;HTR6;LPAR2;RGS1                                                                                                                                                                                                                                                                          |     -0.689919   | 1           |
+| high_neg     |              2 | Up          | GO_BP_2025    | Phospholipase C-activating G Protein-Coupled Receptor Signaling Pathway (GO:0007200)   |         3 |      127 |       57 |          12891 |  5.34231 | 0.0185669   | ANO1;EDNRA;GRM1                                                                                                                                                                                                                                                                                 |     -0.440678   | 1           |
+| high_neg     |              2 | Up          | GO_BP_2025    | Positive Regulation of Cell Cycle Process (GO:0090068)                                 |         3 |      127 |       76 |          12891 |  4.00673 | 0.0390272   | CDC14A;CPAP;EGF                                                                                                                                                                                                                                                                                 |     -0.398394   | 1           |
+| high_neg     |              2 | Up          | GO_BP_2025    | Transforming Growth Factor Beta Receptor Superfamily Signaling Pathway (GO:0141091)    |         3 |      127 |       91 |          12891 |  3.34628 | 0.060743    | INHBB;SMAD6;WFIKKN1                                                                                                                                                                                                                                                                             |     -0.454831   | 1           |
+| high_neg     |              2 | Up          | GO_BP_2025    | Extracellular Matrix Organization (GO:0030198)                                         |         3 |      127 |      100 |          12891 |  3.04512 | 0.0759612   | COL5A2;COL9A1;EXOC8                                                                                                                                                                                                                                                                             |     -0.414741   | 1           |
+| high_neg     |              2 | Up          | Hallmark_2020 | KRAS Signaling Dn                                                                      |         4 |      127 |       97 |          12891 |  4.18573 | 0.0154029   | CCNA1;EGF;HSD11B2;TEX15                                                                                                                                                                                                                                                                         |     -0.548618   | 0.770147    |
+| high_neg     |              2 | Up          | Hallmark_2020 | Allograft Rejection                                                                    |         3 |      127 |      119 |          12891 |  2.55892 | 0.112872    | HLA-DMB;INHBB;NCF4                                                                                                                                                                                                                                                                              |     -0.228772   | 1           |
+| high_neg     |              2 | Up          | Hallmark_2020 | Inflammatory Response                                                                  |         3 |      127 |      128 |          12891 |  2.379   | 0.132336    | HPN;KCNMB2;RGS1                                                                                                                                                                                                                                                                                 |     -0.690208   | 1           |
+| high_neg     |              2 | Up          | Hallmark_2020 | KRAS Signaling Up                                                                      |         3 |      127 |      150 |          12891 |  2.03008 | 0.184164    | ANO1;ATG10;F13A1                                                                                                                                                                                                                                                                                |     -0.436373   | 1           |
+| neg_control  |              2 | Down        | GO_BP_2025    | Embryonic Digit Morphogenesis (GO:0042733)                                             |         4 |      396 |       14 |          12891 |  9.30087 | 0.000687326 | MSX1;NOG;TWIST1;WNT7A                                                                                                                                                                                                                                                                           |     -0.562413   | 1           |
+| neg_control  |              2 | Down        | GO_BP_2025    | Adenylate Cyclase-Modulating G Protein-Coupled Receptor Signaling Pathway (GO:0007188) |        10 |      396 |      102 |          12891 |  3.19147 | 0.00114981  | ADCY4;ADGRG6;FFAR4;FPR1;GNA11;GPR12;OPRL1;PTRH2;S1PR2;VIPR1                                                                                                                                                                                                                                     |     -0.342134   | 1           |
+| neg_control  |              2 | Down        | GO_BP_2025    | Mitotic intra-S DNA Damage Checkpoint Signaling (GO:0031573)                           |         3 |      396 |       10 |          12891 |  9.76591 | 0.002939    | EME2;FANCD2;RAD9A                                                                                                                                                                                                                                                                               |     -1.85982    | 1           |
+| neg_control  |              2 | Down        | GO_BP_2025    | Respiratory System Development (GO:0060541)                                            |         4 |      396 |       21 |          12891 |  6.20058 | 0.00346654  | CCDC40;FOXF1;GLI2;MSX1                                                                                                                                                                                                                                                                          |     -0.561428   | 1           |
+| neg_control  |              2 | Down        | GO_BP_2025    | Embryonic Skeletal System Morphogenesis (GO:0048704)                                   |         3 |      396 |       12 |          12891 |  8.13826 | 0.00514729  | DSCAML1;NOG;TWIST1                                                                                                                                                                                                                                                                              |     -0.631425   | 1           |
+| neg_control  |              2 | Down        | GO_BP_2025    | Glucosamine-Containing Compound Metabolic Process (GO:1901071)                         |         3 |      396 |       12 |          12891 |  8.13826 | 0.00514729  | CHST2;CHST5;CHST7                                                                                                                                                                                                                                                                               |     -0.874924   | 1           |
+| neg_control  |              2 | Down        | Hallmark_2020 | Myc Targets V2                                                                         |         5 |      396 |       54 |          12891 |  3.01417 | 0.0246161   | BYSL;IPO4;RRP12;SLC29A2;SUPV3L1                                                                                                                                                                                                                                                                 |     -0.367603   | 1           |
+| neg_control  |              2 | Down        | Hallmark_2020 | Wnt-beta Catenin Signaling                                                             |         3 |      396 |       38 |          12891 |  2.56998 | 0.110439    | HEY2;TCF7;WNT5B                                                                                                                                                                                                                                                                                 |     -0.276317   | 1           |
+| neg_control  |              2 | Down        | Hallmark_2020 | KRAS Signaling Dn                                                                      |         5 |      396 |       97 |          12891 |  1.67799 | 0.177989    | CHST2;EGF;GPR19;HSD11B2;TEX15                                                                                                                                                                                                                                                                   |     -0.201271   | 1           |
+| neg_control  |              2 | Down        | Hallmark_2020 | KRAS Signaling Up                                                                      |         5 |      396 |      150 |          12891 |  1.0851  | 0.490659    | GADD45G;GFPT2;MYCN;TMEM158;WNT7A                                                                                                                                                                                                                                                                |     -0.170114   | 1           |
+| neg_control  |              2 | Down        | Hallmark_2020 | Inflammatory Response                                                                  |         4 |      396 |      128 |          12891 |  1.01728 | 0.556942    | CHST2;FPR1;ICOSLG;NDP                                                                                                                                                                                                                                                                           |     -0.0100714  | 1           |
+| neg_control  |              2 | Up          | GO_BP_2025    | Cilium Assembly (GO:0060271)                                                           |        10 |      165 |      201 |          12891 |  3.88693 | 0.000260944 | CCNO;CEP41;CFAP70;CFAP74;FBXW8;FHDC1;MICALL1;SCLT1;UBXN10;WDR90                                                                                                                                                                                                                                 |     -0.010455   | 0.767697    |
+| neg_control  |              2 | Up          | GO_BP_2025    | Lipid Metabolic Process (GO:0006629)                                                   |         7 |      165 |      169 |          12891 |  3.23604 | 0.00605129  | ALDH3B1;DGKQ;ENPP6;MLXIPL;NAAA;PLIN1;ZNF670                                                                                                                                                                                                                                                     |     -0.136323   | 1           |
+| neg_control  |              2 | Up          | GO_BP_2025    | DNA-templated DNA Replication Maintenance of Fidelity (GO:0045005)                     |         3 |      165 |       31 |          12891 |  7.5607  | 0.00711572  | DDX11;DONSON;FAM111A                                                                                                                                                                                                                                                                            |      0.0326172  | 1           |
+| neg_control  |              2 | Up          | GO_BP_2025    | Neuron Differentiation (GO:0030182)                                                    |         5 |      165 |      114 |          12891 |  3.42663 | 0.0155261   | ASCL2;INSM1;MYO7A;RUNX1;RUNX2                                                                                                                                                                                                                                                                   |     -0.121955   | 1           |
+| neg_control  |              2 | Up          | GO_BP_2025    | Positive Regulation of Cell Differentiation (GO:0045597)                               |         7 |      165 |      218 |          12891 |  2.50867 | 0.0221222   | CMKLR1;INSM1;MMD2;RUNX2;TCF15;TENT5A;VWC2                                                                                                                                                                                                                                                       |     -0.141556   | 1           |
+| neg_control  |              2 | Up          | GO_BP_2025    | Muscle Contraction (GO:0006936)                                                        |         3 |      165 |       59 |          12891 |  3.97257 | 0.0397388   | CACNA1H;PABPN1;TCAP                                                                                                                                                                                                                                                                             |      0.110956   | 1           |
+| neg_control  |              2 | Up          | Hallmark_2020 | IL-6/JAK/STAT3 Signaling                                                               |         3 |      165 |       59 |          12891 |  3.97257 | 0.0397388   | EBI3;IL15RA;SOCS3                                                                                                                                                                                                                                                                               |      0.00928931 | 1           |
+| neg_control  |              2 | Up          | Hallmark_2020 | Interferon Gamma Response                                                              |         5 |      165 |      162 |          12891 |  2.41134 | 0.0571547   | CD86;CMKLR1;IL15RA;ITGB7;SOCS3                                                                                                                                                                                                                                                                  |     -0.0588874  | 1           |
+| neg_control  |              2 | Up          | Hallmark_2020 | Inflammatory Response                                                                  |         4 |      165 |      128 |          12891 |  2.44148 | 0.0819617   | CMKLR1;EBI3;IL15RA;IRAK2                                                                                                                                                                                                                                                                        |     -0.0100714  | 1           |
+| neg_control  |              2 | Up          | Hallmark_2020 | DNA Repair                                                                             |         3 |      165 |      136 |          12891 |  1.7234  | 0.252732    | CCNO;POLH;RAD52                                                                                                                                                                                                                                                                                 |     -0.0776672  | 1           |
+| neg_control  |              2 | Up          | Hallmark_2020 | E2F Targets                                                                            |         3 |      165 |      163 |          12891 |  1.43793 | 0.34695     | DONSON;TK1;WDR90                                                                                                                                                                                                                                                                                |     -0.0365563  | 1           |
+| neg_control  |              2 | Up          | Hallmark_2020 | TNF-alpha Signaling via NF-kB                                                          |         3 |      165 |      165 |          12891 |  1.4205  | 0.353954    | IL15RA;SOCS3;TNFAIP8                                                                                                                                                                                                                                                                            |     -0.178719   | 1           |
+
+## 执行与核对
+{
+  "node": "node049.pi.sjtu.edu.cn",
+  "seconds": 111.0577073097229,
+  "N_original": 2943,
+  "N_sites": 547719,
+  "N_genes": 12892,
+  "N_joint_matched": 547499,
+  "models": "DRACH primary; joint same-position confirmation",
+  "site_primary": "referenceDRACH all10cov5; all positions retained including observed mod0",
+  "gene": "unique main gene >=3 fixed positions; site equal within gene; label means then group means",
+  "functional": "GO_BP2025 and Hallmark2020 T009 A081/A082; gene mean effect 2/5pp; observed gene background; ORA separately up/down, BH within comparison/threshold/direction/library",
+  "selection": "effect thresholds independent of P/q; permutation P for all eligible sites and genes",
+  "input_original": "A007 2943 supplied candidate rows, separate pooled group construction",
+  "checks": {
+    "no_duplicate_sites": true,
+    "mod_le_cov": true,
+    "finite_effects": true,
+    "three_contrast_identity": 7.105427357601002e-15,
+    "region_partition": 547719,
+    "pattern_partition": 547719
+  }
+}
+
+## 文件
+- [sites_all.tsv.gz](../../5_table/e0002/differential/sites_all.tsv.gz)
+- [genes_all.tsv.gz](../../5_table/e0002/differential/genes_all.tsv.gz)
+- [gene_regions.tsv.gz](../../5_table/e0002/differential/gene_regions.tsv.gz)
+- [site_counts.tsv](../../5_table/e0002/differential/site_counts.tsv)
+- [region_counts.tsv](../../5_table/e0002/differential/region_counts.tsv)
+- [baseline_counts.tsv](../../5_table/e0002/differential/baseline_counts.tsv)
+- [cross_model.tsv](../../5_table/e0002/differential/cross_model.tsv)
+- [group_patterns.tsv](../../5_table/e0002/differential/group_patterns.tsv)
+- [gene_patterns.tsv](../../5_table/e0002/differential/gene_patterns.tsv)
+- [gene_counts.tsv](../../5_table/e0002/differential/gene_counts.tsv)
+- [gene_leaders.tsv](../../5_table/e0002/differential/gene_leaders.tsv)
+- [enrichment_all.tsv.gz](../../5_table/e0002/differential/enrichment_all.tsv.gz)
+- [enrichment_selected.tsv](../../5_table/e0002/differential/enrichment_selected.tsv)
+- [original_full.tsv.gz](../../5_table/e0002/differential/original_full.tsv.gz)
+- [original_summary.tsv](../../5_table/e0002/differential/original_summary.tsv)
+- [original_regions.tsv](../../5_table/e0002/differential/original_regions.tsv)
+- [original_gene_membership.tsv.gz](../../5_table/e0002/differential/original_gene_membership.tsv.gz)
+- [original_recomputed.tsv.gz](../../5_table/e0002/differential/original_recomputed.tsv.gz)
+- [original_agreement.tsv](../../5_table/e0002/differential/original_agreement.tsv)
+- [receipt.json](../../5_table/e0002/differential/receipt.json)
+
+
+
+## E2-08完整差异追加交付（2026-12-04）
+
+- 用户要求分析完整升降列表、功能与规律；当前新增E208六个问题组、7图，保持同一个HTML。原6例图保留并链接全量板块。
+- A007原2943行全部保留。当前全量固定参考DRACH 547719位点、12892gene；10标签mod/cov/rate、三比较、原始P和BH q完整保存，效应门槛独立于P。
+- high-Control≥10pp：15711降／4698升；neg-Control3530降／3498升；high-neg13596降／3579升。
+- 5pp跨组分类：neg近Control而high下降25336位置，两组共同下降10876位置。
+- high-Control的gene均差≥2pp：1908降／148升。TNFα–NFκB集合47/165下降（28.5%），背景1908/12891（14.8%），fold1.9245，P4.101e-6，q0.000205；high-neg同集合38gene，fold2.0937，q0.000340。甲基化与功能活性读数分别计量。
+- 区域内可测背景、基础率分层、双模型同坐标支持、gene内混合方向、GO/Hallmark全表与5/10/20pp、cov5/10敏感性均已保留。
+- 现有T009-A081/A082直接复用，对应T012 A033/A034；未安装、未原始gzip重扫、未新建SSH。Reactome由t009收到请求后下载，但本轮实际未使用。
+- 科学计算66842743、核对66842856完成；首轮绘图66842802参数边界错误，改用set_yscale，最后图66842896完成；中间绘图仅修正颜色和文字/留白，不改科学值。
+- 持久注册ART102报告、ART103位点全表、ART104 gene全表、ART105功能全表。T012保持active。
+
+
 ## E207 甲基化空间模式
 
 # E2-07｜甲基化的注释3′UTR空间模式
@@ -294,6 +578,14 @@ high组m⁶A呈近端偏失：同6,911个gene，近端-1.379pp、远端-0.380pp�
 
 ## 覆盖核对的直接结果
 同一批5,340个gene，DRACH的high−control近远端空间差在cov5为−0.982pp、cov10为−0.944pp；joint为−0.952／−0.915pp。覆盖收紧后近端偏失方向保留。
+
+
+## 逐bin Control标化曲线
+
+用户要求将端点柱图改为与原图相同的10bin曲线。新增[曲线](../../4_figure/e0002/spatial/relative_curves.png)及[全部数值](../../5_table/e0002/spatial/relative_curves.tsv)。固定all10bins_balanced集合，按gene等权得到各标签修饰率，再按组求均值；各比较统一除以同bin Control均值。该图使用组平均的比值；原端点图使用逐gene相对值的平均。二者汇总单位分别标明。所有分析与绘图在计算节点作业66842590执行。
+
+
+逐bin标化曲线已新增：固定2073基因成熟3UTR，DRACH high-Control首bin −7.779%、末bin −3.270%；joint −7.431%/−2.939%。末外显子固定2285基因。曲线计算为组平均差除以同bin Control组平均，与原端点逐gene比值平均分别标注。Slurm66842590 COMPLETED；新增曲线与原值表，原柱图保留。
 
 
 ## E206 RBP结合区与邻域
@@ -881,3 +1173,37 @@ N_outside_main包含非编码、其他isoform和当前主结构外坐标；raw�
 
 
 RBP追加镜像与核对：66839105、66839120均COMPLETED；243项文件大小一致，HTML及脚本包SHA-256一致。当前网页检查34结果块、55嵌入图、347本地链接；原五目标的初始检查另存initial凭据。
+
+
+## 甲基化空间模式追加交付
+
+- 用户追加的E2-07已执行，固定共6911gene的近远端、2073gene的10bin完整集合、实际拼接RNA距离与长度层、相对Control归一化、模式和有限coverage对照均有实际结果。
+- 9张英文图，5知识块，31个原值/支持/检验/模式/执行记录链接；统计不按P筛对象。几何和共同坐标计数、P−D算式、固定gene、分类相加以及整数bin机会宽度检查均记录。
+- 跳过设计为描述性相对集合的空P族、空全零gene集合边界和ceil支持量修复都写入spatial/report.md；比例、效应和P/q未被支持量修正改变。
+- 主线程将E207a的空间实际发现置于图解前；完整数值表折叠展示、图直接呈现，未删表。原五目标/RBP内容保留。
+- 新网页通过39结果块、64嵌入图、420本地链接检查；全部73图文件及285项文件索引保留。旧RBP检查另存web_rbp.json/mirror_rbp.json。
+- ART-098至ART-101已注册；全部科学作业结束，镜像与核对由主线程收尾。
+
+
+## E2-07镜像交付记录
+
+镜像作业66841485与验证作业66841527均COMPLETED。计算节点核对285项文件，差异0；HTML和代码包SHA256一致。网页39个结果块、64幅嵌入图、420个本地链接检查通过。当前空间模式资产已交付，停止于本次结果。
+
+
+逐bin标化曲线已新增：固定2073基因成熟3UTR，DRACH high-Control首bin −7.779%、末bin −3.270%；joint −7.431%/−2.939%。末外显子固定2285基因。曲线计算为组平均差除以同bin Control组平均，与原端点逐gene比值平均分别标注。Slurm66842590 COMPLETED；新增曲线与原值表，原柱图保留。
+
+
+## E2-08完整差异追加交付（2026-12-04）
+
+- 用户要求分析完整升降列表、功能与规律；当前新增E208六个问题组、7图，保持同一个HTML。原6例图保留并链接全量板块。
+- A007原2943行全部保留。当前全量固定参考DRACH 547719位点、12892gene；10标签mod/cov/rate、三比较、原始P和BH q完整保存，效应门槛独立于P。
+- high-Control≥10pp：15711降／4698升；neg-Control3530降／3498升；high-neg13596降／3579升。
+- 5pp跨组分类：neg近Control而high下降25336位置，两组共同下降10876位置。
+- high-Control的gene均差≥2pp：1908降／148升。TNFα–NFκB集合47/165下降（28.5%），背景1908/12891（14.8%），fold1.9245，P4.101e-6，q0.000205；high-neg同集合38gene，fold2.0937，q0.000340。甲基化与功能活性读数分别计量。
+- 区域内可测背景、基础率分层、双模型同坐标支持、gene内混合方向、GO/Hallmark全表与5/10/20pp、cov5/10敏感性均已保留。
+- 现有T009-A081/A082直接复用，对应T012 A033/A034；未安装、未原始gzip重扫、未新建SSH。Reactome由t009收到请求后下载，但本轮实际未使用。
+- 科学计算66842743、核对66842856完成；首轮绘图66842802参数边界错误，改用set_yscale，最后图66842896完成；中间绘图仅修正颜色和文字/留白，不改科学值。
+- 持久注册ART102报告、ART103位点全表、ART104 gene全表、ART105功能全表。T012保持active。
+
+
+E208最终交付核对：网页46结果块、72嵌入图、479本地链接通过；所有图已实际查看。服务器镜像66842942、计算节点核对66842948均COMPLETED，323文件差异0，HTML/代码SHA256一致。本次完整差异资产交付结束。

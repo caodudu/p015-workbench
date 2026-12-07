@@ -1,0 +1,22 @@
+{
+  "node": "node049.pi.sjtu.edu.cn",
+  "seconds": 111.0577073097229,
+  "N_original": 2943,
+  "N_sites": 547719,
+  "N_genes": 12892,
+  "N_joint_matched": 547499,
+  "models": "DRACH primary; joint same-position confirmation",
+  "site_primary": "referenceDRACH all10cov5; all positions retained including observed mod0",
+  "gene": "unique main gene >=3 fixed positions; site equal within gene; label means then group means",
+  "functional": "GO_BP2025 and Hallmark2020 T009 A081/A082; gene mean effect 2/5pp; observed gene background; ORA separately up/down, BH within comparison/threshold/direction/library",
+  "selection": "effect thresholds independent of P/q; permutation P for all eligible sites and genes",
+  "input_original": "A007 2943 supplied candidate rows, separate pooled group construction",
+  "checks": {
+    "no_duplicate_sites": true,
+    "mod_le_cov": true,
+    "finite_effects": true,
+    "three_contrast_identity": 7.105427357601002e-15,
+    "region_partition": 547719,
+    "pattern_partition": 547719
+  }
+}
