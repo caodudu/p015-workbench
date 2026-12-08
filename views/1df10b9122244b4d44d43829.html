@@ -1,4 +1,9 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015-T011_ALS_Conda环境与使用管理</title><base href="/p015-workbench/files/4_phase_development/G-009_analysis_infrastructure/T-011_analysis_environment/4_artifact/2_persist/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P015 / T011 ALS 专用 Conda 环境与使用管理</h1>
+<!-- USER_SOFTWARE_ADMISSION_20261208 -->
+<h2>2026-12-08 当前优先纪律：软件准入和方法保留</h2>
+<p>主要方法论文来源期刊IF低于10的软件，安装前须有充分、可核对理由（例如经核实的高引用，或当前已定步骤不可替代）；理由不足须用户本人明确许可。记录主要论文、IF年度/来源、理由证据及所需批准，不能先安装后补理由。未核实IF不得当作达到门槛；通用依赖以真实必要性留证，不虚构IF、不借依赖名义引入新方法。</p>
+<p>常规步骤保持既定方法；不得擅自把HVG换成别的特征选择方法并要求安装。替换方法或新增未获指定的替代方法比较，须有用户针对该变更/比较的明确许可。高引用、软件准入通过、笼统分析授权、其他助手委托均不自动授权方法变更。</p>
+<p>权威详细条款：<code>4_artifact/3_document/P015-T011-006_论文方法驱动的ALS分析环境构建_阶段执行目标_v2.md</code> 第8.2节；安装前与执行报告分别复查R41（软件准入）、R42（方法边界）。</p>
 <!-- E0002_CURRENT_20261208_START -->
 <h2>2026-12-08 T015 e0002 当前安装记录</h2>
 <p>本轮13项新增应用均已安装/部署，原生模块、入口或API已核对；科学功能按逐项实际回执记录，实际拟合/推断由T015用真实输入验收。本轮未运行模型、模拟或自带示例。main原Conda记录和Python分发版本保持。</p>
@@ -23,7 +28,7 @@
 <p><strong>SW-302 projectR 1.22.0</strong>：main，T015已完成完整ENDO337核原生评分入口验收；将已经学到的基因载荷投影到另一份表达矩阵。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main Rscript</code>。来源：<a href="https://bioconductor.uib.no/packages/3.20/bioc/src/contrib/projectR_1.22.0.tar.gz">官方实现</a>。</p>
 </li>
 <li>
-<p><strong>SW-303 scdemon 0.0.4</strong>：main，已安装但未验证科学拟合；从表达相关结构构建基因模块，并查看各模块在细胞中的表达。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main python</code>。来源：<a href="https://github.com/KellisLab/scdemon/tree/dcbced5d6ebc8a237fc005ed70fc52004e916c8c">官方实现</a>。</p>
+<p><strong>SW-303 scdemon 0.0.4</strong>：main分发保留；作者坐标补丁入口七类×三种子21/21原生流程通过（ART048），main新版不在本次验收范围；从表达相关结构构建基因模块，并查看各模块在细胞中的表达。main默认入口（本次未验收） <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main python</code>；本次通过入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als-scdemon-paper-aligned</code>。来源：<a href="https://github.com/KellisLab/scdemon/tree/dcbced5d6ebc8a237fc005ed70fc52004e916c8c">官方实现</a>。</p>
 </li>
 <li>
 <p><strong>SW-304 scHPF 0.5.0</strong>：main，已安装但未验证科学拟合；以层次泊松分解从计数学习基因因子和细胞因子。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main python</code>。来源：<a href="https://github.com/simslab/scHPF/tree/df4cb468b17f62a832e7e2594c8579812ae30566">官方实现</a>。</p>
@@ -163,7 +168,7 @@
 <li>独立计算作业66577437/node025正在删除40套非主包缓存，仅保留 <code>als_conda/pkgs-main</code>。清理前fileset文件计数1,999,743/1,999,872；最终释放量以作业结束后的GPFS计数为准。所有42个已审查prefix内7,091条Conda包记录均为硬链接，候选缓存无环境软链接引用。</li>
 <li>当前CLI合成验证结果为3通过、0失败；modkit使用显式MM标记修正测试输入，50%预期未改。旧输入失败记录保留。R基线13通过；追加的Seurat迁移测试准确率0.66，低于原定0.90，保持失败。</li>
 </ul>
-<p>更新：2026-11-30。<strong>本阶段尚未通过全量验收，当前先做占用修复。</strong> 软件与分析编号见同目录《P015-T011_软件编号与分析任务及Pipeline.md》；现行依据为document中的<a href="/p015-workbench/views/b1447d100e7c07439548ee73.html?v=af28c136a1d4ce71">阶段执行目标v2</a>。v1仅保留历史，执行授权和用户纠正见 <code>3_execution/literature_environment_stage/approval_baseline.json</code>。</p>
+<p>更新：2026-11-30。<strong>本阶段尚未通过全量验收，当前先做占用修复。</strong> 软件与分析编号见同目录《P015-T011_软件编号与分析任务及Pipeline.md》；现行依据为document中的<a href="/p015-workbench/views/b1447d100e7c07439548ee73.html?v=06064f64aa25f6cb">阶段执行目标v2</a>。v1仅保留历史，执行授权和用户纠正见 <code>3_execution/literature_environment_stage/approval_baseline.json</code>。</p>
 <h2>对话表达纪律（2026-11-30用户明确要求）</h2>
 <p>后续回复直接给出核实后的事实、数字、依据和执行结果。未完成的检查逐项列明检查内容、缺失记录和执行状态；表达具体、简洁。禁用澄清式否定开场、含混推测和无依据估计。适用于本对话所有后续回复。真实性和证据要求保留，数字与完成状态据实登记。</p>
 <h2>最新用户纠正：版本与环境组织规则</h2>
@@ -294,4 +299,12 @@
 <li><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/3_execution/e0002/program_execution/fits_A079/PRISM_native_setup_inferencer_fixed/expression_threshold0.0/ENDO/K5/seed15002/inference_validated_vector_cache_fix/receipt.json</code></li>
 <li><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/3_execution/e0002/program_execution/fits_A079/PRISM_native_setup_inferencer_fixed/expression_threshold2.0/ENDO/K5/seed15002/inference_validated_vector_cache_fix/receipt.json</code></li>
 </ul>
-<p>本地原样回执及登记：<code>3_execution/T015_e0002_program_environment_20261207/PRISM_stageF_inferencer_repair/T015_real_inference_acceptance/</code>。本轮没有软件/环境变更。</p></main></body></html>
+<p>本地原样回执及登记：<code>3_execution/T015_e0002_program_environment_20261207/PRISM_stageF_inferencer_repair/T015_real_inference_acceptance/</code>。本轮没有软件/环境变更。</p>
+<h2>SW-310 ijson 输入支持库（2026-12-08）</h2>
+<p>已安装main <code>ijson 3.6.0</code>，backend <code>yajl2_c</code>，原统一入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main python</code>。Slurm51111480仅核导入/版本/四个API可调用，未执行JSON解析、读取研究数据或运行T015脚本；原版本和Conda记录未变，没有新prefix。此库在software_catalog.json的support_libraries登记，不新增工具箱卡片。详见ART047 <code>P015-T011_ijson安装与调用记录_20261208.md</code>。</p>
+<h2>SW-303作者源坐标权重对齐（2026-12-08）</h2>
+<p>原作者旧入口在ENDO实际bootstrap发生COO权重长度不匹配；独立坐标对齐入口已在计算节点核对导入/源码，mean/sd分别按原坐标取权重，模型/参数/基因不变，真实流程待T015验收。 新入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als-scdemon-paper-aligned</code>；原共享源码/入口不动，21未改源文件硬链接共享，改文件独立inode；无包安装或新环境。节点作业51114339。详见ART048 <code>P015-T011_scdemon作者入口_稀疏坐标权重对齐补丁_20261208.md</code>。</p>
+<h2>scdemon坐标补丁后续真实验收（2026-12-08）</h2>
+<p>T015数组51115380：坐标对齐作者入口七类×3种子21/21真实完整流程通过，共同HVG4000、SVD100、10次病例bootstrap×5 powers及原生multiplex模块/细胞评分；正式比较仅用新results/scdemon，旧14成功/7失败保留且不混入。 通过范围仅为作者统一坐标补丁入口及当前共同HVG4000/固定参数；原生binary模块/模块均值评分保留，不外推main新版、新核投影或生物学质量。T011仅读取原始提交与21份receipt，无矩阵读取/计算或新安装。详见ART048末节及其T015_real_acceptance原始回执。</p>
+<h2>SCENIC+ e0007首轮环境审计（2026-12-08）</h2>
+<p>Slurm51128971/node009实查：三profile都没有SCENIC+/pycisTopic/pycisTarget/Snakemake；main已有MACS2与tabix/bgzip且版本启动退出0。指定SCENIC+ SHA实际1.0a2，原声明锁Snakemake8.5.5要求Python&gt;=3.11，与SCENIC上界合并为3.11–3.11.8，现三套3.10/3.10/3.8不满足；现有核心不覆盖。三套已满，第四专用prefix需用户明确例外授权；未创建prefix、未安装软件，不能当已ready提交。容量有余量不是本次阻塞。拟prefix p015_als_scenicplus/Python3.11.8，先统一求解预算再装；详细证据和候选API边界见ART049。T009库与科学输入不重复处理。</p></main></body></html>
