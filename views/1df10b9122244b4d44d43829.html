@@ -1,4 +1,56 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015-T011_ALS_Conda环境与使用管理</title><base href="/p015-workbench/files/4_phase_development/G-009_analysis_infrastructure/T-011_analysis_environment/4_artifact/2_persist/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P015 / T011 ALS 专用 Conda 环境与使用管理</h1>
+<!-- E0002_CURRENT_20261208_START -->
+<h2>2026-12-08 T015 e0002 当前安装记录</h2>
+<p>本轮13项新增应用均已安装/部署，原生模块、入口或API已核对；科学功能按逐项实际回执记录，实际拟合/推断由T015用真实输入验收。本轮未运行模型、模拟或自带示例。main原Conda记录和Python分发版本保持。</p>
+<p>当前三个分析环境：<code>main</code>（大部分工具）、<code>rnamods</code>（既有RNA修饰工具）、<code>methods</code>（DELVE、scETM、Spectra的必要兼容栈）。methods占用原未部署longread的预留名额；没有建立longread环境。</p>
+<ul>
+<li>
+<p><strong>SW-297 fastTopics 0.7-38</strong>：main，已安装但未验证科学拟合；从单核表达计数学习连续表达主题，并寻找主题特征基因。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main Rscript</code>。来源：<a href="https://cran.r-project.org/src/contrib/fastTopics_0.7-38.tar.gz">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-298 mixhvg 1.0.1</strong>：main，已安装但未验证科学拟合；组合多种高变基因排名，为后续程序学习选择输入基因。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main Rscript</code>。来源：<a href="https://codeload.github.com/RuzhangZhao/mixhvg/tar.gz/b0b12108388b0bd5d28715269a63049464b2d322">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-299 BigSur 0.0.8</strong>：main，已安装但未验证科学拟合；根据单细胞计数背景选择变化超过技术噪声的基因。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main python</code>。来源：<a href="https://files.pythonhosted.org/packages/55/37/9c251d4a288b59daeea192f1a3e4433aff58f8f61d767a2b0bd49d1544dc/bigsur-0.0.8-py3-none-any.whl">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-300 scry 1.18.0</strong>：main，已安装但未验证科学拟合；用计数偏差度给基因排序，识别值得保留的表达变化。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main Rscript</code>。来源：<a href="https://bioconductor.uib.no/packages/3.20/bioc/src/contrib/scry_1.18.0.tar.gz">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-301 CoGAPS 3.26.0</strong>：main，T015已验收完整ENDO337核/K5的原生nSnapshots0两模式；nSnapshots20导出失败保留（ART042）；用贝叶斯矩阵分解学习基因模式和每个细胞的模式活性。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main Rscript</code>。来源：<a href="https://bioconductor.uib.no/packages/3.20/bioc/src/contrib/CoGAPS_3.26.0.tar.gz">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-302 projectR 1.22.0</strong>：main，T015已完成完整ENDO337核原生评分入口验收；将已经学到的基因载荷投影到另一份表达矩阵。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main Rscript</code>。来源：<a href="https://bioconductor.uib.no/packages/3.20/bioc/src/contrib/projectR_1.22.0.tar.gz">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-303 scdemon 0.0.4</strong>：main，已安装但未验证科学拟合；从表达相关结构构建基因模块，并查看各模块在细胞中的表达。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main python</code>。来源：<a href="https://github.com/KellisLab/scdemon/tree/dcbced5d6ebc8a237fc005ed70fc52004e916c8c">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-304 scHPF 0.5.0</strong>：main，已安装但未验证科学拟合；以层次泊松分解从计数学习基因因子和细胞因子。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main python</code>。来源：<a href="https://github.com/simslab/scHPF/tree/df4cb468b17f62a832e7e2594c8579812ae30566">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-305 consensus_scHPF_wrapper commit d5cda6cc2df7</strong>：main，已安装但未验证科学拟合；将多次scHPF分解得到的因子聚类、取共识并按原生流程重新拟合。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als-consensus-schpf</code>。来源：<a href="https://github.com/simslab/consensus_scHPF_wrapper/tree/d5cda6cc2df7f39821cf41cd361ed6bba086071d">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-306 PRISM-GEP commit 4b6889f983ca</strong>：main，已安装但未验证科学拟合；结合基因关系形成信息先验，使用作者MALLET修改版学习表达主题。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main p015-prism-python</code>。来源：<a href="https://github.com/shaham-lab/PRISM-GEP/tree/4b6889f983caacda2763fd7287086267bc834b56">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-307 DELVE 0.1.7</strong>：methods，已安装但未验证科学拟合；从局部细胞变化寻找动态基因，并按图结构挑选信息特征。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als methods python</code>。来源：<a href="https://github.com/jranek/delve">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-308 scETM 0.5.0</strong>：methods，已安装但未验证科学拟合；以嵌入式主题模型学习基因主题和每个核的主题表示。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als methods python</code>。来源：<a href="https://github.com/hui2000ji/scETM">官方实现</a>。</p>
+</li>
+<li>
+<p><strong>SW-309 Spectra 0.2.0</strong>：methods，已安装但未验证科学拟合；利用明确的基因集先验引导表达程序学习，并得到训练细胞的因子活性。入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als methods python</code>。来源：<a href="https://github.com/dpeerlab/spectra">官方实现</a>。</p>
+</li>
+</ul>
+<p>配套skmisc0.3.1、glmGamPoi1.18.0登记在既有工具下，不增应用卡。SCT索引修正全8类实际细胞通过且保持计数/ID顺序。现有readxl1.6.0已由T015真实读取BIFF成功，未新增读取包。</p>
+<p>具体原生接口、限制、构建/加载回执和依赖冲突依据见《P015-T011_T015_e0002已交付软件与API_20261208.md》。100项构建与main相同；162个ABI库路径原已共享，另238个同内容路径仅对methods做硬链接复用。安装压缩归档178份共484,205,123字节已精确核SHA后删除，唯一解包缓存保留。</p>
+<!-- E0002_CURRENT_20261208_END -->
+
+<!-- E0006_R_METHODS_20261207 -->
+<h2>T015 e0006七项R方法与Stan后端</h2>
+<p>SW290～296均main安装/加载和原生API核对通过；RStan2.32.7、StanHeaders2.32.10共用，scoped p015-als-stan入口只设置官方oneTBB构建宏；原软件版本不变，新prefix0。本轮禁止任何模拟/示例/模型验收，真实适用由e0006核；精确惩罚/免罚/方差/交互倍率边界见《P015-T011_T015_e0006指定软件安装与API_20261207.md》。</p>
 <!-- OPENPYXL_20261207 -->
 <h2>2026-12-07 SW-289 openpyxl</h2>
 <p>openpyxl3.1.5和必要et-xmlfile2.0.0已装main，其余版本未改、新prefix0；本轮只加载/API核对，未读写工作簿或跑模拟/示例。入口<code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als main python</code>，模块<code>openpyxl</code>；官方接口https://openpyxl.readthedocs.io/en/stable/api/openpyxl.reader.excel.html 。逐包来源SHA、首次缺依赖门槛及当前回执见<code>3_execution/T015_e0006_requested_install_20261207/openpyxl_receipt.json</code>与同目录来源JSON；使用边界见《P015-T011_T015_e0006指定软件安装与API_20261207.md》。</p>
@@ -111,7 +163,7 @@
 <li>独立计算作业66577437/node025正在删除40套非主包缓存，仅保留 <code>als_conda/pkgs-main</code>。清理前fileset文件计数1,999,743/1,999,872；最终释放量以作业结束后的GPFS计数为准。所有42个已审查prefix内7,091条Conda包记录均为硬链接，候选缓存无环境软链接引用。</li>
 <li>当前CLI合成验证结果为3通过、0失败；modkit使用显式MM标记修正测试输入，50%预期未改。旧输入失败记录保留。R基线13通过；追加的Seurat迁移测试准确率0.66，低于原定0.90，保持失败。</li>
 </ul>
-<p>更新：2026-11-30。<strong>本阶段尚未通过全量验收，当前先做占用修复。</strong> 软件与分析编号见同目录《P015-T011_软件编号与分析任务及Pipeline.md》；现行依据为document中的<a href="/p015-workbench/views/b1447d100e7c07439548ee73.html?v=69970488a729884f">阶段执行目标v2</a>。v1仅保留历史，执行授权和用户纠正见 <code>3_execution/literature_environment_stage/approval_baseline.json</code>。</p>
+<p>更新：2026-11-30。<strong>本阶段尚未通过全量验收，当前先做占用修复。</strong> 软件与分析编号见同目录《P015-T011_软件编号与分析任务及Pipeline.md》；现行依据为document中的<a href="/p015-workbench/views/b1447d100e7c07439548ee73.html?v=af28c136a1d4ce71">阶段执行目标v2</a>。v1仅保留历史，执行授权和用户纠正见 <code>3_execution/literature_environment_stage/approval_baseline.json</code>。</p>
 <h2>对话表达纪律（2026-11-30用户明确要求）</h2>
 <p>后续回复直接给出核实后的事实、数字、依据和执行结果。未完成的检查逐项列明检查内容、缺失记录和执行状态；表达具体、简洁。禁用澄清式否定开场、含混推测和无依据估计。适用于本对话所有后续回复。真实性和证据要求保留，数字与完成状态据实登记。</p>
 <h2>最新用户纠正：版本与环境组织规则</h2>
@@ -193,4 +245,53 @@
 <p>统一激活/退出 hooks 和节点运行入口正在安装及验证，<strong>此时不将尚未核实的入口当成可用命令交付</strong>。最终使用说明将写入实际验证后的命令、环境锁定文件、切换/退出恢复证据及各功能限制。</p>
 <h2>证据与恢复入口</h2>
 <p>本阶段执行目录：<code>3_execution/literature_environment_stage/</code>。主要证据包括 <code>approval_baseline.json</code>、<code>fresh_manager_transfer.json</code>、<code>fresh_manager_info.json</code>、<code>protected_before_fresh_install.json</code>、<code>fresh_main_explicit.txt</code>、<code>r_validation_summary.json</code>、<code>cli_validation_summary.json</code>，以及各计算作业日志和 A/B 子目录的安装状态。</p>
-<p>2026-11-30 用户新增限制前已提交过旧 P015 专用环境修复：66546636 在进入 Conda 安装前因 CA 路径失败；66546638 在收到新增限制后取消，此前已启动旧 P015 scNanoGPS prefix 的 pip 卸载/恢复步骤，不能把该旧 prefix 称为可用。之后环境工作全部转入上述新 ALS 根。保护检查最终还需前后复查，不把“未主动修改其他项目”代替核对证据。</p></main></body></html>
+<p>2026-11-30 用户新增限制前已提交过旧 P015 专用环境修复：66546636 在进入 Conda 安装前因 CA 路径失败；66546638 在收到新增限制后取消，此前已启动旧 P015 scNanoGPS prefix 的 pip 卸载/恢复步骤，不能把该旧 prefix 称为可用。之后环境工作全部转入上述新 ALS 根。保护检查最终还需前后复查，不把“未主动修改其他项目”代替核对证据。</p>
+<!-- COGAPS_DIAGNOSIS_20261208 -->
+<h2>CoGAPS后续真实运行与只读核查</h2>
+<p>SW301保持3.26.0原包。T015完整ENDO337核/K5/nSets4/50k平衡+50k采样在原生nSnapshots0下两模式、完整5程序、patternMarkers和projectR评分已完成。nSnapshots20/sampling的分布式快照导出失败保留；根因是最终stitchTogether遗漏四快照。当前OpenMP getter为FALSE，GCC16.2支持-fopenmp；原configure未展开宏使原编译未带标志。分布式worker原生固定1线程，子集用BiocParallel并行。此次未改包，任何包变更先交接，当前实际回执与证据见ART042《P015-T011_CoGAPS_OpenMP与快照导出核查_20261208.md》。</p>
+<!-- SCDEMON_PAPER_LEGACY_20261208 -->
+<h2>SW303论文作者旧API隔离选项</h2>
+<p>按T015明确要求，保留现有scdemon0.0.4新API，增设作者固定源码选项commit <code>f28b3d0b2184940952c7e9bc1e45fdd426ef5198</code>。使用main解释器、每作业独立PYTHONPATH；绝对入口 <code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als-scdemon-paper</code>，实际导入sm.scdemon及make_svd_subset_graph/make_merged_graph。setup声明0.1.0、模块0.0.3，身份以commit/SHA/__file__为准，未pip覆盖scdemon。</p>
+<p>只补缺失fbpca1.0、gprofiler-official1.0.0、adjustText0.8（支持作者lim参数）；既有分发版本/Conda记录及默认导入路径前后保持，无新增prefix。原生bootstrap、五power与预加载图合并链完整保留；原脚本缓存容器、zmat分支、power键边界原样登记，未以单图替代。完整科学流程由T015负责，软件入口与静态源事实见ART043《P015-T011_作者旧scdemon原生入口与隔离_20261208.md》。</p>
+<h2>PRISM Stage F及inferencer当前修复（2026-12-08）</h2>
+<p>Stage F固定原文件已补齐；Slurm51099981完成一行数组初始化修复的编译、实际原生类来源与API核对；未加载模型/排序/推断。此前真实训练后的inferencer NPE/EOF失败保留，实际修复后流程由T015验收。 原生入口保持原路径，单类overlay已前置classpath；不得用历史全量部署脚本覆盖本次runtime-patches。详见ART-044 <code>P015-T011_PRISM_StageF与inferencer初始化修复_20261208.md</code>。</p>
+<h2>scETM / Spectra GPU可选入口（2026-12-08）</h2>
+<p><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/2_project_asset/1_environment/als_conda/bin/p015-als-methods-gpu</code>：复用methods，仅进程前置官方Torch1.13.1+cu117 target；CPU原入口和三prefix不变，9294同内容文件硬链接。A100 MIG张量/导入/API通过；MIG公共设备计数缺陷保留，正式拟合分配完整GPU。Spectra_gpu是作者另写的实验实现，不与CPU等价替换。无模型/项目数据执行。详见ART-045 <code>P015-T011_scETM与Spectra_GPU运行入口及限制_20261208.md</code>。</p>
+<h2>PRISM推断权重缓存增量修复（2026-12-08）</h2>
+<p>T015两个真实ENDO条件已成功导出inferencer，原生query因过期的每词文档权重缓存触发Index -1；本轮共享beta-free文档质量缓存修复已编译/加载元数据核对，真实再推断由T015验收。 单class在原唯一runtime-patch目录更新，原源码/类/jar及Python包保持。序列化契约逐字保留，新原生进程读取已有完整inferencer，不重训；异常内存实例不继续使用。详见ART046 <code>P015-T011_PRISM向量beta推断权重缓存修复_20261208.md</code>。</p>
+<h2>后续真实输入验收已接入（2026-12-08）</h2>
+<p>T015已在真实ENDO两条件完成六次原生infer-topics：每次337核×5主题、1280基因，输出非空/有限/非负且每核归一化，最大误差2.22e-16；主题分配总计数304500与原输入一致。现有完整inferencer新进程复用，缓存修复后未重训，旧空查询保留。Stage F作者v0的全部5主题×前20基因有限排序通过，PPMI原始基因轴与MALLET词序分开核对。 验收执行方为T015/job51093699；T011只读取其两份原始回执登记，没有复跑推断、排序或读取结果矩阵。</p>
+<table>
+<thead>
+<tr>
+<th>表达阈值</th>
+<th>核×基因×主题</th>
+<th>推断迭代</th>
+<th>最大每核归一化误差</th>
+<th>原计数/主题分配计数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>337×1280×5</td>
+<td>100、500、1000</td>
+<td>2.22e-16</td>
+<td>304500 / 304500</td>
+</tr>
+<tr>
+<td>2</td>
+<td>337×1280×5</td>
+<td>100、500、1000</td>
+<td>2.22e-16</td>
+<td>304500 / 304500</td>
+</tr>
+</tbody>
+</table>
+<p>当前状态：<strong>已安装且所需功能验证通过</strong>。范围：限真实ENDO、表达阈值0/2、337核×1280基因、K5、seed15002；两条件各100/500/1000迭代共六次原生query，及全部5主题各前20基因的Stage F作者v0排序。这不是全类型/参数或生物学质量结论；Stage F保留作者v0身份，不改写为Supplement S2全部实现。原失败证据及首次compile-only回执保留。</p>
+<p>原始回执：</p>
+<ul>
+<li><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/3_execution/e0002/program_execution/fits_A079/PRISM_native_setup_inferencer_fixed/expression_threshold0.0/ENDO/K5/seed15002/inference_validated_vector_cache_fix/receipt.json</code></li>
+<li><code>/dssg/home/acct-caojundudu/caojundudu/3_Project/15_ALS/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/3_execution/e0002/program_execution/fits_A079/PRISM_native_setup_inferencer_fixed/expression_threshold2.0/ENDO/K5/seed15002/inference_validated_vector_cache_fix/receipt.json</code></li>
+</ul>
+<p>本地原样回执及登记：<code>3_execution/T015_e0002_program_environment_20261207/PRISM_stageF_inferencer_repair/T015_real_inference_acceptance/</code>。本轮没有软件/环境变更。</p></main></body></html>
