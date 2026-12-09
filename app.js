@@ -38,7 +38,7 @@ function nav(){
 }
 function setActive(route){
  document.querySelectorAll('.nav-item').forEach(b=>b.classList.remove('active'));
- const active=[...document.querySelectorAll('[data-nav]')].find(e=>e.dataset.nav===route);
+ const active=[...document.querySelectorAll('[data-nav]')].find(e=>e.dataset.nav===route||route.startsWith(e.dataset.nav+'/'));
  if(active)active.classList.add('active');
  if(route==='group/project')$('#project-nav').classList.add('active');
  if(route==='favorites')$('#favorites-nav').classList.add('active');
@@ -56,15 +56,26 @@ function home(){
  $('#crumb').textContent='项目总览';
 }
 function collection(route){
- let title,desc,rs;
+ let title,desc,rs,g;
  if(route==='favorites'){title='我的收藏';desc='把经常使用的内容放在手边。';rs=favorites.map(resource).filter(Boolean)}
- else{const g=group(route.split('/')[1]);if(!g){navigate('home');return}title=g.name;desc=g.subtitle;rs=data.resources.filter(r=>r.groups.includes(g.id))}
+ else{g=group(route.split('/')[1]);if(!g){navigate('home');return}title=g.name;desc=g.subtitle;rs=data.resources.filter(r=>r.groups.includes(g.id))}
  $('#crumb').textContent=title;
+ if(g?.subgroups?.length){
+  const selected=route.split('/')[2]||'';
+  if(selected&&!g.subgroups.some(s=>s.id===selected)){navigate('group/'+g.id);return}
+  const buckets=g.subgroups.map(s=>({...s,resources:rs.filter(r=>r.subgroups?.[g.id]===s.id)}));
+  const other=rs.filter(r=>!g.subgroups.some(s=>s.id===r.subgroups?.[g.id]));
+  const tabs=[{id:'',name:'全部',count:rs.length},...buckets.map(s=>({id:s.id,name:s.name,count:s.resources.length}))];
+  const navigation=`<nav class="subgroup-nav" aria-label="${esc(g.name)}子板块">${tabs.map(s=>`<a class="subgroup-tab ${s.id===selected?'selected':''}" href="#group/${esc(g.id)}${s.id?'/'+esc(s.id):''}" ${s.id===selected?'aria-current="page"':''}>${esc(s.name)}<span>${s.count}</span></a>`).join('')}</nav>`;
+  const sections=(selected?buckets.filter(s=>s.id===selected):buckets).map(s=>`<section class="subgroup-section" aria-labelledby="section-${esc(s.id)}"><div class="subgroup-heading"><div><h2 id="section-${esc(s.id)}">${esc(s.name)}</h2>${s.description?`<p>${esc(s.description)}</p>`:''}</div><span>${s.resources.length} 项</span></div>${s.resources.length?`<div class="resource-grid">${s.resources.map(resourceCard).join('')}</div>`:'<div class="section-empty">尚无已收录内容。</div>'}</section>`).join('');
+  $('#content').innerHTML=intro(title,desc)+navigation+sections+(!selected&&other.length?`<section class="subgroup-section"><div class="subgroup-heading"><h2>其他内容</h2></div><div class="resource-grid">${other.map(resourceCard).join('')}</div></section>`:'');
+  return;
+ }
  $('#content').innerHTML=intro(title,desc)+ (rs.length?`<div class="resource-grid">${rs.map(resourceCard).join('')}</div>`:'<div class="section-empty">还没有收藏。在内容卡片或阅读工具栏点击星标即可添加。</div>');
 }
 function search(query){
  const terms=query.toLowerCase().split(/\s+/).filter(Boolean);
- const rs=data.resources.filter(r=>terms.every(t=>(r.title+' '+r.description+' '+r.task+' '+r.label+' '+r.groups.map(g=>group(g)?.name).join(' ')).toLowerCase().includes(t)));
+ const rs=data.resources.filter(r=>terms.every(t=>(r.title+' '+r.description+' '+r.task+' '+r.label+' '+r.groups.map(g=>group(g)?.name).join(' ')+' '+r.groups.map(g=>group(g)?.subgroups?.find(s=>s.id===r.subgroups?.[g])?.name||'').join(' ')).toLowerCase().includes(t)));
  $('#crumb').textContent='查找内容';
  $('#content').innerHTML=intro('查找内容','搜索标题、用途、板块和来源编号。')+`<p class="search-summary">“${esc(query)}” · ${rs.length} 项内容</p>`+(rs.length?`<div class="resource-grid">${rs.map(resourceCard).join('')}</div>`:'<div class="empty"><h2>没有找到匹配内容</h2><p>可以换一个主题词，或在「更新与收录」中查找其他材料。</p></div>');
 }
@@ -95,7 +106,7 @@ function render(){
 function toggleStar(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save('p015-favorites',favorites);if(current)updateReaderStar();else render()}
 function updateReaderStar(){const yes=favorites.includes(current);$('#reader-star').classList.toggle('starred',yes);$('#reader-star').setAttribute('aria-label',yes?'取消收藏':'收藏');$('#reader-star').setAttribute('aria-pressed',String(yes))}
 async function load(){
- const response=await fetch(SITE_BASE+'/catalog.json?v=808098dd3ab9b1cd');if(!response.ok)throw Error('目录读取失败');
+ const response=await fetch(SITE_BASE+'/catalog.json?v=5689715f32983cb7');if(!response.ok)throw Error('目录读取失败');
  data=await response.json();nav();render();
 }
 function candidates(){
