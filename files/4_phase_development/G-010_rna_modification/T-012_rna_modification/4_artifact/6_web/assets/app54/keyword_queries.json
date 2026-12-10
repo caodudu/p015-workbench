@@ -1,0 +1,137 @@
+{
+  "database": "PubMed",
+  "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+  "field": "Title/Abstract",
+  "years": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "cutoff": "2026-12-10",
+  "date_type": "pdat",
+  "m6a_terms": [
+    "m6A",
+    "m6 A",
+    "N6-methyladenosine",
+    "N6 methyladenosine",
+    "N(6)-methyladenosine",
+    "methyladenosine"
+  ],
+  "platform_aliases": [
+    "nanopore",
+    "Oxford Nanopore",
+    "ONT",
+    "direct RNA sequencing",
+    "direct RNA-seq",
+    "MinION",
+    "PromethION",
+    "GridION"
+  ],
+  "all_modification_terms": [
+    "RNA modification",
+    "RNA modifications",
+    "epitranscriptom*",
+    "RNA methylation",
+    "modified RNA",
+    "m6A",
+    "methyladenosine",
+    "N6-methyladenosine",
+    "pseudouridine",
+    "pseudouridylation",
+    "RNA editing",
+    "inosine",
+    "5-methylcytosine",
+    "m5C",
+    "2-O-methylation",
+    "2′-O-methylation",
+    "m1A",
+    "m7G",
+    "ac4C",
+    "m6Am",
+    "Nm",
+    "dihydrouridine",
+    "queuosine"
+  ],
+  "excluded_publication_types": [
+    "Review",
+    "Systematic Review",
+    "Published Erratum",
+    "Editorial",
+    "Comment",
+    "News",
+    "Retracted Publication"
+  ],
+  "preprints": "retained when indexed in PubMed; no extra preprint database",
+  "method_aliases": {
+    "merip_m6aseq": [
+      "MeRIP",
+      "MeRIP-seq",
+      "MeRIP sequencing",
+      "m6A-seq",
+      "methylated RNA immunoprecipitation",
+      "methylated RNA immunoprecipitation sequencing"
+    ],
+    "miclip_m6ace": [
+      "miCLIP",
+      "miCLIP2",
+      "miCLIP-seq",
+      "m6ACE",
+      "m6ACE-seq"
+    ],
+    "glori": [
+      "GLORI",
+      "GLORI-seq"
+    ],
+    "etam": [
+      "eTAM",
+      "eTAM-seq"
+    ],
+    "mazter": [
+      "MAZTER",
+      "MAZTER-seq"
+    ],
+    "nanopore_m6a": [
+      "nanopore",
+      "Oxford Nanopore",
+      "ONT",
+      "direct RNA sequencing",
+      "direct RNA-seq",
+      "MinION",
+      "PromethION",
+      "GridION"
+    ],
+    "nanopore_all_rna_modifications": [
+      "nanopore",
+      "Oxford Nanopore",
+      "ONT",
+      "direct RNA sequencing",
+      "direct RNA-seq",
+      "MinION",
+      "PromethION",
+      "GridION"
+    ]
+  },
+  "queries": {
+    "merip_m6aseq": "(\"MeRIP\"[Title/Abstract] OR \"MeRIP-seq\"[Title/Abstract] OR \"MeRIP sequencing\"[Title/Abstract] OR \"m6A-seq\"[Title/Abstract] OR \"methylated RNA immunoprecipitation\"[Title/Abstract] OR \"methylated RNA immunoprecipitation sequencing\"[Title/Abstract]) AND (\"m6A\"[Title/Abstract] OR \"m6 A\"[Title/Abstract] OR \"N6-methyladenosine\"[Title/Abstract] OR \"N6 methyladenosine\"[Title/Abstract] OR \"N(6)-methyladenosine\"[Title/Abstract] OR \"methyladenosine\"[Title/Abstract]) NOT (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"News\"[Publication Type] OR \"Retracted Publication\"[Publication Type])",
+    "miclip_m6ace": "(\"miCLIP\"[Title/Abstract] OR \"miCLIP2\"[Title/Abstract] OR \"miCLIP-seq\"[Title/Abstract] OR \"m6ACE\"[Title/Abstract] OR \"m6ACE-seq\"[Title/Abstract]) AND (\"m6A\"[Title/Abstract] OR \"m6 A\"[Title/Abstract] OR \"N6-methyladenosine\"[Title/Abstract] OR \"N6 methyladenosine\"[Title/Abstract] OR \"N(6)-methyladenosine\"[Title/Abstract] OR \"methyladenosine\"[Title/Abstract]) NOT (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"News\"[Publication Type] OR \"Retracted Publication\"[Publication Type])",
+    "glori": "(\"GLORI\"[Title/Abstract] OR \"GLORI-seq\"[Title/Abstract]) AND (\"m6A\"[Title/Abstract] OR \"m6 A\"[Title/Abstract] OR \"N6-methyladenosine\"[Title/Abstract] OR \"N6 methyladenosine\"[Title/Abstract] OR \"N(6)-methyladenosine\"[Title/Abstract] OR \"methyladenosine\"[Title/Abstract]) NOT (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"News\"[Publication Type] OR \"Retracted Publication\"[Publication Type])",
+    "etam": "(\"eTAM\"[Title/Abstract] OR \"eTAM-seq\"[Title/Abstract]) AND (\"m6A\"[Title/Abstract] OR \"m6 A\"[Title/Abstract] OR \"N6-methyladenosine\"[Title/Abstract] OR \"N6 methyladenosine\"[Title/Abstract] OR \"N(6)-methyladenosine\"[Title/Abstract] OR \"methyladenosine\"[Title/Abstract]) NOT (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"News\"[Publication Type] OR \"Retracted Publication\"[Publication Type])",
+    "mazter": "(\"MAZTER\"[Title/Abstract] OR \"MAZTER-seq\"[Title/Abstract]) AND (\"m6A\"[Title/Abstract] OR \"m6 A\"[Title/Abstract] OR \"N6-methyladenosine\"[Title/Abstract] OR \"N6 methyladenosine\"[Title/Abstract] OR \"N(6)-methyladenosine\"[Title/Abstract] OR \"methyladenosine\"[Title/Abstract]) NOT (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"News\"[Publication Type] OR \"Retracted Publication\"[Publication Type])",
+    "nanopore_m6a": "(\"nanopore\"[Title/Abstract] OR \"Oxford Nanopore\"[Title/Abstract] OR \"ONT\"[Title/Abstract] OR \"direct RNA sequencing\"[Title/Abstract] OR \"direct RNA-seq\"[Title/Abstract] OR \"MinION\"[Title/Abstract] OR \"PromethION\"[Title/Abstract] OR \"GridION\"[Title/Abstract]) AND (\"m6A\"[Title/Abstract] OR \"m6 A\"[Title/Abstract] OR \"N6-methyladenosine\"[Title/Abstract] OR \"N6 methyladenosine\"[Title/Abstract] OR \"N(6)-methyladenosine\"[Title/Abstract] OR \"methyladenosine\"[Title/Abstract]) AND RNA[Title/Abstract] NOT (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"News\"[Publication Type] OR \"Retracted Publication\"[Publication Type])",
+    "nanopore_all_rna_modifications": "(\"nanopore\"[Title/Abstract] OR \"Oxford Nanopore\"[Title/Abstract] OR \"ONT\"[Title/Abstract] OR \"direct RNA sequencing\"[Title/Abstract] OR \"direct RNA-seq\"[Title/Abstract] OR \"MinION\"[Title/Abstract] OR \"PromethION\"[Title/Abstract] OR \"GridION\"[Title/Abstract]) AND (\"RNA modification\"[Title/Abstract] OR \"RNA modifications\"[Title/Abstract] OR epitranscriptom*[Title/Abstract] OR \"RNA methylation\"[Title/Abstract] OR \"modified RNA\"[Title/Abstract] OR \"m6A\"[Title/Abstract] OR \"methyladenosine\"[Title/Abstract] OR \"N6-methyladenosine\"[Title/Abstract] OR \"pseudouridine\"[Title/Abstract] OR \"pseudouridylation\"[Title/Abstract] OR \"RNA editing\"[Title/Abstract] OR \"inosine\"[Title/Abstract] OR \"5-methylcytosine\"[Title/Abstract] OR \"m5C\"[Title/Abstract] OR \"2-O-methylation\"[Title/Abstract] OR \"2′-O-methylation\"[Title/Abstract] OR \"m1A\"[Title/Abstract] OR \"m7G\"[Title/Abstract] OR \"ac4C\"[Title/Abstract] OR \"m6Am\"[Title/Abstract] OR \"Nm\"[Title/Abstract] OR \"dihydrouridine\"[Title/Abstract] OR \"queuosine\"[Title/Abstract]) AND RNA[Title/Abstract] NOT (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"News\"[Publication Type] OR \"Retracted Publication\"[Publication Type])"
+  },
+  "interpretation": "Keyword publication counts; not verified use/application counts. Groups overlap and are not additive. Dates follow PubMed publication-date range and may overlap for e-publication/print years. 2026 partial year through cutoff.",
+  "retrieval_timestamp_utc": "2026-12-10T07:46:37.317353+00:00"
+}

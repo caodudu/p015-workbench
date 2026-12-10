@@ -1,0 +1,62 @@
+{
+  "input": "/Users/dudu/Documents/3_Project/15_ALS/4_phase_development/G-010_rna_modification/T-012_rna_modification/4_artifact/3_document/Nanopore_RNA修饰文献档案_20261210/应用档案.jsonl",
+  "input_sha256": "3642c7f868c8c3f35928fbcfebd8c8a4dcdae55d076b97547bf8de5b118eab1e",
+  "checked_date": "2026-12-10",
+  "target_jif_data_year": 2025,
+  "jcr_release_year": 2026,
+  "total_records": 233,
+  "formal_journal_records": 178,
+  "preprint_records": 55,
+  "independent_formal_journals": 99,
+  "numeric_jif_journals": 93,
+  "numeric_jif_records": 170,
+  "journal_status_counts": {
+    "matched_institutional_mirror": 85,
+    "verified_official": 8,
+    "no_jif_confirmed": 1,
+    "unverified": 5
+  },
+  "record_status_counts": {
+    "matched_institutional_mirror": 130,
+    "preprint": 55,
+    "verified_official": 40,
+    "no_jif_confirmed": 2,
+    "unverified": 6
+  },
+  "formal_numeric_coverage": 0.9550561797752809,
+  "overall_numeric_coverage": 0.7296137339055794,
+  "unknown_journals": [
+    "Heliyon",
+    "Access microbiology",
+    "NAR molecular medicine",
+    "microPublication biology",
+    "Journal of biomolecular techniques : JBT"
+  ],
+  "no_jif_journals": [
+    "eLife"
+  ],
+  "methods": [
+    "Only independent journal identities were researched; no paper-by-paper metrics search.",
+    "ISSN match preferred; standardized-title exact match fallback; one explicit manual Industrial Crops & Products alias.",
+    "Full 731-page institutional mirror PDF saved and searched; 21675 rows parsed by numeric-value parser. Parser excludes <0.1 values and some missing/formatting cases; matching targets not parsed were also searched in full text.",
+    "2025 data year established from explicit publisher-labelled 2025 crosschecks matching current JIF 2026 mirror column.",
+    "Mirror is institution-hosted secondary table, not authenticated personal JCR export. Official crosschecks retained separately; unverified values remain null.",
+    "Source journal_impact_factor fields in input were not used as evidence. No source file modified."
+  ],
+  "sources": [
+    {
+      "url": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf",
+      "type": "institutional_mirror",
+      "local": "raw/niic_jcr_2026.pdf",
+      "pages": 731
+    },
+    {
+      "url": "https://github.com/syedrizwanhassan/JCR-2026-",
+      "type": "independent_bulk_table",
+      "local": "raw/jcr_claimed_2025.xlsx",
+      "rows": 10200,
+      "usage": "auxiliary consistency comparison, not primary matching"
+    }
+  ],
+  "raw_pdf_sha256": "2a525e49239015e2b5b06ee66a435986cb6d4aaf4f6a9dc63cb387069c124bce"
+}

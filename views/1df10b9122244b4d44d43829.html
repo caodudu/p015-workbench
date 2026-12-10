@@ -1,4 +1,7 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P015-T011_ALS_Conda环境与使用管理</title><base href="/p015-workbench/files/4_phase_development/G-009_analysis_infrastructure/T-011_analysis_environment/4_artifact/2_persist/"><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style></head><body><main><h1>P015 / T011 ALS 专用 Conda 环境与使用管理</h1>
+<!-- SCENICPLUS_PARTITION_ASSESSMENT_20261210 -->
+<h2>2026-12-10 win32目标加载实测与取用归档</h2>
+<p>win32/node929既有检查51204212已实际通过14模块加载、链接及CLI，glibc2.28；e0007回报COMPLETED/0:0/1分09秒。只读取回执归档，未重做检查。正式51145539由e0007于win32/node924运行，6/13原生步骤已完成及TF2G进行中为该聊天的软件取用回执，不登记e0003科学里程碑。el9 51204211仍Priority，不写通过；用途制度文档缺口保留。保持当前调度，T011不新增巡检/方案；e0007继续其2小时巡检。详情见ART-056/ART-057及执行目录partition_compatibility_handoff.json。</p>
 <!-- FGSEA_BACKEND_DIAGNOSIS_20261209 -->
 <h2>fgsea真实评价堆损坏与SOCK后端</h2>
 <p>e0002回报单项真实SOCK恢复51158909已完整完成：仅改用已有SnowParam(workers=4,type=SOCK)，保留同一输入、fgsea算法和全部统计参数，复用已完成成分统计缓存。无新增拟合、安装、升级或main改动；其他评价维持原配置。停止扩展排查。 软件及统计参数保持。原生multilevel算法保留；未把历史2021修复当作当前缺陷结论。详情见<code>4_artifact/2_persist/P015-T011_fgsea堆损坏与并行后端诊断_20261209.md</code>。</p>
@@ -178,7 +181,7 @@
 <li>独立计算作业66577437/node025正在删除40套非主包缓存，仅保留 <code>als_conda/pkgs-main</code>。清理前fileset文件计数1,999,743/1,999,872；最终释放量以作业结束后的GPFS计数为准。所有42个已审查prefix内7,091条Conda包记录均为硬链接，候选缓存无环境软链接引用。</li>
 <li>当前CLI合成验证结果为3通过、0失败；modkit使用显式MM标记修正测试输入，50%预期未改。旧输入失败记录保留。R基线13通过；追加的Seurat迁移测试准确率0.66，低于原定0.90，保持失败。</li>
 </ul>
-<p>更新：2026-11-30。<strong>本阶段尚未通过全量验收，当前先做占用修复。</strong> 软件与分析编号见同目录《P015-T011_软件编号与分析任务及Pipeline.md》；现行依据为document中的<a href="/p015-workbench/views/b1447d100e7c07439548ee73.html?v=48e7bd26ce40176a">阶段执行目标v2</a>。v1仅保留历史，执行授权和用户纠正见 <code>3_execution/literature_environment_stage/approval_baseline.json</code>。</p>
+<p>更新：2026-11-30。<strong>本阶段尚未通过全量验收，当前先做占用修复。</strong> 软件与分析编号见同目录《P015-T011_软件编号与分析任务及Pipeline.md》；现行依据为document中的<a href="/p015-workbench/views/b1447d100e7c07439548ee73.html?v=c1b73f4178043f75">阶段执行目标v2</a>。v1仅保留历史，执行授权和用户纠正见 <code>3_execution/literature_environment_stage/approval_baseline.json</code>。</p>
 <h2>对话表达纪律（2026-11-30用户明确要求）</h2>
 <p>后续回复直接给出核实后的事实、数字、依据和执行结果。未完成的检查逐项列明检查内容、缺失记录和执行状态；表达具体、简洁。禁用澄清式否定开场、含混推测和无依据估计。适用于本对话所有后续回复。真实性和证据要求保留，数字与完成状态据实登记。</p>
 <h2>最新用户纠正：版本与环境组织规则</h2>
