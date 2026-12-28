@@ -44,6 +44,18 @@ function setActive(route){
  if(route==='favorites')$('#favorites-nav').classList.add('active');
 }
 function intro(title,description,kicker='P015 · RESEARCH WORKSPACE'){return `<div class="intro"><div><span class="eyebrow">${esc(kicker)}</span><h1>${esc(title)}</h1><p>${esc(description)}</p></div><div class="intro-aside">项目资产 · 本地阅读<b>渐冻症单细胞研究</b></div></div>`}
+function dailyBrief(){
+ const b=data.daily;if(!b)return '';
+ const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'});
+ const items=(xs,kind)=>xs.length?`<div class="brief-kind">${kind}</div>`+xs.map(x=>{
+  const body=`<span><strong>${esc(x.title)}</strong><span class="brief-text">${esc(x.text)}</span></span>`;
+  return resource(x.resource)?.available?`<a class="brief-row" href="#read/${encodeURIComponent(x.resource)}${x.anchor?'/'+encodeURIComponent(x.anchor):''}">${body}<span class="brief-go">原文 ›</span></a>`:`<div class="brief-row">${body}</div>`
+ }).join(''):'';
+ return `<section class="brief" aria-label="项目纪要"><div class="brief-head"><h2>${today===b.date?'今日纪要':'最近纪要'}</h2><time>${esc(b.date)} · ${esc(b.updated.slice(11,16))}</time></div>
+ ${b.decisions.length?items(b.decisions,'需要你决定'):'<div class="brief-clear">本期没有需要你决定的事项</div>'}
+ ${items(b.reads,'值得阅读'+(b.focus?'　'+esc(b.focus):''))}
+ ${b.done.length?`<details><summary>已自动处理（${b.done.length}）</summary>${b.done.map(x=>'<p>'+esc(x)+'</p>').join('')}</details>`:''}</section>`;
+}
 function home(){
  const topics=data.groups.filter(g=>g.id!=='project').map(g=>{
   const all=data.resources.filter(r=>r.groups.includes(g.id));
@@ -52,7 +64,7 @@ function home(){
  }).join('');
  const history=recent.map(resource).filter(Boolean).slice(0,3);
  const pinned=favorites.map(resource).filter(Boolean).slice(0,3);
- $('#content').innerHTML=intro('项目工作台','知识、材料、分析与写作，在同一个阅读空间。')+`<div class="topic-grid">${topics}</div><div class="section-heading"><h2>${history.length?'继续阅读':'常用入口'}</h2><span>${history.length?'最近打开的内容':'从这里开始'}</span></div><div class="quick-grid">${(history.length?history:['als-wiki','digital-assets','overleaf'].map(resource)).map(quick).join('')}</div>`+(pinned.length?`<div class="section-heading"><h2>我的收藏</h2><span>保存在当前浏览器</span></div><div class="quick-grid">${pinned.map(quick).join('')}</div>`:'');
+ $('#content').innerHTML=intro('项目工作台','知识、材料、分析与写作，在同一个阅读空间。')+dailyBrief()+`<div class="topic-grid">${topics}</div><div class="section-heading"><h2>${history.length?'继续阅读':'常用入口'}</h2><span>${history.length?'最近打开的内容':'从这里开始'}</span></div><div class="quick-grid">${(history.length?history:['als-wiki','digital-assets','overleaf'].map(resource)).map(quick).join('')}</div>`+(pinned.length?`<div class="section-heading"><h2>我的收藏</h2><span>保存在当前浏览器</span></div><div class="quick-grid">${pinned.map(quick).join('')}</div>`:'');
  $('#crumb').textContent='项目总览';
 }
 function collection(route){
@@ -79,7 +91,7 @@ function search(query){
  $('#crumb').textContent='查找内容';
  $('#content').innerHTML=intro('查找内容','搜索标题、用途、板块和来源编号。')+`<p class="search-summary">“${esc(query)}” · ${rs.length} 项内容</p>`+(rs.length?`<div class="resource-grid">${rs.map(resourceCard).join('')}</div>`:'<div class="empty"><h2>没有找到匹配内容</h2><p>可以换一个主题词，或在「更新与收录」中查找其他材料。</p></div>');
 }
-function openReader(id){
+function openReader(id,anchor=''){
  const r=resource(id);
  if(!r){toast('此入口未找到，目录已保留。');navigate('home');return}
  if(!r.available){toast('原文件暂不可用，请查看来源。');return}
@@ -88,13 +100,13 @@ function openReader(id){
  $('#reader-name').textContent=r.title;$('#reader-type').textContent=r.format;
  $('#raw').href=r.rawUrl;$('#raw').download=['DOCX','CSV','TSV'].includes(r.format)?r.path.split('/').pop():'';
  $('#source-panel').innerHTML=`<b>${esc(r.task)} · ${esc(r.sourceName)}</b><p>${esc(r.path)}</p>${r.sourceNote?`<p>${esc(r.sourceNote)}</p>`:''}<p>文件更新时间：${r.updated?esc(new Date(r.updated).toLocaleString('zh-CN')):'未知'}</p>`;
- if(current!==id){$('#source-panel').hidden=true;$('#frame-loading').hidden=false;$('#frame').src=r.url;current=id;recent=[id,...recent.filter(x=>x!==id)].slice(0,12);save('p015-recent',recent)}
+ if(current!==id){$('#source-panel').hidden=true;$('#frame-loading').hidden=false;$('#frame').src=anchor?r.url.split('#')[0]+'#'+encodeURIComponent(anchor):r.url;current=id;recent=[id,...recent.filter(x=>x!==id)].slice(0,12);save('p015-recent',recent)}
  updateReaderStar();setActive('group/'+r.groups[0]);
 }
 function render(){
  if(!data)return;
  const route=location.hash.slice(1)||'home';
- if(route.startsWith('read/')){openReader(decodeURIComponent(route.slice(5)));return}
+ if(route.startsWith('read/')){openReader(...route.slice(5).split('/').map(decodeURIComponent));return}
  lastSection=route;
  document.body.classList.remove('focus-mode');
  $('#reader').hidden=true;$('#content').hidden=false;
@@ -106,7 +118,7 @@ function render(){
 function toggleStar(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save('p015-favorites',favorites);if(current)updateReaderStar();else render()}
 function updateReaderStar(){const yes=favorites.includes(current);$('#reader-star').classList.toggle('starred',yes);$('#reader-star').setAttribute('aria-label',yes?'取消收藏':'收藏');$('#reader-star').setAttribute('aria-pressed',String(yes))}
 async function load(){
- const response=await fetch(SITE_BASE+'/catalog.json?v=f0f44cd79bedd58b');if(!response.ok)throw Error('目录读取失败');
+ const response=await fetch(SITE_BASE+'/catalog.json?v=936c5368d3279773');if(!response.ok)throw Error('目录读取失败');
  data=await response.json();nav();render();
 }
 function candidates(){
