@@ -52,8 +52,9 @@ function dailyBrief(){
   return resource(x.resource)?.available?`<a class="brief-row" href="#read/${encodeURIComponent(x.resource)}${x.anchor?'/'+encodeURIComponent(x.anchor):''}">${body}<span class="brief-go">原文 ›</span></a>`:`<div class="brief-row">${body}</div>`
  }).join(''):'';
  return `<section class="brief" aria-label="项目纪要"><div class="brief-head"><h2>${today===b.date?'今日纪要':'最近纪要'}</h2><time>${esc(b.date)} · ${esc(b.updated.slice(11,16))}</time></div>
- ${b.decisions.length?items(b.decisions,'需要你决定'):'<div class="brief-clear">本期没有需要你决定的事项</div>'}
- ${items(b.reads,'值得阅读'+(b.focus?'　'+esc(b.focus):''))}
+ ${items(b.progress||[],today===b.date?'今日进展':'当日进展')}
+ ${items(b.ongoing||[],'正在推进')}
+ ${items(b.attention||[],'需要关注')}
  ${b.done.length?`<details><summary>已自动处理（${b.done.length}）</summary>${b.done.map(x=>'<p>'+esc(x)+'</p>').join('')}</details>`:''}</section>`;
 }
 function home(){
@@ -118,7 +119,7 @@ function render(){
 function toggleStar(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save('p015-favorites',favorites);if(current)updateReaderStar();else render()}
 function updateReaderStar(){const yes=favorites.includes(current);$('#reader-star').classList.toggle('starred',yes);$('#reader-star').setAttribute('aria-label',yes?'取消收藏':'收藏');$('#reader-star').setAttribute('aria-pressed',String(yes))}
 async function load(){
- const response=await fetch(SITE_BASE+'/catalog.json?v=936c5368d3279773');if(!response.ok)throw Error('目录读取失败');
+ const response=await fetch(SITE_BASE+'/catalog.json?v=4124d91028810954');if(!response.ok)throw Error('目录读取失败');
  data=await response.json();nav();render();
 }
 function candidates(){
