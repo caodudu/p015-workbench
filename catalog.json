@@ -508,7 +508,7 @@
     {
       "id": "digital-assets",
       "title": "C9ALS 数字资产目录",
-      "description": "新增七类 RNA 加工事件的单核计数、供者比较和转录本映射。可查八文库 cDNA、新版 10x 及四套 ALS 基因集合。",
+      "description": "新增 HGNC 人类基因家族成员与层级档案，可查七类 RNA 加工事件、八文库 cDNA、新版 10x 和四套 ALS 基因集合。",
       "groups": [
         "materials",
         "analysis"
@@ -529,9 +529,9 @@
       "sourceName": "数字资产目录v33",
       "format": "HTML",
       "sourceNote": "只引用已有结构回执，不读取或复算科学数据；核验流水另存管理状态。",
-      "updated": "2026-12-29T19:00:27+08:00",
-      "url": "/p015-workbench/files/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/4_artifact/3_document/P015-T009_%E6%95%B0%E5%AD%97%E8%B5%84%E4%BA%A7%E7%9B%AE%E5%BD%95_v33.html?v=6f8a1d9b207cf92c",
-      "rawUrl": "/p015-workbench/files/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/4_artifact/3_document/P015-T009_%E6%95%B0%E5%AD%97%E8%B5%84%E4%BA%A7%E7%9B%AE%E5%BD%95_v33.html?v=6f8a1d9b207cf92c"
+      "updated": "2026-12-30T19:17:14+08:00",
+      "url": "/p015-workbench/files/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/4_artifact/3_document/P015-T009_%E6%95%B0%E5%AD%97%E8%B5%84%E4%BA%A7%E7%9B%AE%E5%BD%95_v33.html?v=6bbaaf9a9d8adaee",
+      "rawUrl": "/p015-workbench/files/3_phase_digestion/G-003_material_digestion/T-009_nutstore_share_digestion/4_artifact/3_document/P015-T009_%E6%95%B0%E5%AD%97%E8%B5%84%E4%BA%A7%E7%9B%AE%E5%BD%95_v33.html?v=6bbaaf9a9d8adaee"
     },
     {
       "id": "overleaf",
@@ -1192,7 +1192,7 @@
     {
       "id": "events-ne0003",
       "title": "RNA 加工疾病关联 · NE0003",
-      "description": "加工系统、底物与过程、转录本使用、功能潜力四章逐题结果。",
+      "description": "逐题比较加工系统、加工过程、加工产物与功能后果。32 题完成、1 题废止，第四章免审合入。",
       "groups": [
         "analysis"
       ],
@@ -1210,14 +1210,14 @@
       "format": "HTML",
       "sourceName": "RNA 加工疾病关联 · NE0003",
       "sourceNote": "仅展示源报告已形成内容；未开展章节及科学限制沿原文保留，不据收录推定整件完成。",
-      "updated": "2026-12-24T22:49:03+08:00",
-      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=f0f44cd79bedd58b",
-      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=f0f44cd79bedd58b"
+      "updated": "2026-12-30T19:17:14+08:00",
+      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=6bbaaf9a9d8adaee",
+      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=6bbaaf9a9d8adaee"
     },
     {
       "id": "events-ne0004",
       "title": "分子表型与病理分组 · NE0004",
-      "description": "区域开放、转录调控、基因丰度与细胞功能状态四章逐题结果；含自主功能程序、外部参照与逐成分解释。",
+      "description": "染色质开放、转录调控、单基因表达、细胞功能程序共 60 题，保留原报告星级。",
       "groups": [
         "analysis"
       ],
@@ -1235,9 +1235,9 @@
       "format": "HTML",
       "sourceName": "分子表型与病理分组 · NE0004",
       "sourceNote": "仅展示源报告已形成内容；未开展章节及科学限制沿原文保留，不据收录推定整件完成。",
-      "updated": "2026-12-25T10:47:30+08:00",
-      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0004.html?v=f0f44cd79bedd58b",
-      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0004.html?v=f0f44cd79bedd58b"
+      "updated": "2026-12-30T19:17:14+08:00",
+      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0004.html?v=6bbaaf9a9d8adaee",
+      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0004.html?v=6bbaaf9a9d8adaee"
     },
     {
       "id": "events-ne0005",
@@ -1293,40 +1293,42 @@
   "candidates": [],
   "refreshed": "2026-12-12T11:41:04.981622+08:00",
   "daily": {
-    "date": "2026-12-29",
-    "updated": "2026-12-29T19:00:27+08:00",
+    "date": "2026-12-30",
+    "updated": "2026-12-30T19:17:14+08:00",
     "progress": [
       {
-        "title": "C9ALS 目录新增 11 份数据档案",
-        "text": "现在可以按七类 RNA 加工事件查找单核计数、供者间比较结果，以及事件对应的转录本。",
-        "resource": "digital-assets"
+        "title": "疾病表型报告已写入全部 60 道题",
+        "text": "四章分别覆盖染色质开放、转录调控、基因表达和细胞功能。原有星级保留，可按题查阅结果。",
+        "resource": "events-ne0004"
       },
       {
-        "title": "短读长报告四章已更新",
-        "text": "新版补充了样本质量、全基因表达、染色质开放和细胞类型比较。研究总结仍待复审。",
-        "resource": "events-ne0002"
+        "title": "RNA 加工报告完成本轮修订",
+        "text": "33 道题中完成 32 道，功能后果章节有 1 道废止。第四章按免审方式合入，阅读时请留意原文警示。",
+        "resource": "events-ne0003"
       },
       {
-        "title": "早间已更新长读长报告，新增加工与功能关联报告",
-        "text": "长读长报告补充了剪接位置校正等图解。新报告从神经元和胶质细胞两方面比较 RNA 加工与细胞功能的联系。",
-        "resource": "events-ne0005"
+        "title": "数据目录新增人类基因家族档案",
+        "text": "新增 HGNC 家族成员和层级关系的查阅说明，可核对基因所属家族及家族之间的关系。",
+        "resource": "digital-assets",
+        "anchor": "T009-A419"
       }
     ],
     "ongoing": [
       {
-        "title": "四份分析设计正在逐题核对已有结果",
-        "text": "短读长、RNA 加工、疾病表型和加工与功能关联四个专题正在区分哪些结果能直接使用、哪些图要重画、哪些问题需要补算。"
+        "title": "短读长报告仍在补图和复核",
+        "text": "新版正在补充细胞亚型比较。工作台保留已发布的四章，研究设计和总结分别跟踪。"
       }
     ],
     "attention": [
       {
-        "title": "短读长的设计补充稿还需复审",
-        "text": "96 个研究问题已逐项标出可复用的数据和补算需求。这份清单记录的是分析计划，新增计算还没有执行。"
+        "title": "长读长报告的第 5 章暂停更新",
+        "text": "新版有 17 项超出单次审阅的阅读量限制，复核方式待定。已有版本仍可查阅。",
+        "resource": "events-ne0001",
+        "anchor": "m5"
       }
     ],
     "done": [
-      "核对了 143 份 HTML 和各任务的产物登记。",
-      "RNA 加工与疾病表型报告的新版仍在修订或复核，线上保留原版。"
+      "已比对 143 份 HTML 及配套档案，未增加重复入口。"
     ]
   }
 }
