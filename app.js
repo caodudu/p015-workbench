@@ -99,7 +99,7 @@ function openReader(id,anchor=''){
  $('#content').hidden=true;$('#reader').hidden=false;
  $('#crumb').textContent=group(r.groups[0])?.name||'阅读';
  $('#reader-name').textContent=r.title;$('#reader-type').textContent=r.format;
- $('#raw').href=r.rawUrl;$('#raw').download=['DOCX','CSV','TSV'].includes(r.format)?r.path.split('/').pop():'';
+ $('#raw').href=r.url;$('#raw').removeAttribute('download');$('#raw').textContent='独立阅读';
  $('#source-panel').innerHTML=`<b>${esc(r.task)} · ${esc(r.sourceName)}</b><p>${esc(r.path)}</p>${r.sourceNote?`<p>${esc(r.sourceNote)}</p>`:''}<p>文件更新时间：${r.updated?esc(new Date(r.updated).toLocaleString('zh-CN')):'未知'}</p>`;
  if(current!==id){$('#source-panel').hidden=true;$('#frame-loading').hidden=false;$('#frame').src=anchor?r.url.split('#')[0]+'#'+encodeURIComponent(anchor):r.url;current=id;recent=[id,...recent.filter(x=>x!==id)].slice(0,12);save('p015-recent',recent)}
  updateReaderStar();setActive('group/'+r.groups[0]);
@@ -119,7 +119,7 @@ function render(){
 function toggleStar(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save('p015-favorites',favorites);if(current)updateReaderStar();else render()}
 function updateReaderStar(){const yes=favorites.includes(current);$('#reader-star').classList.toggle('starred',yes);$('#reader-star').setAttribute('aria-label',yes?'取消收藏':'收藏');$('#reader-star').setAttribute('aria-pressed',String(yes))}
 async function load(){
- const response=await fetch(SITE_BASE+'/catalog.json?v=6bbaaf9a9d8adaee');if(!response.ok)throw Error('目录读取失败');
+ const response=await fetch(SITE_BASE+'/catalog.json?v=b1cc6fa4131e4ca7');if(!response.ok)throw Error('目录读取失败');
  data=await response.json();nav();render();
 }
 function candidates(){
