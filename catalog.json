@@ -1204,9 +1204,9 @@
       "format": "HTML",
       "sourceName": "RNA 加工疾病关联 · NE0003",
       "sourceNote": "仅展示源报告已形成内容；未开展章节及科学限制沿原文保留，不据收录推定整件完成。",
-      "updated": "2026-12-31T19:05:20+08:00",
-      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=ddc02230cf110898",
-      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=ddc02230cf110898"
+      "updated": "2027-01-01T07:01:36+08:00",
+      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=af2490b6a7649602",
+      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=af2490b6a7649602"
     },
     {
       "id": "events-ne0004",
@@ -1229,9 +1229,9 @@
       "format": "HTML",
       "sourceName": "分子表型与病理分组 · NE0004",
       "sourceNote": "仅展示源报告已形成内容；未开展章节及科学限制沿原文保留，不据收录推定整件完成。",
-      "updated": "2026-12-30T19:17:14+08:00",
-      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0004.html?v=6bbaaf9a9d8adaee",
-      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0004.html?v=6bbaaf9a9d8adaee"
+      "updated": "2027-01-01T07:01:36+08:00",
+      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0004.html?v=af2490b6a7649602",
+      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0004.html?v=af2490b6a7649602"
     },
     {
       "id": "events-ne0005",
@@ -1287,17 +1287,19 @@
   "candidates": [],
   "refreshed": "2026-12-12T11:41:04.981622+08:00",
   "daily": {
-    "date": "2026-12-31",
-    "updated": "2026-12-31T19:05:20+08:00",
+    "date": "2027-01-01",
+    "updated": "2027-01-01T07:01:36+08:00",
     "progress": [
       {
-        "title": "RNA 加工报告重写了四章说明",
-        "text": "正文先说明比较了哪些细胞和疾病组、观察到什么变化，再解释这些变化能说明什么。完整数字仍可在图表中查阅。第四章沿用原有免审说明。",
+        "title": "RNA 加工报告精简了图表",
+        "text": "12 月 31 日晚，报告调整了图中数字和图形的呈现方式。仍可按原题号查阅四章内容，第四章保留免审说明。",
         "resource": "events-ne0003"
       },
       {
-        "title": "短读长报告停止自动修订",
-        "text": "昨晚，剩余 26 题的自动返修和送审已停止。新文件仍标为待核稿，工作台继续展示此前的四章，读到的仍是上次发布的结果。"
+        "title": "疾病表型报告更新了细胞功能章节",
+        "text": "昨晚更新了三道题的图表和图例，分别解释哪些成分在同一批细胞核中活跃、哪些成分随病理分组变化，以及哪些功能程序与剪接因子有关。",
+        "resource": "events-ne0004",
+        "anchor": "m4"
       }
     ],
     "ongoing": [],
@@ -1309,8 +1311,6 @@
         "anchor": "m5"
       }
     ],
-    "done": [
-      "移除 1,062 份非阅读必需的文件，保留 52 个阅读入口。"
-    ]
+    "done": []
   }
 }
