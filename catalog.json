@@ -1204,9 +1204,9 @@
       "format": "HTML",
       "sourceName": "RNA 加工疾病关联 · NE0003",
       "sourceNote": "仅展示源报告已形成内容；未开展章节及科学限制沿原文保留，不据收录推定整件完成。",
-      "updated": "2026-12-30T19:17:14+08:00",
-      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=6bbaaf9a9d8adaee",
-      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=6bbaaf9a9d8adaee"
+      "updated": "2026-12-31T19:05:20+08:00",
+      "url": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=ddc02230cf110898",
+      "rawUrl": "/p015-workbench/files/4_phase_development/G-013_event_phenotype_association/T-015_event_phenotype_association/4_artifact/6_web/ne0003.html?v=ddc02230cf110898"
     },
     {
       "id": "events-ne0004",
@@ -1288,8 +1288,13 @@
   "refreshed": "2026-12-12T11:41:04.981622+08:00",
   "daily": {
     "date": "2026-12-31",
-    "updated": "2026-12-31T06:57:45+08:00",
+    "updated": "2026-12-31T19:05:20+08:00",
     "progress": [
+      {
+        "title": "RNA 加工报告重写了四章说明",
+        "text": "正文先说明比较了哪些细胞和疾病组、观察到什么变化，再解释这些变化能说明什么。完整数字仍可在图表中查阅。第四章沿用原有免审说明。",
+        "resource": "events-ne0003"
+      },
       {
         "title": "短读长报告停止自动修订",
         "text": "昨晚，剩余 26 题的自动返修和送审已停止。新文件仍标为待核稿，工作台继续展示此前的四章，读到的仍是上次发布的结果。"
